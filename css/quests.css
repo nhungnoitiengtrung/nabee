@@ -1,0 +1,157 @@
+/* css/quests.css — S44: Pet Auras/Titles on 2D Stage + Quests & Wardrobe Modal */
+
+.world-pet.aura-jade-ink .pet-sprite {
+  filter: drop-shadow(0 0 14px rgba(20, 184, 166, 0.88)) drop-shadow(0 6px 10px rgba(0, 0, 0, 0.25));
+}
+
+.world-pet.aura-peach-blossom .pet-sprite {
+  filter: drop-shadow(0 0 15px rgba(244, 114, 182, 0.9)) drop-shadow(0 6px 10px rgba(0, 0, 0, 0.25));
+}
+
+.world-pet.aura-cloud-gold .pet-sprite {
+  filter: drop-shadow(0 0 16px rgba(251, 191, 36, 0.96)) drop-shadow(0 6px 10px rgba(0, 0, 0, 0.25));
+}
+
+.pet-title-pill {
+  margin-top: 2px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #fef3c7, #fde68a);
+  color: #92400e;
+  border: 1px solid #f59e0b;
+  font-size: 10px;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.18);
+}
+
+.modal-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.modal-tab-btn {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.modal-tab-btn.active {
+  background: var(--jade);
+  color: #fff;
+}
+
+.quest-list,
+.cosmetic-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.quest-card,
+.cosmetic-card {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px;
+  background: #faf6ec;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.quest-card.claimable {
+  background: #fffbeb;
+  border-color: #f59e0b;
+}
+
+.quest-card.claimed {
+  opacity: 0.72;
+}
+
+.cosmetic-card.locked {
+  opacity: 0.7;
+  background: #f1f5f9;
+}
+
+.cosmetic-card.equipped {
+  background: #f0fdfa;
+  border-color: #14b8a6;
+}
+
+.quest-head,
+.cosmetic-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.quest-title,
+.cosmetic-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.quest-giver,
+.cosmetic-slot {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--jade);
+}
+
+.quest-desc,
+.cosmetic-desc {
+  font-size: 12px;
+  color: #475569;
+}
+
+.quest-progress-track {
+  width: 100%;
+  height: 7px;
+  border-radius: 999px;
+  background: #e7dcc6;
+  overflow: hidden;
+}
+
+.quest-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #0f766e, #14b8a6);
+}
+
+.quest-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+
+.quest-reward-text {
+  font-size: 12px;
+  font-weight: 700;
+  color: #92400e;
+}
+
+.quest-claim-btn {
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.quest-status-pill {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+}
