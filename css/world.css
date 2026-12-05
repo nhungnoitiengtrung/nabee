@@ -62,6 +62,8 @@
   user-select: none;
   touch-action: manipulation;
   cursor: pointer;
+  isolation: isolate;
+  z-index: 1;
 }
 
 .world-bg {
@@ -102,9 +104,9 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  min-width: 58px;
-  min-height: 58px;
-  padding: 6px 10px;
+  min-width: 38px;
+  min-height: 38px;
+  padding: 3px 6px;
   border-radius: 999px;
   color: #fff;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
@@ -133,20 +135,20 @@
 }
 
 .orb-hanzi {
-  font-size: 22px;
+  font-size: 15px;
   font-weight: 800;
   line-height: 1.05;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
 }
 
 .orb-kind-tag {
-  font-size: 10px;
+  font-size: 8.5px;
   font-weight: 700;
-  letter-spacing: 0.3px;
-  background: rgba(15, 23, 42, 0.45);
-  padding: 1px 6px;
+  letter-spacing: 0.2px;
+  background: rgba(15, 23, 42, 0.5);
+  padding: 0 4px;
   border-radius: 999px;
-  margin-top: 2px;
+  margin-top: 1px;
 }
 
 /* Map Portals */
@@ -157,13 +159,13 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 12px;
+  padding: 4px 9px;
   border-radius: 999px;
-  background: rgba(15, 23, 42, 0.72);
+  background: rgba(15, 23, 42, 0.76);
   color: #fef3c7;
   border: 1.5px solid rgba(251, 191, 36, 0.75);
   backdrop-filter: blur(4px);
-  font-size: 12px;
+  font-size: 10.5px;
   font-weight: 700;
   box-shadow: 0 0 16px rgba(251, 191, 36, 0.35);
   transition: transform 0.15s ease, background 0.15s ease;
@@ -187,12 +189,12 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: 112px;
+  width: 84px;
 }
 
 .pet-sprite {
-  width: 104px;
-  height: 104px;
+  width: 74px;
+  height: 74px;
   object-fit: contain;
   filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.32));
   transition: transform 0.16s ease;
@@ -218,9 +220,9 @@
 
 .pet-shadow {
   position: absolute;
-  bottom: 18px;
-  width: 66px;
-  height: 14px;
+  bottom: 15px;
+  width: 48px;
+  height: 10px;
   border-radius: 50%;
   background: rgba(15, 23, 42, 0.34);
   filter: blur(3px);
@@ -229,18 +231,18 @@
 
 .pet-name-tag {
   margin-top: -2px;
-  padding: 2px 8px;
+  padding: 1px 6px;
   border-radius: 999px;
-  background: rgba(15, 23, 42, 0.72);
+  background: rgba(15, 23, 42, 0.74);
   color: #fff;
-  font-size: 11px;
+  font-size: 9.5px;
   font-weight: 700;
   white-space: nowrap;
 }
 
 .pet-bubble {
   position: absolute;
-  bottom: 114px;
+  bottom: 84px;
   max-width: 210px;
   padding: 6px 10px;
   border-radius: 12px;
@@ -377,14 +379,19 @@
     min-height: 300px;
   }
   .pet-sprite {
-    width: 88px;
-    height: 88px;
+    width: 60px;
+    height: 60px;
   }
   .word-orb {
-    min-width: 52px;
-    min-height: 52px;
+    min-width: 34px;
+    min-height: 34px;
   }
   .orb-hanzi {
-    font-size: 19px;
+    font-size: 13.5px;
   }
+}
+
+/* Ensure all modals always sit cleanly above the 2D world stage */
+.modal-backdrop {
+  z-index: 1000 !important;
 }
