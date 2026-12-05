@@ -35,7 +35,7 @@
 ## Giai Đoạn 3 — Bản Đồ 2D, Mặc Long, Viên Chữ & Cổng Portal (S29 – S35)
 
 - [x] **S29**: `schemas/maps.schema.json`, `pets.schema.json`, `content/core/maps.json`, `pets/maclong.json`, ảnh map & 6 sprite Mặc Long + mở rộng `validate.py`
-- [ ] **S30**: `js/domain/world-state.js`, `tests/world_state.test.js` (Di chuyển trong `walkBounds`, chuyển map Portal & tính cấp tiến hóa theo EXP)
+- [x] **S30**: `js/domain/world-state.js`, `tests/world_state.test.js` (Di chuyển trong `walkBounds`, chuyển map Portal & tính cấp tiến hóa theo EXP)
 - [ ] **S31**: `js/domain/orbs.js`, `tests/orbs.test.js` (Thả viên chữ trên bản đồ: viên vàng ôn SRS + viên ngọc từ mới)
 - [ ] **S32**: `js/world/fx-canvas.js` (Hiệu ứng hạt Canvas 2D thuần & gợn sóng khi chạm di chuyển)
 - [ ] **S33**: `js/world/stage.js` (Hiển thị bản đồ 2D, Mặc Long đi dạo mượt & trạng thái nghỉ tiêu hóa)
