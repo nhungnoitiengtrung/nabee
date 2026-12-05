@@ -13,7 +13,7 @@
 - [x] **S11**: `js/data/loader.js`, `tests/loader.test.js`
 - [x] **S12**: `js/data/conditions.js`, `tests/conditions.test.js`
 - [x] **S13**: `content/core/config.json`, `js/domain/srs.js`, `tests/srs.test.js`
-- [ ] **S14**: `js/domain/digestion.js`, `tests/digestion.test.js`
+- [x] **S14**: `js/domain/digestion.js`, `tests/digestion.test.js`
 - [ ] **S15**: `js/domain/rewards.js`, `tests/rewards.test.js`
 - [ ] **S16**: `js/domain/questions/distractors.js`, `meaning_choice.js`, `picker.js`
 - [ ] **S17**: `js/domain/questions/listen_pick_hanzi.js`, `pick_pinyin.js`
