@@ -72,4 +72,4 @@
 - [x] **S52**: `js/world/ghost-layer.js`, `css/ghost.css` (Hiển thị Ghost Pets đi dạo mờ ảo & chạm hiện lời cổ vũ)
 - [x] **S53**: `content/core/items/hsk1_p02.json` & cập nhật `pack.json` (Mở rộng thêm 20 chữ Hán HSK 1 → tổng 40 chữ)
 - [x] **S54**: Tích hợp Ghost Pets vào `index.html`, `js/main.js` & cập nhật `README.md` hướng dẫn vận hành
-- [ ] **S55**: Kiểm tra toàn diện & chốt phát hành **`v1.0.0`**
+- [x] **S55**: Kiểm tra toàn diện (`tests/release_smoke.test.js`), nâng `package.json` lên `1.0.0` & chốt phát hành **`v1.0.0`** 🎉
