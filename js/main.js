@@ -1,4 +1,4 @@
-// js/main.js — S35: Composition Root (Phase 1 Core + Phase 2 Cloud + Phase 3 2D World Map)
+// js/main.js — S40: Composition Root (Phase 1 Core + Phase 2 Cloud + Phase 3 World + Phase 4 NPC & Story)
 import { createGame } from './core/kernel.js';
 import { createContentLoader } from './data/loader.js';
 import { createSrsPlugin } from './domain/srs.js';
@@ -10,6 +10,7 @@ import { pickPinyinPlugin } from './domain/questions/pick_pinyin.js';
 import { createStudySession } from './domain/session.js';
 import { resolveStageForExp, travelToMap } from './domain/world-state.js';
 import { generateMapOrbs } from './domain/orbs.js';
+import { getNpcUnreadChapters } from './domain/story.js';
 import { createStorageService } from './services/storage.js';
 import { createAudioService } from './services/audio.js';
 import { createAuthService } from './services/auth.js';
@@ -20,9 +21,11 @@ import { createWorldStage } from './world/stage.js';
 import { createFxCanvas } from './world/fx-canvas.js';
 import { createOrbLayer } from './world/orb-layer.js';
 import { createPortalLayer } from './world/portal-layer.js';
+import { createNpcLayer } from './world/npc-layer.js';
 import { initEnvGuard } from './ui/env-guard.js';
 import { mountQuizUI } from './ui/quiz.js';
 import { mountAuthModal } from './ui/auth-modal.js';
+import { mountNpcAndStoryUI } from './ui/dialogue-modal.js';
 
 async function fetchJson(url) {
   const res = await fetch(url);
@@ -52,10 +55,12 @@ async function boot() {
   const storage = createStorageService();
   const initialState = storage.load();
   const bust = Date.now();
-  const [config, mapsConfig, petConfig] = await Promise.all([
+  const [config, mapsConfig, petConfig, npcsData, storyData] = await Promise.all([
     fetchJson(`./content/core/config.json?t=${bust}`).catch(() => ({})),
     fetchJson(`./content/core/maps.json?t=${bust}`),
-    fetchJson(`./content/core/pets/maclong.json?t=${bust}`)
+    fetchJson(`./content/core/pets/maclong.json?t=${bust}`),
+    fetchJson(`./content/core/npcs.json?t=${bust}`).catch(() => ({ npcs: [] })),
+    fetchJson(`./content/core/story/world_story.json?t=${bust}`).catch(() => ({ chapters: [] }))
   ]);
   const supaClient = await initOptionalSupabase(config);
 
@@ -81,7 +86,6 @@ async function boot() {
   const audio = createAudioService({
     getAudioUrl: (kind, id) => loader.getAudioUrl(kind, id)
   });
-
   const session = createStudySession(game, {
     config,
     env: {
@@ -95,6 +99,7 @@ async function boot() {
   const evoStageEl = document.getElementById('evoStageLabel');
   const evoNextEl = document.getElementById('evoNextLabel');
   const evoFillEl = document.getElementById('evoFill');
+  const btnStoryBook = document.getElementById('btnStoryBook');
 
   let fx = null;
   let lastStageLv = resolveStageForExp(petConfig.stages, game.state.rewards?.totalExp || 0).stage.lv;
@@ -109,12 +114,35 @@ async function boot() {
   fx = createFxCanvas(stage.layers.fxCanvas, game);
   fx.start();
 
+  const npcsEl = document.createElement('div');
+  npcsEl.className = 'world-npcs-layer';
+  stage.layers.root.appendChild(npcsEl);
+
+  const allNpcs = npcsData.npcs || [];
+  const allChapters = storyData.chapters || [];
+
   const quiz = mountQuizUI({
     game,
     session,
     audio,
     storage,
     onWorldRefresh: () => refreshWorld(false)
+  });
+
+  const npcStoryUI = mountNpcAndStoryUI({
+    game,
+    chapters: allChapters,
+    petConfig,
+    getSongUrl: (songId) => loader.getAudioUrl('song', songId),
+    storage,
+    onStoryUpdated: () => renderNpcsAndStoryBadge()
+  });
+
+  const npcLayer = createNpcLayer(npcsEl, {
+    onSelect: (npc) => {
+      stage.moveTo(npc.x, npc.y);
+      npcStoryUI.openNpc(npc);
+    }
   });
 
   const orbLayer = createOrbLayer(stage.layers.orbs, {
@@ -130,8 +158,7 @@ async function boot() {
       game.state.world = travelToMap(game.state.world || {}, portal.targetMap, mapsConfig);
       storage.save(game.state);
       refreshWorld(true);
-      const mapName = mapsConfig.maps[portal.targetMap].name;
-      stage.say(`Chào mừng đến ${mapName}!`, 2600);
+      stage.say(`Chào mừng đến ${mapsConfig.maps[portal.targetMap].name}!`, 2600);
       const pos = stage.getPetScreenPos();
       fx.spawnBurst(pos.x, pos.y, 18, ['#fbbf24', '#34d399', '#ffffff']);
     }
@@ -139,20 +166,33 @@ async function boot() {
 
   function getActiveMap() {
     const mapId = game.state.world?.activeMapId || mapsConfig.defaultMapId || 'macvien';
-    return {
-      id: mapsConfig.maps[mapId] ? mapId : mapsConfig.defaultMapId,
-      data: mapsConfig.maps[mapId] || mapsConfig.maps[mapsConfig.defaultMapId]
-    };
+    const validId = mapsConfig.maps[mapId] ? mapId : mapsConfig.defaultMapId;
+    return { id: validId, data: mapsConfig.maps[validId] };
+  }
+
+  function renderNpcsAndStoryBadge() {
+    const { id: mapId } = getActiveMap();
+    const mapNpcs = allNpcs.filter((n) => n.mapId === mapId);
+    const unreadMap = {};
+    for (const npc of mapNpcs) {
+      unreadMap[npc.id] = getNpcUnreadChapters(npc.id, allChapters, game.state, petConfig).length;
+    }
+    npcLayer.render(mapNpcs, unreadMap);
+
+    if (btnStoryBook) {
+      const totalUnread = npcStoryUI.getUnreadCount();
+      btnStoryBook.textContent = totalUnread > 0 ? `📜 Cốt truyện (${totalUnread})` : '📜 Cốt truyện';
+      btnStoryBook.classList.toggle('active', totalUnread > 0);
+    }
   }
 
   function refreshWorld(reloadMap = false) {
     const { data: map } = getActiveMap();
     const totalExp = game.state.rewards?.totalExp || 0;
     const evo = resolveStageForExp(petConfig.stages, totalExp);
-    const items = game.registry('item').all();
 
     const { orbs, digestion } = generateMapOrbs({
-      items,
+      items: game.registry('item').all(),
       srsMap: game.state.srs || {},
       digestionState: game.state.digestion,
       nowMs: game.now(),
@@ -186,6 +226,7 @@ async function boot() {
     evoFillEl.style.width = `${evo.progressPct}%`;
 
     orbLayer.render(orbs);
+    renderNpcsAndStoryBadge();
 
     if (evo.stage.lv > lastStageLv) {
       lastStageLv = evo.stage.lv;
@@ -212,6 +253,7 @@ async function boot() {
   });
 
   document.getElementById('btnQuickStudy')?.addEventListener('click', () => quiz.openModal());
+  btnStoryBook?.addEventListener('click', () => npcStoryUI.openStoryBook());
 
   mountAuthModal({
     game,
@@ -225,7 +267,7 @@ async function boot() {
   });
 
   refreshWorld(true);
-  stage.say('Chạm viên chữ để cho Mặc Long ăn nhé!', 3200);
+  stage.say('Chạm viên chữ để học hoặc chạm Cô Nhung để đọc truyện nhé!', 3500);
 }
 
 boot().catch((err) => {

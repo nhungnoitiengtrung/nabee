@@ -48,4 +48,4 @@
 - [x] **S37**: `js/domain/story.js`, `tests/story.test.js` (Mở khóa chương truyện theo điều kiện & phát bài hát MP3 / fallback hài hước)
 - [x] **S38**: `js/world/npc-layer.js` (Hiển thị NPC đứng trên bản đồ 2D kèm chấm báo truyện mới)
 - [x] **S39**: `js/ui/dialogue-modal.js`, `css/npc.css` (Hộp thoại chân dung NPC, nút nghe nhạc Lý Bạch/Bá Nha & Sổ Cốt Truyện)
-- [ ] **S40**: Tích hợp NPC & Cốt truyện vào `index.html`, `js/main.js` (**Chốt `phase4-done`**)
+- [x] **S40**: Tích hợp NPC & Cốt truyện vào `index.html`, `js/main.js` (**Chốt `phase4-done`**)

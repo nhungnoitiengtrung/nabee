@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="./css/base.css" />
   <link rel="stylesheet" href="./css/quiz.css" />
   <link rel="stylesheet" href="./css/world.css" />
+  <link rel="stylesheet" href="./css/npc.css" />
 </head>
 <body>
   <main class="app-shell">
@@ -32,6 +33,7 @@
       <button id="btnZhuyin" type="button" class="ctrl-btn">注音</button>
       <button id="btnSlow" type="button" class="ctrl-btn">1.0x</button>
       <button id="btnMute" type="button" class="ctrl-btn" title="Bật/Tắt tiếng">🔊</button>
+      <button id="btnStoryBook" type="button" class="ctrl-btn">📜 Cốt truyện</button>
       <button id="btnBackup" type="button" class="ctrl-btn">💾 Sao lưu</button>
       <button id="btnAccount" type="button" class="ctrl-btn">☁️ Tài khoản</button>
     </nav>
@@ -56,7 +58,7 @@
           <div id="evoFill" class="evo-fill"></div>
         </div>
       </div>
-      <div id="worldTip" class="world-tip">Chạm nền đất để Mặc Long đi dạo • Chạm viên chữ để học • Chạm cổng ✦ để sang bản đồ mới</div>
+      <div id="worldTip" class="world-tip">Chạm nền đất đi dạo • Chạm viên chữ để học • Chạm NPC trò chuyện • Chạm cổng ✦ sang bản đồ mới</div>
     </section>
 
     <footer class="footer-credit">
@@ -97,6 +99,48 @@
         <p id="restDesc" class="rest-desc"></p>
         <button id="btnRefreshTurn" type="button" class="next-btn">Kiểm tra lại lượt ôn</button>
       </div>
+    </div>
+  </div>
+
+  <div id="npcModal" class="modal-backdrop hidden">
+    <div class="npc-modal-card">
+      <div class="npc-head">
+        <img id="npcPortrait" class="npc-portrait" src="" alt="NPC" />
+        <div class="npc-title-group">
+          <div id="npcModalName" class="npc-modal-name"></div>
+          <div id="npcModalHanzi" class="npc-modal-hanzi"></div>
+          <div id="npcModalRole" class="npc-modal-role"></div>
+        </div>
+        <button id="btnCloseNpc" type="button" class="quiz-close-btn">✕</button>
+      </div>
+
+      <div id="npcStorySlot" class="hidden"></div>
+      <div id="npcGreeting" class="npc-dialogue-box"></div>
+      <div id="npcTipBox" class="npc-tip-box hidden"></div>
+
+      <div id="npcSongBox" class="npc-song-box hidden">
+        <div id="npcSongTitle" class="npc-song-title"></div>
+        <div id="npcSongLyrics" class="npc-song-lyrics"></div>
+        <div>
+          <button id="btnPlaySong" type="button" class="ctrl-btn active">🎵 Nghe nhạc</button>
+        </div>
+        <div id="npcSongNote" class="npc-song-note hidden"></div>
+      </div>
+
+      <div class="modal-actions">
+        <button id="btnNextTip" type="button" class="ctrl-btn">💡 Mẹo khác</button>
+        <button type="button" class="ctrl-btn active" onclick="document.getElementById('btnCloseNpc').click()">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="storyModal" class="modal-backdrop hidden">
+    <div class="npc-modal-card">
+      <div class="quiz-modal-head">
+        <span class="brand-title" style="font-size:15px;">📜 Sổ Cốt Truyện Thế Giới Nabee</span>
+        <button id="btnCloseStory" type="button" class="quiz-close-btn">✕ Đóng</button>
+      </div>
+      <div id="storyList" class="story-list"></div>
     </div>
   </div>
 
