@@ -1,0 +1,347 @@
+{
+  "fileId": "hsk1_p01",
+  "topic": "maclong",
+  "examTag": "HSK1",
+  "items": [
+    {
+      "id": "w_hsk1_shui",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "水",
+      "simp": "水",
+      "pinyin": "shuǐ",
+      "zhuyin": "ㄕㄨㄟˇ",
+      "meaning": "Nước",
+      "hint": "Tượng hình dòng nước chảy uốn lượn",
+      "example": {
+        "trad": "喝水",
+        "simp": "喝水",
+        "pinyin": "hē shuǐ",
+        "meaning": "Uống nước"
+      }
+    },
+    {
+      "id": "w_hsk1_huo",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "火",
+      "simp": "火",
+      "pinyin": "huǒ",
+      "zhuyin": "ㄏㄨㄛˇ",
+      "meaning": "Lửa",
+      "hint": "Tượng hình ngọn lửa đang cháy",
+      "example": {
+        "trad": "大火",
+        "simp": "大火",
+        "pinyin": "dà huǒ",
+        "meaning": "Ngọn lửa lớn"
+      }
+    },
+    {
+      "id": "w_hsk1_shan",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "山",
+      "simp": "山",
+      "pinyin": "shān",
+      "zhuyin": "ㄕㄢ",
+      "meaning": "Núi",
+      "hint": "Tượng hình ba đỉnh núi nhấp nhô",
+      "example": {
+        "trad": "爬山",
+        "simp": "爬山",
+        "pinyin": "pá shān",
+        "meaning": "Leo núi"
+      }
+    },
+    {
+      "id": "w_hsk1_mu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "木",
+      "simp": "木",
+      "pinyin": "mù",
+      "zhuyin": "ㄇㄨˋ",
+      "meaning": "Cây / Gỗ",
+      "hint": "Tượng hình thân cây có cành và rễ",
+      "example": {
+        "trad": "木頭",
+        "simp": "木头",
+        "pinyin": "mùtou",
+        "meaning": "Gỗ"
+      }
+    },
+    {
+      "id": "w_hsk1_ri",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "日",
+      "simp": "日",
+      "pinyin": "rì",
+      "zhuyin": "ㄖˋ",
+      "meaning": "Mặt trời / Ngày",
+      "hint": "Tượng hình vầng mặt trời tròn",
+      "example": {
+        "trad": "生日",
+        "simp": "生日",
+        "pinyin": "shēngrì",
+        "meaning": "Sinh nhật"
+      }
+    },
+    {
+      "id": "w_hsk1_yue",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "月",
+      "simp": "月",
+      "pinyin": "yuè",
+      "zhuyin": "ㄩㄝˋ",
+      "meaning": "Mặt trăng / Tháng",
+      "hint": "Tượng hình vầng trăng khuyết",
+      "example": {
+        "trad": "月亮",
+        "simp": "月亮",
+        "pinyin": "yuèliang",
+        "meaning": "Mặt trăng"
+      }
+    },
+    {
+      "id": "w_hsk1_ren",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "人",
+      "simp": "人",
+      "pinyin": "rén",
+      "zhuyin": "ㄖㄣˊ",
+      "meaning": "Người",
+      "hint": "Tượng hình dáng người đang bước đi",
+      "example": {
+        "trad": "好人",
+        "simp": "好人",
+        "pinyin": "hǎo rén",
+        "meaning": "Người tốt"
+      }
+    },
+    {
+      "id": "w_hsk1_kou",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "口",
+      "simp": "口",
+      "pinyin": "kǒu",
+      "zhuyin": "ㄎㄡˇ",
+      "meaning": "Miệng",
+      "hint": "Tượng hình khuôn miệng đang mở",
+      "example": {
+        "trad": "人口",
+        "simp": "人口",
+        "pinyin": "rénkǒu",
+        "meaning": "Dân số"
+      }
+    },
+    {
+      "id": "w_hsk1_shou",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "手",
+      "simp": "手",
+      "pinyin": "shǒu",
+      "zhuyin": "ㄕㄡˇ",
+      "meaning": "Bàn tay",
+      "hint": "Tượng hình năm ngón tay xòe ra",
+      "example": {
+        "trad": "洗手",
+        "simp": "洗手",
+        "pinyin": "xǐ shǒu",
+        "meaning": "Rửa tay"
+      }
+    },
+    {
+      "id": "w_hsk1_mu_eye",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "目",
+      "simp": "目",
+      "pinyin": "mù",
+      "zhuyin": "ㄇㄨˋ",
+      "meaning": "Mắt",
+      "hint": "Tượng hình con mắt đặt dọc",
+      "example": {
+        "trad": "目標",
+        "simp": "目标",
+        "pinyin": "mùbiāo",
+        "meaning": "Mục tiêu"
+      }
+    },
+    {
+      "id": "w_hsk1_da",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "大",
+      "simp": "大",
+      "pinyin": "dà",
+      "zhuyin": "ㄉㄚˋ",
+      "meaning": "To / Lớn",
+      "hint": "Người dang rộng hai tay hai chân",
+      "example": {
+        "trad": "大家",
+        "simp": "大家",
+        "pinyin": "dàjiā",
+        "meaning": "Mọi người"
+      }
+    },
+    {
+      "id": "w_hsk1_xiao",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "小",
+      "simp": "小",
+      "pinyin": "xiǎo",
+      "zhuyin": "ㄒㄧㄠˇ",
+      "meaning": "Nhỏ / Bé",
+      "hint": "Hạt nhỏ tách thành ba chấm",
+      "example": {
+        "trad": "小貓",
+        "simp": "小猫",
+        "pinyin": "xiǎo māo",
+        "meaning": "Mèo con"
+      }
+    },
+    {
+      "id": "w_hsk1_shang",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "上",
+      "simp": "上",
+      "pinyin": "shàng",
+      "zhuyin": "ㄕㄤˋ",
+      "meaning": "Trên / Lên",
+      "hint": "Nét chỉ hướng lên phía trên đường ngang",
+      "example": {
+        "trad": "上課",
+        "simp": "上课",
+        "pinyin": "shàng kè",
+        "meaning": "Vào lớp học"
+      }
+    },
+    {
+      "id": "w_hsk1_xia",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "下",
+      "simp": "下",
+      "pinyin": "xià",
+      "zhuyin": "ㄒㄧㄚˋ",
+      "meaning": "Dưới / Xuống",
+      "hint": "Nét chỉ hướng xuống dưới đường ngang",
+      "example": {
+        "trad": "下雨",
+        "simp": "下雨",
+        "pinyin": "xià yǔ",
+        "meaning": "Trời mưa"
+      }
+    },
+    {
+      "id": "w_hsk1_hao",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "好",
+      "simp": "好",
+      "pinyin": "hǎo",
+      "zhuyin": "ㄏㄠˇ",
+      "meaning": "Tốt / Đẹp",
+      "hint": "Bộ Nữ (女) + Tử (子): sum vầy tốt đẹp",
+      "example": {
+        "trad": "你好",
+        "simp": "你好",
+        "pinyin": "nǐ hǎo",
+        "meaning": "Xin chào"
+      }
+    },
+    {
+      "id": "w_hsk1_ming",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "明",
+      "simp": "明",
+      "pinyin": "míng",
+      "zhuyin": "ㄇㄧㄥˊ",
+      "meaning": "Sáng sủa",
+      "hint": "Mặt trời (日) + Mặt trăng (月) cùng sáng",
+      "example": {
+        "trad": "明天",
+        "simp": "明天",
+        "pinyin": "míngtiān",
+        "meaning": "Ngày mai"
+      }
+    },
+    {
+      "id": "w_hsk1_xiu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "休",
+      "simp": "休",
+      "pinyin": "xiū",
+      "zhuyin": "ㄒㄧㄡ",
+      "meaning": "Nghỉ ngơi",
+      "hint": "Người (亻) tựa vào gốc cây (木) nghỉ mát",
+      "example": {
+        "trad": "休息",
+        "simp": "休息",
+        "pinyin": "xiūxi",
+        "meaning": "Nghỉ ngơi"
+      }
+    },
+    {
+      "id": "w_hsk1_sen",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "森",
+      "simp": "森",
+      "pinyin": "sēn",
+      "zhuyin": "ㄙㄣ",
+      "meaning": "Rừng rậm",
+      "hint": "Ba chữ Mộc (木) tạo thành rừng rậm",
+      "example": {
+        "trad": "森林",
+        "simp": "森林",
+        "pinyin": "sēnlín",
+        "meaning": "Rừng rậm"
+      }
+    },
+    {
+      "id": "w_hsk1_chi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "吃",
+      "simp": "吃",
+      "pinyin": "chī",
+      "zhuyin": "ㄔ",
+      "meaning": "Ăn",
+      "hint": "Có bộ Khẩu (口) chỉ hành động ăn uống",
+      "example": {
+        "trad": "吃飯",
+        "simp": "吃饭",
+        "pinyin": "chī fàn",
+        "meaning": "Ăn cơm"
+      }
+    },
+    {
+      "id": "w_hsk1_he",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "喝",
+      "simp": "喝",
+      "pinyin": "hē",
+      "zhuyin": "ㄏㄜ",
+      "meaning": "Uống",
+      "hint": "Có bộ Khẩu (口) chỉ hành động uống nước",
+      "example": {
+        "trad": "喝茶",
+        "simp": "喝茶",
+        "pinyin": "hē chá",
+        "meaning": "Uống trà"
+      }
+    }
+  ]
+}

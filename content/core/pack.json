@@ -1,0 +1,13 @@
+{
+  "packId": "core",
+  "name": "Nabee Core — Khởi Nguyên Hán Tự",
+  "version": "0.1.0",
+  "creator": "Nhung nói tiếng Trung",
+  "handle": "@Nhungnoitiengtrung",
+  "topics": [
+    "maclong"
+  ],
+  "itemFiles": [
+    "items/hsk1_p01.json"
+  ]
+}
