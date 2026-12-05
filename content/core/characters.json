@@ -1,0 +1,58 @@
+{
+  "prologue": {
+    "title": "Thiên Địa Giao Giới",
+    "hanziTitle": "天地交界",
+    "backdrop": "content/core/assets/avatars/bg_thien_dia.webp",
+    "introLines": [
+      "Một tia sáng vàng ngọc bất ngờ kéo bạn rời khỏi thế giới quen thuộc...",
+      "Khi mở mắt ra, bạn đang lơ lửng tại Thiên Địa Giao Giới (天地交界) — bến mây kỳ ảo nằm giữa trời và đất, nơi hàng ngàn nét chữ Hán cổ đang xoay tròn như sao trời.",
+      "Trước khi giáng xuống Mặc Viên Cổ Tự gặp Cô Nhung (Nabee) và đánh thức Mặc Long, hãy chọn hóa thân trọng sinh của riêng bạn!"
+    ]
+  },
+  "characters": [
+    {
+      "id": "lam_mac",
+      "name": "Lâm Mặc",
+      "hanziName": "林墨",
+      "title": "Thư Sinh Xuyên Không",
+      "avatar": "content/core/assets/avatars/char_lam_mac.webp",
+      "motto": "“Một nét mực hiểu sâu, hơn ngàn trang học vẹt.”",
+      "originStory": "Sinh viên hiện đại thức khuya ôn chữ Hán, vô tình chạm vào cuốn cổ thư phát sáng và tỉnh dậy giữa Thiên Địa Giao Giới với cây bút lông ngọc trên tay.",
+      "storyFlag": "char_lam_mac",
+      "welcomeLine": "Chào Thư Sinh Lâm Mặc! Cây bút lông ngọc trên tay bạn chính là chìa khóa đánh thức Mặc Long đó!"
+    },
+    {
+      "id": "ha_van",
+      "name": "Hạ Vân",
+      "hanziName": "夏雲",
+      "title": "Tiểu Thư Mê Trà Sữa",
+      "avatar": "content/core/assets/avatars/char_ha_van.webp",
+      "motto": "“Vừa nhâm nhi trà sữa, vừa thuộc gọn tiếng Trung!”",
+      "originStory": "Cô gái mê văn hóa Đài Loan và trà sữa trân châu, đang xem buổi học tiếng Trung của cô Nhung thì màn hình lóe sáng cuốn thẳng lên bến mây trời đất.",
+      "storyFlag": "char_ha_van",
+      "welcomeLine": "Chào Hạ Vân! Mang theo cả ly trà sữa xuyên không tới Mặc Viên luôn sao? Mặc Long sẽ thích bạn lắm đây!"
+    },
+    {
+      "id": "phong_vu",
+      "name": "Phong Vũ",
+      "hanziName": "風宇",
+      "title": "Kiếm Khách Lãng Du",
+      "avatar": "content/core/assets/avatars/char_phong_vu.webp",
+      "motto": "“Đọc thông bí kíp cổ, một kiếm phá trăm chữ!”",
+      "originStory": "Người đam mê phim kiếm hiệp cổ trang, luôn ước một ngày đọc hiểu trọn vẹn bí kíp viết bằng chữ Hán phồn thể mà không cần phụ đề.",
+      "storyFlag": "char_phong_vu",
+      "welcomeLine": "Chào Kiếm Khách Phong Vũ! Bí kíp mạnh nhất Mặc Viên không nằm ở mũi kiếm mà nằm ở từng viên chữ Hán bạn thu phục!"
+    },
+    {
+      "id": "to_lien",
+      "name": "Tố Liên",
+      "hanziName": "素蓮",
+      "title": "Họa Sĩ Mực Tàu",
+      "avatar": "content/core/assets/avatars/char_to_lien.webp",
+      "motto": "“Mỗi chữ Hán tượng hình đều là một bức họa sống.”",
+      "originStory": "Nữ họa sĩ yêu tranh thủy mặc, khi vẽ chữ 山 (núi) và 水 (nước) bằng mực tàu cổ thì bức tranh bỗng hóa thành cánh cổng mở ra Thiên Địa Giao Giới.",
+      "storyFlag": "char_to_lien",
+      "welcomeLine": "Chào Họa Sĩ Tố Liên! Đôi mắt nghệ sĩ của bạn chắc chắn sẽ nhận ra vẻ đẹp ẩn sau từng nét chiết tự ở Mặc Viên!"
+    }
+  ]
+}

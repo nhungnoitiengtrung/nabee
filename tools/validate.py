@@ -26,7 +26,7 @@ def validate_repo(root_dir: Path):
     errors = []
     stats = {
         "packs": 0, "item_files": 0, "items": 0, "maps": 0,
-        "pets": 0, "npcs": 0, "chapters": 0, "cosmetics": 0, "quests": 0, "bosses": 0
+        "pets": 0, "npcs": 0, "chapters": 0, "cosmetics": 0, "quests": 0, "bosses": 0, "characters": 0
     }
 
     # 1. Secret leak scan
@@ -236,6 +236,29 @@ def validate_repo(root_dir: Path):
         except (Exception, ValidationError) as e:
             errors.append(f"Invalid content/core/bosses.json: {e}")
 
+
+    # 11. Validate characters.json + prologue backdrop + avatar assets
+    chars_path = root_dir / "content/core/characters.json"
+    chars_schema_path = root_dir / "schemas/characters.schema.json"
+    if chars_path.exists() and chars_schema_path.exists():
+        try:
+            c_data = _load_json(chars_path)
+            validate(instance=c_data, schema=_load_json(chars_schema_path))
+            bg = c_data["prologue"]["backdrop"]
+            if not (root_dir / bg).exists():
+                errors.append(f"Missing prologue backdrop asset: {bg}")
+            seen_c = set()
+            for ch in c_data.get("characters", []):
+                cid = ch["id"]
+                if cid in seen_c:
+                    errors.append(f"Duplicate character id '{cid}' in content/core/characters.json")
+                seen_c.add(cid)
+                stats["characters"] += 1
+                if not (root_dir / ch["avatar"]).exists():
+                    errors.append(f"Missing character avatar for '{cid}': {ch['avatar']}")
+        except (Exception, ValidationError) as e:
+            errors.append(f"Invalid content/core/characters.json: {e}")
+
     return errors, stats
 
 
@@ -251,7 +274,7 @@ def main():
         f"OK: Validated {stats['packs']} pack(s), {stats['item_files']} item file(s), "
         f"{stats['items']} item(s), {stats['maps']} map(s), {stats['pets']} pet(s), "
         f"{stats['npcs']} npc(s), {stats['chapters']} chapter(s), "
-        f"{stats['cosmetics']} cosmetic(s), {stats['quests']} quest(s), {stats['bosses']} boss(es)."
+        f"{stats['cosmetics']} cosmetic(s), {stats['quests']} quest(s), {stats['bosses']} boss(es), {stats['characters']} character(s)."
     )
 
 
