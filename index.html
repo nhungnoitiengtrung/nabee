@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="./css/quiz.css" />
   <link rel="stylesheet" href="./css/world.css" />
   <link rel="stylesheet" href="./css/npc.css" />
+  <link rel="stylesheet" href="./css/quests.css" />
 </head>
 <body>
   <main class="app-shell">
@@ -34,6 +35,7 @@
       <button id="btnSlow" type="button" class="ctrl-btn">1.0x</button>
       <button id="btnMute" type="button" class="ctrl-btn" title="Bật/Tắt tiếng">🔊</button>
       <button id="btnStoryBook" type="button" class="ctrl-btn">📜 Cốt truyện</button>
+      <button id="btnQuests" type="button" class="ctrl-btn">🎯 Nhiệm vụ</button>
       <button id="btnBackup" type="button" class="ctrl-btn">💾 Sao lưu</button>
       <button id="btnAccount" type="button" class="ctrl-btn">☁️ Tài khoản</button>
     </nav>
@@ -141,6 +143,22 @@
         <button id="btnCloseStory" type="button" class="quiz-close-btn">✕ Đóng</button>
       </div>
       <div id="storyList" class="story-list"></div>
+    </div>
+  </div>
+
+  <div id="questsModal" class="modal-backdrop hidden">
+    <div class="npc-modal-card">
+      <div class="quiz-modal-head">
+        <span class="brand-title" style="font-size:15px;">🎯 Nhiệm Vụ &amp; Ngoại Trang</span>
+        <button id="btnCloseQuests" type="button" class="quiz-close-btn">✕ Đóng</button>
+      </div>
+      <div class="modal-tabs">
+        <button id="tabQuestsBtn" type="button" class="modal-tab-btn active">🎯 Nhiệm vụ</button>
+        <button id="tabCosmeticsBtn" type="button" class="modal-tab-btn">✨ Tủ ngoại trang</button>
+      </div>
+      <div id="questsStatusMsg" class="npc-tip-box hidden"></div>
+      <div id="questList" class="quest-list"></div>
+      <div id="cosmeticList" class="cosmetic-list hidden"></div>
     </div>
   </div>
 
