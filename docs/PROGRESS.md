@@ -15,7 +15,7 @@
 - [x] **S13**: `content/core/config.json`, `js/domain/srs.js`, `tests/srs.test.js`
 - [x] **S14**: `js/domain/digestion.js`, `tests/digestion.test.js`
 - [x] **S15**: `js/domain/rewards.js`, `tests/rewards.test.js`
-- [ ] **S16**: `js/domain/questions/distractors.js`, `meaning_choice.js`, `picker.js`
+- [x] **S16**: `js/domain/questions/distractors.js`, `meaning_choice.js`, `picker.js`
 - [ ] **S17**: `js/domain/questions/listen_pick_hanzi.js`, `pick_pinyin.js`
 - [ ] **S18**: `js/domain/session.js`, `tests/session.test.js`
 - [ ] **S19**: `js/domain/migrate.js`, `js/services/storage.js` (kèm chuỗi sao lưu có checksum)
