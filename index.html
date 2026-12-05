@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nabee — Học Chữ Hán Mỗi Ngày (@Nhungnoitiengtrung)</title>
+  <title>Nabee — Nuôi Mặc Long &amp; Học Chữ Hán (@Nhungnoitiengtrung)</title>
   <link rel="stylesheet" href="./css/base.css" />
   <link rel="stylesheet" href="./css/quiz.css" />
+  <link rel="stylesheet" href="./css/world.css" />
 </head>
 <body>
   <main class="app-shell">
@@ -35,7 +36,41 @@
       <button id="btnAccount" type="button" class="ctrl-btn">☁️ Tài khoản</button>
     </nav>
 
-    <section class="card">
+    <section class="world-card" aria-label="Bản đồ 2D Nabee">
+      <div class="world-head">
+        <div>
+          <div id="worldMapTitle" class="world-title">Mặc Viên Cổ Tự</div>
+          <div id="worldMapSubtitle" class="world-subtitle">Đang mở bản đồ...</div>
+        </div>
+        <button id="btnQuickStudy" type="button" class="quick-study-btn">⚡ Học ngay</button>
+      </div>
+
+      <div id="worldStage" class="world-stage"></div>
+
+      <div class="evo-bar-wrap">
+        <div class="evo-meta">
+          <span id="evoStageLabel">🐉 Lv.1 · Trứng Nghiên Mực</span>
+          <span id="evoNextLabel" class="evo-sub">0 / 40 EXP</span>
+        </div>
+        <div class="evo-track">
+          <div id="evoFill" class="evo-fill"></div>
+        </div>
+      </div>
+      <div id="worldTip" class="world-tip">Chạm nền đất để Mặc Long đi dạo • Chạm viên chữ để học • Chạm cổng ✦ để sang bản đồ mới</div>
+    </section>
+
+    <footer class="footer-credit">
+      Phát triển bởi <strong>Nhung nói tiếng Trung</strong> • TikTok &amp; Facebook <strong>@Nhungnoitiengtrung</strong> • <a href="./privacy.html" style="color:#0f766e;font-weight:700;">Quyền riêng tư</a>
+    </footer>
+  </main>
+
+  <div id="quizModal" class="modal-backdrop hidden">
+    <div class="quiz-modal-card">
+      <div class="quiz-modal-head">
+        <span class="brand-title" style="font-size:15px;">📖 Luyện Chữ Hán</span>
+        <button id="btnCloseQuiz" type="button" class="quiz-close-btn">✕ Bản đồ</button>
+      </div>
+
       <div id="quizView">
         <div class="turn-meta">
           <span id="modePill" class="pill jade">✨ Từ mới</span>
@@ -62,12 +97,8 @@
         <p id="restDesc" class="rest-desc"></p>
         <button id="btnRefreshTurn" type="button" class="next-btn">Kiểm tra lại lượt ôn</button>
       </div>
-    </section>
-
-    <footer class="footer-credit">
-      Phát triển bởi <strong>Nhung nói tiếng Trung</strong> • TikTok &amp; Facebook <strong>@Nhungnoitiengtrung</strong> • <a href="./privacy.html" style="color:#0f766e;font-weight:700;">Quyền riêng tư</a>
-    </footer>
-  </main>
+    </div>
+  </div>
 
   <div id="backupModal" class="modal-backdrop hidden">
     <div class="modal-card">
@@ -81,7 +112,6 @@
       </div>
     </div>
   </div>
-
 
   <div id="authModal" class="modal-backdrop hidden">
     <div class="modal-card">

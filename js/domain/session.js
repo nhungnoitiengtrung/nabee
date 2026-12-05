@@ -1,4 +1,4 @@
-// js/domain/session.js — S18: Pure Study Session Coordinator (SRS + Digestion + Questions + Bus)
+// js/domain/session.js — S18+S35: Pure Study Session Coordinator (SRS + Digestion + Questions + Bus)
 import { createRng } from '../core/rng.js';
 import { getDueItemIds } from './srs.js';
 import { getDigestionStatus } from './digestion.js';
@@ -30,7 +30,18 @@ export function createStudySession(game, { config = {}, env = {}, rng } = {}) {
     };
   }
 
-  function nextQuestion({ scriptMode = 'trad', showZhuyin = false } = {}) {
+  function buildTurn(item, mode, box, items, scriptMode, showZhuyin) {
+    const question = buildQuestion(game, item, box, {
+      allItems: items,
+      scriptMode,
+      showZhuyin,
+      env,
+      rng: random
+    });
+    return { status: 'ok', mode, item, box, question };
+  }
+
+  function nextQuestion({ scriptMode = 'trad', showZhuyin = false, preferredItemId = null } = {}) {
     const items = getPool();
     if (items.length === 0) {
       return { status: 'empty', reason: 'no_items' };
@@ -39,24 +50,29 @@ export function createStudySession(game, { config = {}, env = {}, rng } = {}) {
     const srsMap = game.state.srs || {};
     const nowMs = game.now();
     const dueIds = getDueItemIds(items.map((it) => it.id), srsMap, nowMs);
+    const digestion = getDigestionStatus(game.state.digestion, dueIds.length, nowMs, config.digestion);
+
+    // 0. Honor tapped word orb if valid (either due review or unseen & allowed to learn)
+    if (preferredItemId) {
+      const prefItem = game.registry('item').get(preferredItemId);
+      if (prefItem) {
+        if (dueIds.includes(preferredItemId)) {
+          return buildTurn(prefItem, 'review', srsMap[preferredItemId].box, items, scriptMode, showZhuyin);
+        }
+        if (!srsMap[preferredItemId] && digestion.canLearnNew) {
+          return buildTurn(prefItem, 'new', 1, items, scriptMode, showZhuyin);
+        }
+      }
+    }
 
     // 1. Always prioritize DUE review items first (never blocked by digestion)
     if (dueIds.length > 0) {
       dueIds.sort((a, b) => (srsMap[a].nextReview || 0) - (srsMap[b].nextReview || 0));
       const item = game.registry('item').get(dueIds[0]);
-      const box = srsMap[item.id].box;
-      const question = buildQuestion(game, item, box, {
-        allItems: items,
-        scriptMode,
-        showZhuyin,
-        env,
-        rng: random
-      });
-      return { status: 'ok', mode: 'review', item, box, question };
+      return buildTurn(item, 'review', srsMap[item.id].box, items, scriptMode, showZhuyin);
     }
 
     // 2. Check digestion pacing before introducing a NEW item
-    const digestion = getDigestionStatus(game.state.digestion, 0, nowMs, config.digestion);
     const unseen = items.filter((it) => !srsMap[it.id]);
 
     if (unseen.length === 0) {
@@ -67,15 +83,7 @@ export function createStudySession(game, { config = {}, env = {}, rng } = {}) {
       return { status: 'digesting', reason: digestion.reason, waitMinutes: digestion.waitMinutes, digestion };
     }
 
-    const item = unseen[0];
-    const question = buildQuestion(game, item, 1, {
-      allItems: items,
-      scriptMode,
-      showZhuyin,
-      env,
-      rng: random
-    });
-    return { status: 'ok', mode: 'new', item, box: 1, question };
+    return buildTurn(unseen[0], 'new', 1, items, scriptMode, showZhuyin);
   }
 
   function submitAnswer(turn, selectedOption) {

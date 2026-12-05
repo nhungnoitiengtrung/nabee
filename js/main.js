@@ -1,4 +1,4 @@
-// js/main.js — S28: Composition Root (Phase 1 Core + Phase 2 Optional Supabase Sync & Metrics)
+// js/main.js — S35: Composition Root (Phase 1 Core + Phase 2 Cloud + Phase 3 2D World Map)
 import { createGame } from './core/kernel.js';
 import { createContentLoader } from './data/loader.js';
 import { createSrsPlugin } from './domain/srs.js';
@@ -8,11 +8,18 @@ import { meaningChoicePlugin } from './domain/questions/meaning_choice.js';
 import { listenPickHanziPlugin } from './domain/questions/listen_pick_hanzi.js';
 import { pickPinyinPlugin } from './domain/questions/pick_pinyin.js';
 import { createStudySession } from './domain/session.js';
+import { resolveStageForExp, travelToMap } from './domain/world-state.js';
+import { generateMapOrbs } from './domain/orbs.js';
 import { createStorageService } from './services/storage.js';
 import { createAudioService } from './services/audio.js';
 import { createAuthService } from './services/auth.js';
 import { createSyncService } from './services/sync.js';
 import { createMetricsService } from './services/metrics.js';
+import { fxPresetsPlugin } from './fx/presets.js';
+import { createWorldStage } from './world/stage.js';
+import { createFxCanvas } from './world/fx-canvas.js';
+import { createOrbLayer } from './world/orb-layer.js';
+import { createPortalLayer } from './world/portal-layer.js';
 import { initEnvGuard } from './ui/env-guard.js';
 import { mountQuizUI } from './ui/quiz.js';
 import { mountAuthModal } from './ui/auth-modal.js';
@@ -44,7 +51,12 @@ async function boot() {
 
   const storage = createStorageService();
   const initialState = storage.load();
-  const config = await fetchJson(`./content/core/config.json?t=${Date.now()}`).catch(() => ({}));
+  const bust = Date.now();
+  const [config, mapsConfig, petConfig] = await Promise.all([
+    fetchJson(`./content/core/config.json?t=${bust}`).catch(() => ({})),
+    fetchJson(`./content/core/maps.json?t=${bust}`),
+    fetchJson(`./content/core/pets/maclong.json?t=${bust}`)
+  ]);
   const supaClient = await initOptionalSupabase(config);
 
   const auth = createAuthService({ client: supaClient });
@@ -58,11 +70,12 @@ async function boot() {
     .use(meaningChoicePlugin)
     .use(listenPickHanziPlugin)
     .use(pickPinyinPlugin)
+    .use(fxPresetsPlugin)
     .use(storage.createAutoSavePlugin())
     .use(sync.createSyncPlugin());
 
   const loader = createContentLoader({ fetchJson, baseUrl: '.' });
-  await loader.loadIndex(Date.now());
+  await loader.loadIndex(bust);
   await loader.loadAll(game);
 
   const audio = createAudioService({
@@ -77,8 +90,119 @@ async function boot() {
     }
   });
 
-  // Report anonymous D1/D7 metrics when a user completes answers (no-op if offline)
-  game.bus.on('rewards:granted', () => {
+  const worldTitleEl = document.getElementById('worldMapTitle');
+  const worldSubEl = document.getElementById('worldMapSubtitle');
+  const evoStageEl = document.getElementById('evoStageLabel');
+  const evoNextEl = document.getElementById('evoNextLabel');
+  const evoFillEl = document.getElementById('evoFill');
+
+  let fx = null;
+  let lastStageLv = resolveStageForExp(petConfig.stages, game.state.rewards?.totalExp || 0).stage.lv;
+
+  const stage = createWorldStage(document.getElementById('worldStage'), {
+    onTap: (px, py) => fx?.spawnRipple(px, py),
+    onMove: (pos) => {
+      game.state.world = { ...(game.state.world || {}), petX: pos.x, petY: pos.y };
+    }
+  });
+
+  fx = createFxCanvas(stage.layers.fxCanvas, game);
+  fx.start();
+
+  const quiz = mountQuizUI({
+    game,
+    session,
+    audio,
+    storage,
+    onWorldRefresh: () => refreshWorld(false)
+  });
+
+  const orbLayer = createOrbLayer(stage.layers.orbs, {
+    onSelect: (orb) => {
+      stage.moveTo(orb.x, orb.y);
+      quiz.openModal(orb.itemId);
+    }
+  });
+
+  const portalLayer = createPortalLayer(stage.layers.portals, {
+    onTravel: (portal) => {
+      if (!mapsConfig.maps[portal.targetMap]) return;
+      game.state.world = travelToMap(game.state.world || {}, portal.targetMap, mapsConfig);
+      storage.save(game.state);
+      refreshWorld(true);
+      const mapName = mapsConfig.maps[portal.targetMap].name;
+      stage.say(`Chào mừng đến ${mapName}!`, 2600);
+      const pos = stage.getPetScreenPos();
+      fx.spawnBurst(pos.x, pos.y, 18, ['#fbbf24', '#34d399', '#ffffff']);
+    }
+  });
+
+  function getActiveMap() {
+    const mapId = game.state.world?.activeMapId || mapsConfig.defaultMapId || 'macvien';
+    return {
+      id: mapsConfig.maps[mapId] ? mapId : mapsConfig.defaultMapId,
+      data: mapsConfig.maps[mapId] || mapsConfig.maps[mapsConfig.defaultMapId]
+    };
+  }
+
+  function refreshWorld(reloadMap = false) {
+    const { data: map } = getActiveMap();
+    const totalExp = game.state.rewards?.totalExp || 0;
+    const evo = resolveStageForExp(petConfig.stages, totalExp);
+    const items = game.registry('item').all();
+
+    const { orbs, digestion } = generateMapOrbs({
+      items,
+      srsMap: game.state.srs || {},
+      digestionState: game.state.digestion,
+      nowMs: game.now(),
+      walkBounds: map.walkBounds,
+      scriptMode: game.state.prefs?.scriptMode || 'trad',
+      digestionConfig: config.digestion
+    });
+
+    if (reloadMap) {
+      worldTitleEl.textContent = map.name;
+      worldSubEl.textContent = map.subtitle || '';
+      stage.setMap(map, { x: game.state.world?.petX, y: game.state.world?.petY });
+      fx.setPreset(map.fxPreset || 'ink_petals');
+      portalLayer.render(map.portals || []);
+    }
+
+    const resting = !digestion.canLearnNew && orbs.every((o) => o.kind !== 'review');
+    stage.setPet({
+      sprite: evo.stage.sprite,
+      name: petConfig.name,
+      stageName: evo.stage.name,
+      rank: evo.stage.rank,
+      lv: evo.stage.lv,
+      resting
+    });
+
+    evoStageEl.textContent = `🐉 Lv.${evo.stage.lv} · ${evo.stage.name} (${evo.stage.rank})`;
+    evoNextEl.textContent = evo.isMaxStage
+      ? `${totalExp} EXP · Đỉnh cao!`
+      : `${totalExp} / ${evo.nextStage.minTotalExp} EXP → ${evo.nextStage.name}`;
+    evoFillEl.style.width = `${evo.progressPct}%`;
+
+    orbLayer.render(orbs);
+
+    if (evo.stage.lv > lastStageLv) {
+      lastStageLv = evo.stage.lv;
+      stage.celebrate();
+      stage.say(`🎉 Tiến hóa lên Lv.${evo.stage.lv} · ${evo.stage.name}!`, 4000);
+      const pos = stage.getPetScreenPos();
+      fx.spawnBurst(pos.x, pos.y, 28, ['#fbbf24', '#fde68a', '#34d399', '#ffffff']);
+    }
+  }
+
+  game.bus.on('rewards:granted', ({ correct, exp }) => {
+    if (correct) {
+      stage.celebrate();
+      const pos = stage.getPetScreenPos();
+      fx.spawnBurst(pos.x, pos.y, 14);
+      if (exp > 0) stage.say(`+${exp} EXP! Hay lắm!`, 2200);
+    }
     const sum = session.getSummary();
     metrics.reportDaily({
       installId: game.state.playerId,
@@ -87,19 +211,24 @@ async function boot() {
     });
   });
 
-  mountQuizUI({ game, session, audio, storage });
+  document.getElementById('btnQuickStudy')?.addEventListener('click', () => quiz.openModal());
+
   mountAuthModal({
     game,
     auth,
     sync,
     os: metrics.getOs(),
-    onSynced: () => document.getElementById('btnRefreshTurn')?.click()
+    onSynced: () => {
+      quiz.renderStats();
+      refreshWorld(true);
+    }
   });
+
+  refreshWorld(true);
+  stage.say('Chạm viên chữ để cho Mặc Long ăn nhé!', 3200);
 }
 
 boot().catch((err) => {
-  const box = document.getElementById('promptText');
-  if (box) box.textContent = 'Lỗi tải dữ liệu';
-  const note = document.getElementById('audioNote');
-  if (note) note.textContent = err.message;
+  const sub = document.getElementById('worldMapSubtitle');
+  if (sub) sub.textContent = `Lỗi tải dữ liệu: ${err.message}`;
 });

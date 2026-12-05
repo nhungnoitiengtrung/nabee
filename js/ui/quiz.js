@@ -1,7 +1,7 @@
-// js/ui/quiz.js — S21: Mobile-First Quiz & Backup UI Controller
+// js/ui/quiz.js — S21+S35: Mobile-First Quiz Modal & Backup UI Controller
 import { encodeBackupString, decodeBackupString } from '../services/storage.js';
 
-export function mountQuizUI({ game, session, audio, storage }) {
+export function mountQuizUI({ game, session, audio, storage, onWorldRefresh } = {}) {
   const $ = (id) => document.getElementById(id);
   const el = {
     playerId: $('playerIdLabel'),
@@ -13,6 +13,8 @@ export function mountQuizUI({ game, session, audio, storage }) {
     btnSlow: $('btnSlow'),
     btnMute: $('btnMute'),
     btnBackup: $('btnBackup'),
+    quizModal: $('quizModal'),
+    btnCloseQuiz: $('btnCloseQuiz'),
     quizView: $('quizView'),
     restView: $('restView'),
     modePill: $('modePill'),
@@ -39,6 +41,10 @@ export function mountQuizUI({ game, session, audio, storage }) {
 
   let activeTurn = null;
   let answered = false;
+
+  function notifyWorld() {
+    if (typeof onWorldRefresh === 'function') onWorldRefresh();
+  }
 
   function syncPrefsUI() {
     const p = game.state.prefs;
@@ -73,17 +79,21 @@ export function mountQuizUI({ game, session, audio, storage }) {
     }
   }
 
-  function renderTurn() {
+  function renderTurn(preferredItemId = null) {
     answered = false;
     renderStats();
     const p = game.state.prefs;
-    activeTurn = session.nextQuestion({ scriptMode: p.scriptMode, showZhuyin: p.showZhuyin });
+    activeTurn = session.nextQuestion({
+      scriptMode: p.scriptMode,
+      showZhuyin: p.showZhuyin,
+      preferredItemId
+    });
 
     if (activeTurn.status !== 'ok') {
       el.quizView.classList.add('hidden');
       el.restView.classList.remove('hidden');
       if (activeTurn.status === 'digesting') {
-        el.restTitle.textContent = 'Linh Thú đang no bụng tiêu hóa chữ!';
+        el.restTitle.textContent = 'Mặc Long đang no bụng tiêu hóa chữ!';
         el.restDesc.textContent =
           activeTurn.reason === 'hourly_digesting'
             ? `Học vừa đủ giúp nhớ sâu và không ngán. Quay lại sau khoảng ${activeTurn.waitMinutes} phút nữa nhé!`
@@ -143,17 +153,39 @@ export function mountQuizUI({ game, session, audio, storage }) {
     el.feedbackBox.classList.remove('hidden');
     el.btnNext.classList.remove('hidden');
     renderStats();
+    notifyWorld();
+  }
+
+  function openModal(preferredItemId = null) {
+    renderTurn(preferredItemId);
+    if (el.quizModal) el.quizModal.classList.remove('hidden');
+  }
+
+  function closeModal() {
+    if (el.quizModal) el.quizModal.classList.add('hidden');
+    renderStats();
+    notifyWorld();
   }
 
   el.btnSpeak.addEventListener('click', speakCurrent);
-  el.btnNext.addEventListener('click', renderTurn);
-  el.btnRefreshTurn.addEventListener('click', renderTurn);
+  el.btnNext.addEventListener('click', () => renderTurn());
+  el.btnRefreshTurn.addEventListener('click', () => {
+    renderTurn();
+    notifyWorld();
+  });
+  if (el.btnCloseQuiz) el.btnCloseQuiz.addEventListener('click', closeModal);
+  if (el.quizModal) {
+    el.quizModal.addEventListener('click', (ev) => {
+      if (ev.target === el.quizModal) closeModal();
+    });
+  }
 
   el.btnScript.addEventListener('click', () => {
     game.state.prefs.scriptMode = game.state.prefs.scriptMode === 'trad' ? 'simp' : 'trad';
     game.bus.emit('prefs:updated', game.state.prefs);
     syncPrefsUI();
     renderTurn();
+    notifyWorld();
   });
 
   el.btnZhuyin.addEventListener('click', () => {
@@ -200,6 +232,7 @@ export function mountQuizUI({ game, session, audio, storage }) {
       storage.save(game.state);
       syncPrefsUI();
       renderTurn();
+      notifyWorld();
       el.backupStatus.textContent = `✓ Đã khôi phục tiến độ cho ID ${restored.playerId}!`;
     } catch (err) {
       el.backupStatus.textContent = `✗ Lỗi: ${err.message}`;
@@ -209,5 +242,7 @@ export function mountQuizUI({ game, session, audio, storage }) {
   el.btnCloseBackup.addEventListener('click', () => el.backupModal.classList.add('hidden'));
 
   syncPrefsUI();
-  renderTurn();
+  renderStats();
+
+  return { openModal, closeModal, renderStats, renderTurn };
 }

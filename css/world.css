@@ -1,0 +1,390 @@
+/* css/world.css — S35: 2D Hand-Painted World Map, Pet Stage, Orbs, Portals & Quiz Modal */
+
+.app-shell {
+  max-width: 720px;
+}
+
+.world-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.world-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.world-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.world-subtitle {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.quick-study-btn {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--jade), #0d9488);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(15, 118, 110, 0.28);
+  transition: transform 0.15s ease;
+}
+
+.quick-study-btn:active {
+  transform: scale(0.96);
+}
+
+.world-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  min-height: 320px;
+  max-height: 58vh;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #1e293b;
+  border: 1px solid var(--border);
+  user-select: none;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+
+.world-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.world-fx-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.world-portals-layer,
+.world-orbs-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.world-portals-layer { z-index: 8; }
+.world-orbs-layer { z-index: 20; }
+
+/* Floating Word Orbs */
+.word-orb {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 58px;
+  min-height: 58px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+  animation: orbFloat 2.8s ease-in-out infinite;
+  transition: transform 0.15s ease;
+}
+
+.word-orb:hover {
+  transform: translate(-50%, -54%) scale(1.07);
+}
+
+.word-orb:active {
+  transform: translate(-50%, -50%) scale(0.94);
+}
+
+.word-orb.orb-review {
+  background: radial-gradient(circle at 30% 25%, #fde68a, #d97706 70%, #92400e);
+  border: 2px solid #fef3c7;
+  box-shadow: 0 0 18px rgba(245, 158, 11, 0.65);
+}
+
+.word-orb.orb-new {
+  background: radial-gradient(circle at 30% 25%, #99f6e4, #0f766e 70%, #115e59);
+  border: 2px solid #ccfbf1;
+  box-shadow: 0 0 18px rgba(20, 184, 166, 0.55);
+}
+
+.orb-hanzi {
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.05;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+}
+
+.orb-kind-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  background: rgba(15, 23, 42, 0.45);
+  padding: 1px 6px;
+  border-radius: 999px;
+  margin-top: 2px;
+}
+
+/* Map Portals */
+.world-portal {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.72);
+  color: #fef3c7;
+  border: 1.5px solid rgba(251, 191, 36, 0.75);
+  backdrop-filter: blur(4px);
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 0 0 16px rgba(251, 191, 36, 0.35);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.world-portal:hover {
+  background: rgba(15, 118, 110, 0.88);
+  transform: translate(-50%, -52%) scale(1.05);
+}
+
+.portal-ring {
+  color: #fbbf24;
+  animation: portalPulse 1.8s ease-in-out infinite;
+}
+
+/* Mac Long Pet Actor */
+.world-pet {
+  position: absolute;
+  transform: translate(-50%, -82%);
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 112px;
+}
+
+.pet-sprite {
+  width: 104px;
+  height: 104px;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.32));
+  transition: transform 0.16s ease;
+  animation: petBreath 3.2s ease-in-out infinite;
+}
+
+.world-pet.facing-left .pet-sprite {
+  transform: scaleX(-1);
+}
+
+.world-pet.is-walking .pet-sprite {
+  animation: petWalk 0.36s ease-in-out infinite;
+}
+
+.world-pet.is-resting .pet-sprite {
+  opacity: 0.9;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.25)) saturate(0.85);
+}
+
+.world-pet.is-celebrating .pet-sprite {
+  animation: petCelebrate 0.6s ease;
+}
+
+.pet-shadow {
+  position: absolute;
+  bottom: 18px;
+  width: 66px;
+  height: 14px;
+  border-radius: 50%;
+  background: rgba(15, 23, 42, 0.34);
+  filter: blur(3px);
+  z-index: -1;
+}
+
+.pet-name-tag {
+  margin-top: -2px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.72);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.pet-bubble {
+  position: absolute;
+  bottom: 114px;
+  max-width: 210px;
+  padding: 6px 10px;
+  border-radius: 12px;
+  background: rgba(255, 253, 248, 0.96);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.18);
+  white-space: normal;
+}
+
+.pet-rest-badge {
+  position: absolute;
+  top: -12px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #f59e0b;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Evolution Progress Bar */
+.evo-bar-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: #faf6ec;
+  border: 1px solid var(--border);
+}
+
+.evo-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink);
+  flex-wrap: wrap;
+}
+
+.evo-sub {
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.evo-track {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: #e7dcc6;
+  overflow: hidden;
+}
+
+.evo-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #0f766e, #14b8a6, #f59e0b);
+  transition: width 0.35s ease;
+}
+
+.world-tip {
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* Quiz Modal Overlay */
+.quiz-modal-card {
+  width: 100%;
+  max-width: 520px;
+  max-height: 92vh;
+  overflow-y: auto;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: 0 18px 48px rgba(15, 23, 42, 0.35);
+}
+
+.quiz-modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.quiz-close-btn {
+  padding: 5px 10px;
+  border-radius: 10px;
+  background: #f1f5f9;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@keyframes orbFloat {
+  0%, 100% { transform: translate(-50%, -50%); }
+  50% { transform: translate(-50%, -58%); }
+}
+
+@keyframes portalPulse {
+  0%, 100% { opacity: 0.7; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.22); }
+}
+
+@keyframes petBreath {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -3px; }
+}
+
+@keyframes petWalk {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -6px; }
+}
+
+@keyframes petCelebrate {
+  0%, 100% { translate: 0 0; }
+  35% { translate: 0 -18px; }
+  70% { translate: 0 -6px; }
+}
+
+@media (max-width: 520px) {
+  .world-stage {
+    aspect-ratio: 4 / 3;
+    min-height: 300px;
+  }
+  .pet-sprite {
+    width: 88px;
+    height: 88px;
+  }
+  .word-orb {
+    min-width: 52px;
+    min-height: 52px;
+  }
+  .orb-hanzi {
+    font-size: 19px;
+  }
+}
