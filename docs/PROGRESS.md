@@ -21,3 +21,13 @@
 - [x] **S19**: `js/domain/migrate.js`, `js/services/storage.js` (kèm chuỗi sao lưu có checksum)
 - [x] **S20**: `js/services/audio.js`
 - [x] **S21**: `index.html`, `play.html`, `js/main.js`, `js/ui/quiz.js`, `js/ui/env-guard.js`, `css/`
+
+## Giai Đoạn 2 — Tài Khoản Google, Đồng Bộ Đám Mây & Đo Lường (S22 – S28)
+
+- [x] **S22**: `supabase/migrations/001_init.sql`, `supabase/README.md` (3 bảng + RLS + RPC chống spam)
+- [ ] **S23**: `js/domain/merge.js`, `tests/merge.test.js` (Hợp nhất tiến độ đa thiết bị theo từng `itemId`)
+- [ ] **S24**: `js/services/auth.js`, `tests/auth.test.js` (Google OAuth + chế độ Offline tự động khi chưa cấu hình)
+- [ ] **S25**: `js/services/sync.js`, `tests/sync.test.js` (Đồng bộ nền 2 tầng + `visibilitychange`)
+- [ ] **S26**: `js/services/metrics.js`, `tests/metrics.test.js` (Đo D1/D7 ẩn danh tách iOS/Android qua RPC)
+- [ ] **S27**: `privacy.html` (Chính sách quyền riêng tư chuẩn Luật BVDLCN 91/2025/QH15)
+- [ ] **S28**: `js/ui/auth-modal.js`, cập nhật `index.html` & `js/main.js` (**Chốt `phase2-done`**)
