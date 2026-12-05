@@ -25,7 +25,7 @@
 ## Giai Đoạn 2 — Tài Khoản Google, Đồng Bộ Đám Mây & Đo Lường (S22 – S28)
 
 - [x] **S22**: `supabase/migrations/001_init.sql`, `supabase/README.md` (3 bảng + RLS + RPC chống spam)
-- [ ] **S23**: `js/domain/merge.js`, `tests/merge.test.js` (Hợp nhất tiến độ đa thiết bị theo từng `itemId`)
+- [x] **S23**: `js/domain/merge.js`, `tests/merge.test.js` (Hợp nhất tiến độ đa thiết bị theo từng `itemId`)
 - [ ] **S24**: `js/services/auth.js`, `tests/auth.test.js` (Google OAuth + chế độ Offline tự động khi chưa cấu hình)
 - [ ] **S25**: `js/services/sync.js`, `tests/sync.test.js` (Đồng bộ nền 2 tầng + `visibilitychange`)
 - [ ] **S26**: `js/services/metrics.js`, `tests/metrics.test.js` (Đo D1/D7 ẩn danh tách iOS/Android qua RPC)
