@@ -68,6 +68,10 @@
           "minTotalExp": {
             "type": "integer",
             "minimum": 0
+          },
+          "minWordsMastered": {
+            "type": "integer",
+            "minimum": 0
           }
         }
       }

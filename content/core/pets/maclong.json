@@ -11,52 +11,58 @@
       "rank": "HSK 1 / A1",
       "sprite": "content/core/assets/sprites/maclong/lv1.webp",
       "fxPreset": "ink_subtle",
-      "minTotalExp": 0
+      "minTotalExp": 0,
+      "minWordsMastered": 0
     },
     {
       "lv": 2,
       "name": "Tiểu Long Bút Lông",
       "hanziName": "毛筆小龍",
-      "rank": "HSK 2 / A2",
+      "rank": "HSK 1+ / A1+",
       "sprite": "content/core/assets/sprites/maclong/lv2.webp",
       "fxPreset": "ink_subtle",
-      "minTotalExp": 40
+      "minTotalExp": 120,
+      "minWordsMastered": 10
     },
     {
       "lv": 3,
       "name": "Thư Sinh Thanh Long",
       "hanziName": "書生青龍",
-      "rank": "HSK 3 / B1",
+      "rank": "HSK 2 / A2",
       "sprite": "content/core/assets/sprites/maclong/lv3.webp",
       "fxPreset": "jade_ink",
-      "minTotalExp": 120
+      "minTotalExp": 320,
+      "minWordsMastered": 22
     },
     {
       "lv": 4,
       "name": "Kiếm Mực Giao Long",
       "hanziName": "墨劍蛟龍",
-      "rank": "HSK 4 / B1+",
+      "rank": "HSK 3 / B1",
       "sprite": "content/core/assets/sprites/maclong/lv4.webp",
       "fxPreset": "jade_ink",
-      "minTotalExp": 240
+      "minTotalExp": 650,
+      "minWordsMastered": 38
     },
     {
       "lv": 5,
       "name": "Tiên Long Đạp Vân",
       "hanziName": "踏雲仙龍",
-      "rank": "HSK 5 / B2",
+      "rank": "HSK 4 / B2",
       "sprite": "content/core/assets/sprites/maclong/lv5.webp",
       "fxPreset": "cloud_sparkles",
-      "minTotalExp": 420
+      "minTotalExp": 1100,
+      "minWordsMastered": 55
     },
     {
       "lv": 6,
       "name": "Thái Cổ Mặc Thần Long",
       "hanziName": "太古墨神龍",
-      "rank": "HSK 6 / C1",
+      "rank": "HSK 5–6 / C1",
       "sprite": "content/core/assets/sprites/maclong/lv6.webp",
       "fxPreset": "golden_aura",
-      "minTotalExp": 680
+      "minTotalExp": 1700,
+      "minWordsMastered": 70
     }
   ],
   "skins": []

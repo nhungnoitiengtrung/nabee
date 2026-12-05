@@ -1,5 +1,5 @@
 {
-  "appVersion": "0.1.0",
+  "appVersion": "1.1.0",
   "brand": {
     "name": "Nabee",
     "creator": "Nhung nói tiếng Trung",
@@ -19,9 +19,9 @@
     "consecutiveDueRequiredFromBox": 3
   },
   "digestion": {
-    "hourlyNewCap": 8,
-    "hourlyWindowMinutes": 60,
-    "dailyNewCap": 10,
+    "hourlyNewCap": 12,
+    "hourlyWindowMinutes": 15,
+    "dailyNewCap": 24,
     "backlogLockMultiplier": 3
   },
   "rewards": {

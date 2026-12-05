@@ -28,12 +28,8 @@ test('S37: unlocks chapters progressively based on wordsMastered, pet stage and 
   assert.equal(s1[4].unlocked, false); // Ch5 needs Lv.3 + vandinh
 
   const midState = {
-    rewards: { totalExp: 130, streakDays: 3 },
-    srs: {
-      w1: { box: 2 },
-      w2: { box: 3 },
-      w3: { box: 2 }
-    },
+    rewards: { totalExp: 350, streakDays: 3 },
+    srs: Object.fromEntries(Array.from({ length: 22 }, (_, i) => [`w${i}`, { box: 2 }])),
     world: { activeMapId: 'vandinh', visitedMaps: ['macvien', 'vandinh'] },
     story: { readChapterIds: ['ch01_mac_vien_khoi_nguyen'] }
   };

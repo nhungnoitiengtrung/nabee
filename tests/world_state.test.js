@@ -42,3 +42,20 @@ test('S30: travelToMap moves pet to center of target map and records visitedMaps
   assert.deepEqual(next.visitedMaps, ['macvien', 'vandinh']);
   assert.throws(() => travelToMap({}, 'missing', mapsCfg), /Unknown map/);
 });
+
+test('V1.1: resolveStageForExp enforces strict EXP + minWordsMastered gate when wordsMastered provided', () => {
+  const stages = [
+    { lv: 1, name: 'Egg', minTotalExp: 0, minWordsMastered: 0 },
+    { lv: 2, name: 'Baby', minTotalExp: 120, minWordsMastered: 10 },
+    { lv: 3, name: 'Scholar', minTotalExp: 320, minWordsMastered: 22 }
+  ];
+  // Plenty of EXP (500) but only 4 mastered words -> stays Lv.1!
+  const blocked = resolveStageForExp(stages, 500, 4);
+  assert.equal(blocked.stage.lv, 1);
+  assert.equal(blocked.missingWords, 6);
+  assert.equal(blocked.missingExp, 0);
+
+  // Meets both 120 EXP & 10 words -> evolves to Lv.2
+  const ok = resolveStageForExp(stages, 150, 10);
+  assert.equal(ok.stage.lv, 2);
+});

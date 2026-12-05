@@ -65,7 +65,7 @@ export function mountQuizUI({ game, session, audio, storage, onWorldRefresh } = 
     el.expPill.textContent = `✨ ${r.totalExp || 0} EXP`;
     el.streakPill.textContent = `🔥 ${r.streakDays || 0} ngày`;
     el.duePill.textContent = `💛 Ôn: ${sum.dueCount}`;
-    el.digestionPill.textContent = `Từ mới còn: ${sum.digestion.remainingHourly}/giờ • ${sum.digestion.remainingDaily}/ngày`;
+    el.digestionPill.textContent = `Từ mới còn: ${sum.digestion.remainingHourly}/lượt • ${sum.digestion.remainingDaily}/ngày`;
   }
 
   function speakCurrent() {

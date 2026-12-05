@@ -8,7 +8,7 @@ import { meaningChoicePlugin } from './domain/questions/meaning_choice.js';
 import { listenPickHanziPlugin } from './domain/questions/listen_pick_hanzi.js';
 import { pickPinyinPlugin } from './domain/questions/pick_pinyin.js';
 import { createStudySession } from './domain/session.js';
-import { resolveStageForExp, travelToMap } from './domain/world-state.js';
+import { resolveStageForExp, countMasteredWords, travelToMap } from './domain/world-state.js';
 import { generateMapOrbs } from './domain/orbs.js';
 import { getNpcUnreadChapters } from './domain/story.js';
 import { generateGhostPeers } from './domain/ghost-pets.js';
@@ -98,7 +98,7 @@ async function boot() {
   const allBosses = bossesData.bosses || [];
 
   let fx = null;
-  let lastStageLv = resolveStageForExp(petConfig.stages, game.state.rewards?.totalExp || 0).stage.lv;
+  let lastStageLv = resolveStageForExp(petConfig.stages, game.state.rewards?.totalExp || 0, countMasteredWords(game.state.srs)).stage.lv;
 
   const stage = createWorldStage($('worldStage'), {
     onTap: (px, py) => fx?.spawnRipple(px, py),
@@ -213,7 +213,8 @@ async function boot() {
   function refreshWorld(reloadMap = false) {
     const { data: map } = getActiveMap();
     const totalExp = game.state.rewards?.totalExp || 0;
-    const evo = resolveStageForExp(petConfig.stages, totalExp);
+    const mastered = countMasteredWords(game.state.srs);
+    const evo = resolveStageForExp(petConfig.stages, totalExp, mastered);
     const { orbs, digestion } = generateMapOrbs({
       items: game.registry('item').all(),
       srsMap: game.state.srs || {},
@@ -242,8 +243,8 @@ async function boot() {
 
     $('evoStageLabel').textContent = `🐉 Lv.${evo.stage.lv} · ${evo.stage.name} (${evo.stage.rank})`;
     $('evoNextLabel').textContent = evo.isMaxStage
-      ? `${totalExp} EXP · Đỉnh cao!`
-      : `${totalExp} / ${evo.nextStage.minTotalExp} EXP → ${evo.nextStage.name}`;
+      ? `${totalExp} EXP • ${mastered} từ · Đỉnh cao!`
+      : `${totalExp}/${evo.nextStage.minTotalExp} EXP • Thuộc ${mastered}/${evo.nextStage.minWordsMastered || 0} từ → ${evo.nextStage.name}`;
     $('evoFill').style.width = `${evo.progressPct}%`;
 
     orbLayer.render(orbs);

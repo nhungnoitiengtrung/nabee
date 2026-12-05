@@ -8,7 +8,7 @@ const questsData = JSON.parse(fs.readFileSync('content/core/quests.json', 'utf8'
 
 test('S42: evaluates quest progress and claimable count accurately', () => {
   const state = {
-    rewards: { totalExp: 45, streakDays: 1 },
+    rewards: { totalExp: 140, streakDays: 1 },
     srs: { a: { box: 2 }, b: { box: 2 }, c: { box: 3 } },
     world: { activeMapId: 'vandinh', visitedMaps: ['macvien', 'vandinh'] },
     quests: { claimedIds: [] },
@@ -19,12 +19,12 @@ test('S42: evaluates quest progress and claimable count accurately', () => {
   const byId = Object.fromEntries(statuses.map((s) => [s.quest.id, s]));
 
   assert.equal(byId.q_first_three_words.claimable, true);
-  assert.equal(byId.q_hatch_lv2.claimable, true);
+  assert.equal(byId.q_hatch_lv2.claimable, false); // strict gate: 3 words < 10 required for Lv.2
   assert.equal(byId.q_visit_vandinh.claimable, true);
   assert.equal(byId.q_master_ten_words.claimable, false);
   assert.equal(byId.q_master_ten_words.progress.current, 3);
   assert.equal(byId.q_master_ten_words.progress.target, 10);
-  assert.equal(countClaimableQuests(questsData.quests, state, petConfig), 3);
+  assert.equal(countClaimableQuests(questsData.quests, state, petConfig), 2);
 });
 
 test('S42: claimQuestReward grants EXP, unlocks cosmetic and blocks duplicate claims', () => {
