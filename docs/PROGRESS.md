@@ -12,7 +12,7 @@
 - [x] **S10**: `tools/build_index.py`, `tests_py/test_build_index.py`
 - [x] **S11**: `js/data/loader.js`, `tests/loader.test.js`
 - [x] **S12**: `js/data/conditions.js`, `tests/conditions.test.js`
-- [ ] **S13**: `content/core/config.json`, `js/domain/srs.js`, `tests/srs.test.js`
+- [x] **S13**: `content/core/config.json`, `js/domain/srs.js`, `tests/srs.test.js`
 - [ ] **S14**: `js/domain/digestion.js`, `tests/digestion.test.js`
 - [ ] **S15**: `js/domain/rewards.js`, `tests/rewards.test.js`
 - [ ] **S16**: `js/domain/questions/distractors.js`, `meaning_choice.js`, `picker.js`
