@@ -57,3 +57,11 @@
 - [x] **S43**: `js/domain/cosmetics.js`, `tests/cosmetics.test.js` (Trang bị / gỡ hào quang & danh hiệu cho Mặc Long)
 - [x] **S44**: `js/ui/quests-modal.js`, `css/quests.css` (Giao diện Sổ Nhiệm Vụ & Tủ Ngoại Trang)
 - [x] **S45**: Tích hợp Nhiệm vụ & Ngoại trang vào `index.html`, `js/main.js` (**Chốt `phase5-done`**)
+
+## Giai Đoạn 6 — Đấu Trường Boss HSK/TOCFL & Chứng Nhận / Voucher ECDSA P-256 (S46 – S50)
+
+- [x] **S46**: `schemas/bosses.schema.json`, `content/core/bosses.json` + mở rộng `validate.py`
+- [ ] **S47**: `js/domain/boss.js`, `tests/boss.test.js` (Logic mở khóa ải Boss, rút đề thi, HP Boss/tim & lưu kỷ lục)
+- [ ] **S48**: `js/domain/voucher.js`, `tests/voucher.test.js`, `verify.html` (Mã chứng nhận & xác thực chữ ký số ECDSA P-256 công khai)
+- [ ] **S49**: `js/ui/boss-modal.js`, `css/boss.css` (Giao diện Đấu Trường Boss & sao chép mã chứng nhận)
+- [ ] **S50**: Tích hợp Đấu Trường Boss & `verify.html` vào `index.html`, `js/main.js`, `tools/build_site.sh` (**Chốt `phase6-done`**)

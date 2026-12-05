@@ -128,3 +128,31 @@ class TestValidateQuestsAndCosmetics(unittest.TestCase):
             q_file.write_text(json.dumps(data), encoding="utf-8")
             errors, _ = validate_repo(tmp)
             self.assertTrue(any("unknown rewardCosmeticId" in e for e in errors))
+
+
+class TestValidateBosses(unittest.TestCase):
+    def _clone_minimal(self, tmp: Path):
+        shutil.copytree(ROOT / "schemas", tmp / "schemas")
+        shutil.copytree(ROOT / "content", tmp / "content")
+
+    def test_detects_unknown_boss_map(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            self._clone_minimal(tmp)
+            b_file = tmp / "content/core/bosses.json"
+            data = json.loads(b_file.read_text(encoding="utf-8"))
+            data["bosses"][0]["mapId"] = "void_map"
+            b_file.write_text(json.dumps(data), encoding="utf-8")
+            errors, _ = validate_repo(tmp)
+            self.assertTrue(any("unknown mapId" in e for e in errors))
+
+    def test_detects_unknown_boss_guardian(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            self._clone_minimal(tmp)
+            b_file = tmp / "content/core/bosses.json"
+            data = json.loads(b_file.read_text(encoding="utf-8"))
+            data["bosses"][0]["guardianNpcId"] = "ghost_guardian"
+            b_file.write_text(json.dumps(data), encoding="utf-8")
+            errors, _ = validate_repo(tmp)
+            self.assertTrue(any("unknown guardianNpcId" in e for e in errors))

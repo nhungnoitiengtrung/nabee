@@ -26,7 +26,7 @@ def validate_repo(root_dir: Path):
     errors = []
     stats = {
         "packs": 0, "item_files": 0, "items": 0, "maps": 0,
-        "pets": 0, "npcs": 0, "chapters": 0, "cosmetics": 0, "quests": 0
+        "pets": 0, "npcs": 0, "chapters": 0, "cosmetics": 0, "quests": 0, "bosses": 0
     }
 
     # 1. Secret leak scan
@@ -214,6 +214,28 @@ def validate_repo(root_dir: Path):
         except (Exception, ValidationError) as e:
             errors.append(f"Invalid content/core/quests.json: {e}")
 
+
+    # 10. Validate bosses.json + mapId + guardianNpcId
+    bosses_path = root_dir / "content/core/bosses.json"
+    bosses_schema_path = root_dir / "schemas/bosses.schema.json"
+    if bosses_path.exists() and bosses_schema_path.exists():
+        try:
+            b_data = _load_json(bosses_path)
+            validate(instance=b_data, schema=_load_json(bosses_schema_path))
+            seen_b = set()
+            for b in b_data.get("bosses", []):
+                bid = b["id"]
+                if bid in seen_b:
+                    errors.append(f"Duplicate boss id '{bid}' in content/core/bosses.json")
+                seen_b.add(bid)
+                stats["bosses"] += 1
+                if map_ids and b["mapId"] not in map_ids:
+                    errors.append(f"Boss '{bid}' references unknown mapId '{b['mapId']}'")
+                if npc_ids and b["guardianNpcId"] not in npc_ids:
+                    errors.append(f"Boss '{bid}' references unknown guardianNpcId '{b['guardianNpcId']}'")
+        except (Exception, ValidationError) as e:
+            errors.append(f"Invalid content/core/bosses.json: {e}")
+
     return errors, stats
 
 
@@ -229,7 +251,7 @@ def main():
         f"OK: Validated {stats['packs']} pack(s), {stats['item_files']} item file(s), "
         f"{stats['items']} item(s), {stats['maps']} map(s), {stats['pets']} pet(s), "
         f"{stats['npcs']} npc(s), {stats['chapters']} chapter(s), "
-        f"{stats['cosmetics']} cosmetic(s), {stats['quests']} quest(s)."
+        f"{stats['cosmetics']} cosmetic(s), {stats['quests']} quest(s), {stats['bosses']} boss(es)."
     )
 
 
