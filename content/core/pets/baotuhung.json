@@ -1,0 +1,75 @@
+{
+  "id": "baotuhung",
+  "name": "Bao Tử Hùng",
+  "hanziName": "包子熊",
+  "sfxTheme": "bamboo_chime",
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Bánh Bao Nhỏ",
+      "hanziName": "小包子",
+      "rank": "Mùa 1 · Khởi Đầu",
+      "sprite": "content/core/assets/sprites/baotuhung/lv1.webp",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Gấu Con Đầu Bếp",
+      "hanziName": "廚師熊",
+      "rank": "Mùa 1 · Khai Bút",
+      "sprite": "content/core/assets/sprites/baotuhung/lv2.webp",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 120,
+      "minSeen": 30,
+      "minBox4": 0
+    },
+    {
+      "lv": 3,
+      "name": "Thư Sinh Ẩm Thực",
+      "hanziName": "美食書生",
+      "rank": "Mùa 1 · Nhập Môn",
+      "sprite": "content/core/assets/sprites/baotuhung/lv3.webp",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 450,
+      "minSeen": 100,
+      "minBox4": 10
+    },
+    {
+      "lv": 4,
+      "name": "Chưởng Quầy Chợ Đêm",
+      "hanziName": "夜市掌櫃",
+      "rank": "HSK 1 Mới · 300 từ",
+      "sprite": "content/core/assets/sprites/baotuhung/lv4.webp",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 1200,
+      "minSeen": 300,
+      "minBox4": 130
+    },
+    {
+      "lv": 5,
+      "name": "Ngự Trù Kim Đỉnh",
+      "hanziName": "金鼎御廚",
+      "rank": "HSK 2 Mới · TOCFL L1",
+      "sprite": "content/core/assets/sprites/baotuhung/lv5.webp",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 2200,
+      "minSeen": 500,
+      "minBox4": 300
+    },
+    {
+      "lv": 6,
+      "name": "Thực Thần Bạch Ngọc",
+      "hanziName": "白玉食神",
+      "rank": "HSK 3 Mới · TOCFL L2",
+      "sprite": "content/core/assets/sprites/baotuhung/lv6.webp",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 3600,
+      "minSeen": 750,
+      "minBox4": 480
+    }
+  ],
+  "skins": []
+}

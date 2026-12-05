@@ -51,10 +51,11 @@ async function boot() {
   initEnvGuard($('envBanner'), $('envBannerText'), $('btnCloseEnv'));
   const storage = createStorageService();
   const bust = Date.now();
-  const [config, mapsConfig, petConfig, npcsData, storyData, questsData, cosmeticsData, bossesData, charsData] = await Promise.all([
+  const petIds = ['maclong', 'baotuhung', 'holydenlong', 'cogiapsu', 'tienhactruc'];
+  const [config, mapsConfig, petList, npcsData, storyData, questsData, cosmeticsData, bossesData, charsData] = await Promise.all([
     fetchJson(`./content/core/config.json?t=${bust}`).catch(() => ({})),
     fetchJson(`./content/core/maps.json?t=${bust}`),
-    fetchJson(`./content/core/pets/maclong.json?t=${bust}`),
+    Promise.all(petIds.map((id) => fetchJson(`./content/core/pets/${id}.json?t=${bust}`).catch(() => null))),
     fetchJson(`./content/core/npcs.json?t=${bust}`).catch(() => ({ npcs: [] })),
     fetchJson(`./content/core/story/world_story.json?t=${bust}`).catch(() => ({ chapters: [] })),
     fetchJson(`./content/core/quests.json?t=${bust}`).catch(() => ({ quests: [] })),
@@ -62,6 +63,8 @@ async function boot() {
     fetchJson(`./content/core/bosses.json?t=${bust}`).catch(() => ({ bosses: [] })),
     fetchJson(`./content/core/characters.json?t=${bust}`).catch(() => ({ characters: [] }))
   ]);
+  const petsById = Object.fromEntries(petList.filter(Boolean).map((p) => [p.id, p]));
+  const petConfig = petsById.maclong || petList.find(Boolean);
   const supaClient = await initOptionalSupabase(config);
   const auth = createAuthService({ client: supaClient });
   const sync = createSyncService({ client: supaClient, auth, storage });
@@ -131,7 +134,7 @@ async function boot() {
   const prologueUI = mountPrologueUI({
     game, charactersData: charsData, storage,
     onSelected: (char) => {
-      renderBadgesAndNpcs();
+      refreshWorld(false);
       stage.celebrate();
       const pos = stage.getPetScreenPos();
       fx.spawnBurst(pos.x, pos.y, 26, ['#fbbf24', '#5eead4', '#ffffff']);
@@ -158,6 +161,9 @@ async function boot() {
     }
   });
 
+  function getActivePet() {
+    return petsById[game.state.player?.characterId] || petConfig;
+  }
   function getActiveMap() {
     const mapId = game.state.world?.activeMapId || mapsConfig.defaultMapId || 'macvien';
     const validId = mapsConfig.maps[mapId] ? mapId : mapsConfig.defaultMapId;
@@ -197,7 +203,8 @@ async function boot() {
     const { data: map } = getActiveMap();
     const totalExp = game.state.rewards?.totalExp || 0;
     const srsStats = countSrsStats(game.state.srs);
-    const evo = resolveStageForExp(petConfig.stages, totalExp, srsStats);
+    const activePet = getActivePet();
+    const evo = resolveStageForExp(activePet.stages, totalExp, srsStats);
     const { orbs, digestion } = generateMapOrbs({
       items: game.registry('item').all(), srsMap: game.state.srs || {},
       digestionState: game.state.digestion, nowMs: game.now(),
@@ -216,12 +223,12 @@ async function boot() {
 
     const resting = !digestion.canLearnNew && orbs.every((o) => o.kind !== 'review');
     stage.setPet({
-      sprite: evo.stage.sprite, name: petConfig.name,
+      sprite: evo.stage.sprite, name: activePet.name,
       stageName: evo.stage.name, rank: evo.stage.rank, lv: evo.stage.lv, resting
     });
     questsUI.applyPetCosmetics(stage.layers.pet);
 
-    $('evoStageLabel').textContent = `🐉 Lv.${evo.stage.lv} · ${evo.stage.name} (${evo.stage.rank})`;
+    $('evoStageLabel').textContent = `🐾 ${activePet.name} • Lv.${evo.stage.lv} · ${evo.stage.name} (${evo.stage.rank})`;
     const ns = evo.nextStage;
     const parts = ns ? [
       evo.missingExp === 0 ? '✓ EXP' : `${totalExp}/${ns.minTotalExp} EXP`,

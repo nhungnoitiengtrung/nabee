@@ -3,116 +3,137 @@
     {
       "id": "ch00_thien_dia_giao_gioi",
       "order": 1,
-      "title": "Mở Đầu: Rơi Xuống Thiên Địa Giao Giới",
+      "title": "Mở đầu: Thiên Địa Giao Giới",
       "speakerNpcId": "nabee",
       "unlockConditions": [],
       "lines": [
         {
-          "speaker": "Tiếng Vọng Thiên Địa",
-          "text": "Giữa tầng mây vàng và mặt gương sao trời của Thiên Địa Giao Giới (天地交界), linh hồn người yêu chữ Hán từ thế giới hiện đại đã đáp xuống."
+          "speaker": "Thiên Địa Giao Giới",
+          "text": "Giữa tầng mây trắng và bầu trời sao chữ Hán cổ, năm bảo vật bừng sáng: Nghiên Mực, Xửng Bánh Bao, Đèn Lồng Đỏ, Lõi Linh Thạch và Chồi Măng Ngọc."
+        },
+        {
+          "speaker": "Thiên Địa Giao Giới",
+          "text": "Bạn đã bị dịch chuyển tới thế giới chữ Hán cổ. Linh thú mà bạn chạm vào sẽ kết khế ước đồng hành, cùng bạn giáng lâm xuống Mặc Viên Cổ Tự!"
         },
         {
           "speaker": "Cô Nhung (Nabee)",
-          "text": "May quá, bạn đã hạ cánh an toàn xuống Mặc Viên Cổ Tự! Đừng lo lắng — nơi đây chữ Hán là linh khí, còn Mặc Long sẽ là người bạn đồng hành cùng bạn trở về đỉnh cao!"
+          "text": "Ở phía dưới mây kia là Mặc Viên! Mau chọn Linh Thú Bản Mệnh của bạn rồi đáp xuống đây gặp cô Nhung nhé!"
         }
-      ],
-      "rewardNote": "Chương mở đầu khi đặt chân tới Thiên Địa Giao Giới."
+      ]
     },
     {
-      "id": "ch_origin_lam_mac",
+      "id": "ch_origin_maclong",
       "order": 2,
-      "title": "Duyên Khởi: Thư Sinh Xuyên Không Lâm Mặc",
+      "title": "Khế ước Mặc Long: Nghiên Mực Ngàn Năm",
       "speakerNpcId": "truong_lao",
       "unlockConditions": [
         {
           "type": "has_flag",
-          "flag": "char_lam_mac"
+          "flag": "pet_maclong"
         }
       ],
       "lines": [
         {
-          "speaker": "Lâm Mặc (林墨)",
-          "text": "Mới phút trước còn đang ngồi trong phòng ôn từ vựng HSK, chớp mắt đã thấy mình đứng trên bến đá giữa trời đất với cây bút lông phát sáng!"
+          "speaker": "Trưởng Lão Nghiên Mực",
+          "text": "Ngươi đã chọn Mặc Long! Quả trứng nghiên mực này ngủ yên suốt trăm năm chỉ chờ người biết trân trọng từng nét chiết tự."
         },
         {
-          "speaker": "Trưởng Lão Nghiên Mực",
-          "text": "Khà khà! Cây bút ngọc đó chọn đúng chủ nhân rồi — chỉ người kiên trì học hiểu bản chất chữ mới đánh thức được linh khí Mặc Viên!"
+          "speaker": "Cô Nhung (Nabee)",
+          "text": "Mỗi từ mới bạn học chính là một giọt mực linh khí giúp Mặc Long vươn mình từ Trứng Nghiên Mực đến Thái Cổ Mặc Thần Long đó!"
         }
-      ],
-      "rewardNote": "Cốt truyện riêng khi chọn nhân vật Lâm Mặc."
+      ]
     },
     {
-      "id": "ch_origin_ha_van",
-      "order": 2,
-      "title": "Duyên Khởi: Tiểu Thư Trà Sữa Hạ Vân",
+      "id": "ch_origin_baotuhung",
+      "order": 3,
+      "title": "Khế ước Bao Tử Hùng: Hơi Ấm Chợ Đêm",
+      "speakerNpcId": "nabee",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "pet_baotuhung"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Cô Nhung (Nabee)",
+          "text": "Bao Tử Hùng sinh ra từ xửng bánh bao đầu tiên thơm lừng của phố chợ đêm! Bé mê ăn chữ Hán cũng hệt như mê đồ ăn ngon vậy."
+        },
+        {
+          "speaker": "Cô Nhung (Nabee)",
+          "text": "Học đều mỗi ngày để Bao Tử Hùng lớn thành Ngự Trù Kim Đỉnh rồi Thực Thần Bạch Ngọc nhé!"
+        }
+      ]
+    },
+    {
+      "id": "ch_origin_holydenlong",
+      "order": 4,
+      "title": "Khế ước Hồ Ly Đèn Lồng: Ánh Lửa Phố Cổ",
       "speakerNpcId": "dao_hoa",
       "unlockConditions": [
         {
           "type": "has_flag",
-          "flag": "char_ha_van"
+          "flag": "pet_holydenlong"
         }
       ],
       "lines": [
         {
-          "speaker": "Hạ Vân (夏雲)",
-          "text": "Ủa khoan... sao đang hút trà sữa xem cô Nhung dạy chữ Phồn thể mà mình lại rơi thẳng xuống cổ tự đầy hoa đào thế này?!"
+          "speaker": "Đào Hoa Tiên Tử",
+          "text": "Đốm lửa đèn lồng đỏ từ phố cổ Cửu Phần đã chọn ngươi làm tri kỷ! Hồ Ly Đèn Lồng rất nhạy với thanh điệu và câu giao tiếp đời thường."
         },
         {
           "speaker": "Đào Hoa Tiên Tử",
-          "text": "Hì hì, duyên lành đưa lối đó Hạ Vân! Nhâm nhi vị ngọt xong thì cùng Mặc Long gom chữ mỗi ngày — vừa vui vừa giỏi tiếng Trung nhé!"
+          "text": "Mỗi lần ngươi nghe phát âm và đáp chuẩn, chiếc đuôi hoa đăng của bé lại sáng rực thêm một phần."
         }
-      ],
-      "rewardNote": "Cốt truyện riêng khi chọn nhân vật Hạ Vân."
+      ]
     },
     {
-      "id": "ch_origin_phong_vu",
-      "order": 2,
-      "title": "Duyên Khởi: Kiếm Khách Lãng Du Phong Vũ",
+      "id": "ch_origin_cogiapsu",
+      "order": 5,
+      "title": "Khế ước Cơ Giáp Sư: Bản Vẽ Lỗ Ban",
+      "speakerNpcId": "truong_lao",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "pet_cogiapsu"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Trưởng Lão Nghiên Mực",
+          "text": "Thú vị thật! Lõi Linh Thạch của bậc thầy cơ khí Lỗ Ban đã thức tỉnh trong tay ngươi."
+        },
+        {
+          "speaker": "Trưởng Lão Nghiên Mực",
+          "text": "Chữ Hán cũng giống cỗ máy tinh xảo: ghép bộ thủ đúng quy luật, Cơ Giáp Sư sẽ tiến hóa thành Thái Sơ Cơ Thần Sư!"
+        }
+      ]
+    },
+    {
+      "id": "ch_origin_tienhactruc",
+      "order": 6,
+      "title": "Khế ước Tiên Hạc Trúc: Sáo Trúc Bích Phượng",
       "speakerNpcId": "ly_bach",
       "unlockConditions": [
         {
           "type": "has_flag",
-          "flag": "char_phong_vu"
+          "flag": "pet_tienhactruc"
         }
       ],
       "lines": [
         {
-          "speaker": "Phong Vũ (風宇)",
-          "text": "Bến mây Thiên Địa Giao Giới hùng vĩ thật! Nếu đã xuyên không vào thế giới kiếm hiệp chữ Hán này, ta nhất định phải đọc thông mọi cổ thư và bí kíp!"
+          "speaker": "Thi Tiên Lý Bạch",
+          "text": "Ha ha! Chồi Măng Ngọc của rừng trúc Bích Phượng đã nhận chủ rồi sao? Tiên Hạc Trúc sinh ra để bầu bạn cùng thi ca và thành ngữ!"
         },
         {
           "speaker": "Thi Tiên Lý Bạch",
-          "text": "Hảo khí phách! Đợi ngươi luyện xong chặng Mặc Viên, nhớ bước qua cổng mây lên Vân Đỉnh tỷ thí thơ ca cùng ta nhé!"
+          "text": "Hãy nuôi dưỡng bé bằng từng chữ Hán mỗi ngày, mai sau cùng ta ngâm thơ trên Vân Đỉnh!"
         }
-      ],
-      "rewardNote": "Cốt truyện riêng khi chọn nhân vật Phong Vũ."
-    },
-    {
-      "id": "ch_origin_to_lien",
-      "order": 2,
-      "title": "Duyên Khởi: Họa Sĩ Mực Tàu Tố Liên",
-      "speakerNpcId": "mac_huong",
-      "unlockConditions": [
-        {
-          "type": "has_flag",
-          "flag": "char_to_lien"
-        }
-      ],
-      "lines": [
-        {
-          "speaker": "Tố Liên (素蓮)",
-          "text": "Thì ra nét mực vẽ núi 山 và nước 水 trong bức tranh của mình lại chính là cánh cửa nối tới Thiên Địa Giao Giới..."
-        },
-        {
-          "speaker": "Mặc Hương Quận Chúa",
-          "text": "Chào mừng người đồng điệu Tố Liên! Ở thế giới Nabee, mỗi nét chữ bạn thấu hiểu sẽ tô thêm sắc màu cho cả vùng đất này."
-        }
-      ],
-      "rewardNote": "Cốt truyện riêng khi chọn nhân vật Tố Liên."
+      ]
     },
     {
       "id": "ch01_mac_vien_khoi_nguyen",
-      "order": 3,
+      "order": 7,
       "title": "Chương 1: Khởi Nguyên Mặc Viên",
       "speakerNpcId": "nabee",
       "unlockConditions": [],
@@ -130,7 +151,7 @@
     },
     {
       "id": "ch02_nam_chu_dau_tien",
-      "order": 4,
+      "order": 8,
       "title": "Chương 2: Ba Nét Mực Đầu Tiên",
       "speakerNpcId": "truong_lao",
       "unlockConditions": [
@@ -153,7 +174,7 @@
     },
     {
       "id": "ch03_dao_hoa_chi_am",
-      "order": 5,
+      "order": 9,
       "title": "Chương 3: Khúc Nhạc Dưới Tán Đào Hoa",
       "speakerNpcId": "dao_hoa",
       "unlockConditions": [
@@ -177,7 +198,7 @@
     },
     {
       "id": "ch04_van_dinh_thi_tu",
-      "order": 6,
+      "order": 10,
       "title": "Chương 4: Gặp Thi Tiên Trên Vân Đỉnh",
       "speakerNpcId": "ly_bach",
       "unlockConditions": [
@@ -200,7 +221,7 @@
     },
     {
       "id": "ch05_bi_mat_mac_than_long",
-      "order": 7,
+      "order": 11,
       "title": "Chương 5: Bí Mật Thái Cổ Mặc Thần Long",
       "speakerNpcId": "mac_huong",
       "unlockConditions": [

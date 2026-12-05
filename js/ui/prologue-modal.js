@@ -52,7 +52,7 @@ export function mountPrologueUI({ game, charactersData, storage, onSelected }) {
     if (!btnChar) return;
     const chosen = characters.find((c) => c.id === game.state.player?.characterId);
     if (!chosen) {
-      btnChar.textContent = '🎭 Nhân vật';
+      btnChar.textContent = '🐾 Linh thú';
       return;
     }
     btnChar.innerHTML = `<img class="char-btn-img" src="./${esc(chosen.avatar)}" alt="${esc(chosen.name)}" /><span>${esc(chosen.name)}</span>`;
@@ -89,7 +89,7 @@ export function mountPrologueUI({ game, charactersData, storage, onSelected }) {
       ? `
         <div class="prologue-story-box">${introHtml}</div>
         <div class="prologue-actions">
-          <button type="button" id="btnPrologueNext" class="prologue-cta">✨ Chọn hóa thân trọng sinh →</button>
+          <button type="button" id="btnPrologueNext" class="prologue-cta">🐾 Chọn Linh Thú Bản Mệnh →</button>
         </div>`
       : `
         <div class="char-grid">${cardsHtml}</div>
@@ -98,7 +98,7 @@ export function mountPrologueUI({ game, charactersData, storage, onSelected }) {
         </div>
         <div class="prologue-actions">
           <button type="button" id="btnPrologueIntro" class="prologue-sec">📜 Xem lại lời dẫn</button>
-          <button type="button" id="btnPrologueConfirm" class="prologue-cta">⚡ Giáng lâm Mặc Viên với ${esc(selected.name)}</button>
+          <button type="button" id="btnPrologueConfirm" class="prologue-cta">⚡ Kết khế ước & Giáng lâm cùng ${esc(selected.name)}</button>
         </div>`;
 
     modal.innerHTML = `
@@ -156,7 +156,8 @@ export function mountPrologueUI({ game, charactersData, storage, onSelected }) {
     updateTopbarButton,
     maybeOpenOnBoot() {
       if (!characters.length) return false;
-      if (!game.state.player?.characterId) {
+      const validId = characters.some((c) => c.id === game.state.player?.characterId);
+      if (!validId) {
         open({ startPhase: 'intro', closable: false });
         return true;
       }

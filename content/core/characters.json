@@ -4,55 +4,66 @@
     "hanziTitle": "天地交界",
     "backdrop": "content/core/assets/avatars/bg_thien_dia.webp",
     "introLines": [
-      "Một tia sáng vàng ngọc bất ngờ kéo bạn rời khỏi thế giới quen thuộc...",
-      "Khi mở mắt ra, bạn đang lơ lửng tại Thiên Địa Giao Giới (天地交界) — bến mây kỳ ảo nằm giữa trời và đất, nơi hàng ngàn nét chữ Hán cổ đang xoay tròn như sao trời.",
-      "Trước khi giáng xuống Mặc Viên Cổ Tự gặp Cô Nhung (Nabee) và đánh thức Mặc Long, hãy chọn hóa thân trọng sinh của riêng bạn!"
+      "Một luồng linh quang cổ xưa bất ngờ kéo bạn rời khỏi thế giới quen thuộc...",
+      "Khi tỉnh lại, bạn đang đứng giữa Thiên Địa Giao Giới (天地交界) — bến mây kỳ ảo nằm giữa trời và đất, nơi năm bảo vật chữ Hán đang phát sáng rực rỡ.",
+      "Trước khi giáng xuống Mặc Viên Cổ Tự gặp Cô Nhung (Nabee), hãy chọn 1 trong 5 Linh Thú Bản Mệnh (五靈獸) đồng hành cùng bạn trên hành trình chinh phục tiếng Trung!"
     ]
   },
   "characters": [
     {
-      "id": "lam_mac",
-      "name": "Lâm Mặc",
-      "hanziName": "林墨",
-      "title": "Thư Sinh Xuyên Không",
-      "avatar": "content/core/assets/avatars/char_lam_mac.webp",
-      "motto": "“Một nét mực hiểu sâu, hơn ngàn trang học vẹt.”",
-      "originStory": "Sinh viên hiện đại thức khuya ôn chữ Hán, vô tình chạm vào cuốn cổ thư phát sáng và tỉnh dậy giữa Thiên Địa Giao Giới với cây bút lông ngọc trên tay.",
-      "storyFlag": "char_lam_mac",
-      "welcomeLine": "Chào Thư Sinh Lâm Mặc! Cây bút lông ngọc trên tay bạn chính là chìa khóa đánh thức Mặc Long đó!"
+      "id": "maclong",
+      "name": "Mặc Long",
+      "hanziName": "墨龍",
+      "title": "Linh Thú Thư Pháp & Chiết Tự",
+      "avatar": "content/core/assets/sprites/maclong/lv2.webp",
+      "motto": "“Một nét mực hiểu sâu, hóa rồng đạp mây xanh.”",
+      "originStory": "Sinh ra từ nghiên mực cổ ngàn năm giữa Mặc Viên. Hấp thụ từng nét chữ tượng hình để tiến hóa từ Trứng Nghiên Mực thành Thái Cổ Mặc Thần Long.",
+      "storyFlag": "pet_maclong",
+      "welcomeLine": "Chào bạn và Mặc Long! Nghiên mực cổ cuối cùng cũng tìm được chủ nhân rồi — chạm viên chữ để cho bé ăn nhé!"
     },
     {
-      "id": "ha_van",
-      "name": "Hạ Vân",
-      "hanziName": "夏雲",
-      "title": "Tiểu Thư Mê Trà Sữa",
-      "avatar": "content/core/assets/avatars/char_ha_van.webp",
-      "motto": "“Vừa nhâm nhi trà sữa, vừa thuộc gọn tiếng Trung!”",
-      "originStory": "Cô gái mê văn hóa Đài Loan và trà sữa trân châu, đang xem buổi học tiếng Trung của cô Nhung thì màn hình lóe sáng cuốn thẳng lên bến mây trời đất.",
-      "storyFlag": "char_ha_van",
-      "welcomeLine": "Chào Hạ Vân! Mang theo cả ly trà sữa xuyên không tới Mặc Viên luôn sao? Mặc Long sẽ thích bạn lắm đây!"
+      "id": "baotuhung",
+      "name": "Bao Tử Hùng",
+      "hanziName": "包子熊",
+      "title": "Linh Thú Ẩm Thực & Chợ Đêm",
+      "avatar": "content/core/assets/sprites/baotuhung/lv2.webp",
+      "motto": "“Bụng no chữ Hán, đi khắp chợ đêm Đài Loan không lạc!”",
+      "originStory": "Kết tinh từ hơi ấm xửng bánh bao đầu tiên của Chợ Đêm Cổ Trấn. Ham học, háu ăn chữ mới, tiến hóa thành Thực Thần Bạch Ngọc.",
+      "storyFlag": "pet_baotuhung",
+      "welcomeLine": "Ôi Bao Tử Hùng tròn vo dễ thương quá! Cho bé ăn thật nhiều chữ Hán để sớm mở tiệc chợ đêm nhé!"
     },
     {
-      "id": "phong_vu",
-      "name": "Phong Vũ",
-      "hanziName": "風宇",
-      "title": "Kiếm Khách Lãng Du",
-      "avatar": "content/core/assets/avatars/char_phong_vu.webp",
-      "motto": "“Đọc thông bí kíp cổ, một kiếm phá trăm chữ!”",
-      "originStory": "Người đam mê phim kiếm hiệp cổ trang, luôn ước một ngày đọc hiểu trọn vẹn bí kíp viết bằng chữ Hán phồn thể mà không cần phụ đề.",
-      "storyFlag": "char_phong_vu",
-      "welcomeLine": "Chào Kiếm Khách Phong Vũ! Bí kíp mạnh nhất Mặc Viên không nằm ở mũi kiếm mà nằm ở từng viên chữ Hán bạn thu phục!"
+      "id": "holydenlong",
+      "name": "Hồ Ly Đèn Lồng",
+      "hanziName": "燈籠狐",
+      "title": "Linh Thú Phố Cổ & Giao Tiếp",
+      "avatar": "content/core/assets/sprites/holydenlong/lv2.webp",
+      "motto": "“Một ngọn hoa đăng sáng, nối trọn muôn câu giao tiếp.”",
+      "originStory": "Hóa sinh từ đốm lửa đèn lồng đỏ trên phố cổ Cửu Phần. Tinh anh, lanh lợi, càng nghe nói nhiều tiếng Trung càng rực rỡ đến cảnh giới Thiên Đăng Thần Hồ.",
+      "storyFlag": "pet_holydenlong",
+      "welcomeLine": "Hồ Ly Đèn Lồng mang cả ánh sáng phố cổ đến Mặc Viên rồi! Cùng luyện nghe và giao tiếp thật mượt nhé!"
     },
     {
-      "id": "to_lien",
-      "name": "Tố Liên",
-      "hanziName": "素蓮",
-      "title": "Họa Sĩ Mực Tàu",
-      "avatar": "content/core/assets/avatars/char_to_lien.webp",
-      "motto": "“Mỗi chữ Hán tượng hình đều là một bức họa sống.”",
-      "originStory": "Nữ họa sĩ yêu tranh thủy mặc, khi vẽ chữ 山 (núi) và 水 (nước) bằng mực tàu cổ thì bức tranh bỗng hóa thành cánh cổng mở ra Thiên Địa Giao Giới.",
-      "storyFlag": "char_to_lien",
-      "welcomeLine": "Chào Họa Sĩ Tố Liên! Đôi mắt nghệ sĩ của bạn chắc chắn sẽ nhận ra vẻ đẹp ẩn sau từng nét chiết tự ở Mặc Viên!"
+      "id": "cogiapsu",
+      "name": "Cơ Giáp Sư",
+      "hanziName": "機甲師",
+      "title": "Linh Thú Cơ Khí & Khoa Học",
+      "avatar": "content/core/assets/sprites/cogiapsu/lv2.webp",
+      "motto": "“Bánh răng chính xác, tư duy ngữ pháp sắc bén.”",
+      "originStory": "Chế tác từ lõi linh thạch và bản vẽ cơ quan Lỗ Ban cổ đại. Yêu thích cấu trúc logic và ngữ pháp chuẩn xác, tiến hóa thành Thái Sơ Cơ Thần Sư.",
+      "storyFlag": "pet_cogiapsu",
+      "welcomeLine": "Chào Cơ Giáp Sư! Với bộ não cơ khí chính xác thế này, cấu trúc chữ Hán và ngữ pháp chắc chắn không làm khó được bạn!"
+    },
+    {
+      "id": "tienhactruc",
+      "name": "Tiên Hạc Trúc",
+      "hanziName": "竹仙鶴",
+      "title": "Linh Thú Thi Ca & Thành Ngữ",
+      "avatar": "content/core/assets/sprites/tienhactruc/lv2.webp",
+      "motto": "“Một khúc sáo trúc thanh, ngân vang ngàn câu thành ngữ.”",
+      "originStory": "Nảy mầm từ chồi măng ngọc trong rừng trúc Bích Phượng. Thanh tao, yêu âm luật và thi ca Đường Tống, sải cánh thành Phượng Hoàng Bích Trúc.",
+      "storyFlag": "pet_tienhactruc",
+      "welcomeLine": "Tiên Hạc Trúc đã chọn bạn rồi! Rừng trúc Mặc Viên đang rung rinh đón chủ nhân mới của chồi măng ngọc đó!"
     }
   ]
 }

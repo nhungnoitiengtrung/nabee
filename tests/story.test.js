@@ -23,7 +23,7 @@ test('S37: unlocks chapters progressively based on wordsMastered, pet stage and 
   const s1 = Object.fromEntries(getChapterStatuses(storyData.chapters, freshState, petConfig).map((x) => [x.chapter.id, x]));
   assert.equal(s1.ch00_thien_dia_giao_gioi.unlocked, true);
   assert.equal(s1.ch01_mac_vien_khoi_nguyen.unlocked, true);
-  assert.equal(s1.ch_origin_lam_mac.unlocked, false);
+  assert.equal(s1.ch_origin_maclong.unlocked, false);
   assert.equal(s1.ch02_nam_chu_dau_tien.unlocked, false);
   assert.equal(s1.ch03_dao_hoa_chi_am.unlocked, false);
   assert.equal(s1.ch04_van_dinh_thi_tu.unlocked, false);
@@ -33,13 +33,13 @@ test('S37: unlocks chapters progressively based on wordsMastered, pet stage and 
     rewards: { totalExp: 500, streakDays: 3 },
     srs: Object.fromEntries(Array.from({ length: 100 }, (_, i) => [`w${i}`, { box: i < 15 ? 4 : 2 }])),
     world: { activeMapId: 'vandinh', visitedMaps: ['macvien', 'vandinh'] },
-    story: { readChapterIds: ['ch01_mac_vien_khoi_nguyen'], flags: ['char_lam_mac'] }
+    story: { readChapterIds: ['ch01_mac_vien_khoi_nguyen'], flags: ['pet_maclong'] }
   };
 
   const s2 = Object.fromEntries(getChapterStatuses(storyData.chapters, midState, petConfig).map((x) => [x.chapter.id, x]));
   assert.equal(s2.ch01_mac_vien_khoi_nguyen.isNew, false);
-  assert.equal(s2.ch_origin_lam_mac.unlocked, true);
-  assert.equal(s2.ch_origin_ha_van.unlocked, false);
+  assert.equal(s2.ch_origin_maclong.unlocked, true);
+  assert.equal(s2.ch_origin_baotuhung.unlocked, false);
   assert.equal(s2.ch02_nam_chu_dau_tien.isNew, true);
   assert.equal(s2.ch05_bi_mat_mac_than_long.unlocked, true);
 });

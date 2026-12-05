@@ -2,40 +2,98 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Nabee Playable Protagonist Characters & Prologue",
   "type": "object",
-  "required": ["prologue", "characters"],
+  "required": [
+    "prologue",
+    "characters"
+  ],
   "properties": {
     "prologue": {
       "type": "object",
-      "required": ["title", "hanziTitle", "backdrop", "introLines"],
+      "required": [
+        "title",
+        "hanziTitle",
+        "backdrop",
+        "introLines"
+      ],
       "properties": {
-        "title": { "type": "string", "minLength": 1 },
-        "hanziTitle": { "type": "string", "minLength": 1 },
-        "backdrop": { "type": "string", "minLength": 1 },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hanziTitle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "backdrop": {
+          "type": "string",
+          "minLength": 1
+        },
         "introLines": {
           "type": "array",
           "minItems": 1,
-          "items": { "type": "string", "minLength": 1 }
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       }
     },
     "characters": {
       "type": "array",
-      "minItems": 4,
+      "minItems": 1,
       "items": {
         "type": "object",
-        "required": ["id", "name", "hanziName", "title", "avatar", "motto", "originStory", "storyFlag", "welcomeLine"],
+        "required": [
+          "id",
+          "name",
+          "hanziName",
+          "title",
+          "avatar",
+          "motto",
+          "originStory",
+          "storyFlag",
+          "welcomeLine"
+        ],
         "properties": {
-          "id": { "type": "string", "minLength": 1 },
-          "name": { "type": "string", "minLength": 1 },
-          "hanziName": { "type": "string", "minLength": 1 },
-          "title": { "type": "string", "minLength": 1 },
-          "avatar": { "type": "string", "minLength": 1 },
-          "motto": { "type": "string", "minLength": 1 },
-          "originStory": { "type": "string", "minLength": 1 },
-          "storyFlag": { "type": "string", "minLength": 1 },
-          "welcomeLine": { "type": "string", "minLength": 1 }
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "hanziName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "avatar": {
+            "type": "string",
+            "minLength": 1
+          },
+          "motto": {
+            "type": "string",
+            "minLength": 1
+          },
+          "originStory": {
+            "type": "string",
+            "minLength": 1
+          },
+          "storyFlag": {
+            "type": "string",
+            "minLength": 1
+          },
+          "welcomeLine": {
+            "type": "string",
+            "minLength": 1
+          }
         }
-      }
+      },
+      "maxItems": 8
     }
   }
 }
