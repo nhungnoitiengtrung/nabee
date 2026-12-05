@@ -1,4 +1,4 @@
-// js/main.js — S50: Composition Root (Phases 1–6: Core, Cloud, World 2D, NPC/Story, Quests/Cosmetics, Boss Arena)
+// js/main.js — S54: Composition Root (Phases 1–7: Core, Cloud, World 2D, NPC/Story, Quests, Boss, Ghost Pets)
 import { createGame } from './core/kernel.js';
 import { createContentLoader } from './data/loader.js';
 import { createSrsPlugin } from './domain/srs.js';
@@ -11,6 +11,7 @@ import { createStudySession } from './domain/session.js';
 import { resolveStageForExp, travelToMap } from './domain/world-state.js';
 import { generateMapOrbs } from './domain/orbs.js';
 import { getNpcUnreadChapters } from './domain/story.js';
+import { generateGhostPeers } from './domain/ghost-pets.js';
 import { createStorageService } from './services/storage.js';
 import { createAudioService } from './services/audio.js';
 import { createAuthService } from './services/auth.js';
@@ -22,6 +23,7 @@ import { createFxCanvas } from './world/fx-canvas.js';
 import { createOrbLayer } from './world/orb-layer.js';
 import { createPortalLayer } from './world/portal-layer.js';
 import { createNpcLayer } from './world/npc-layer.js';
+import { createGhostLayer } from './world/ghost-layer.js';
 import { initEnvGuard } from './ui/env-guard.js';
 import { mountQuizUI } from './ui/quiz.js';
 import { mountAuthModal } from './ui/auth-modal.js';
@@ -105,6 +107,10 @@ async function boot() {
   fx = createFxCanvas(stage.layers.fxCanvas, game);
   fx.start();
 
+  const ghostsEl = document.createElement('div');
+  ghostsEl.className = 'world-ghosts-layer';
+  stage.layers.root.appendChild(ghostsEl);
+
   const npcsEl = document.createElement('div');
   npcsEl.className = 'world-npcs-layer';
   stage.layers.root.appendChild(npcsEl);
@@ -145,6 +151,7 @@ async function boot() {
     }
   });
 
+  const ghostLayer = createGhostLayer(ghostsEl);
   const npcLayer = createNpcLayer(npcsEl, {
     onSelect: (npc) => { stage.moveTo(npc.x, npc.y); npcStoryUI.openNpc(npc); }
   });
@@ -167,6 +174,17 @@ async function boot() {
     const mapId = game.state.world?.activeMapId || mapsConfig.defaultMapId || 'macvien';
     const validId = mapsConfig.maps[mapId] ? mapId : mapsConfig.defaultMapId;
     return { id: validId, data: mapsConfig.maps[validId] };
+  }
+
+  function renderGhostsForMap() {
+    const { id: mapId, data: map } = getActiveMap();
+    const enabled = game.state.prefs?.showGhosts !== false;
+    $('btnGhosts')?.classList.toggle('active', enabled);
+    const peers = generateGhostPeers({
+      mapId, walkBounds: map.walkBounds, petStages: petConfig.stages,
+      nowMs: game.now(), count: 2, enabled
+    });
+    ghostLayer.render(peers, map.walkBounds);
   }
 
   function renderBadgesAndNpcs() {
@@ -209,6 +227,7 @@ async function boot() {
       stage.setMap(map, { x: game.state.world?.petX, y: game.state.world?.petY });
       fx.setPreset(map.fxPreset || 'ink_petals');
       portalLayer.render(map.portals || []);
+      renderGhostsForMap();
     }
 
     const resting = !digestion.canLearnNew && orbs.every((o) => o.kind !== 'review');
@@ -255,6 +274,11 @@ async function boot() {
   $('btnStoryBook')?.addEventListener('click', () => npcStoryUI.openStoryBook());
   $('btnQuests')?.addEventListener('click', () => questsUI.open('quests'));
   $('btnBossArena')?.addEventListener('click', () => bossUI.open());
+  $('btnGhosts')?.addEventListener('click', () => {
+    game.state.prefs.showGhosts = game.state.prefs.showGhosts === false;
+    storage.save(game.state);
+    renderGhostsForMap();
+  });
 
   mountAuthModal({
     game, auth, sync, os: metrics.getOs(),
@@ -262,7 +286,7 @@ async function boot() {
   });
 
   refreshWorld(true);
-  stage.say('Chạm viên chữ để học, làm 🎯 Nhiệm vụ và khiêu chiến ⚔️ Đấu Boss nhé!', 3500);
+  stage.say('Chạm viên chữ để học, chạm bạn học 👻 để nhận lời cổ vũ nhé!', 3500);
 }
 
 boot().catch((err) => {
