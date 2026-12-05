@@ -1,0 +1,23 @@
+# Nabee — Tiến Độ Thi Công Giai Đoạn 1 (S01 – S21)
+
+- [x] **S01**: `tools/check_layers.mjs`, `tests/check_layers.test.js`, `package.json`
+- [ ] **S02**: `.github/workflows/ci.yml`, `tools/build_site.sh`
+- [ ] **S03**: `js/core/bus.js`, `tests/bus.test.js`
+- [ ] **S04**: `js/core/registry.js`, `tests/registry.test.js`
+- [ ] **S05**: `js/core/kernel.js`, `tests/kernel.test.js`
+- [ ] **S06**: `js/core/rng.js`, `tests/rng.test.js`
+- [ ] **S07**: `js/core/clock.js`, `tests/clock.test.js`
+- [ ] **S08**: `schemas/pack.schema.json`, `schemas/items.schema.json`, `content/core/items/hsk1_p01.json`
+- [ ] **S09**: `tools/validate.py`, `tests_py/test_validate.py`
+- [ ] **S10**: `tools/build_index.py`, `tests_py/test_build_index.py`
+- [ ] **S11**: `js/data/loader.js`, `tests/loader.test.js`
+- [ ] **S12**: `js/data/conditions.js`, `tests/conditions.test.js`
+- [ ] **S13**: `content/core/config.json`, `js/domain/srs.js`, `tests/srs.test.js`
+- [ ] **S14**: `js/domain/digestion.js`, `tests/digestion.test.js`
+- [ ] **S15**: `js/domain/rewards.js`, `tests/rewards.test.js`
+- [ ] **S16**: `js/domain/questions/distractors.js`, `meaning_choice.js`, `picker.js`
+- [ ] **S17**: `js/domain/questions/listen_pick_hanzi.js`, `pick_pinyin.js`
+- [ ] **S18**: `js/domain/session.js`, `tests/session.test.js`
+- [ ] **S19**: `js/domain/migrate.js`, `js/services/storage.js` (kèm chuỗi sao lưu có checksum)
+- [ ] **S20**: `js/services/audio.js`
+- [ ] **S21**: `index.html`, `play.html`, `js/main.js`, `js/ui/quiz.js`, `js/ui/env-guard.js`, `css/`

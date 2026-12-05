@@ -1,0 +1,9 @@
+_site/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+tools/gen_voucher.py
+*.pem
+*.key
