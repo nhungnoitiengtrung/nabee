@@ -141,10 +141,15 @@ async function boot() {
       stage.say(char.welcomeLine || `Chào mừng ${char.name} đến Mặc Viên!`, 4200);
     }
   });
+  const authModal = mountAuthModal({
+    game, auth, sync, storage, os: metrics.getOs(),
+    onSynced: () => { quiz.renderStats(); prologueUI.updateTopbarButton(); refreshWorld(true); }
+  });
   const ghostLayer = createGhostLayer(ghostsEl);
   const npcLayer = createNpcLayer(npcsEl, { onSelect: (npc) => { stage.moveTo(npc.x, npc.y); npcStoryUI.openNpc(npc); } });
   const orbLayer = createOrbLayer(stage.layers.orbs, {
     onSelect: (orb) => {
+      if (orb.kind === 'new' && !authModal.guard('study_new')) return;
       stage.moveTo(orb.x, orb.y);
       setTimeout(() => quiz.openModal(orb.itemId, { singleOrb: true }), 260);
     }
@@ -152,6 +157,7 @@ async function boot() {
   const portalLayer = createPortalLayer(stage.layers.portals, {
     onTravel: (portal) => {
       if (!mapsConfig.maps[portal.targetMap]) return;
+      if (!authModal.guard('portal', { targetMap: portal.targetMap })) return;
       game.state.world = travelToMap(game.state.world || {}, portal.targetMap, mapsConfig);
       storage.save(game.state);
       refreshWorld(true);
@@ -242,6 +248,7 @@ async function boot() {
 
     orbLayer.render(orbs);
     renderBadgesAndNpcs();
+    authModal.renderTutorialBar();
 
     if (evo.stage.lv > lastStageLv) {
       lastStageLv = evo.stage.lv;
@@ -267,20 +274,17 @@ async function boot() {
     });
   });
 
-  $('btnQuickStudy')?.addEventListener('click', () => quiz.openModal());
+  $('btnQuickStudy')?.addEventListener('click', () => { if (session.getSummary().dueCount > 0 || authModal.guard('study_new')) quiz.openModal(); });
   $('btnStoryBook')?.addEventListener('click', () => npcStoryUI.openStoryBook());
   $('btnQuests')?.addEventListener('click', () => questsUI.open('quests'));
-  $('btnBossArena')?.addEventListener('click', () => bossUI.open());
+  $('btnBossArena')?.addEventListener('click', () => { if (authModal.guard('boss')) bossUI.open(); });
   $('btnGhosts')?.addEventListener('click', () => {
     game.state.prefs.showGhosts = game.state.prefs.showGhosts === false;
     storage.save(game.state);
     renderGhostsForMap();
   });
 
-  mountAuthModal({
-    game, auth, sync, os: metrics.getOs(),
-    onSynced: () => { quiz.renderStats(); prologueUI.updateTopbarButton(); refreshWorld(true); }
-  });
+
   refreshWorld(true);
   if (!prologueUI.maybeOpenOnBoot()) {
     stage.say('Chạm viên chữ để học, chạm bạn học 👻 để nhận lời cổ vũ nhé!', 3500);

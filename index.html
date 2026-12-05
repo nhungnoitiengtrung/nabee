@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nabee — Nuôi Mặc Long &amp; Học Chữ Hán (@Nhungnoitiengtrung)</title>
-  <link rel="stylesheet" href="./css/base.css?v=124" />
-  <link rel="stylesheet" href="./css/quiz.css?v=124" />
-  <link rel="stylesheet" href="./css/world.css?v=124" />
-  <link rel="stylesheet" href="./css/npc.css?v=124" />
-  <link rel="stylesheet" href="./css/quests.css?v=124" />
-  <link rel="stylesheet" href="./css/boss.css?v=124" />
-  <link rel="stylesheet" href="./css/ghost.css?v=124" />
-  <link rel="stylesheet" href="./css/prologue.css?v=124" />
+  <link rel="stylesheet" href="./css/base.css?v=125" />
+  <link rel="stylesheet" href="./css/quiz.css?v=125" />
+  <link rel="stylesheet" href="./css/world.css?v=125" />
+  <link rel="stylesheet" href="./css/npc.css?v=125" />
+  <link rel="stylesheet" href="./css/quests.css?v=125" />
+  <link rel="stylesheet" href="./css/boss.css?v=125" />
+  <link rel="stylesheet" href="./css/ghost.css?v=125" />
+  <link rel="stylesheet" href="./css/prologue.css?v=125" />
 </head>
 <body>
   <main class="app-shell">
@@ -55,6 +55,7 @@
         <button id="btnQuickStudy" type="button" class="quick-study-btn">⚡ Học ngay</button>
       </div>
 
+      <div id="starterGuideBar" class="starter-guide hidden"></div>
       <div id="worldStage" class="world-stage"></div>
 
       <div class="evo-bar-wrap">
@@ -232,7 +233,13 @@
   <div id="authModal" class="modal-backdrop hidden">
     <div class="modal-card">
       <h3 style="margin:0 0 8px;">☁️ Tài khoản &amp; Đồng bộ đám mây</h3>
+      <p id="authGateNote" class="auth-gate-note hidden"></p>
       <p id="authStatus" style="font-size:13px;color:#334155;margin:0 0 8px;"></p>
+      <form id="localAuthForm" class="local-auth-form hidden">
+        <input id="localAuthName" type="text" placeholder="Tên học viên (VD: Minh Anh)" autocomplete="name" required />
+        <input id="localAuthEmail" type="email" placeholder="Email của bạn (VD: ban@gmail.com)" autocomplete="email" required />
+        <button id="btnLocalSignIn" type="submit" class="ctrl-btn active">✨ Đăng nhập &amp; Mở khóa ngay</button>
+      </form>
       <p id="authIosNote" class="hidden" style="font-size:12px;color:#92400e;background:#fef3c7;padding:8px 10px;border-radius:10px;margin:0 0 10px;">
         Mẹo iPhone/iPad: Safari có thể xóa dữ liệu trên máy sau 7 ngày không vào web. Hãy liên kết Google để bảo vệ tiến độ vĩnh viễn.
       </p>
@@ -251,6 +258,6 @@
 
   <div id="prologueModal" class="prologue-backdrop hidden" role="dialog" aria-modal="true" aria-label="Thiên Địa Giao Giới"></div>
 
-  <script type="module" src="./js/main.js?v=124"></script>
+  <script type="module" src="./js/main.js?v=125"></script>
 </body>
 </html>
