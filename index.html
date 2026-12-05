@@ -32,6 +32,7 @@
       <button id="btnSlow" type="button" class="ctrl-btn">1.0x</button>
       <button id="btnMute" type="button" class="ctrl-btn" title="Bật/Tắt tiếng">🔊</button>
       <button id="btnBackup" type="button" class="ctrl-btn">💾 Sao lưu</button>
+      <button id="btnAccount" type="button" class="ctrl-btn">☁️ Tài khoản</button>
     </nav>
 
     <section class="card">
@@ -64,7 +65,7 @@
     </section>
 
     <footer class="footer-credit">
-      Phát triển bởi <strong>Nhung nói tiếng Trung</strong> • TikTok &amp; Facebook <strong>@Nhungnoitiengtrung</strong>
+      Phát triển bởi <strong>Nhung nói tiếng Trung</strong> • TikTok &amp; Facebook <strong>@Nhungnoitiengtrung</strong> • <a href="./privacy.html" style="color:#0f766e;font-weight:700;">Quyền riêng tư</a>
     </footer>
   </main>
 
@@ -78,6 +79,27 @@
         <button id="btnRestoreBackup" type="button" class="ctrl-btn">📥 Khôi phục từ chuỗi</button>
         <button id="btnCloseBackup" type="button" class="ctrl-btn">Đóng</button>
       </div>
+    </div>
+  </div>
+
+
+  <div id="authModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <h3 style="margin:0 0 8px;">☁️ Tài khoản &amp; Đồng bộ đám mây</h3>
+      <p id="authStatus" style="font-size:13px;color:#334155;margin:0 0 8px;"></p>
+      <p id="authIosNote" class="hidden" style="font-size:12px;color:#92400e;background:#fef3c7;padding:8px 10px;border-radius:10px;margin:0 0 10px;">
+        Mẹo iPhone/iPad: Safari có thể xóa dữ liệu trên máy sau 7 ngày không vào web. Hãy liên kết Google để bảo vệ tiến độ vĩnh viễn.
+      </p>
+      <div class="modal-actions">
+        <button id="btnGoogleSignIn" type="button" class="ctrl-btn active">🔐 Đăng nhập Google (Gmail)</button>
+        <button id="btnSyncNow" type="button" class="ctrl-btn active hidden">🔄 Đồng bộ ngay</button>
+        <button id="btnSignOut" type="button" class="ctrl-btn hidden">🚪 Đăng xuất</button>
+        <button id="btnDeleteCloud" type="button" class="ctrl-btn hidden" style="color:#dc2626;border-color:#fca5a5;">🗑️ Xóa dữ liệu đám mây</button>
+        <button id="btnCloseAuth" type="button" class="ctrl-btn">Đóng</button>
+      </div>
+      <p style="font-size:11px;color:#64748b;margin:10px 0 0;">
+        Xem chi tiết tại <a href="./privacy.html" style="color:#0f766e;font-weight:700;">Chính sách quyền riêng tư</a>.
+      </p>
     </div>
   </div>
 

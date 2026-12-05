@@ -31,5 +31,9 @@
     "comboBonusExp": 15,
     "bondPerCorrect": 1
   },
-  "publicKeys": []
+  "publicKeys": [],
+  "supabase": {
+    "url": "",
+    "anonKey": ""
+  }
 }
