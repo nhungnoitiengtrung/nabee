@@ -1,4 +1,4 @@
-// js/main.js — S54: Composition Root (Phases 1–7: Core, Cloud, World 2D, NPC/Story, Quests, Boss, Ghost Pets)
+// js/main.js — Composition Root (Core, Cloud, World 2D, Prologue, NPC/Story, Quests, Boss, Ghost Pets)
 import { createGame } from './core/kernel.js';
 import { createContentLoader } from './data/loader.js';
 import { createSrsPlugin } from './domain/srs.js';
@@ -30,6 +30,7 @@ import { mountAuthModal } from './ui/auth-modal.js';
 import { mountNpcAndStoryUI } from './ui/dialogue-modal.js';
 import { mountQuestsAndWardrobeUI } from './ui/quests-modal.js';
 import { mountBossArenaUI } from './ui/boss-modal.js';
+import { mountPrologueUI } from './ui/prologue-modal.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -40,23 +41,17 @@ async function fetchJson(url) {
 }
 
 async function initOptionalSupabase(cfg) {
-  const url = cfg?.supabase?.url?.trim();
-  const key = cfg?.supabase?.anonKey?.trim();
+  const url = cfg?.supabase?.url?.trim(), key = cfg?.supabase?.anonKey?.trim();
   if (!url || !key) return null;
-  try {
-    const mod = await import('https://esm.sh/@supabase/supabase-js@2');
-    return mod.createClient(url, key);
-  } catch {
-    return null;
-  }
+  try { return (await import('https://esm.sh/@supabase/supabase-js@2')).createClient(url, key); }
+  catch { return null; }
 }
 
 async function boot() {
   initEnvGuard($('envBanner'), $('envBannerText'), $('btnCloseEnv'));
-
   const storage = createStorageService();
   const bust = Date.now();
-  const [config, mapsConfig, petConfig, npcsData, storyData, questsData, cosmeticsData, bossesData] = await Promise.all([
+  const [config, mapsConfig, petConfig, npcsData, storyData, questsData, cosmeticsData, bossesData, charsData] = await Promise.all([
     fetchJson(`./content/core/config.json?t=${bust}`).catch(() => ({})),
     fetchJson(`./content/core/maps.json?t=${bust}`),
     fetchJson(`./content/core/pets/maclong.json?t=${bust}`),
@@ -64,14 +59,13 @@ async function boot() {
     fetchJson(`./content/core/story/world_story.json?t=${bust}`).catch(() => ({ chapters: [] })),
     fetchJson(`./content/core/quests.json?t=${bust}`).catch(() => ({ quests: [] })),
     fetchJson(`./content/core/cosmetics.json?t=${bust}`).catch(() => ({ cosmetics: [] })),
-    fetchJson(`./content/core/bosses.json?t=${bust}`).catch(() => ({ bosses: [] }))
+    fetchJson(`./content/core/bosses.json?t=${bust}`).catch(() => ({ bosses: [] })),
+    fetchJson(`./content/core/characters.json?t=${bust}`).catch(() => ({ characters: [] }))
   ]);
-
   const supaClient = await initOptionalSupabase(config);
   const auth = createAuthService({ client: supaClient });
   const sync = createSyncService({ client: supaClient, auth, storage });
   const metrics = createMetricsService({ client: supaClient });
-
   const game = createGame({ initialState: storage.load() })
     .use(createSrsPlugin(config.srs))
     .use(createDigestionPlugin(config.digestion))
@@ -82,40 +76,32 @@ async function boot() {
     .use(fxPresetsPlugin)
     .use(storage.createAutoSavePlugin())
     .use(sync.createSyncPlugin());
-
   const loader = createContentLoader({ fetchJson, baseUrl: '.' });
   await loader.loadIndex(bust);
   await loader.loadAll(game);
-
   const audio = createAudioService({ getAudioUrl: (kind, id) => loader.getAudioUrl(kind, id) });
   const env = { hasAudio: (id) => loader.hasAudio('vocab', id), hasChineseTts: audio.hasChineseTts() };
   const session = createStudySession(game, { config, env });
-
   const allNpcs = npcsData.npcs || [], allChapters = storyData.chapters || [];
   const allQuests = questsData.quests || [], allCosmetics = cosmeticsData.cosmetics || [], allBosses = bossesData.bosses || [];
 
   let fx = null;
   let lastStageLv = resolveStageForExp(petConfig.stages, game.state.rewards?.totalExp || 0, countSrsStats(game.state.srs)).stage.lv;
-
   const stage = createWorldStage($('worldStage'), {
     onTap: (px, py) => fx?.spawnRipple(px, py),
     onMove: (pos) => { game.state.world = { ...(game.state.world || {}), petX: pos.x, petY: pos.y }; }
   });
   fx = createFxCanvas(stage.layers.fxCanvas, game);
   fx.start();
-
   const mkLayer = (cls) => { const d = document.createElement('div'); d.className = cls; stage.layers.root.appendChild(d); return d; };
   const ghostsEl = mkLayer('world-ghosts-layer');
   const npcsEl = mkLayer('world-npcs-layer');
-
   const quiz = mountQuizUI({ game, session, audio, storage, onWorldRefresh: () => refreshWorld(false) });
-
   const npcStoryUI = mountNpcAndStoryUI({
     game, chapters: allChapters, petConfig, storage,
     getSongUrl: (songId) => loader.getAudioUrl('song', songId),
     onStoryUpdated: () => renderBadgesAndNpcs()
   });
-
   const questsUI = mountQuestsAndWardrobeUI({
     game, quests: allQuests, cosmetics: allCosmetics, npcs: allNpcs, petConfig, storage,
     onChanged: ({ claimedQuest }) => {
@@ -129,7 +115,6 @@ async function boot() {
       }
     }
   });
-
   const bossUI = mountBossArenaUI({
     game, bosses: allBosses, npcs: allNpcs, petConfig, env, storage,
     onBossUpdated: ({ boss, result }) => {
@@ -143,11 +128,18 @@ async function boot() {
       }
     }
   });
-
-  const ghostLayer = createGhostLayer(ghostsEl);
-  const npcLayer = createNpcLayer(npcsEl, {
-    onSelect: (npc) => { stage.moveTo(npc.x, npc.y); npcStoryUI.openNpc(npc); }
+  const prologueUI = mountPrologueUI({
+    game, charactersData: charsData, storage,
+    onSelected: (char) => {
+      renderBadgesAndNpcs();
+      stage.celebrate();
+      const pos = stage.getPetScreenPos();
+      fx.spawnBurst(pos.x, pos.y, 26, ['#fbbf24', '#5eead4', '#ffffff']);
+      stage.say(char.welcomeLine || `Chào mừng ${char.name} đến Mặc Viên!`, 4200);
+    }
   });
+  const ghostLayer = createGhostLayer(ghostsEl);
+  const npcLayer = createNpcLayer(npcsEl, { onSelect: (npc) => { stage.moveTo(npc.x, npc.y); npcStoryUI.openNpc(npc); } });
   const orbLayer = createOrbLayer(stage.layers.orbs, {
     onSelect: (orb) => {
       stage.moveTo(orb.x, orb.y);
@@ -187,9 +179,7 @@ async function boot() {
     const { id: mapId } = getActiveMap();
     const mapNpcs = allNpcs.filter((n) => n.mapId === mapId);
     const unreadMap = {};
-    for (const npc of mapNpcs) {
-      unreadMap[npc.id] = getNpcUnreadChapters(npc.id, allChapters, game.state, petConfig).length;
-    }
+    for (const npc of mapNpcs) unreadMap[npc.id] = getNpcUnreadChapters(npc.id, allChapters, game.state, petConfig).length;
     npcLayer.render(mapNpcs, unreadMap);
 
     const setBadge = (id, label, count) => {
@@ -209,12 +199,9 @@ async function boot() {
     const srsStats = countSrsStats(game.state.srs);
     const evo = resolveStageForExp(petConfig.stages, totalExp, srsStats);
     const { orbs, digestion } = generateMapOrbs({
-      items: game.registry('item').all(),
-      srsMap: game.state.srs || {},
-      digestionState: game.state.digestion,
-      nowMs: game.now(),
-      walkBounds: map.walkBounds,
-      scriptMode: game.state.prefs?.scriptMode || 'trad',
+      items: game.registry('item').all(), srsMap: game.state.srs || {},
+      digestionState: game.state.digestion, nowMs: game.now(),
+      walkBounds: map.walkBounds, scriptMode: game.state.prefs?.scriptMode || 'trad',
       digestionConfig: config.digestion
     });
 
@@ -285,11 +272,12 @@ async function boot() {
 
   mountAuthModal({
     game, auth, sync, os: metrics.getOs(),
-    onSynced: () => { quiz.renderStats(); refreshWorld(true); }
+    onSynced: () => { quiz.renderStats(); prologueUI.updateTopbarButton(); refreshWorld(true); }
   });
-
   refreshWorld(true);
-  stage.say('Chạm viên chữ để học, chạm bạn học 👻 để nhận lời cổ vũ nhé!', 3500);
+  if (!prologueUI.maybeOpenOnBoot()) {
+    stage.say('Chạm viên chữ để học, chạm bạn học 👻 để nhận lời cổ vũ nhé!', 3500);
+  }
 }
 
 boot().catch((err) => {
