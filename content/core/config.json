@@ -33,7 +33,7 @@
   },
   "publicKeys": [],
   "supabase": {
-    "url": "",
-    "anonKey": ""
+    "url": "https://xboezmrbolzfiatokngu.supabase.co",
+    "anonKey": "sb_publishable_uH7yPX9PArkO0YLjUpOE6A_S4iCrjE-"
   }
 }
