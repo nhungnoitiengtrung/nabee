@@ -53,7 +53,7 @@
 ## Giai Đoạn 5 — Nhiệm Vụ Phụ (Side Quests) & Tủ Ngoại Trang / Hào Quang (S41 – S45)
 
 - [x] **S41**: `schemas/quests.schema.json`, `cosmetics.schema.json`, `content/core/quests.json`, `cosmetics.json` + mở rộng `validate.py`
-- [ ] **S42**: `js/domain/quests.js`, `tests/quests.test.js` (Kiểm tra tiến độ, nhận thưởng EXP & mở khóa ngoại trang)
+- [x] **S42**: `js/domain/quests.js`, `tests/quests.test.js` (Kiểm tra tiến độ, nhận thưởng EXP & mở khóa ngoại trang)
 - [ ] **S43**: `js/domain/cosmetics.js`, `tests/cosmetics.test.js` (Trang bị / gỡ hào quang & danh hiệu cho Mặc Long)
 - [ ] **S44**: `js/ui/quests-modal.js`, `css/quests.css` (Giao diện Sổ Nhiệm Vụ & Tủ Ngoại Trang)
 - [ ] **S45**: Tích hợp Nhiệm vụ & Ngoại trang vào `index.html`, `js/main.js` (**Chốt `phase5-done`**)
