@@ -100,3 +100,31 @@ class TestValidateNpcAndStory(unittest.TestCase):
             story_file.write_text(json.dumps(data), encoding="utf-8")
             errors, _ = validate_repo(tmp)
             self.assertTrue(any("unknown speakerNpcId" in e for e in errors))
+
+
+class TestValidateQuestsAndCosmetics(unittest.TestCase):
+    def _clone_minimal(self, tmp: Path):
+        shutil.copytree(ROOT / "schemas", tmp / "schemas")
+        shutil.copytree(ROOT / "content", tmp / "content")
+
+    def test_detects_unknown_quest_npc(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            self._clone_minimal(tmp)
+            q_file = tmp / "content/core/quests.json"
+            data = json.loads(q_file.read_text(encoding="utf-8"))
+            data["quests"][0]["giverNpcId"] = "ghost_npc"
+            q_file.write_text(json.dumps(data), encoding="utf-8")
+            errors, _ = validate_repo(tmp)
+            self.assertTrue(any("unknown giverNpcId" in e for e in errors))
+
+    def test_detects_unknown_quest_cosmetic(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            self._clone_minimal(tmp)
+            q_file = tmp / "content/core/quests.json"
+            data = json.loads(q_file.read_text(encoding="utf-8"))
+            data["quests"][0]["rewardCosmeticId"] = "missing_aura"
+            q_file.write_text(json.dumps(data), encoding="utf-8")
+            errors, _ = validate_repo(tmp)
+            self.assertTrue(any("unknown rewardCosmeticId" in e for e in errors))

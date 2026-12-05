@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Nabee Side Quests",
+  "type": "object",
+  "required": ["quests"],
+  "properties": {
+    "quests": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "description", "giverNpcId", "conditions", "rewardExp"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "description": { "type": "string", "minLength": 1 },
+          "giverNpcId": { "type": "string", "minLength": 1 },
+          "conditions": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["type"],
+              "properties": {
+                "type": { "type": "string", "minLength": 1 }
+              }
+            }
+          },
+          "rewardExp": { "type": "integer", "minimum": 0 },
+          "rewardCosmeticId": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

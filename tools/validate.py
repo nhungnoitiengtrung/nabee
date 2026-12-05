@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-tools/validate.py — S09/S29/S36: Content Schema, Duplicate ID, Portal Graph, NPC/Story, Asset & Secret Validator
+tools/validate.py — S09/S29/S36/S41: Content Schema, Duplicate ID, Portal, NPC/Story, Quests/Cosmetics & Secret Validator
 """
 import json
 import sys
@@ -24,7 +24,10 @@ def _load_json(path: Path):
 
 def validate_repo(root_dir: Path):
     errors = []
-    stats = {"packs": 0, "item_files": 0, "items": 0, "maps": 0, "pets": 0, "npcs": 0, "chapters": 0}
+    stats = {
+        "packs": 0, "item_files": 0, "items": 0, "maps": 0,
+        "pets": 0, "npcs": 0, "chapters": 0, "cosmetics": 0, "quests": 0
+    }
 
     # 1. Secret leak scan
     for p in root_dir.rglob("*"):
@@ -88,14 +91,13 @@ def validate_repo(root_dir: Path):
                     seen_item_ids[iid] = item_rel
                     stats["items"] += 1
 
-        # Check 0-byte audio files
         audio_dir = pack_dir / "audio"
         if audio_dir.exists():
             for mp3 in sorted(audio_dir.rglob("*.mp3")):
                 if mp3.stat().st_size == 0:
                     errors.append(f"Empty 0-byte audio file: {mp3.relative_to(root_dir).as_posix()}")
 
-    # 4. Validate maps.json + portal graph + bg assets (if present)
+    # 4. Validate maps.json + portal graph + bg assets
     map_ids = set()
     maps_path = root_dir / "content/core/maps.json"
     maps_schema_path = root_dir / "schemas/maps.schema.json"
@@ -116,7 +118,7 @@ def validate_repo(root_dir: Path):
         except (Exception, ValidationError) as e:
             errors.append(f"Invalid content/core/maps.json: {e}")
 
-    # 5. Validate pets/*.json + sprite assets (if present)
+    # 5. Validate pets/*.json + sprite assets
     pets_schema_path = root_dir / "schemas/pets.schema.json"
     if pets_schema_path.exists():
         pets_schema = _load_json(pets_schema_path)
@@ -131,7 +133,7 @@ def validate_repo(root_dir: Path):
             except (Exception, ValidationError) as e:
                 errors.append(f"Invalid {pet_file.name}: {e}")
 
-    # 6. Validate npcs.json + sprite/portrait assets + mapId references (if present)
+    # 6. Validate npcs.json + sprite/portrait assets + mapId references
     npc_ids = set()
     npcs_path = root_dir / "content/core/npcs.json"
     npcs_schema_path = root_dir / "schemas/npcs.schema.json"
@@ -154,7 +156,7 @@ def validate_repo(root_dir: Path):
         except (Exception, ValidationError) as e:
             errors.append(f"Invalid content/core/npcs.json: {e}")
 
-    # 7. Validate story/world_story.json + speakerNpcId references (if present)
+    # 7. Validate story/world_story.json + speakerNpcId references
     story_path = root_dir / "content/core/story/world_story.json"
     story_schema_path = root_dir / "schemas/story.schema.json"
     if story_path.exists() and story_schema_path.exists():
@@ -173,6 +175,45 @@ def validate_repo(root_dir: Path):
         except (Exception, ValidationError) as e:
             errors.append(f"Invalid content/core/story/world_story.json: {e}")
 
+    # 8. Validate cosmetics.json
+    cosmetic_ids = set()
+    cos_path = root_dir / "content/core/cosmetics.json"
+    cos_schema_path = root_dir / "schemas/cosmetics.schema.json"
+    if cos_path.exists() and cos_schema_path.exists():
+        try:
+            cos_data = _load_json(cos_path)
+            validate(instance=cos_data, schema=_load_json(cos_schema_path))
+            for c in cos_data.get("cosmetics", []):
+                cid = c["id"]
+                if cid in cosmetic_ids:
+                    errors.append(f"Duplicate cosmetic id '{cid}' in content/core/cosmetics.json")
+                cosmetic_ids.add(cid)
+                stats["cosmetics"] += 1
+        except (Exception, ValidationError) as e:
+            errors.append(f"Invalid content/core/cosmetics.json: {e}")
+
+    # 9. Validate quests.json + giverNpcId + rewardCosmeticId
+    quests_path = root_dir / "content/core/quests.json"
+    quests_schema_path = root_dir / "schemas/quests.schema.json"
+    if quests_path.exists() and quests_schema_path.exists():
+        try:
+            q_data = _load_json(quests_path)
+            validate(instance=q_data, schema=_load_json(quests_schema_path))
+            seen_q = set()
+            for q in q_data.get("quests", []):
+                qid = q["id"]
+                if qid in seen_q:
+                    errors.append(f"Duplicate quest id '{qid}' in content/core/quests.json")
+                seen_q.add(qid)
+                stats["quests"] += 1
+                if npc_ids and q["giverNpcId"] not in npc_ids:
+                    errors.append(f"Quest '{qid}' references unknown giverNpcId '{q['giverNpcId']}'")
+                rcid = q.get("rewardCosmeticId")
+                if rcid and cosmetic_ids and rcid not in cosmetic_ids:
+                    errors.append(f"Quest '{qid}' references unknown rewardCosmeticId '{rcid}'")
+        except (Exception, ValidationError) as e:
+            errors.append(f"Invalid content/core/quests.json: {e}")
+
     return errors, stats
 
 
@@ -187,7 +228,8 @@ def main():
     print(
         f"OK: Validated {stats['packs']} pack(s), {stats['item_files']} item file(s), "
         f"{stats['items']} item(s), {stats['maps']} map(s), {stats['pets']} pet(s), "
-        f"{stats['npcs']} npc(s), {stats['chapters']} chapter(s)."
+        f"{stats['npcs']} npc(s), {stats['chapters']} chapter(s), "
+        f"{stats['cosmetics']} cosmetic(s), {stats['quests']} quest(s)."
     )
 
 

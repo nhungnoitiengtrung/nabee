@@ -1,0 +1,44 @@
+{
+  "cosmetics": [
+    {
+      "id": "aura_jade_ink",
+      "name": "Hào Quang Mực Ngọc",
+      "slot": "aura",
+      "badge": "💚",
+      "cssClass": "aura-jade-ink",
+      "description": "Vầng sáng ngọc bích tỏa quanh Mặc Long khi đi dạo trên bản đồ."
+    },
+    {
+      "id": "aura_peach_blossom",
+      "name": "Hào Quang Hoa Đào",
+      "slot": "aura",
+      "badge": "🌸",
+      "cssClass": "aura-peach-blossom",
+      "description": "Ánh hồng hoa đào Mặc Viên do Đào Hoa Tiên Tử ban tặng."
+    },
+    {
+      "id": "aura_cloud_gold",
+      "name": "Hào Quang Vân Kim",
+      "slot": "aura",
+      "badge": "✨",
+      "cssClass": "aura-cloud-gold",
+      "description": "Kim quang rực rỡ dành cho linh thú đặt chân lên Vân Đỉnh."
+    },
+    {
+      "id": "title_ink_scholar",
+      "name": "Danh Hiệu: Thư Sinh Mặc Viên",
+      "slot": "title",
+      "badge": "🖋️",
+      "titleText": "🖋️ Thư Sinh Mặc Viên",
+      "description": "Hiển thị danh hiệu thư sinh bên cạnh tên Mặc Long."
+    },
+    {
+      "id": "title_cloud_poet",
+      "name": "Danh Hiệu: Tri Âm Vân Đỉnh",
+      "slot": "title",
+      "badge": "🎶",
+      "titleText": "🎶 Tri Âm Vân Đỉnh",
+      "description": "Danh hiệu đặc biệt từ Thi Tiên Lý Bạch và Cầm Thánh Bá Nha."
+    }
+  ]
+}
