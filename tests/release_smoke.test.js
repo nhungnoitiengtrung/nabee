@@ -30,6 +30,8 @@ test('S55: full v1.0.0 end-to-end game loop (40 words -> SRS review -> quests ->
   const bosses = readJson('content/core/bosses.json');
   const p1 = readJson('content/core/items/hsk1_p01.json');
   const p2 = readJson('content/core/items/hsk1_p02.json');
+  const p3 = readJson('content/core/items/hsk1_p03.json');
+  const p4 = readJson('content/core/items/hsk1_p04.json');
 
   let nowMs = Date.UTC(2026, 11, 5, 10, 0, 0);
   const game = createGame({ initialState: createInitialSave(), now: () => nowMs })
@@ -39,10 +41,10 @@ test('S55: full v1.0.0 end-to-end game loop (40 words -> SRS review -> quests ->
     .use(meaningChoicePlugin)
     .use(pickPinyinPlugin);
 
-  for (const item of [...p1.items, ...p2.items]) {
+  for (const item of [...p1.items, ...p2.items, ...p3.items, ...p4.items]) {
     game.registry('item').register(item.id, item);
   }
-  assert.equal(game.registry('item').all().length, 40);
+  assert.equal(game.registry('item').all().length, 150);
 
   const session = createStudySession(game, { config, rng: createRng(101) });
 

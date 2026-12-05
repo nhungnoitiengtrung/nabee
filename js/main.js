@@ -91,11 +91,8 @@ async function boot() {
   const env = { hasAudio: (id) => loader.hasAudio('vocab', id), hasChineseTts: audio.hasChineseTts() };
   const session = createStudySession(game, { config, env });
 
-  const allNpcs = npcsData.npcs || [];
-  const allChapters = storyData.chapters || [];
-  const allQuests = questsData.quests || [];
-  const allCosmetics = cosmeticsData.cosmetics || [];
-  const allBosses = bossesData.bosses || [];
+  const allNpcs = npcsData.npcs || [], allChapters = storyData.chapters || [];
+  const allQuests = questsData.quests || [], allCosmetics = cosmeticsData.cosmetics || [], allBosses = bossesData.bosses || [];
 
   let fx = null;
   let lastStageLv = resolveStageForExp(petConfig.stages, game.state.rewards?.totalExp || 0, countMasteredWords(game.state.srs)).stage.lv;
@@ -107,13 +104,9 @@ async function boot() {
   fx = createFxCanvas(stage.layers.fxCanvas, game);
   fx.start();
 
-  const ghostsEl = document.createElement('div');
-  ghostsEl.className = 'world-ghosts-layer';
-  stage.layers.root.appendChild(ghostsEl);
-
-  const npcsEl = document.createElement('div');
-  npcsEl.className = 'world-npcs-layer';
-  stage.layers.root.appendChild(npcsEl);
+  const mkLayer = (cls) => { const d = document.createElement('div'); d.className = cls; stage.layers.root.appendChild(d); return d; };
+  const ghostsEl = mkLayer('world-ghosts-layer');
+  const npcsEl = mkLayer('world-npcs-layer');
 
   const quiz = mountQuizUI({ game, session, audio, storage, onWorldRefresh: () => refreshWorld(false) });
 
@@ -242,9 +235,10 @@ async function boot() {
     questsUI.applyPetCosmetics(stage.layers.pet);
 
     $('evoStageLabel').textContent = `🐉 Lv.${evo.stage.lv} · ${evo.stage.name} (${evo.stage.rank})`;
+    const expPart = evo.missingExp === 0 ? '✓ Đủ EXP' : `${totalExp}/${evo.nextStage.minTotalExp} EXP`;
     $('evoNextLabel').textContent = evo.isMaxStage
       ? `${totalExp} EXP • ${mastered} từ · Đỉnh cao!`
-      : `${totalExp}/${evo.nextStage.minTotalExp} EXP • Thuộc ${mastered}/${evo.nextStage.minWordsMastered || 0} từ → ${evo.nextStage.name}`;
+      : `${expPart} • Thuộc ${mastered}/${evo.nextStage.minWordsMastered || 0} từ → ${evo.nextStage.name}`;
     $('evoFill').style.width = `${evo.progressPct}%`;
 
     orbLayer.render(orbs);

@@ -1,7 +1,7 @@
 {
   "packId": "core",
   "name": "Nabee Core — Khởi Nguyên Hán Tự",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "creator": "Nhung nói tiếng Trung",
   "handle": "@Nhungnoitiengtrung",
   "topics": [
@@ -9,6 +9,8 @@
   ],
   "itemFiles": [
     "items/hsk1_p01.json",
-    "items/hsk1_p02.json"
+    "items/hsk1_p02.json",
+    "items/hsk1_p03.json",
+    "items/hsk1_p04.json"
   ]
 }

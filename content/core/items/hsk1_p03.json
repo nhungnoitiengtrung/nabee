@@ -1,0 +1,942 @@
+{
+  "fileId": "hsk1_p03",
+  "topic": "maclong",
+  "examTag": "HSK1",
+  "items": [
+    {
+      "id": "w_hsk1_wo",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "我",
+      "simp": "我",
+      "pinyin": "wǒ",
+      "zhuyin": "ㄨㄛˇ",
+      "meaning": "Tôi / Mình",
+      "hint": "Đại từ nhân xưng ngôi thứ nhất",
+      "example": {
+        "trad": "我是學生",
+        "simp": "我是学生",
+        "pinyin": "wǒ shì xuésheng",
+        "meaning": "Tôi là học sinh"
+      }
+    },
+    {
+      "id": "w_hsk1_ni",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "你",
+      "simp": "你",
+      "pinyin": "nǐ",
+      "zhuyin": "ㄋㄧˇ",
+      "meaning": "Bạn / Anh / Chị",
+      "hint": "Bộ Nhân (亻) chỉ người đối diện",
+      "example": {
+        "trad": "你好",
+        "simp": "你好",
+        "pinyin": "nǐ hǎo",
+        "meaning": "Xin chào"
+      }
+    },
+    {
+      "id": "w_hsk1_ta_m",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "他",
+      "simp": "他",
+      "pinyin": "tā",
+      "zhuyin": "ㄊㄚ",
+      "meaning": "Anh ấy / Ông ấy",
+      "hint": "Bộ Nhân (亻) chỉ nam giới ngôi 3",
+      "example": {
+        "trad": "他是老師",
+        "simp": "他是老师",
+        "pinyin": "tā shì lǎoshī",
+        "meaning": "Anh ấy là giáo viên"
+      }
+    },
+    {
+      "id": "w_hsk1_ta_f",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "她",
+      "simp": "她",
+      "pinyin": "tā",
+      "zhuyin": "ㄊㄚ",
+      "meaning": "Cô ấy / Chị ấy",
+      "hint": "Bộ Nữ (女) chỉ nữ giới ngôi 3",
+      "example": {
+        "trad": "她很漂亮",
+        "simp": "她很漂亮",
+        "pinyin": "tā hěn piàoliang",
+        "meaning": "Cô ấy rất xinh đẹp"
+      }
+    },
+    {
+      "id": "w_hsk1_men_pl",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "們",
+      "simp": "们",
+      "pinyin": "men",
+      "zhuyin": "ㄇㄣ˙",
+      "meaning": "Chúng / Các (số nhiều)",
+      "hint": "Thêm sau đại từ chỉ người số nhiều",
+      "example": {
+        "trad": "我們",
+        "simp": "我们",
+        "pinyin": "wǒmen",
+        "meaning": "Chúng tôi"
+      }
+    },
+    {
+      "id": "w_hsk1_shei",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "誰",
+      "simp": "谁",
+      "pinyin": "shéi",
+      "zhuyin": "ㄕㄟˊ",
+      "meaning": "Ai",
+      "hint": "Từ để hỏi về người (bộ Ngôn 言)",
+      "example": {
+        "trad": "他是誰？",
+        "simp": "他是谁？",
+        "pinyin": "tā shì shéi?",
+        "meaning": "Anh ấy là ai?"
+      }
+    },
+    {
+      "id": "w_hsk1_shenme",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "什麼",
+      "simp": "什么",
+      "pinyin": "shénme",
+      "zhuyin": "ㄕㄣˊ ㄇㄜ˙",
+      "meaning": "Cái gì",
+      "hint": "Từ để hỏi thông dụng nhất",
+      "example": {
+        "trad": "這是什麼？",
+        "simp": "这是什么？",
+        "pinyin": "zhè shì shénme?",
+        "meaning": "Đây là cái gì?"
+      }
+    },
+    {
+      "id": "w_hsk1_na_q",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "哪",
+      "simp": "哪",
+      "pinyin": "nǎ",
+      "zhuyin": "ㄋㄚˇ",
+      "meaning": "Nào",
+      "hint": "Có bộ Khẩu (口) để hỏi lựa chọn",
+      "example": {
+        "trad": "你是哪國人？",
+        "simp": "你是哪国人？",
+        "pinyin": "nǐ shì nǎ guó rén?",
+        "meaning": "Bạn là người nước nào?"
+      }
+    },
+    {
+      "id": "w_hsk1_nar",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "哪兒",
+      "simp": "哪儿",
+      "pinyin": "nǎr",
+      "zhuyin": "ㄋㄚˇㄦ",
+      "meaning": "Ở đâu",
+      "hint": "Hỏi vị trí địa điểm",
+      "example": {
+        "trad": "你在哪兒？",
+        "simp": "你在哪儿？",
+        "pinyin": "nǐ zài nǎr?",
+        "meaning": "Bạn đang ở đâu?"
+      }
+    },
+    {
+      "id": "w_hsk1_ji",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "幾",
+      "simp": "几",
+      "pinyin": "jǐ",
+      "zhuyin": "ㄐㄧˇ",
+      "meaning": "Mấy / Bao nhiêu (<10)",
+      "hint": "Hỏi số lượng nhỏ dưới 10",
+      "example": {
+        "trad": "你幾歲？",
+        "simp": "你几岁？",
+        "pinyin": "nǐ jǐ suì?",
+        "meaning": "Bạn mấy tuổi?"
+      }
+    },
+    {
+      "id": "w_hsk1_duoshao",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "多少",
+      "simp": "多少",
+      "pinyin": "duōshao",
+      "zhuyin": "ㄉㄨㄛ ㄕㄠˇ",
+      "meaning": "Bao nhiêu",
+      "hint": "Ghép Nhiều (多) + Ít (少) = bao nhiêu",
+      "example": {
+        "trad": "這個多少錢？",
+        "simp": "这个多少钱？",
+        "pinyin": "zhège duōshao qián?",
+        "meaning": "Cái này bao nhiêu tiền?"
+      }
+    },
+    {
+      "id": "w_hsk1_yi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "一",
+      "simp": "一",
+      "pinyin": "yī",
+      "zhuyin": "ㄧ",
+      "meaning": "Số 1",
+      "hint": "Một nét ngang đơn giản nhất",
+      "example": {
+        "trad": "一個人",
+        "simp": "一个人",
+        "pinyin": "yī gè rén",
+        "meaning": "Một người"
+      }
+    },
+    {
+      "id": "w_hsk1_er",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "二",
+      "simp": "二",
+      "pinyin": "èr",
+      "zhuyin": "ㄦˋ",
+      "meaning": "Số 2",
+      "hint": "Hai nét ngang song song",
+      "example": {
+        "trad": "二月",
+        "simp": "二月",
+        "pinyin": "èryuè",
+        "meaning": "Tháng Hai"
+      }
+    },
+    {
+      "id": "w_hsk1_san",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "三",
+      "simp": "三",
+      "pinyin": "sān",
+      "zhuyin": "ㄙㄢ",
+      "meaning": "Số 3",
+      "hint": "Ba nét ngang tượng trưng số ba",
+      "example": {
+        "trad": "三天",
+        "simp": "三天",
+        "pinyin": "sān tiān",
+        "meaning": "Ba ngày"
+      }
+    },
+    {
+      "id": "w_hsk1_si",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "四",
+      "simp": "四",
+      "pinyin": "sì",
+      "zhuyin": "ㄙˋ",
+      "meaning": "Số 4",
+      "hint": "Khung vuông bao hai nét bên trong",
+      "example": {
+        "trad": "四點",
+        "simp": "四点",
+        "pinyin": "sì diǎn",
+        "meaning": "4 giờ"
+      }
+    },
+    {
+      "id": "w_hsk1_wu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "五",
+      "simp": "五",
+      "pinyin": "wǔ",
+      "zhuyin": "ㄨˇ",
+      "meaning": "Số 5",
+      "hint": "Chữ số 5 trong tiếng Trung",
+      "example": {
+        "trad": "五塊錢",
+        "simp": "五块钱",
+        "pinyin": "wǔ kuài qián",
+        "meaning": "5 tệ"
+      }
+    },
+    {
+      "id": "w_hsk1_liu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "六",
+      "simp": "六",
+      "pinyin": "liù",
+      "zhuyin": "ㄌㄧㄡˋ",
+      "meaning": "Số 6",
+      "hint": "Dáng như chiếc mũ và hai chân",
+      "example": {
+        "trad": "六月",
+        "simp": "六月",
+        "pinyin": "liùyuè",
+        "meaning": "Tháng Sáu"
+      }
+    },
+    {
+      "id": "w_hsk1_qi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "七",
+      "simp": "七",
+      "pinyin": "qī",
+      "zhuyin": "ㄑㄧ",
+      "meaning": "Số 7",
+      "hint": "Một nét ngang cắt nét sổ cong",
+      "example": {
+        "trad": "七天",
+        "simp": "七天",
+        "pinyin": "qī tiān",
+        "meaning": "Bảy ngày"
+      }
+    },
+    {
+      "id": "w_hsk1_ba",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "八",
+      "simp": "八",
+      "pinyin": "bā",
+      "zhuyin": "ㄅㄚ",
+      "meaning": "Số 8",
+      "hint": "Hai nét phẩy mác mở ra (phát tài)",
+      "example": {
+        "trad": "八點",
+        "simp": "八点",
+        "pinyin": "bā diǎn",
+        "meaning": "8 giờ"
+      }
+    },
+    {
+      "id": "w_hsk1_jiu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "九",
+      "simp": "九",
+      "pinyin": "jiǔ",
+      "zhuyin": "ㄐㄧㄡˇ",
+      "meaning": "Số 9",
+      "hint": "Con số lớn nhất có 1 chữ số",
+      "example": {
+        "trad": "九月",
+        "simp": "九月",
+        "pinyin": "jiǔyuè",
+        "meaning": "Tháng Chín"
+      }
+    },
+    {
+      "id": "w_hsk1_shi_num",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "十",
+      "simp": "十",
+      "pinyin": "shí",
+      "zhuyin": "ㄕˊ",
+      "meaning": "Số 10",
+      "hint": "Hình dấu cộng (+) tròn chục",
+      "example": {
+        "trad": "十個人",
+        "simp": "十个人",
+        "pinyin": "shí gè rén",
+        "meaning": "Mười người"
+      }
+    },
+    {
+      "id": "w_hsk1_ling",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "零",
+      "simp": "零",
+      "pinyin": "líng",
+      "zhuyin": "ㄌㄧㄥˊ",
+      "meaning": "Số 0",
+      "hint": "Bộ Vũ (雨) phía trên, đọc líng",
+      "example": {
+        "trad": "二零二六年",
+        "simp": "二零二六年",
+        "pinyin": "èr líng èr liù nián",
+        "meaning": "Năm 2026"
+      }
+    },
+    {
+      "id": "w_hsk1_baba",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "爸爸",
+      "simp": "爸爸",
+      "pinyin": "bàba",
+      "zhuyin": "ㄅㄚˋ ㄅㄚ˙",
+      "meaning": "Bố / Ba",
+      "hint": "Bộ Phụ (父 - cha) ở trên",
+      "example": {
+        "trad": "我愛爸爸",
+        "simp": "我爱爸爸",
+        "pinyin": "wǒ ài bàba",
+        "meaning": "Con yêu bố"
+      }
+    },
+    {
+      "id": "w_hsk1_mama",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "媽媽",
+      "simp": "妈妈",
+      "pinyin": "māma",
+      "zhuyin": "ㄇㄚ ㄇㄚ˙",
+      "meaning": "Mẹ / Má",
+      "hint": "Bộ Nữ (女) + chữ Mã (馬) chỉ âm",
+      "example": {
+        "trad": "媽媽做飯",
+        "simp": "妈妈做饭",
+        "pinyin": "māma zuòfàn",
+        "meaning": "Mẹ nấu cơm"
+      }
+    },
+    {
+      "id": "w_hsk1_erzi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "兒子",
+      "simp": "儿子",
+      "pinyin": "érzi",
+      "zhuyin": "ㄦˊ ㄗ˙",
+      "meaning": "Con trai",
+      "hint": "Nhi (兒) + Tử (子) = con trai",
+      "example": {
+        "trad": "他是我兒子",
+        "simp": "他是我儿子",
+        "pinyin": "tā shì wǒ érzi",
+        "meaning": "Nó là con trai tôi"
+      }
+    },
+    {
+      "id": "w_hsk1_nver",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "女兒",
+      "simp": "女儿",
+      "pinyin": "nǚ'ér",
+      "zhuyin": "ㄋㄩˇ ㄦˊ",
+      "meaning": "Con gái",
+      "hint": "Nữ (女) + Nhi (兒) = con gái",
+      "example": {
+        "trad": "她是我女兒",
+        "simp": "她是我女儿",
+        "pinyin": "tā shì wǒ nǚ'ér",
+        "meaning": "Bé là con gái tôi"
+      }
+    },
+    {
+      "id": "w_hsk1_pengyou",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "朋友",
+      "simp": "朋友",
+      "pinyin": "péngyou",
+      "zhuyin": "ㄆㄥˊ ㄧㄡˇ",
+      "meaning": "Bạn bè",
+      "hint": "Hai vầng trăng (月月) sóng đôi làm bạn",
+      "example": {
+        "trad": "好朋友",
+        "simp": "好朋友",
+        "pinyin": "hǎo péngyou",
+        "meaning": "Bạn thân"
+      }
+    },
+    {
+      "id": "w_hsk1_laoshi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "老師",
+      "simp": "老师",
+      "pinyin": "lǎoshī",
+      "zhuyin": "ㄌㄠˇ ㄕ",
+      "meaning": "Giáo viên / Thầy cô",
+      "hint": "Lão (老 - kính trọng) + Sư (師 - thầy)",
+      "example": {
+        "trad": "老師好",
+        "simp": "老师好",
+        "pinyin": "lǎoshī hǎo",
+        "meaning": "Em chào thầy/cô"
+      }
+    },
+    {
+      "id": "w_hsk1_xuesheng",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "學生",
+      "simp": "学生",
+      "pinyin": "xuésheng",
+      "zhuyin": "ㄒㄩㄝˊ ㄕㄥ",
+      "meaning": "Học sinh / Sinh viên",
+      "hint": "Học (學) + Sinh (生)",
+      "example": {
+        "trad": "我是大學生",
+        "simp": "我是大学生",
+        "pinyin": "wǒ shì dàxuéshēng",
+        "meaning": "Tôi là sinh viên đại học"
+      }
+    },
+    {
+      "id": "w_hsk1_tongxue",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "同學",
+      "simp": "同学",
+      "pinyin": "tóngxué",
+      "zhuyin": "ㄊㄨㄥˊ ㄒㄩㄝˊ",
+      "meaning": "Bạn cùng lớp",
+      "hint": "Đồng (同 - cùng) + Học (學)",
+      "example": {
+        "trad": "他是我同學",
+        "simp": "他是我同学",
+        "pinyin": "tā shì wǒ tóngxué",
+        "meaning": "Cậu ấy là bạn cùng lớp tôi"
+      }
+    },
+    {
+      "id": "w_hsk1_yisheng",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "醫生",
+      "simp": "医生",
+      "pinyin": "yīshēng",
+      "zhuyin": "ㄧ ㄕㄥ",
+      "meaning": "Bác sĩ",
+      "hint": "Y (醫 - chữa bệnh) + Sinh (生)",
+      "example": {
+        "trad": "他是醫生",
+        "simp": "他是医生",
+        "pinyin": "tā shì yīshēng",
+        "meaning": "Ông ấy là bác sĩ"
+      }
+    },
+    {
+      "id": "w_hsk1_xiansheng",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "先生",
+      "simp": "先生",
+      "pinyin": "xiānsheng",
+      "zhuyin": "ㄒㄧㄢ ㄕㄥ",
+      "meaning": "Ông / Ngài / Chồng",
+      "hint": "Cách gọi lịch sự nam giới",
+      "example": {
+        "trad": "王先生",
+        "simp": "王先生",
+        "pinyin": "Wáng xiānsheng",
+        "meaning": "Ông Vương"
+      }
+    },
+    {
+      "id": "w_hsk1_xiaojie",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "小姐",
+      "simp": "小姐",
+      "pinyin": "xiǎojiě",
+      "zhuyin": "ㄒㄧㄠˇ ㄐㄧㄝˇ",
+      "meaning": "Cô / Tiểu thư",
+      "hint": "Cách gọi lịch sự phụ nữ trẻ",
+      "example": {
+        "trad": "李小姐",
+        "simp": "李小姐",
+        "pinyin": "Lǐ xiǎojiě",
+        "meaning": "Cô Lý"
+      }
+    },
+    {
+      "id": "w_hsk1_jia",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "家",
+      "simp": "家",
+      "pinyin": "jiā",
+      "zhuyin": "ㄐㄧㄚ",
+      "meaning": "Nhà / Gia đình",
+      "hint": "Dưới mái nhà (宀) có chú heo (豕): nhà ấm no",
+      "example": {
+        "trad": "我回家了",
+        "simp": "我回家了",
+        "pinyin": "wǒ huí jiā le",
+        "meaning": "Tôi về nhà rồi"
+      }
+    },
+    {
+      "id": "w_hsk1_xuexiao",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "學校",
+      "simp": "学校",
+      "pinyin": "xuéxiào",
+      "zhuyin": "ㄒㄩㄝˊ ㄒㄧㄠˋ",
+      "meaning": "Trường học",
+      "hint": "Học (學) + Hiệu (校)",
+      "example": {
+        "trad": "我去學校",
+        "simp": "我去学校",
+        "pinyin": "wǒ qù xuéxiào",
+        "meaning": "Tôi đi học"
+      }
+    },
+    {
+      "id": "w_hsk1_yiyuan",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "醫院",
+      "simp": "医院",
+      "pinyin": "yīyuàn",
+      "zhuyin": "ㄧ ㄩㄢˋ",
+      "meaning": "Bệnh viện",
+      "hint": "Y (醫) + Viện (院)",
+      "example": {
+        "trad": "他在醫院工作",
+        "simp": "他在医院工作",
+        "pinyin": "tā zài yīyuàn gōngzuò",
+        "meaning": "Anh ấy làm việc ở bệnh viện"
+      }
+    },
+    {
+      "id": "w_hsk1_fandian",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "飯店",
+      "simp": "饭店",
+      "pinyin": "fàndiàn",
+      "zhuyin": "ㄈㄢˋ ㄉㄧㄢˋ",
+      "meaning": "Nhà hàng / Khách sạn",
+      "hint": "Phạn (飯 - cơm) + Điếm (店 - tiệm)",
+      "example": {
+        "trad": "這家飯店很好吃",
+        "simp": "这家饭店很好吃",
+        "pinyin": "zhè jiā fàndiàn hěn hǎochī",
+        "meaning": "Nhà hàng này rất ngon"
+      }
+    },
+    {
+      "id": "w_hsk1_shangdian",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "商店",
+      "simp": "商店",
+      "pinyin": "shāngdiàn",
+      "zhuyin": "ㄕㄤ ㄉㄧㄢˋ",
+      "meaning": "Cửa hàng",
+      "hint": "Thương (商 - buôn bán) + Điếm (店)",
+      "example": {
+        "trad": "我去商店買東西",
+        "simp": "我去商店买东西",
+        "pinyin": "wǒ qù shāngdiàn mǎi dōngxi",
+        "meaning": "Tôi đi cửa hàng mua đồ"
+      }
+    },
+    {
+      "id": "w_hsk1_zhongguo",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "中國",
+      "simp": "中国",
+      "pinyin": "Zhōngguó",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ",
+      "meaning": "Trung Quốc",
+      "hint": "Trung (中) + Quốc (國)",
+      "example": {
+        "trad": "我喜歡中國菜",
+        "simp": "我喜欢中国菜",
+        "pinyin": "wǒ xǐhuan Zhōngguó cài",
+        "meaning": "Tôi thích món ăn Trung Quốc"
+      }
+    },
+    {
+      "id": "w_hsk1_beijing",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "北京",
+      "simp": "北京",
+      "pinyin": "Běijīng",
+      "zhuyin": "ㄅㄟˇ ㄐㄧㄥ",
+      "meaning": "Bắc Kinh",
+      "hint": "Bắc (北) + Kinh đô (京)",
+      "example": {
+        "trad": "我想去北京",
+        "simp": "我想去北京",
+        "pinyin": "wǒ xiǎng qù Běijīng",
+        "meaning": "Tôi muốn đi Bắc Kinh"
+      }
+    },
+    {
+      "id": "w_hsk1_jintian",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "今天",
+      "simp": "今天",
+      "pinyin": "jīntiān",
+      "zhuyin": "ㄐㄧㄣ ㄊㄧㄢ",
+      "meaning": "Hôm nay",
+      "hint": "Kim (今 - nay) + Thiên (天 - ngày)",
+      "example": {
+        "trad": "今天天氣很好",
+        "simp": "今天天气很好",
+        "pinyin": "jīntiān tiānqì hěn hǎo",
+        "meaning": "Hôm nay thời tiết rất đẹp"
+      }
+    },
+    {
+      "id": "w_hsk1_mingtian",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "明天",
+      "simp": "明天",
+      "pinyin": "míngtiān",
+      "zhuyin": "ㄇㄧㄥˊ ㄊㄧㄢ",
+      "meaning": "Ngày mai",
+      "hint": "Minh (明 - sáng mai) + Thiên (天)",
+      "example": {
+        "trad": "明天見",
+        "simp": "明天见",
+        "pinyin": "míngtiān jiàn",
+        "meaning": "Hẹn gặp ngày mai"
+      }
+    },
+    {
+      "id": "w_hsk1_zuotian",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "昨天",
+      "simp": "昨天",
+      "pinyin": "zuótiān",
+      "zhuyin": "ㄗㄨㄛˊ ㄊㄧㄢ",
+      "meaning": "Hôm qua",
+      "hint": "Bộ Nhật (日) chỉ ngày đã qua",
+      "example": {
+        "trad": "昨天下雨了",
+        "simp": "昨天下雨了",
+        "pinyin": "zuótiān xiàyǔ le",
+        "meaning": "Hôm qua trời mưa rồi"
+      }
+    },
+    {
+      "id": "w_hsk1_shangwu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "上午",
+      "simp": "上午",
+      "pinyin": "shàngwǔ",
+      "zhuyin": "ㄕㄤˋ ㄨˇ",
+      "meaning": "Buổi sáng",
+      "hint": "Trước giờ Ngọ (trưa)",
+      "example": {
+        "trad": "上午九點",
+        "simp": "上午九点",
+        "pinyin": "shàngwǔ jiǔ diǎn",
+        "meaning": "9 giờ sáng"
+      }
+    },
+    {
+      "id": "w_hsk1_zhongwu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "中午",
+      "simp": "中午",
+      "pinyin": "zhōngwǔ",
+      "zhuyin": "ㄓㄨㄥ ㄨˇ",
+      "meaning": "Buổi trưa",
+      "hint": "Chính giữa giờ Ngọ (午)",
+      "example": {
+        "trad": "中午吃飯",
+        "simp": "中午吃饭",
+        "pinyin": "zhōngwǔ chīfàn",
+        "meaning": "Buổi trưa ăn cơm"
+      }
+    },
+    {
+      "id": "w_hsk1_xiawu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "下午",
+      "simp": "下午",
+      "pinyin": "xiàwǔ",
+      "zhuyin": "ㄒㄧㄚˋ ㄨˇ",
+      "meaning": "Buổi chiều",
+      "hint": "Sau giờ Ngọ (午)",
+      "example": {
+        "trad": "下午喝茶",
+        "simp": "下午喝茶",
+        "pinyin": "xiàwǔ hē chá",
+        "meaning": "Buổi chiều uống trà"
+      }
+    },
+    {
+      "id": "w_hsk1_nian",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "年",
+      "simp": "年",
+      "pinyin": "nián",
+      "zhuyin": "ㄋㄧㄢˊ",
+      "meaning": "Năm",
+      "hint": "Đơn vị tính năm dương/âm lịch",
+      "example": {
+        "trad": "今年",
+        "simp": "今年",
+        "pinyin": "jīnnián",
+        "meaning": "Năm nay"
+      }
+    },
+    {
+      "id": "w_hsk1_xingqi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "星期",
+      "simp": "星期",
+      "pinyin": "xīngqī",
+      "zhuyin": "ㄒㄧㄥ ㄑㄧˊ",
+      "meaning": "Tuần / Thứ",
+      "hint": "Tinh (星) + Kỳ (期): tuần lễ",
+      "example": {
+        "trad": "星期一",
+        "simp": "星期一",
+        "pinyin": "xīngqīyī",
+        "meaning": "Thứ Hai"
+      }
+    },
+    {
+      "id": "w_hsk1_dian_time",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "點",
+      "simp": "点",
+      "pinyin": "diǎn",
+      "zhuyin": "ㄉㄧㄢˇ",
+      "meaning": "Giờ / Chấm / Gọi món",
+      "hint": "Dùng chỉ giờ đồng hồ hoặc gọi món",
+      "example": {
+        "trad": "現在三點",
+        "simp": "现在三点",
+        "pinyin": "xiànzài sān diǎn",
+        "meaning": "Bây giờ là 3 giờ"
+      }
+    },
+    {
+      "id": "w_hsk1_fenzhong",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "分鐘",
+      "simp": "分钟",
+      "pinyin": "fēnzhōng",
+      "zhuyin": "ㄈㄣ ㄓㄨㄥ",
+      "meaning": "Phút",
+      "hint": "Phân (分) + Chung (鐘 - đồng hồ)",
+      "example": {
+        "trad": "十分鐘",
+        "simp": "十分钟",
+        "pinyin": "shí fēnzhōng",
+        "meaning": "Mười phút"
+      }
+    },
+    {
+      "id": "w_hsk1_xianzai",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "現在",
+      "simp": "现在",
+      "pinyin": "xiànzài",
+      "zhuyin": "ㄒㄧㄢˋ ㄗㄞˋ",
+      "meaning": "Bây giờ / Hiện tại",
+      "hint": "Hiện (現) + Tại (在)",
+      "example": {
+        "trad": "現在幾點？",
+        "simp": "现在几点？",
+        "pinyin": "xiànzài jǐ diǎn?",
+        "meaning": "Bây giờ mấy giờ?"
+      }
+    },
+    {
+      "id": "w_hsk1_shihou",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "時候",
+      "simp": "时候",
+      "pinyin": "shíhou",
+      "zhuyin": "ㄕˊ ㄏㄡˋ",
+      "meaning": "Lúc / Khi",
+      "hint": "Thời (時) + Hậu (候)",
+      "example": {
+        "trad": "什麼時候？",
+        "simp": "什么时候？",
+        "pinyin": "shénme shíhou?",
+        "meaning": "Khi nào?"
+      }
+    },
+    {
+      "id": "w_hsk1_mingzi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "名字",
+      "simp": "名字",
+      "pinyin": "míngzi",
+      "zhuyin": "ㄇㄧㄥˊ ㄗ˙",
+      "meaning": "Tên",
+      "hint": "Danh (名) + Tự (字)",
+      "example": {
+        "trad": "你叫什麼名字？",
+        "simp": "你叫什么名字？",
+        "pinyin": "nǐ jiào shénme míngzi?",
+        "meaning": "Bạn tên là gì?"
+      }
+    },
+    {
+      "id": "w_hsk1_hanyu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "漢語",
+      "simp": "汉语",
+      "pinyin": "Hànyǔ",
+      "zhuyin": "ㄏㄢˋ ㄩˇ",
+      "meaning": "Tiếng Hán / Tiếng Trung",
+      "hint": "Hán (漢) + Ngữ (語)",
+      "example": {
+        "trad": "我學習漢語",
+        "simp": "我学习汉语",
+        "pinyin": "wǒ xuéxí Hànyǔ",
+        "meaning": "Tôi học tiếng Trung"
+      }
+    },
+    {
+      "id": "w_hsk1_dianying",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "電影",
+      "simp": "电影",
+      "pinyin": "diànyǐng",
+      "zhuyin": "ㄉㄧㄢˋ ㄧㄥˇ",
+      "meaning": "Phim điện ảnh",
+      "hint": "Điện (電) + Ảnh (影 - hình bóng)",
+      "example": {
+        "trad": "看電影",
+        "simp": "看电影",
+        "pinyin": "kàn diànyǐng",
+        "meaning": "Xem phim"
+      }
+    }
+  ]
+}
