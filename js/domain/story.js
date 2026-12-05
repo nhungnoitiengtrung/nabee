@@ -1,16 +1,17 @@
 // js/domain/story.js — S37: Pure World Story Unlock Engine & NPC Song Playback Resolver
 import { evaluateAll } from '../data/conditions.js';
-import { resolveStageForExp, countMasteredWords } from './world-state.js';
+import { resolveStageForExp, countSrsStats } from './world-state.js';
 
 export function buildConditionContext(state = {}, petConfig = null) {
   const petId = petConfig?.id || 'maclong';
   const totalExp = Number(state.rewards?.totalExp || 0);
-  const wordsMastered = countMasteredWords(state.srs);
+  const srsStats = countSrsStats(state.srs);
+  const wordsMastered = srsStats.box2Plus;
   let lv = 1;
   let maxLv = 6;
 
   if (Array.isArray(petConfig?.stages) && petConfig.stages.length > 0) {
-    lv = resolveStageForExp(petConfig.stages, totalExp, wordsMastered).stage.lv;
+    lv = resolveStageForExp(petConfig.stages, totalExp, srsStats).stage.lv;
     maxLv = Math.max(...petConfig.stages.map((s) => Number(s.lv || 1)));
   }
   const visitedMaps = Array.isArray(state.world?.visitedMaps) && state.world.visitedMaps.length > 0

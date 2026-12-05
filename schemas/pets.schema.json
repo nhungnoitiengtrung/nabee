@@ -72,6 +72,14 @@
           "minWordsMastered": {
             "type": "integer",
             "minimum": 0
+          },
+          "minSeen": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minBox4": {
+            "type": "integer",
+            "minimum": 0
           }
         }
       }

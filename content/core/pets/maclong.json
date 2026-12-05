@@ -8,61 +8,67 @@
       "lv": 1,
       "name": "Trứng Nghiên Mực",
       "hanziName": "墨硯蛋",
-      "rank": "HSK 1 / A1",
+      "rank": "Mùa 1 · Khởi Đầu",
       "sprite": "content/core/assets/sprites/maclong/lv1.webp",
       "fxPreset": "ink_subtle",
       "minTotalExp": 0,
-      "minWordsMastered": 0
+      "minSeen": 0,
+      "minBox4": 0
     },
     {
       "lv": 2,
       "name": "Tiểu Long Bút Lông",
       "hanziName": "毛筆小龍",
-      "rank": "HSK 1+ / A1+",
+      "rank": "Mùa 1 · Khai Bút",
       "sprite": "content/core/assets/sprites/maclong/lv2.webp",
       "fxPreset": "ink_subtle",
       "minTotalExp": 120,
-      "minWordsMastered": 10
+      "minSeen": 30,
+      "minBox4": 0
     },
     {
       "lv": 3,
       "name": "Thư Sinh Thanh Long",
       "hanziName": "書生青龍",
-      "rank": "HSK 2 / A2",
+      "rank": "Mùa 1 · Nhập Môn",
       "sprite": "content/core/assets/sprites/maclong/lv3.webp",
       "fxPreset": "jade_ink",
-      "minTotalExp": 320,
-      "minWordsMastered": 22
+      "minTotalExp": 450,
+      "minSeen": 100,
+      "minBox4": 10
     },
     {
       "lv": 4,
       "name": "Kiếm Mực Giao Long",
       "hanziName": "墨劍蛟龍",
-      "rank": "HSK 3 / B1",
+      "rank": "HSK 1 Mới · 300 từ",
       "sprite": "content/core/assets/sprites/maclong/lv4.webp",
       "fxPreset": "jade_ink",
-      "minTotalExp": 650,
-      "minWordsMastered": 38
+      "minTotalExp": 1200,
+      "minSeen": 300,
+      "minBox4": 130
     },
     {
       "lv": 5,
       "name": "Tiên Long Đạp Vân",
       "hanziName": "踏雲仙龍",
-      "rank": "HSK 4 / B2",
+      "rank": "HSK 2 Mới · TOCFL L1",
       "sprite": "content/core/assets/sprites/maclong/lv5.webp",
       "fxPreset": "cloud_sparkles",
-      "minTotalExp": 1100,
-      "minWordsMastered": 55
+      "minTotalExp": 2200,
+      "minSeen": 500,
+      "minBox4": 300
     },
     {
       "lv": 6,
       "name": "Thái Cổ Mặc Thần Long",
       "hanziName": "太古墨神龍",
-      "rank": "HSK 5–6 / C1",
+      "rank": "HSK 3 Mới · TOCFL L2",
       "sprite": "content/core/assets/sprites/maclong/lv6.webp",
       "fxPreset": "golden_aura",
-      "minTotalExp": 1700,
-      "minWordsMastered": 70
+      "minTotalExp": 3600,
+      "minSeen": 750,
+      "minBox4": 480
     }
   ],
   "skins": []

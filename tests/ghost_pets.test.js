@@ -49,7 +49,7 @@ test('S51: prioritizes remotePeers when provided', () => {
     walkBounds: bounds,
     petStages: petConfig.stages,
     count: 2,
-    remotePeers: [{ id: 'cloud_1', name: 'Cô Nhung Test', exp: 1800, cheer: 'Đỉnh cao!' }]
+    remotePeers: [{ id: 'cloud_1', name: 'Cô Nhung Test', exp: 3800, cheer: 'Đỉnh cao!' }]
   });
   assert.equal(res.length, 2);
   assert.equal(res[0].ownerName, 'Cô Nhung Test');

@@ -8,7 +8,7 @@ import { meaningChoicePlugin } from './domain/questions/meaning_choice.js';
 import { listenPickHanziPlugin } from './domain/questions/listen_pick_hanzi.js';
 import { pickPinyinPlugin } from './domain/questions/pick_pinyin.js';
 import { createStudySession } from './domain/session.js';
-import { resolveStageForExp, countMasteredWords, travelToMap } from './domain/world-state.js';
+import { resolveStageForExp, countSrsStats, travelToMap } from './domain/world-state.js';
 import { generateMapOrbs } from './domain/orbs.js';
 import { getNpcUnreadChapters } from './domain/story.js';
 import { generateGhostPeers } from './domain/ghost-pets.js';
@@ -95,7 +95,7 @@ async function boot() {
   const allQuests = questsData.quests || [], allCosmetics = cosmeticsData.cosmetics || [], allBosses = bossesData.bosses || [];
 
   let fx = null;
-  let lastStageLv = resolveStageForExp(petConfig.stages, game.state.rewards?.totalExp || 0, countMasteredWords(game.state.srs)).stage.lv;
+  let lastStageLv = resolveStageForExp(petConfig.stages, game.state.rewards?.totalExp || 0, countSrsStats(game.state.srs)).stage.lv;
 
   const stage = createWorldStage($('worldStage'), {
     onTap: (px, py) => fx?.spawnRipple(px, py),
@@ -206,8 +206,8 @@ async function boot() {
   function refreshWorld(reloadMap = false) {
     const { data: map } = getActiveMap();
     const totalExp = game.state.rewards?.totalExp || 0;
-    const mastered = countMasteredWords(game.state.srs);
-    const evo = resolveStageForExp(petConfig.stages, totalExp, mastered);
+    const srsStats = countSrsStats(game.state.srs);
+    const evo = resolveStageForExp(petConfig.stages, totalExp, srsStats);
     const { orbs, digestion } = generateMapOrbs({
       items: game.registry('item').all(),
       srsMap: game.state.srs || {},
@@ -235,10 +235,15 @@ async function boot() {
     questsUI.applyPetCosmetics(stage.layers.pet);
 
     $('evoStageLabel').textContent = `🐉 Lv.${evo.stage.lv} · ${evo.stage.name} (${evo.stage.rank})`;
-    const expPart = evo.missingExp === 0 ? '✓ Đủ EXP' : `${totalExp}/${evo.nextStage.minTotalExp} EXP`;
+    const ns = evo.nextStage;
+    const parts = ns ? [
+      evo.missingExp === 0 ? '✓ EXP' : `${totalExp}/${ns.minTotalExp} EXP`,
+      ns.minSeen ? `Gặp ${srsStats.seen}/${ns.minSeen}` : '',
+      ns.minBox4 ? `Vững ${srsStats.box4Plus}/${ns.minBox4} (Box 4)` : ''
+    ].filter(Boolean).join(' • ') : '';
     $('evoNextLabel').textContent = evo.isMaxStage
-      ? `${totalExp} EXP • ${mastered} từ · Đỉnh cao!`
-      : `${expPart} • Thuộc ${mastered}/${evo.nextStage.minWordsMastered || 0} từ → ${evo.nextStage.name}`;
+      ? `${totalExp} EXP • Đã gặp ${srsStats.seen} · Vững ${srsStats.box4Plus} (Đỉnh cao!)`
+      : `${parts} → ${ns.name}`;
     $('evoFill').style.width = `${evo.progressPct}%`;
 
     orbLayer.render(orbs);

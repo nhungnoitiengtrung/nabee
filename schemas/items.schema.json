@@ -125,6 +125,21 @@
                 "type": "string"
               }
             }
+          },
+          "levels": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "hsk": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9
+              },
+              "tocfl": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
           }
         }
       }

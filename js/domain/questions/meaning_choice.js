@@ -1,4 +1,4 @@
-// js/domain/questions/meaning_choice.js — S16: Meaning Choice Question Plugin
+// js/domain/questions/meaning_choice.js — S16+V1.2: Meaning Choice (No Pinyin/Zhuyin Spoilers Before Answer)
 import { buildChoiceOptions, getFieldValue } from './distractors.js';
 
 export const meaningChoicePlugin = {
@@ -20,11 +20,15 @@ export const meaningChoicePlugin = {
           questionType: 'meaning_choice',
           itemId: item.id,
           prompt: {
-            label: 'Chọn nghĩa đúng',
+            label: 'Nhìn chữ Hán — chọn nghĩa đúng',
             text: promptText,
-            pinyin: item.pinyin || '',
-            zhuyin: ctx.showZhuyin ? (item.zhuyin || '') : '',
+            pinyin: '',
+            zhuyin: '',
             audioItemId: item.id
+          },
+          reveal: {
+            pinyin: item.pinyin || '',
+            zhuyin: ctx.showZhuyin ? (item.zhuyin || '') : ''
           },
           options: buildChoiceOptions(item, allItems, 'meaning', {
             count: 4,

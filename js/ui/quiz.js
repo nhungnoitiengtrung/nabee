@@ -145,6 +145,16 @@ export function mountQuizUI({ game, session, audio, storage, onWorldRefresh } = 
       else if (child === btnEl && !res.correct) child.classList.add('wrong');
     }
 
+    // Reveal Pinyin & Zhuyin after answering for phonetic reinforcement without spoiling Hanzi recognition
+    const rev = activeTurn.question.reveal;
+    if (rev) {
+      if (rev.pinyin) el.promptPinyin.textContent = rev.pinyin;
+      if (rev.zhuyin) {
+        el.promptZhuyin.textContent = rev.zhuyin;
+        el.promptZhuyin.classList.remove('hidden');
+      }
+    }
+
     const ex = activeTurn.item.example;
     const exText = ex ? ` • VD: ${game.state.prefs.scriptMode === 'simp' ? ex.simp : ex.trad} (${ex.pinyin}) = ${ex.meaning}` : '';
     el.feedbackBox.className = `feedback-box ${res.correct ? 'ok' : 'err'}`;

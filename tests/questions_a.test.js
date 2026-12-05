@@ -31,7 +31,8 @@ test('S16: meaning_choice supports trad/simp script toggle and zhuyin', () => {
 
   const qTrad = buildQuestion(game, sampleItems[4], 1, { scriptMode: 'trad', showZhuyin: true, rng: createRng(2) });
   assert.equal(qTrad.prompt.text, '學習');
-  assert.equal(qTrad.prompt.zhuyin, 'ㄒㄩㄝˊ ㄒㄧˊ');
+  assert.equal(qTrad.prompt.zhuyin, '');
+  assert.equal(qTrad.reveal.zhuyin, 'ㄒㄩㄝˊ ㄒㄧˊ');
   assert.equal(qTrad.answer, 'Học tập');
 
   const qSimp = buildQuestion(game, sampleItems[4], 1, { scriptMode: 'simp', showZhuyin: false, rng: createRng(2) });

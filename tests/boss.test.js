@@ -33,7 +33,7 @@ test('S47: getBossStatuses unlocks Boss 1 at 5 mastered words and Boss 2 at vand
 
   const readyState = {
     rewards: { totalExp: 150 },
-    srs: Object.fromEntries(Array.from({ length: 10 }, (_, i) => [`w${i}`, { box: 2 }])),
+    srs: Object.fromEntries(Array.from({ length: 30 }, (_, i) => [`w${i}`, { box: 2 }])),
     world: { visitedMaps: ['macvien', 'vandinh'] }
   };
   const s2 = getBossStatuses(bossesData.bosses, readyState, petConfig);

@@ -156,3 +156,17 @@ class TestValidateBosses(unittest.TestCase):
             b_file.write_text(json.dumps(data), encoding="utf-8")
             errors, _ = validate_repo(tmp)
             self.assertTrue(any("unknown guardianNpcId" in e for e in errors))
+
+
+class TestSimulateSrs(unittest.TestCase):
+    def test_100_day_simulation_reaches_season1_milestones(self):
+        from simulate import run_simulation
+        hist = run_simulation(new_per_day=10, accuracy=0.82, days=100, seed=42)
+        by_day = {r["day"]: r for r in hist}
+        self.assertEqual(by_day[3]["seen"], 30)
+        self.assertGreaterEqual(by_day[10]["box4_plus"], 10)
+        self.assertGreaterEqual(by_day[30]["box4_plus"], 130)
+        self.assertGreaterEqual(by_day[50]["box4_plus"], 300)
+        self.assertGreaterEqual(by_day[75]["box4_plus"], 480)
+        self.assertEqual(by_day[100]["seen"], 1000)
+        self.assertGreaterEqual(by_day[100]["box4_plus"], 680)
