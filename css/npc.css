@@ -267,3 +267,9 @@
     height: 48px;
   }
 }
+
+@media (max-width: 520px) {
+  .npc-sprite { width: 44px; height: 44px; }
+  .npc-name-tag { font-size: 8.5px; padding: 1px 5px; }
+  .npc-story-badge, .npc-music-badge { width: 18px; height: 18px; font-size: 10px; top: -8px; }
+}

@@ -17,8 +17,8 @@
       },
       "portals": [
         {
-          "x": 86,
-          "y": 46,
+          "x": 80,
+          "y": 15,
           "targetMap": "vandinh",
           "label": "Lên Vân Đỉnh ↑"
         }
@@ -40,8 +40,8 @@
       },
       "portals": [
         {
-          "x": 14,
-          "y": 54,
+          "x": 22,
+          "y": 15,
           "targetMap": "macvien",
           "label": "← Về Mặc Viên"
         }

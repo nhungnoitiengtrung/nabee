@@ -34,8 +34,8 @@ export function createWorldStage(containerEl, opts = {}) {
   spriteImg.draggable = false;
   const tagEl = el('div', 'pet-name-tag');
 
-  petWrap.append(bubbleEl, restBadge, shadowEl, spriteImg, tagEl);
-  containerEl.append(bgImg, fxCanvas, portalsEl, orbsEl, petWrap);
+  petWrap.append(restBadge, shadowEl, spriteImg, tagEl);
+  containerEl.append(bgImg, fxCanvas, portalsEl, orbsEl, petWrap, bubbleEl);
 
   let bounds = { ...DEFAULT_BOUNDS };
   let curX = 50;
