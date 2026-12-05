@@ -118,3 +118,9 @@ test('S55: full v1.0.0 end-to-end game loop (40 words -> SRS review -> quests ->
   });
   assert.equal(ghosts.length, 2);
 });
+
+test('Guard: index.html is non-empty and loads js/main.js module', () => {
+  const html = fs.readFileSync('index.html', 'utf8');
+  assert.ok(html.length > 1000, 'index.html must not be empty or truncated');
+  assert.ok(html.includes('./js/main.js'), 'index.html must load ./js/main.js');
+});
