@@ -20,4 +20,4 @@
 - [x] **S18**: `js/domain/session.js`, `tests/session.test.js`
 - [x] **S19**: `js/domain/migrate.js`, `js/services/storage.js` (kèm chuỗi sao lưu có checksum)
 - [x] **S20**: `js/services/audio.js`
-- [ ] **S21**: `index.html`, `play.html`, `js/main.js`, `js/ui/quiz.js`, `js/ui/env-guard.js`, `css/`
+- [x] **S21**: `index.html`, `play.html`, `js/main.js`, `js/ui/quiz.js`, `js/ui/env-guard.js`, `css/`
