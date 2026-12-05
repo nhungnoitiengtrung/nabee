@@ -37,7 +37,7 @@
 - [x] **S29**: `schemas/maps.schema.json`, `pets.schema.json`, `content/core/maps.json`, `pets/maclong.json`, ảnh map & 6 sprite Mặc Long + mở rộng `validate.py`
 - [x] **S30**: `js/domain/world-state.js`, `tests/world_state.test.js` (Di chuyển trong `walkBounds`, chuyển map Portal & tính cấp tiến hóa theo EXP)
 - [x] **S31**: `js/domain/orbs.js`, `tests/orbs.test.js` (Thả viên chữ trên bản đồ: viên vàng ôn SRS + viên ngọc từ mới)
-- [ ] **S32**: `js/world/fx-canvas.js` (Hiệu ứng hạt Canvas 2D thuần & gợn sóng khi chạm di chuyển)
+- [x] **S32**: `js/world/fx-canvas.js` (Hiệu ứng hạt Canvas 2D thuần & gợn sóng khi chạm di chuyển)
 - [ ] **S33**: `js/world/stage.js` (Hiển thị bản đồ 2D, Mặc Long đi dạo mượt & trạng thái nghỉ tiêu hóa)
 - [ ] **S34**: `js/world/orb-layer.js`, `js/world/portal-layer.js` (Viên chữ chạm mở Quiz & cổng dịch chuyển thông bản đồ)
 - [ ] **S35**: Tích hợp Bản đồ 2D + Quiz Modal vào `index.html`, `css/world.css`, `js/main.js` (**Chốt `phase3-done`**)
