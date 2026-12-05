@@ -1,0 +1,59 @@
+import json
+import shutil
+import tempfile
+import unittest
+from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+from validate import validate_repo  # noqa: E402
+
+
+class TestValidateRepo(unittest.TestCase):
+    def _clone_minimal(self, tmp: Path):
+        shutil.copytree(ROOT / "schemas", tmp / "schemas")
+        shutil.copytree(ROOT / "content", tmp / "content")
+
+    def test_real_repo_passes(self):
+        errors, stats = validate_repo(ROOT)
+        self.assertEqual(errors, [])
+        self.assertGreaterEqual(stats["packs"], 1)
+        self.assertGreaterEqual(stats["items"], 20)
+
+    def test_detects_duplicate_item_id(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            self._clone_minimal(tmp)
+            p_file = tmp / "content/core/items/hsk1_p01.json"
+            data = json.loads(p_file.read_text(encoding="utf-8"))
+            data["items"].append(data["items"][0])
+            p_file.write_text(json.dumps(data), encoding="utf-8")
+
+            errors, _ = validate_repo(tmp)
+            self.assertTrue(any("Duplicate item id" in e for e in errors))
+
+    def test_detects_missing_referenced_item_file(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            self._clone_minimal(tmp)
+            pack_file = tmp / "content/core/pack.json"
+            pack = json.loads(pack_file.read_text(encoding="utf-8"))
+            pack["itemFiles"].append("items/missing_pack.json")
+            pack_file.write_text(json.dumps(pack), encoding="utf-8")
+
+            errors, _ = validate_repo(tmp)
+            self.assertTrue(any("Missing item file" in e for e in errors))
+
+    def test_detects_leaked_private_key(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            self._clone_minimal(tmp)
+            (tmp / "leak.txt").write_text("-----BEGIN PRIVATE KEY-----\nabc", encoding="utf-8")
+
+            errors, _ = validate_repo(tmp)
+            self.assertTrue(any("SECURITY:" in e for e in errors))
+
+
+if __name__ == "__main__":
+    unittest.main()

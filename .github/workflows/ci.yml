@@ -23,16 +23,24 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python validator dependency
+        run: pip install jsonschema
+
       - name: Set up Node.js 22
         uses: actions/setup-node@v4
         with:
           node-version: "22"
 
-      - name: Run layer check & unit tests
+      - name: Run full checks (layers, content schema, JS & Python tests)
         run: npm run check
 
       - name: Build static site artifact (_site)
-        run: bash tools/build_site.sh
+        run: sh tools/build_site.sh
 
       - name: Setup Pages
         if: github.event_name != 'pull_request'
