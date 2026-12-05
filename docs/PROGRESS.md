@@ -29,5 +29,5 @@
 - [x] **S24**: `js/services/auth.js`, `tests/auth.test.js` (Google OAuth + chế độ Offline tự động khi chưa cấu hình)
 - [x] **S25**: `js/services/sync.js`, `tests/sync.test.js` (Đồng bộ nền 2 tầng + `visibilitychange`)
 - [x] **S26**: `js/services/metrics.js`, `tests/metrics.test.js` (Đo D1/D7 ẩn danh tách iOS/Android qua RPC)
-- [ ] **S27**: `privacy.html` (Chính sách quyền riêng tư chuẩn Luật BVDLCN 91/2025/QH15)
+- [x] **S27**: `privacy.html` (Chính sách quyền riêng tư chuẩn Luật BVDLCN 91/2025/QH15)
 - [ ] **S28**: `js/ui/auth-modal.js`, cập nhật `index.html` & `js/main.js` (**Chốt `phase2-done`**)
