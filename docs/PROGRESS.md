@@ -1,7 +1,7 @@
 # Nabee — Tiến Độ Thi Công Giai Đoạn 1 (S01 – S21)
 
 - [x] **S01**: `tools/check_layers.mjs`, `tests/check_layers.test.js`, `package.json`
-- [ ] **S02**: `.github/workflows/ci.yml`, `tools/build_site.sh`
+- [x] **S02**: `.github/workflows/ci.yml`, `tools/build_site.sh`
 - [ ] **S03**: `js/core/bus.js`, `tests/bus.test.js`
 - [ ] **S04**: `js/core/registry.js`, `tests/registry.test.js`
 - [ ] **S05**: `js/core/kernel.js`, `tests/kernel.test.js`
