@@ -70,6 +70,6 @@
 
 - [x] **S51**: `js/domain/ghost-pets.js`, `tests/ghost_pets.test.js` (Logic sinh Ghost Pets bạn học đồng hành theo ngày VN)
 - [x] **S52**: `js/world/ghost-layer.js`, `css/ghost.css` (Hiển thị Ghost Pets đi dạo mờ ảo & chạm hiện lời cổ vũ)
-- [ ] **S53**: `content/core/items/hsk1_p02.json` & cập nhật `pack.json` (Mở rộng thêm 20 chữ Hán HSK 1 → tổng 40 chữ)
+- [x] **S53**: `content/core/items/hsk1_p02.json` & cập nhật `pack.json` (Mở rộng thêm 20 chữ Hán HSK 1 → tổng 40 chữ)
 - [ ] **S54**: Tích hợp Ghost Pets vào `index.html`, `js/main.js` & cập nhật `README.md` hướng dẫn vận hành
 - [ ] **S55**: Kiểm tra toàn diện & chốt phát hành **`v1.0.0`**
