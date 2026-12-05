@@ -1,0 +1,72 @@
+/* css/ghost.css — S52: Ethereal Fellow-Learner Ghost Pets on 2D Map */
+
+.world-ghosts-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9;
+}
+
+.ghost-pet {
+  position: absolute;
+  transform: translate(-50%, -82%);
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  opacity: 0.76;
+  padding: 0;
+  transition: left 3.4s ease, top 3.4s ease, opacity 0.2s ease;
+}
+
+.ghost-pet:hover {
+  opacity: 0.98;
+}
+
+.ghost-sprite {
+  width: 62px;
+  height: 62px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 8px rgba(148, 163, 184, 0.55));
+  animation: ghostBob 3.4s ease-in-out infinite;
+}
+
+.ghost-tag {
+  margin-top: -3px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.58);
+  color: #e2e8f0;
+  font-size: 9.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ghost-cheer-bubble {
+  position: absolute;
+  bottom: 70px;
+  max-width: 180px;
+  padding: 5px 8px;
+  border-radius: 10px;
+  background: rgba(255, 253, 248, 0.96);
+  color: #0f766e;
+  border: 1px solid #99f6e4;
+  font-size: 11px;
+  font-weight: 700;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.16);
+  white-space: normal;
+  z-index: 30;
+}
+
+@keyframes ghostBob {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -4px; }
+}
+
+@media (max-width: 520px) {
+  .ghost-sprite {
+    width: 50px;
+    height: 50px;
+  }
+}
