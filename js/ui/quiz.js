@@ -41,6 +41,7 @@ export function mountQuizUI({ game, session, audio, storage, onWorldRefresh } = 
 
   let activeTurn = null;
   let answered = false;
+  let singleOrbMode = false;
 
   function notifyWorld() {
     if (typeof onWorldRefresh === 'function') onWorldRefresh();
@@ -151,12 +152,14 @@ export function mountQuizUI({ game, session, audio, storage, onWorldRefresh } = 
       ? `Chính xác! ${res.hint}${exText}`
       : `Chưa đúng! Đáp án là "${res.expected}". ${res.hint}${exText}`;
     el.feedbackBox.classList.remove('hidden');
+    el.btnNext.textContent = singleOrbMode ? '✨ Về bản đồ nhặt chữ tiếp' : 'Từ tiếp theo →';
     el.btnNext.classList.remove('hidden');
     renderStats();
     notifyWorld();
   }
 
-  function openModal(preferredItemId = null) {
+  function openModal(preferredItemId = null, { singleOrb = false } = {}) {
+    singleOrbMode = Boolean(singleOrb);
     renderTurn(preferredItemId);
     if (el.quizModal) el.quizModal.classList.remove('hidden');
   }
@@ -168,7 +171,7 @@ export function mountQuizUI({ game, session, audio, storage, onWorldRefresh } = 
   }
 
   el.btnSpeak.addEventListener('click', speakCurrent);
-  el.btnNext.addEventListener('click', () => renderTurn());
+  el.btnNext.addEventListener('click', () => (singleOrbMode ? closeModal() : renderTurn()));
   el.btnRefreshTurn.addEventListener('click', () => {
     renderTurn();
     notifyWorld();

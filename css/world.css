@@ -5,6 +5,9 @@
 }
 
 .world-card {
+  position: relative;
+  isolation: isolate;
+  z-index: 1;
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -95,60 +98,52 @@
 .world-portals-layer { z-index: 8; }
 .world-orbs-layer { z-index: 20; }
 
-/* Floating Word Orbs */
+/* Floating Word Orbs — delicate glowing calligraphy gems */
 .word-orb {
   position: absolute;
   transform: translate(-50%, -50%);
   pointer-events: auto;
-  display: flex;
-  flex-direction: column;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 38px;
-  min-height: 38px;
-  padding: 3px 6px;
+  width: 32px;
+  height: 32px;
+  padding: 0;
   border-radius: 999px;
   color: #fff;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
-  animation: orbFloat 2.8s ease-in-out infinite;
-  transition: transform 0.15s ease;
+  animation: orbFloat 3s ease-in-out infinite;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
 }
 
 .word-orb:hover {
-  transform: translate(-50%, -54%) scale(1.07);
+  transform: translate(-50%, -56%) scale(1.14);
 }
 
 .word-orb:active {
-  transform: translate(-50%, -50%) scale(0.94);
+  transform: translate(-50%, -50%) scale(0.92);
 }
 
 .word-orb.orb-review {
-  background: radial-gradient(circle at 30% 25%, #fde68a, #d97706 70%, #92400e);
-  border: 2px solid #fef3c7;
-  box-shadow: 0 0 18px rgba(245, 158, 11, 0.65);
+  background: radial-gradient(circle at 32% 28%, #fef08a, #d97706 72%, #92400e);
+  border: 1.5px solid #fef9c3;
+  box-shadow: 0 0 12px rgba(245, 158, 11, 0.72), 0 3px 8px rgba(0, 0, 0, 0.28);
 }
 
 .word-orb.orb-new {
-  background: radial-gradient(circle at 30% 25%, #99f6e4, #0f766e 70%, #115e59);
-  border: 2px solid #ccfbf1;
-  box-shadow: 0 0 18px rgba(20, 184, 166, 0.55);
+  background: radial-gradient(circle at 32% 28%, #99f6e4, #0f766e 72%, #115e59);
+  border: 1.5px solid #ccfbf1;
+  box-shadow: 0 0 11px rgba(20, 184, 166, 0.62), 0 3px 8px rgba(0, 0, 0, 0.28);
 }
 
 .orb-hanzi {
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 800;
-  line-height: 1.05;
-  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+  line-height: 1;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.42);
 }
 
 .orb-kind-tag {
-  font-size: 8.5px;
-  font-weight: 700;
-  letter-spacing: 0.2px;
-  background: rgba(15, 23, 42, 0.5);
-  padding: 0 4px;
-  border-radius: 999px;
-  margin-top: 1px;
+  display: none;
 }
 
 /* Map Portals */
@@ -383,15 +378,15 @@
     height: 60px;
   }
   .word-orb {
-    min-width: 34px;
-    min-height: 34px;
+    width: 28px;
+    height: 28px;
   }
   .orb-hanzi {
-    font-size: 13.5px;
+    font-size: 12.5px;
   }
 }
 
 /* Ensure all modals always sit cleanly above the 2D world stage */
 .modal-backdrop {
-  z-index: 1000 !important;
+  z-index: 9999 !important;
 }

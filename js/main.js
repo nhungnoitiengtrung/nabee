@@ -156,7 +156,10 @@ async function boot() {
     onSelect: (npc) => { stage.moveTo(npc.x, npc.y); npcStoryUI.openNpc(npc); }
   });
   const orbLayer = createOrbLayer(stage.layers.orbs, {
-    onSelect: (orb) => { stage.moveTo(orb.x, orb.y); quiz.openModal(orb.itemId); }
+    onSelect: (orb) => {
+      stage.moveTo(orb.x, orb.y);
+      setTimeout(() => quiz.openModal(orb.itemId, { singleOrb: true }), 260);
+    }
   });
   const portalLayer = createPortalLayer(stage.layers.portals, {
     onTravel: (portal) => {
