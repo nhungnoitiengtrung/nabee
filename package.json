@@ -9,6 +9,7 @@
     "check:content": "python3 tools/validate.py",
     "test": "node --test tests/*.test.js",
     "test:py": "python3 -m unittest discover -s tests_py -p 'test_*.py'",
+    "build:site": "sh tools/build_site.sh",
     "check": "npm run check:layers && npm run check:content && npm test && npm run test:py"
   }
 }

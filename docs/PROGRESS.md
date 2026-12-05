@@ -9,7 +9,7 @@
 - [x] **S07**: `js/core/clock.js`, `tests/clock.test.js`
 - [x] **S08**: `schemas/pack.schema.json`, `schemas/items.schema.json`, `content/core/items/hsk1_p01.json`
 - [x] **S09**: `tools/validate.py`, `tests_py/test_validate.py`
-- [ ] **S10**: `tools/build_index.py`, `tests_py/test_build_index.py`
+- [x] **S10**: `tools/build_index.py`, `tests_py/test_build_index.py`
 - [ ] **S11**: `js/data/loader.js`, `tests/loader.test.js`
 - [ ] **S12**: `js/data/conditions.js`, `tests/conditions.test.js`
 - [ ] **S13**: `content/core/config.json`, `js/domain/srs.js`, `tests/srs.test.js`

@@ -1,5 +1,5 @@
-#!/usr/bin/env bash
-set -euo pipefail
+#!/bin/sh
+set -eu
 
 OUT_DIR="_site"
 rm -rf "$OUT_DIR"
@@ -18,6 +18,9 @@ for file in index.html play.html privacy.html; do
   fi
 done
 
+# Generate content-index.json and audio-manifest.json with per-file hashes inside _site
+python3 tools/build_index.py --out-dir "$OUT_DIR"
+
 # Placeholder index.html inside _site only (until S21 creates real index.html)
 if [ ! -f "$OUT_DIR/index.html" ]; then
   cat > "$OUT_DIR/index.html" << 'HTML'
@@ -29,9 +32,9 @@ if [ ! -f "$OUT_DIR/index.html" ]; then
   <title>Nabee — Đang xây dựng (@Nhungnoitiengtrung)</title>
 </head>
 <body style="font-family:system-ui,sans-serif;max-width:600px;margin:48px auto;padding:0 16px;line-height:1.6;">
-  <h1>Nabee — CI &amp; GitHub Pages Sẵn Sàng (S02)</h1>
+  <h1>Nabee — CI &amp; Content Index Sẵn Sàng (S10)</h1>
   <p>Dự án thuộc <strong>Nhung nói tiếng Trung</strong> (<code>@Nhungnoitiengtrung</code>).</p>
-  <p>Hệ thống tự kiểm tra tầng kiến trúc và unit test đang hoạt động. Giao diện học tập sẽ mở ở bước <strong>S21</strong>.</p>
+  <p>Hệ thống tự kiểm tra tầng, JSON Schema, mã hash từng file và unit test đang hoạt động. Giao diện học tập sẽ mở ở bước <strong>S21</strong>.</p>
 </body>
 </html>
 HTML
