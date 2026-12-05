@@ -4,7 +4,7 @@
 - [x] **S02**: `.github/workflows/ci.yml`, `tools/build_site.sh`
 - [x] **S03**: `js/core/bus.js`, `tests/bus.test.js`
 - [x] **S04**: `js/core/registry.js`, `tests/registry.test.js`
-- [ ] **S05**: `js/core/kernel.js`, `tests/kernel.test.js`
+- [x] **S05**: `js/core/kernel.js`, `tests/kernel.test.js`
 - [ ] **S06**: `js/core/rng.js`, `tests/rng.test.js`
 - [ ] **S07**: `js/core/clock.js`, `tests/clock.test.js`
 - [ ] **S08**: `schemas/pack.schema.json`, `schemas/items.schema.json`, `content/core/items/hsk1_p01.json`
