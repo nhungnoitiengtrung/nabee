@@ -41,3 +41,11 @@
 - [x] **S33**: `js/world/stage.js` (Hiển thị bản đồ 2D, Mặc Long đi dạo mượt & trạng thái nghỉ tiêu hóa)
 - [x] **S34**: `js/world/orb-layer.js`, `js/world/portal-layer.js` (Viên chữ chạm mở Quiz & cổng dịch chuyển thông bản đồ)
 - [x] **S35**: Tích hợp Bản đồ 2D + Quiz Modal vào `index.html`, `css/world.css`, `js/main.js` (**Chốt `phase3-done`**)
+
+## Giai Đoạn 4 — Hệ Thống NPC, 4 Mỹ Nhân, Lý Bạch/Bá Nha & Cốt Truyện (S36 – S40)
+
+- [x] **S36**: `schemas/npcs.schema.json`, `story.schema.json`, `content/core/npcs.json`, `story/world_story.json`, ảnh NPC & mở rộng `validate.py`
+- [ ] **S37**: `js/domain/story.js`, `tests/story.test.js` (Mở khóa chương truyện theo điều kiện & phát bài hát MP3 / fallback hài hước)
+- [ ] **S38**: `js/world/npc-layer.js` (Hiển thị NPC đứng trên bản đồ 2D kèm chấm báo truyện mới)
+- [ ] **S39**: `js/ui/dialogue-modal.js`, `css/npc.css` (Hộp thoại chân dung NPC, nút nghe nhạc Lý Bạch/Bá Nha & Sổ Cốt Truyện)
+- [ ] **S40**: Tích hợp NPC & Cốt truyện vào `index.html`, `js/main.js` (**Chốt `phase4-done`**)

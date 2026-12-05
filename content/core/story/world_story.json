@@ -1,0 +1,103 @@
+{
+  "chapters": [
+    {
+      "id": "ch01_mac_vien_khoi_nguyen",
+      "order": 1,
+      "title": "Chương 1: Khởi Nguyên Mặc Viên",
+      "speakerNpcId": "nabee",
+      "unlockConditions": [],
+      "lines": [
+        {
+          "speaker": "Cô Nhung (Nabee)",
+          "text": "Giữa rừng trúc yên tĩnh của Mặc Viên Cổ Tự, một quả Trứng Nghiên Mực vừa thức giấc khi cảm nhận được người yêu chữ Hán ghé thăm."
+        },
+        {
+          "speaker": "Cô Nhung (Nabee)",
+          "text": "Chữ Hán không phải những nét vẽ khô khan — mỗi chữ bạn hiểu và nhớ sâu đều hóa thành linh khí nuôi lớn Mặc Long!"
+        }
+      ],
+      "rewardNote": "Mở đầu hành trình nuôi Mặc Long tại Mặc Viên."
+    },
+    {
+      "id": "ch02_nam_chu_dau_tien",
+      "order": 2,
+      "title": "Chương 2: Ba Nét Mực Đầu Tiên",
+      "speakerNpcId": "truong_lao",
+      "unlockConditions": [
+        { "type": "words_mastered", "count": 3 }
+      ],
+      "lines": [
+        {
+          "speaker": "Trưởng Lão Nghiên Mực",
+          "text": "Tốt lắm! Chỉ sau vài chữ tượng hình đầu tiên, lớp vỏ nghiên mực quanh Mặc Long đã bắt đầu phát sáng."
+        },
+        {
+          "speaker": "Trưởng Lão Nghiên Mực",
+          "text": "Hãy nhớ bí quyết của thư viện cổ: ôn đúng lúc sắp quên (viên vàng SRS) mới là phép màu giúp chữ ở lại mãi trong trí nhớ."
+        }
+      ],
+      "rewardNote": "Mở khóa khi thuộc từ 3 chữ trở lên."
+    },
+    {
+      "id": "ch03_dao_hoa_chi_am",
+      "order": 3,
+      "title": "Chương 3: Khúc Nhạc Dưới Tán Đào Hoa",
+      "speakerNpcId": "dao_hoa",
+      "unlockConditions": [
+        { "type": "min_stage", "petId": "maclong", "lv": 2 }
+      ],
+      "lines": [
+        {
+          "speaker": "Đào Hoa Tiên Tử",
+          "text": "Chúc mừng Tiểu Long Bút Lông đã chào đời! Cánh hoa đào Mặc Viên hôm nay rơi nhiều hơn hẳn để mừng bạn đó."
+        },
+        {
+          "speaker": "Đào Hoa Tiên Tử",
+          "text": "Phía đông sân trúc có một cổng mây phát sáng — khi sẵn sàng, hãy dẫn Mặc Long bước lên Vân Đỉnh Thư Viện gặp Thi Tiên Lý Bạch nhé!"
+        }
+      ],
+      "rewardNote": "Mở khóa khi Mặc Long tiến hóa lên Lv.2."
+    },
+    {
+      "id": "ch04_van_dinh_thi_tu",
+      "order": 4,
+      "title": "Chương 4: Gặp Thi Tiên Trên Vân Đỉnh",
+      "speakerNpcId": "ly_bach",
+      "unlockConditions": [
+        { "type": "visited_map", "mapId": "vandinh" }
+      ],
+      "lines": [
+        {
+          "speaker": "Thi Tiên Lý Bạch",
+          "text": "Ha ha! Quả nhiên có duyên mới bước chân lên được Vân Đỉnh Thư Viện trên tầng mây này!"
+        },
+        {
+          "speaker": "Thi Tiên Lý Bạch",
+          "text": "Ta và Cầm Thánh Bá Nha thường tụ họp nơi đây. Cứ chạm vào bọn ta bất cứ lúc nào để nghe ngâm thơ và cổ cầm giữa giờ học nhé."
+        }
+      ],
+      "rewardNote": "Mở khóa khi đặt chân lên Vân Đỉnh Thư Viện."
+    },
+    {
+      "id": "ch05_bi_mat_mac_than_long",
+      "order": 5,
+      "title": "Chương 5: Bí Mật Thái Cổ Mặc Thần Long",
+      "speakerNpcId": "mac_huong",
+      "unlockConditions": [
+        { "type": "min_stage", "petId": "maclong", "lv": 3 },
+        { "type": "visited_map", "mapId": "vandinh" }
+      ],
+      "lines": [
+        {
+          "speaker": "Mặc Hương Quận Chúa",
+          "text": "Thư Sinh Thanh Long đã hiện hình! Cổ thư ghi rằng khi Mặc Long đạt tới đỉnh cao Thái Cổ Mặc Thần Long, cả thế giới chữ Hán sẽ mở ra trước mắt người đồng hành."
+        },
+        {
+          "speaker": "Mặc Hương Quận Chúa",
+          "text": "Hãy giữ vững nhịp học đều đặn mỗi ngày — các vùng đất mới và linh thú tiếp theo đang chờ đón bạn ở chặng đường phía trước!"
+        }
+      ],
+      "rewardNote": "Mở khóa khi Mặc Long đạt Lv.3 và đã đến Vân Đỉnh."
+    }
+  ]
+}

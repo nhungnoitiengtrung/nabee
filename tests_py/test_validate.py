@@ -72,3 +72,31 @@ class TestValidateRepo(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestValidateNpcAndStory(unittest.TestCase):
+    def _clone_minimal(self, tmp: Path):
+        shutil.copytree(ROOT / "schemas", tmp / "schemas")
+        shutil.copytree(ROOT / "content", tmp / "content")
+
+    def test_detects_unknown_npc_map(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            self._clone_minimal(tmp)
+            npcs_file = tmp / "content/core/npcs.json"
+            data = json.loads(npcs_file.read_text(encoding="utf-8"))
+            data["npcs"][0]["mapId"] = "ghost_map"
+            npcs_file.write_text(json.dumps(data), encoding="utf-8")
+            errors, _ = validate_repo(tmp)
+            self.assertTrue(any("unknown mapId" in e for e in errors))
+
+    def test_detects_unknown_story_speaker(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            self._clone_minimal(tmp)
+            story_file = tmp / "content/core/story/world_story.json"
+            data = json.loads(story_file.read_text(encoding="utf-8"))
+            data["chapters"][0]["speakerNpcId"] = "unknown_npc"
+            story_file.write_text(json.dumps(data), encoding="utf-8")
+            errors, _ = validate_repo(tmp)
+            self.assertTrue(any("unknown speakerNpcId" in e for e in errors))

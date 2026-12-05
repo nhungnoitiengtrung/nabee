@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Nabee NPCs",
+  "type": "object",
+  "required": ["npcs"],
+  "properties": {
+    "npcs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "hanziTitle", "role", "mapId", "x", "y", "sprite", "portrait", "greeting", "tips"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "hanziTitle": { "type": "string", "minLength": 1 },
+          "role": { "type": "string", "minLength": 1 },
+          "mapId": { "type": "string", "minLength": 1 },
+          "x": { "type": "number", "minimum": 0, "maximum": 100 },
+          "y": { "type": "number", "minimum": 0, "maximum": 100 },
+          "sprite": { "type": "string", "minLength": 1 },
+          "portrait": { "type": "string", "minLength": 1 },
+          "greeting": { "type": "string", "minLength": 1 },
+          "tips": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "song": {
+            "type": "object",
+            "required": ["songId", "title", "lyricsSnippet", "missingFallback"],
+            "properties": {
+              "songId": { "type": "string", "minLength": 1 },
+              "title": { "type": "string", "minLength": 1 },
+              "lyricsSnippet": { "type": "string", "minLength": 1 },
+              "missingFallback": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

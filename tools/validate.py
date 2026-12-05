@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-tools/validate.py — S09/S29: Content Schema, Duplicate ID, Portal Graph, Asset & Secret Validator
+tools/validate.py — S09/S29/S36: Content Schema, Duplicate ID, Portal Graph, NPC/Story, Asset & Secret Validator
 """
 import json
 import sys
@@ -24,7 +24,7 @@ def _load_json(path: Path):
 
 def validate_repo(root_dir: Path):
     errors = []
-    stats = {"packs": 0, "item_files": 0, "items": 0, "maps": 0, "pets": 0}
+    stats = {"packs": 0, "item_files": 0, "items": 0, "maps": 0, "pets": 0, "npcs": 0, "chapters": 0}
 
     # 1. Secret leak scan
     for p in root_dir.rglob("*"):
@@ -96,6 +96,7 @@ def validate_repo(root_dir: Path):
                     errors.append(f"Empty 0-byte audio file: {mp3.relative_to(root_dir).as_posix()}")
 
     # 4. Validate maps.json + portal graph + bg assets (if present)
+    map_ids = set()
     maps_path = root_dir / "content/core/maps.json"
     maps_schema_path = root_dir / "schemas/maps.schema.json"
     if maps_path.exists() and maps_schema_path.exists():
@@ -130,6 +131,48 @@ def validate_repo(root_dir: Path):
             except (Exception, ValidationError) as e:
                 errors.append(f"Invalid {pet_file.name}: {e}")
 
+    # 6. Validate npcs.json + sprite/portrait assets + mapId references (if present)
+    npc_ids = set()
+    npcs_path = root_dir / "content/core/npcs.json"
+    npcs_schema_path = root_dir / "schemas/npcs.schema.json"
+    if npcs_path.exists() and npcs_schema_path.exists():
+        try:
+            npcs_data = _load_json(npcs_path)
+            validate(instance=npcs_data, schema=_load_json(npcs_schema_path))
+            for npc in npcs_data.get("npcs", []):
+                nid = npc["id"]
+                if nid in npc_ids:
+                    errors.append(f"Duplicate NPC id '{nid}' in content/core/npcs.json")
+                npc_ids.add(nid)
+                stats["npcs"] += 1
+                if map_ids and npc["mapId"] not in map_ids:
+                    errors.append(f"NPC '{nid}' references unknown mapId '{npc['mapId']}'")
+                if not (root_dir / npc["sprite"]).exists():
+                    errors.append(f"Missing NPC sprite for '{nid}': {npc['sprite']}")
+                if not (root_dir / npc["portrait"]).exists():
+                    errors.append(f"Missing NPC portrait for '{nid}': {npc['portrait']}")
+        except (Exception, ValidationError) as e:
+            errors.append(f"Invalid content/core/npcs.json: {e}")
+
+    # 7. Validate story/world_story.json + speakerNpcId references (if present)
+    story_path = root_dir / "content/core/story/world_story.json"
+    story_schema_path = root_dir / "schemas/story.schema.json"
+    if story_path.exists() and story_schema_path.exists():
+        try:
+            story_data = _load_json(story_path)
+            validate(instance=story_data, schema=_load_json(story_schema_path))
+            seen_ch = set()
+            for ch in story_data.get("chapters", []):
+                cid = ch["id"]
+                if cid in seen_ch:
+                    errors.append(f"Duplicate chapter id '{cid}' in world_story.json")
+                seen_ch.add(cid)
+                stats["chapters"] += 1
+                if npc_ids and ch["speakerNpcId"] not in npc_ids:
+                    errors.append(f"Story chapter '{cid}' references unknown speakerNpcId '{ch['speakerNpcId']}'")
+        except (Exception, ValidationError) as e:
+            errors.append(f"Invalid content/core/story/world_story.json: {e}")
+
     return errors, stats
 
 
@@ -143,7 +186,8 @@ def main():
         sys.exit(1)
     print(
         f"OK: Validated {stats['packs']} pack(s), {stats['item_files']} item file(s), "
-        f"{stats['items']} item(s), {stats['maps']} map(s), {stats['pets']} pet(s)."
+        f"{stats['items']} item(s), {stats['maps']} map(s), {stats['pets']} pet(s), "
+        f"{stats['npcs']} npc(s), {stats['chapters']} chapter(s)."
     )
 
 

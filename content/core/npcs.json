@@ -1,0 +1,113 @@
+{
+  "npcs": [
+    {
+      "id": "nabee",
+      "name": "Cô Nhung (Nabee)",
+      "hanziTitle": "娜比院長",
+      "role": "Chủ Học Viện Nabee",
+      "mapId": "macvien",
+      "x": 20,
+      "y": 68,
+      "sprite": "content/core/assets/npcs/npc_nabee.webp",
+      "portrait": "content/core/assets/npcs/npc_nabee.webp",
+      "greeting": "Chào mừng bạn đến Mặc Viên! Mỗi ngày chỉ cần nuôi Mặc Long vài chữ, nhớ lâu hơn học nhồi nhét nhiều đó!",
+      "tips": [
+        "Viên màu vàng là chữ đến hạn ôn SRS — ưu tiên chạm trước để không quên nhé.",
+        "Bạn có thể đổi Phồn thể / Giản thể hoặc bật 注音 (Chú âm Đài Loan) ngay trên thanh công cụ.",
+        "Học đủ 8 từ/giờ Mặc Long sẽ nghỉ tiêu hóa để não bạn kịp khắc sâu mặt chữ."
+      ]
+    },
+    {
+      "id": "truong_lao",
+      "name": "Trưởng Lão Nghiên Mực",
+      "hanziTitle": "墨硯長老",
+      "role": "Người Giữ Thư Viện Cổ",
+      "mapId": "macvien",
+      "x": 76,
+      "y": 54,
+      "sprite": "content/core/assets/npcs/npc_truong_lao.webp",
+      "portrait": "content/core/assets/npcs/portrait_truong_lao.webp",
+      "greeting": "Khà khà! Chữ Hán vốn vẽ từ hình dáng thiên nhiên — nhìn thấy núi (山), nước (水), lửa (火) là nhớ cả đời!",
+      "tips": [
+        "Đừng sợ trả lời sai — hệ thống sẽ đưa chữ đó về Box 1 để bạn gặp lại ngay cho tới khi thuộc.",
+        "Lên tới Box 3, chữ sẽ kiểm tra nghe phát âm hoặc chọn Pinyin để bạn nhớ cả âm lẫn nghĩa."
+      ]
+    },
+    {
+      "id": "dao_hoa",
+      "name": "Đào Hoa Tiên Tử",
+      "hanziTitle": "桃花仙子",
+      "role": "Tứ Đại Mỹ Nhân • Mặc Viên",
+      "mapId": "macvien",
+      "x": 38,
+      "y": 46,
+      "sprite": "content/core/assets/npcs/npc_dao_hoa.webp",
+      "portrait": "content/core/assets/npcs/portrait_dao_hoa.webp",
+      "greeting": "Dưới tán hoa đào Mặc Viên, đọc to theo giọng mẫu 0.8x sẽ giúp thanh điệu tiếng Trung mượt như thơ vậy!",
+      "tips": [
+        "Mẹo hay: Bật nút 0.8x Chậm khi mới làm quen thanh 3 và thanh 4.",
+        "Đạt 40 EXP là Trứng Nghiên Mực sẽ nở thành Tiểu Long Bút Lông đó!"
+      ]
+    },
+    {
+      "id": "ly_bach",
+      "name": "Thi Tiên Lý Bạch",
+      "hanziTitle": "詩仙李白",
+      "role": "Thi Sĩ Vân Đỉnh",
+      "mapId": "vandinh",
+      "x": 24,
+      "y": 64,
+      "sprite": "content/core/assets/npcs/npc_ly_bach.webp",
+      "portrait": "content/core/assets/npcs/portrait_ly_bach.webp",
+      "greeting": "Ha ha! Lên tới Vân Đỉnh rồi sao? Có muốn nghe ta ngâm một khúc Tĩnh Dạ Tư không?",
+      "tips": [
+        "Trên mây gió mát, ôn lại những chữ đã học sẽ nhận thêm điểm thưởng ôn tập SRS!",
+        "Đọc thơ Đường bằng chữ Hán gốc sẽ thấy vần điệu hay gấp bội."
+      ],
+      "song": {
+        "songId": "ly_bach_tinh_da_tu",
+        "title": "Tĩnh Dạ Tư (靜夜思)",
+        "lyricsSnippet": "床前明月光，疑是地上霜。舉頭望明月，低頭思故鄉。",
+        "missingFallback": "Khụ khụ... Ta uống lố mất ba chén rượu trăng nên quên mang đĩa nhạc MP3 rồi! Cô Nhung up file ly_bach_tinh_da_tu.mp3 lên là ta hát vang Vân Đỉnh ngay!"
+      }
+    },
+    {
+      "id": "ba_nha",
+      "name": "Cầm Thánh Bá Nha",
+      "hanziTitle": "琴聖伯牙",
+      "role": "Nghệ Sĩ Cổ Cầm",
+      "mapId": "vandinh",
+      "x": 76,
+      "y": 62,
+      "sprite": "content/core/assets/npcs/npc_ba_nha.webp",
+      "portrait": "content/core/assets/npcs/portrait_ba_nha.webp",
+      "greeting": "Tiếng đàn gặp tri âm, chữ Hán gặp người chăm. Ngồi xuống nghe một khúc cổ cầm thư giãn nhé!",
+      "tips": [
+        "Mỗi chuỗi ngày học liên tiếp (Streak) giúp bạn giữ thói quen cực kỳ bền vững.",
+        "Chạm vào cổng dịch chuyển bên trái bất cứ lúc nào để quay về Mặc Viên."
+      ],
+      "song": {
+        "songId": "ba_nha_cao_son",
+        "title": "Cao Sơn Lưu Thủy (高山流水)",
+        "lyricsSnippet": "巍巍乎志在高山，洋洋乎志在流水。",
+        "missingFallback": "Ấy chết, dây đàn cổ cầm vừa đứt mất một sợi! Đợi cô Nhung gửi bản thu ba_nha_cao_son.mp3 vào kho nhạc là ta tấu ngay một khúc tặng bạn!"
+      }
+    },
+    {
+      "id": "mac_huong",
+      "name": "Mặc Hương Quận Chúa",
+      "hanziTitle": "墨香郡主",
+      "role": "Tứ Đại Mỹ Nhân • Vân Đỉnh",
+      "mapId": "vandinh",
+      "x": 52,
+      "y": 46,
+      "sprite": "content/core/assets/npcs/npc_mac_huong.webp",
+      "portrait": "content/core/assets/npcs/portrait_mac_huong.webp",
+      "greeting": "Nghe nói Mặc Long của bạn đang tiến bộ từng ngày. Truyền thuyết về Thái Cổ Mặc Thần Long chỉ mở ra cho người bền bỉ nhất.",
+      "tips": [
+        "Mỗi khi Mặc Long tiến hóa hoặc bạn khám phá bản đồ mới, hãy mở Sổ Cốt Truyện để đọc chương mới nhé.",
+        "Liên kết tài khoản Google hoặc sao chép chuỗi sao lưu để giữ tiến độ an toàn trên mọi thiết bị."
+      ]
+    }
+  ]
+}
