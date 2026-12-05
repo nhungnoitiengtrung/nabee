@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-tools/validate.py — S09: Content Schema, Duplicate ID & Secret Leak Validator
+tools/validate.py — S09/S29: Content Schema, Duplicate ID, Portal Graph, Asset & Secret Validator
 """
 import json
 import sys
@@ -24,7 +24,7 @@ def _load_json(path: Path):
 
 def validate_repo(root_dir: Path):
     errors = []
-    stats = {"packs": 0, "item_files": 0, "items": 0}
+    stats = {"packs": 0, "item_files": 0, "items": 0, "maps": 0, "pets": 0}
 
     # 1. Secret leak scan
     for p in root_dir.rglob("*"):
@@ -39,7 +39,7 @@ def validate_repo(root_dir: Path):
                 if marker in text:
                     errors.append(f"SECURITY: Possible private key found in {rel}")
 
-    # 2. Load schemas
+    # 2. Load core schemas
     try:
         pack_schema = _load_json(root_dir / "schemas/pack.schema.json")
         items_schema = _load_json(root_dir / "schemas/items.schema.json")
@@ -47,7 +47,7 @@ def validate_repo(root_dir: Path):
         errors.append(f"Missing or invalid schema file: {e}")
         return errors, stats
 
-    # 3. Validate all content/*/pack.json and referenced item files
+    # 3. Validate content/*/pack.json and referenced item files
     content_dir = root_dir / "content"
     pack_files = sorted(content_dir.glob("*/pack.json")) if content_dir.exists() else []
     if not pack_files:
@@ -88,12 +88,47 @@ def validate_repo(root_dir: Path):
                     seen_item_ids[iid] = item_rel
                     stats["items"] += 1
 
-        # 4. Check 0-byte audio files inside pack
+        # Check 0-byte audio files
         audio_dir = pack_dir / "audio"
         if audio_dir.exists():
             for mp3 in sorted(audio_dir.rglob("*.mp3")):
                 if mp3.stat().st_size == 0:
                     errors.append(f"Empty 0-byte audio file: {mp3.relative_to(root_dir).as_posix()}")
+
+    # 4. Validate maps.json + portal graph + bg assets (if present)
+    maps_path = root_dir / "content/core/maps.json"
+    maps_schema_path = root_dir / "schemas/maps.schema.json"
+    if maps_path.exists() and maps_schema_path.exists():
+        try:
+            maps_data = _load_json(maps_path)
+            validate(instance=maps_data, schema=_load_json(maps_schema_path))
+            map_ids = set(maps_data["maps"].keys())
+            if maps_data["defaultMapId"] not in map_ids:
+                errors.append(f"defaultMapId '{maps_data['defaultMapId']}' not in maps")
+            for mid, mobj in maps_data["maps"].items():
+                stats["maps"] += 1
+                if not (root_dir / mobj["bg"]).exists():
+                    errors.append(f"Missing map bg asset for '{mid}': {mobj['bg']}")
+                for portal in mobj.get("portals", []):
+                    if portal["targetMap"] not in map_ids:
+                        errors.append(f"Broken portal in map '{mid}': targetMap '{portal['targetMap']}' not found")
+        except (Exception, ValidationError) as e:
+            errors.append(f"Invalid content/core/maps.json: {e}")
+
+    # 5. Validate pets/*.json + sprite assets (if present)
+    pets_schema_path = root_dir / "schemas/pets.schema.json"
+    if pets_schema_path.exists():
+        pets_schema = _load_json(pets_schema_path)
+        for pet_file in sorted((root_dir / "content/core/pets").glob("*.json")) if (root_dir / "content/core/pets").exists() else []:
+            try:
+                pdata = _load_json(pet_file)
+                validate(instance=pdata, schema=pets_schema)
+                stats["pets"] += 1
+                for st in pdata.get("stages", []):
+                    if not (root_dir / st["sprite"]).exists():
+                        errors.append(f"Missing pet sprite in {pet_file.name}: {st['sprite']}")
+            except (Exception, ValidationError) as e:
+                errors.append(f"Invalid {pet_file.name}: {e}")
 
     return errors, stats
 
@@ -107,8 +142,8 @@ def main():
             print("  -", err)
         sys.exit(1)
     print(
-        f"OK: Validated {stats['packs']} pack(s), "
-        f"{stats['item_files']} item file(s), {stats['items']} learning item(s)."
+        f"OK: Validated {stats['packs']} pack(s), {stats['item_files']} item file(s), "
+        f"{stats['items']} item(s), {stats['maps']} map(s), {stats['pets']} pet(s)."
     )
 
 

@@ -55,5 +55,20 @@ class TestValidateRepo(unittest.TestCase):
             self.assertTrue(any("SECURITY:" in e for e in errors))
 
 
+
+    def test_detects_broken_map_portal(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            self._clone_minimal(tmp)
+            maps_file = tmp / "content/core/maps.json"
+            data = json.loads(maps_file.read_text(encoding="utf-8"))
+            data["maps"]["macvien"]["portals"].append({
+                "x": 50, "y": 50, "targetMap": "nonexistent_map", "label": "Broken"
+            })
+            maps_file.write_text(json.dumps(data), encoding="utf-8")
+            errors, _ = validate_repo(tmp)
+            self.assertTrue(any("Broken portal" in e for e in errors))
+
+
 if __name__ == "__main__":
     unittest.main()

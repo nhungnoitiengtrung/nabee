@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Nabee World Maps Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "defaultMapId",
+    "maps"
+  ],
+  "properties": {
+    "defaultMapId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "maps": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "bg",
+          "walkBounds",
+          "topicWeights",
+          "portals"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "subtitle": {
+            "type": "string"
+          },
+          "bg": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fxPreset": {
+            "type": "string"
+          },
+          "walkBounds": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "minX",
+              "maxX",
+              "minY",
+              "maxY"
+            ],
+            "properties": {
+              "minX": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "maxX": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "minY": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "maxY": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              }
+            }
+          },
+          "topicWeights": {
+            "type": "object",
+            "minProperties": 1,
+            "additionalProperties": {
+              "type": "number",
+              "minimum": 0
+            }
+          },
+          "portals": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "x",
+                "y",
+                "targetMap",
+                "label"
+              ],
+              "properties": {
+                "x": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "y": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "targetMap": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "label": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

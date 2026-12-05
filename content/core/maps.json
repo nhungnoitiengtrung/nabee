@@ -1,0 +1,51 @@
+{
+  "defaultMapId": "macvien",
+  "maps": {
+    "macvien": {
+      "name": "Mặc Viên Cổ Tự",
+      "subtitle": "Sân trúc cổ kính • Luyện chữ tượng hình HSK 1",
+      "bg": "content/core/assets/maps/macvien.webp",
+      "fxPreset": "ink_petals",
+      "walkBounds": {
+        "minX": 18,
+        "maxX": 82,
+        "minY": 44,
+        "maxY": 78
+      },
+      "topicWeights": {
+        "maclong": 1.0
+      },
+      "portals": [
+        {
+          "x": 86,
+          "y": 46,
+          "targetMap": "vandinh",
+          "label": "Lên Vân Đỉnh ↑"
+        }
+      ]
+    },
+    "vandinh": {
+      "name": "Vân Đỉnh Thư Viện",
+      "subtitle": "Thư viện trên mây • Chinh phục thành ngữ & chiết tự",
+      "bg": "content/core/assets/maps/vandinh.webp",
+      "fxPreset": "cloud_sparkles",
+      "walkBounds": {
+        "minX": 18,
+        "maxX": 82,
+        "minY": 50,
+        "maxY": 80
+      },
+      "topicWeights": {
+        "maclong": 1.0
+      },
+      "portals": [
+        {
+          "x": 14,
+          "y": 54,
+          "targetMap": "macvien",
+          "label": "← Về Mặc Viên"
+        }
+      ]
+    }
+  }
+}

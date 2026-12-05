@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Nabee Pet Definition Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "hanziName",
+    "sfxTheme",
+    "stages",
+    "skins"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hanziName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sfxTheme": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "lv",
+          "name",
+          "hanziName",
+          "rank",
+          "sprite",
+          "minTotalExp"
+        ],
+        "properties": {
+          "lv": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "hanziName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "rank": {
+            "type": "string"
+          },
+          "sprite": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fxPreset": {
+            "type": "string"
+          },
+          "minTotalExp": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "skins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "sprite",
+          "unlock"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "sprite": {
+            "type": "string"
+          },
+          "fxPreset": {
+            "type": "string"
+          },
+          "unlock": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  }
+}
