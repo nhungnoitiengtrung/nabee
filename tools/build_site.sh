@@ -12,7 +12,7 @@ for dir in css js content assets; do
   fi
 done
 
-for file in index.html play.html privacy.html; do
+for file in index.html play.html privacy.html verify.html; do
   if [ -f "$file" ]; then
     cp "$file" "$OUT_DIR/$file"
   fi

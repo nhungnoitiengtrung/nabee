@@ -1,4 +1,4 @@
-// js/main.js — S45: Composition Root (Phases 1–5: Core, Cloud, World 2D, NPC/Story, Quests/Cosmetics)
+// js/main.js — S50: Composition Root (Phases 1–6: Core, Cloud, World 2D, NPC/Story, Quests/Cosmetics, Boss Arena)
 import { createGame } from './core/kernel.js';
 import { createContentLoader } from './data/loader.js';
 import { createSrsPlugin } from './domain/srs.js';
@@ -27,6 +27,7 @@ import { mountQuizUI } from './ui/quiz.js';
 import { mountAuthModal } from './ui/auth-modal.js';
 import { mountNpcAndStoryUI } from './ui/dialogue-modal.js';
 import { mountQuestsAndWardrobeUI } from './ui/quests-modal.js';
+import { mountBossArenaUI } from './ui/boss-modal.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -53,14 +54,15 @@ async function boot() {
 
   const storage = createStorageService();
   const bust = Date.now();
-  const [config, mapsConfig, petConfig, npcsData, storyData, questsData, cosmeticsData] = await Promise.all([
+  const [config, mapsConfig, petConfig, npcsData, storyData, questsData, cosmeticsData, bossesData] = await Promise.all([
     fetchJson(`./content/core/config.json?t=${bust}`).catch(() => ({})),
     fetchJson(`./content/core/maps.json?t=${bust}`),
     fetchJson(`./content/core/pets/maclong.json?t=${bust}`),
     fetchJson(`./content/core/npcs.json?t=${bust}`).catch(() => ({ npcs: [] })),
     fetchJson(`./content/core/story/world_story.json?t=${bust}`).catch(() => ({ chapters: [] })),
     fetchJson(`./content/core/quests.json?t=${bust}`).catch(() => ({ quests: [] })),
-    fetchJson(`./content/core/cosmetics.json?t=${bust}`).catch(() => ({ cosmetics: [] }))
+    fetchJson(`./content/core/cosmetics.json?t=${bust}`).catch(() => ({ cosmetics: [] })),
+    fetchJson(`./content/core/bosses.json?t=${bust}`).catch(() => ({ bosses: [] }))
   ]);
 
   const supaClient = await initOptionalSupabase(config);
@@ -84,15 +86,14 @@ async function boot() {
   await loader.loadAll(game);
 
   const audio = createAudioService({ getAudioUrl: (kind, id) => loader.getAudioUrl(kind, id) });
-  const session = createStudySession(game, {
-    config,
-    env: { hasAudio: (id) => loader.hasAudio('vocab', id), hasChineseTts: audio.hasChineseTts() }
-  });
+  const env = { hasAudio: (id) => loader.hasAudio('vocab', id), hasChineseTts: audio.hasChineseTts() };
+  const session = createStudySession(game, { config, env });
 
   const allNpcs = npcsData.npcs || [];
   const allChapters = storyData.chapters || [];
   const allQuests = questsData.quests || [];
   const allCosmetics = cosmeticsData.cosmetics || [];
+  const allBosses = bossesData.bosses || [];
 
   let fx = null;
   let lastStageLv = resolveStageForExp(petConfig.stages, game.state.rewards?.totalExp || 0).stage.lv;
@@ -101,7 +102,6 @@ async function boot() {
     onTap: (px, py) => fx?.spawnRipple(px, py),
     onMove: (pos) => { game.state.world = { ...(game.state.world || {}), petX: pos.x, petY: pos.y }; }
   });
-
   fx = createFxCanvas(stage.layers.fxCanvas, game);
   fx.start();
 
@@ -112,21 +112,13 @@ async function boot() {
   const quiz = mountQuizUI({ game, session, audio, storage, onWorldRefresh: () => refreshWorld(false) });
 
   const npcStoryUI = mountNpcAndStoryUI({
-    game,
-    chapters: allChapters,
-    petConfig,
+    game, chapters: allChapters, petConfig, storage,
     getSongUrl: (songId) => loader.getAudioUrl('song', songId),
-    storage,
     onStoryUpdated: () => renderBadgesAndNpcs()
   });
 
   const questsUI = mountQuestsAndWardrobeUI({
-    game,
-    quests: allQuests,
-    cosmetics: allCosmetics,
-    npcs: allNpcs,
-    petConfig,
-    storage,
+    game, quests: allQuests, cosmetics: allCosmetics, npcs: allNpcs, petConfig, storage,
     onChanged: ({ claimedQuest }) => {
       quiz.renderStats();
       refreshWorld(false);
@@ -139,14 +131,26 @@ async function boot() {
     }
   });
 
+  const bossUI = mountBossArenaUI({
+    game, bosses: allBosses, npcs: allNpcs, petConfig, env, storage,
+    onBossUpdated: ({ boss, result }) => {
+      quiz.renderStats();
+      refreshWorld(false);
+      if (result?.passed) {
+        stage.celebrate();
+        const pos = stage.getPetScreenPos();
+        fx.spawnBurst(pos.x, pos.y, 30, ['#fbbf24', '#fde68a', '#34d399', '#ffffff']);
+        stage.say(`🏆 Vượt ải ${boss.name}!`, 3500);
+      }
+    }
+  });
+
   const npcLayer = createNpcLayer(npcsEl, {
     onSelect: (npc) => { stage.moveTo(npc.x, npc.y); npcStoryUI.openNpc(npc); }
   });
-
   const orbLayer = createOrbLayer(stage.layers.orbs, {
     onSelect: (orb) => { stage.moveTo(orb.x, orb.y); quiz.openModal(orb.itemId); }
   });
-
   const portalLayer = createPortalLayer(stage.layers.portals, {
     onTravel: (portal) => {
       if (!mapsConfig.maps[portal.targetMap]) return;
@@ -174,25 +178,21 @@ async function boot() {
     }
     npcLayer.render(mapNpcs, unreadMap);
 
-    const btnStory = $('btnStoryBook');
-    if (btnStory) {
-      const n = npcStoryUI.getUnreadCount();
-      btnStory.textContent = n > 0 ? `📜 Cốt truyện (${n})` : '📜 Cốt truyện';
-      btnStory.classList.toggle('active', n > 0);
-    }
-    const btnQuests = $('btnQuests');
-    if (btnQuests) {
-      const qn = questsUI.getClaimableCount();
-      btnQuests.textContent = qn > 0 ? `🎯 Nhiệm vụ (${qn})` : '🎯 Nhiệm vụ';
-      btnQuests.classList.toggle('active', qn > 0);
-    }
+    const setBadge = (id, label, count) => {
+      const btn = $(id);
+      if (!btn) return;
+      btn.textContent = count > 0 ? `${label} (${count})` : label;
+      btn.classList.toggle('active', count > 0);
+    };
+    setBadge('btnStoryBook', '📜 Cốt truyện', npcStoryUI.getUnreadCount());
+    setBadge('btnQuests', '🎯 Nhiệm vụ', questsUI.getClaimableCount());
+    setBadge('btnBossArena', '⚔️ Đấu Boss', bossUI.getAvailableCount());
   }
 
   function refreshWorld(reloadMap = false) {
     const { data: map } = getActiveMap();
     const totalExp = game.state.rewards?.totalExp || 0;
     const evo = resolveStageForExp(petConfig.stages, totalExp);
-
     const { orbs, digestion } = generateMapOrbs({
       items: game.registry('item').all(),
       srsMap: game.state.srs || {},
@@ -213,12 +213,8 @@ async function boot() {
 
     const resting = !digestion.canLearnNew && orbs.every((o) => o.kind !== 'review');
     stage.setPet({
-      sprite: evo.stage.sprite,
-      name: petConfig.name,
-      stageName: evo.stage.name,
-      rank: evo.stage.rank,
-      lv: evo.stage.lv,
-      resting
+      sprite: evo.stage.sprite, name: petConfig.name,
+      stageName: evo.stage.name, rank: evo.stage.rank, lv: evo.stage.lv, resting
     });
     questsUI.applyPetCosmetics(stage.layers.pet);
 
@@ -258,6 +254,7 @@ async function boot() {
   $('btnQuickStudy')?.addEventListener('click', () => quiz.openModal());
   $('btnStoryBook')?.addEventListener('click', () => npcStoryUI.openStoryBook());
   $('btnQuests')?.addEventListener('click', () => questsUI.open('quests'));
+  $('btnBossArena')?.addEventListener('click', () => bossUI.open());
 
   mountAuthModal({
     game, auth, sync, os: metrics.getOs(),
@@ -265,7 +262,7 @@ async function boot() {
   });
 
   refreshWorld(true);
-  stage.say('Chạm viên chữ để học hoặc mở 🎯 Nhiệm vụ nhận hào quang nhé!', 3500);
+  stage.say('Chạm viên chữ để học, làm 🎯 Nhiệm vụ và khiêu chiến ⚔️ Đấu Boss nhé!', 3500);
 }
 
 boot().catch((err) => {

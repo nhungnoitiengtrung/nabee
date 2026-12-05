@@ -64,4 +64,4 @@
 - [x] **S47**: `js/domain/boss.js`, `tests/boss.test.js` (Logic mở khóa ải Boss, rút đề thi, HP Boss/tim & lưu kỷ lục)
 - [x] **S48**: `js/domain/voucher.js`, `tests/voucher.test.js`, `verify.html` (Mã chứng nhận & xác thực chữ ký số ECDSA P-256 công khai)
 - [x] **S49**: `js/ui/boss-modal.js`, `css/boss.css` (Giao diện Đấu Trường Boss & sao chép mã chứng nhận)
-- [ ] **S50**: Tích hợp Đấu Trường Boss & `verify.html` vào `index.html`, `js/main.js`, `tools/build_site.sh` (**Chốt `phase6-done`**)
+- [x] **S50**: Tích hợp Đấu Trường Boss & `verify.html` vào `index.html`, `js/main.js`, `tools/build_site.sh` (**Chốt `phase6-done`**)
