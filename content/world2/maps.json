@@ -1,0 +1,352 @@
+{
+  "title": "☁️ Bản Đồ Quần Đảo Vân Hải (HSK 2 / A2)",
+  "defaultMapId": "w2_vankieu",
+  "maps": {
+    "w2_vankieu": {
+      "name": "🚉 Ga Tàu Mây Vân Kiều",
+      "subtitle": "Giao thông • Hỏi đường • 離 / 往 (HSK 2 / A2)",
+      "bg": "content/world2/assets/maps/w2_vankieu.webp",
+      "fxPreset": "w2_cloud_rail",
+      "walkBounds": {
+        "minX": 12,
+        "maxX": 88,
+        "minY": 54,
+        "maxY": 88
+      },
+      "topicWeights": {
+        "w2_giaothong": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w2_camtu",
+          "label": "🛍️ Sang Phố Cẩm Tú →",
+          "x": 88,
+          "y": 74,
+          "requiresFlag": "w2_lh_1",
+          "lockedMessage": "🌫️ Sương Mù còn dày! Thắp sáng Hải Đăng #1 (28/40 từ Giao thông đạt 3 sao+) để mở tuyến tàu sang Phố Cẩm Tú nhé!"
+        }
+      ],
+      "lighthouse": {
+        "index": 1,
+        "masteryPct": 70,
+        "chapterId": "w2_ch24",
+        "challengeNpcId": "w2_thietvan"
+      },
+      "eventTags": [
+        "cloud_train"
+      ]
+    },
+    "w2_camtu": {
+      "name": "🛍️ Phố Thương Hội Cẩm Tú",
+      "subtitle": "Mua sắm • Mặc cả • 比 · 件/條/雙 (HSK 2 / A2)",
+      "bg": "content/world2/assets/maps/w2_camtu.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 12,
+        "maxX": 88,
+        "minY": 58,
+        "maxY": 88
+      },
+      "topicWeights": {
+        "w2_muasam": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w2_vankieu",
+          "label": "← 🚉 Về Ga Vân Kiều",
+          "x": 12,
+          "y": 74
+        },
+        {
+          "targetMap": "w2_tramay",
+          "label": "🧋 Sang Quán Trà Mây →",
+          "x": 88,
+          "y": 74,
+          "requiresFlag": "w2_lh_2",
+          "lockedMessage": "🌫️ Thắp sáng Hải Đăng #2 tại Phố Cẩm Tú (28/40 từ đạt 3 sao+) để mở Quán Trà Mây Chín Tầng!"
+        }
+      ],
+      "lighthouse": {
+        "index": 2,
+        "masteryPct": 70,
+        "chapterId": "w2_ch25",
+        "challengeNpcId": "w2_hoanuong"
+      },
+      "eventTags": [
+        "camtu_market"
+      ]
+    },
+    "w2_tramay": {
+      "name": "🧋 Quán Trà Mây Chín Tầng",
+      "subtitle": "Chặng 2 • Ẩm thực, Trà sữa & Gọi món (HSK 2 / A2)",
+      "bg": "content/world2/assets/maps/w2_tramay.webp",
+      "fxPreset": "w2_cloud_rail",
+      "walkBounds": {
+        "minX": 14,
+        "maxX": 86,
+        "minY": 64,
+        "maxY": 86
+      },
+      "topicWeights": {
+        "w2_amthuc": 1
+      },
+      "lighthouse": {
+        "index": 3,
+        "masteryPct": 70,
+        "chapterId": "w2_ch26",
+        "challengeNpcId": "w2_tranhuong"
+      },
+      "portals": [
+        {
+          "targetMap": "w2_camtu",
+          "label": "← Về Phố Cẩm Tú",
+          "x": 12,
+          "y": 76
+        },
+        {
+          "targetMap": "w2_suoinong",
+          "label": "♨️ Sang Làng Suối Khoáng →",
+          "x": 88,
+          "y": 76,
+          "requiresFlag": "w2_lh_3",
+          "lockedMessage": "🌫️ Thắp sáng Hải Đăng #3 tại Quán Trà Mây để mở Làng Suối Khoáng!"
+        }
+      ]
+    },
+    "w2_suoinong": {
+      "name": "♨️ Làng Suối Khoáng Vân Sơn",
+      "subtitle": "Chặng 2 • Thời tiết, Bốn mùa & Suối khoáng (HSK 2 / A2)",
+      "bg": "content/world2/assets/maps/w2_suoinong.webp",
+      "fxPreset": "ink_petals",
+      "walkBounds": {
+        "minX": 12,
+        "maxX": 88,
+        "minY": 69,
+        "maxY": 87
+      },
+      "topicWeights": {
+        "w2_thoitiet": 1
+      },
+      "lighthouse": {
+        "index": 4,
+        "masteryPct": 60,
+        "chapterId": "w2_ch27",
+        "challengeNpcId": "w2_onmy"
+      },
+      "portals": [
+        {
+          "targetMap": "w2_tramay",
+          "label": "← Về Quán Trà Mây",
+          "x": 12,
+          "y": 77
+        },
+        {
+          "targetMap": "w2_duocquan",
+          "label": "🌿 Sang Dược Quán Liên Hoa →",
+          "x": 88,
+          "y": 77,
+          "requiresFlag": "w2_lh_4",
+          "lockedMessage": "🌫️ Thắp sáng Hải Đăng #4 tại Làng Suối Khoáng để mở Dược Quán Liên Hoa!"
+        }
+      ]
+    },
+    "w2_duocquan": {
+      "name": "🌿 Dược Quán Liên Hoa",
+      "subtitle": "Chặng 3 • Sức khỏe, Khám bệnh & Dược Quán Đài Loan",
+      "bg": "content/world2/assets/maps/w2_duocquan.webp",
+      "fxPreset": "ink_petals",
+      "walkBounds": {
+        "minX": 14,
+        "maxX": 86,
+        "minY": 67,
+        "maxY": 87
+      },
+      "topicWeights": {
+        "w2_suckhoe": 1
+      },
+      "lighthouse": {
+        "index": 5,
+        "masteryPct": 70
+      },
+      "portals": [
+        {
+          "targetMap": "w2_suoinong",
+          "label": "← Về Làng Suối Khoáng",
+          "x": 12,
+          "y": 77
+        },
+        {
+          "targetMap": "w2_vodai",
+          "label": "🥋 Sang Võ Đài Vân Đỉnh →",
+          "x": 88,
+          "y": 77,
+          "requiresFlag": "w2_lh_5",
+          "lockedMessage": "🌫️ Thắp sáng Hải Đăng #5 tại Dược Quán Liên Hoa để mở Võ Đài Vân Đỉnh!"
+        }
+      ]
+    },
+    "w2_vodai": {
+      "name": "🥋 Võ Đài Vân Đỉnh",
+      "subtitle": "Chặng 3 • Thể thao, Sở thích & Lôi Đài Vân Đỉnh",
+      "bg": "content/world2/assets/maps/w2_vodai.webp",
+      "fxPreset": "w2_cloud_rail",
+      "walkBounds": {
+        "minX": 14,
+        "maxX": 86,
+        "minY": 62,
+        "maxY": 85
+      },
+      "topicWeights": {
+        "w2_thethao": 1
+      },
+      "lighthouse": {
+        "index": 6,
+        "masteryPct": 70
+      },
+      "portals": [
+        {
+          "targetMap": "w2_duocquan",
+          "label": "← Về Dược Quán Liên Hoa",
+          "x": 12,
+          "y": 76
+        },
+        {
+          "targetMap": "w2_nguyetlau",
+          "label": "🏮 Sang Phố Đêm Nguyệt Lâu →",
+          "x": 88,
+          "y": 76,
+          "requiresFlag": "w2_lh_6",
+          "lockedMessage": "🌫️ Thắp sáng Hải Đăng #6 tại Võ Đài Vân Đỉnh để mở Phố Đêm Nguyệt Lâu!"
+        }
+      ]
+    },
+    "w2_nguyetlau": {
+      "name": "🏮 Phố Đêm Nguyệt Lâu",
+      "subtitle": "Chặng 4 • Lễ hội, Hẹn gặp & Phố Đêm Nguyệt Lâu",
+      "bg": "content/world2/assets/maps/w2_nguyetlau.webp",
+      "fxPreset": "w2_cloud_rail",
+      "walkBounds": {
+        "minX": 12,
+        "maxX": 88,
+        "minY": 68,
+        "maxY": 87
+      },
+      "topicWeights": {
+        "w2_lehoi": 1
+      },
+      "lighthouse": {
+        "index": 7,
+        "masteryPct": 70
+      },
+      "portals": [
+        {
+          "targetMap": "w2_vodai",
+          "label": "← Về Võ Đài Vân Đỉnh",
+          "x": 12,
+          "y": 77
+        },
+        {
+          "targetMap": "w2_thuvien",
+          "label": "📚 Sang Đại Thư Viện →",
+          "x": 88,
+          "y": 77,
+          "requiresFlag": "w2_lh_7",
+          "lockedMessage": "🌫️ Thắp sáng Hải Đăng #7 tại Phố Đêm Nguyệt Lâu để mở Đại Thư Viện Tinh Tượng!"
+        }
+      ]
+    },
+    "w2_thuvien": {
+      "name": "📚 Đại Thư Viện Tinh Tượng",
+      "subtitle": "Chặng 5 • Học tập, Công việc & Kế hoạch",
+      "bg": "content/world2/assets/maps/w2_thuvien.webp",
+      "fxPreset": "w2_cloud_rail",
+      "walkBounds": {
+        "minX": 14,
+        "maxX": 86,
+        "minY": 66,
+        "maxY": 87
+      },
+      "topicWeights": {
+        "w2_congviec": 1
+      },
+      "lighthouse": {
+        "index": 8,
+        "masteryPct": 70
+      },
+      "portals": [
+        {
+          "targetMap": "w2_nguyetlau",
+          "label": "← Về Phố Đêm Nguyệt Lâu",
+          "x": 12,
+          "y": 77
+        },
+        {
+          "targetMap": "w2_hoapho",
+          "label": "🎡 Sang Đại Lộ Hoa Đăng →",
+          "x": 88,
+          "y": 77,
+          "requiresFlag": "w2_lh_8",
+          "lockedMessage": "🌫️ Thắp sáng Hải Đăng #8 tại Đại Thư Viện để mở Đại Lộ Hoa Đăng!"
+        }
+      ]
+    },
+    "w2_hoapho": {
+      "name": "🎡 Đại Lộ Hoa Đăng & Vòng Quay",
+      "subtitle": "Chặng 5 • Du lịch, Giải trí & Cảm xúc",
+      "bg": "content/world2/assets/maps/w2_hoapho.webp",
+      "fxPreset": "ink_petals",
+      "walkBounds": {
+        "minX": 14,
+        "maxX": 86,
+        "minY": 67,
+        "maxY": 87
+      },
+      "topicWeights": {
+        "w2_dulich": 1
+      },
+      "lighthouse": {
+        "index": 9,
+        "masteryPct": 70
+      },
+      "portals": [
+        {
+          "targetMap": "w2_thuvien",
+          "label": "← Về Đại Thư Viện",
+          "x": 12,
+          "y": 77
+        },
+        {
+          "targetMap": "w2_daikhao",
+          "label": "👑 Lên Thiên Cung Đại Khảo →",
+          "x": 88,
+          "y": 77,
+          "requiresFlag": "w2_lh_9",
+          "lockedMessage": "🌫️ Thắp sáng đủ 9 ngọn Hải Đăng Vân Hải để mở Thiên Cung Đại Khảo!"
+        }
+      ]
+    },
+    "w2_daikhao": {
+      "name": "👑 Thiên Cung Đại Khảo Vân Hải",
+      "subtitle": "Chung Kết • Điện Khảo Thí Tổng Hợp HSK 2 / TOCFL A2",
+      "bg": "content/world2/assets/maps/w2_daikhao.webp",
+      "fxPreset": "w2_cloud_rail",
+      "walkBounds": {
+        "minX": 14,
+        "maxX": 86,
+        "minY": 66,
+        "maxY": 87
+      },
+      "topicWeights": {
+        "w2_daikhao": 1
+      },
+      "portals": [
+        {
+          "targetMap": "w2_hoapho",
+          "label": "← Về Đại Lộ Hoa Đăng",
+          "x": 12,
+          "y": 77
+        }
+      ]
+    }
+  }
+}

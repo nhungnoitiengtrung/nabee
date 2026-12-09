@@ -1,0 +1,902 @@
+{
+  "fileId": "w2_giaothong",
+  "topic": "w2_giaothong",
+  "examTag": "HSK2",
+  "items": [
+    {
+      "id": "w2_jieyun",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "捷運",
+      "simp": "捷运",
+      "pinyin": "jiéyùn",
+      "zhuyin": "ㄐㄧㄝˊ ㄩㄣˋ",
+      "meaning": "Tàu điện ngầm (Đài Loan)",
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      },
+      "example": {
+        "trad": "坐捷運很方便。",
+        "simp": "坐捷运很方便。",
+        "pinyin": "Zuò jiéyùn hěn fāngbiàn.",
+        "meaning": "Đi tàu điện ngầm rất tiện lợi."
+      }
+    },
+    {
+      "id": "w2_chidao",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "遲到",
+      "simp": "迟到",
+      "pinyin": "chídào",
+      "zhuyin": "ㄔˊ ㄉㄠˋ",
+      "meaning": "Đến muộn, trễ giờ",
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      },
+      "example": {
+        "trad": "快走吧，我們要遲到了！",
+        "simp": "快走吧，我们要迟到了！",
+        "pinyin": "Kuài zǒu ba, wǒmen yào chídào le!",
+        "meaning": "Đi nhanh thôi, chúng ta sắp trễ rồi!"
+      }
+    },
+    {
+      "id": "w2_zoulu",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "走路",
+      "simp": "走路",
+      "pinyin": "zǒulù",
+      "zhuyin": "ㄗㄡˇ ㄌㄨˋ",
+      "meaning": "Đi bộ",
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      },
+      "example": {
+        "trad": "我喜歡走路去公園。",
+        "simp": "我喜欢走路去公园。",
+        "pinyin": "Wǒ xǐhuan zǒulù qù gōngyuán.",
+        "meaning": "Tôi thích đi bộ tới công viên."
+      }
+    },
+    {
+      "id": "w2_kaiche",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "開車",
+      "simp": "开车",
+      "pinyin": "kāichē",
+      "zhuyin": "ㄎㄞ ㄔㄜ",
+      "meaning": "Lái xe; tàu/xe khởi hành",
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      },
+      "example": {
+        "trad": "爸爸每天開車上班。",
+        "simp": "爸爸每天开车上班。",
+        "pinyin": "Bàba měitiān kāichē shàngbān.",
+        "meaning": "Bố mỗi ngày lái xe đi làm."
+      }
+    },
+    {
+      "id": "w2_qiche",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "騎車",
+      "simp": "骑车",
+      "pinyin": "qíchē",
+      "zhuyin": "ㄑㄧˊ ㄔㄜ",
+      "meaning": "Đi xe đạp / xe máy",
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      },
+      "example": {
+        "trad": "在台北騎車很方便。",
+        "simp": "在台北骑车很方便。",
+        "pinyin": "Zài Táiběi qíchē hěn fāngbiàn.",
+        "meaning": "Ở Đài Bắc đi xe máy/đạp rất tiện."
+      }
+    },
+    {
+      "id": "w2_zuoche",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "坐車",
+      "simp": "坐车",
+      "pinyin": "zuòchē",
+      "zhuyin": "ㄗㄨㄛˋ ㄔㄜ",
+      "meaning": "Đi xe (ngồi xe)",
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      },
+      "example": {
+        "trad": "我們一起坐車去吧。",
+        "simp": "我们一起坐车去吧。",
+        "pinyin": "Wǒmen yìqǐ zuòchē qù ba.",
+        "meaning": "Chúng ta cùng đi xe tới đó nhé."
+      }
+    },
+    {
+      "id": "w2_qingchu",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "清楚",
+      "simp": "清楚",
+      "pinyin": "qīngchǔ",
+      "zhuyin": "ㄑㄧㄥ ㄔㄨˇ",
+      "meaning": "Rõ ràng",
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      },
+      "example": {
+        "trad": "地圖寫得很清楚。",
+        "simp": "地图写得很清楚。",
+        "pinyin": "Dìtú xiě de hěn qīngchǔ.",
+        "meaning": "Bản đồ ghi rất rõ ràng."
+      },
+      "pinyinSimp": "qīngchu"
+    },
+    {
+      "id": "w2_fangbian",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "方便",
+      "simp": "方便",
+      "pinyin": "fāngbiàn",
+      "zhuyin": "ㄈㄤ ㄅㄧㄢˋ",
+      "meaning": "Thuận tiện, tiện lợi",
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      },
+      "example": {
+        "trad": "這裡的交通非常方便。",
+        "simp": "这里的交通非常方便。",
+        "pinyin": "Zhèlǐ de jiāotōng fēicháng fāngbiàn.",
+        "meaning": "Giao thông ở đây vô cùng thuận tiện."
+      }
+    },
+    {
+      "id": "w2_anquan",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "安全",
+      "simp": "安全",
+      "pinyin": "ānquán",
+      "zhuyin": "ㄢ ㄑㄩㄢˊ",
+      "meaning": "An toàn",
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      },
+      "example": {
+        "trad": "祝你一路安全！",
+        "simp": "祝你一路安全！",
+        "pinyin": "Zhù nǐ yílù ānquán!",
+        "meaning": "Chúc bạn thượng lộ bình an!"
+      }
+    },
+    {
+      "id": "w2_lvxing",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "旅行",
+      "simp": "旅行",
+      "pinyin": "lǚxíng",
+      "zhuyin": "ㄌㄩˇ ㄒㄧㄥˊ",
+      "meaning": "Du lịch, chuyến đi",
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      },
+      "example": {
+        "trad": "今年夏天我想去台灣旅行。",
+        "simp": "今年夏天我想去台湾旅行。",
+        "pinyin": "Jīnnián xiàtiān wǒ xiǎng qù Táiwān lǚxíng.",
+        "meaning": "Mùa hè năm nay tôi muốn đi du lịch Đài Loan."
+      }
+    },
+    {
+      "id": "w2_gaotie",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "高鐵",
+      "simp": "高铁",
+      "pinyin": "gāotiě",
+      "zhuyin": "ㄍㄠ ㄊㄧㄝˇ",
+      "meaning": "Tàu cao tốc",
+      "hint": "Tàu chạy cực nhanh nối các thành phố lớn ở Đài Loan & Trung Quốc.",
+      "example": {
+        "trad": "我們坐高鐵去高雄只要兩小時。",
+        "simp": "我们坐高铁去高雄只要两小时。",
+        "pinyin": "Wǒmen zuò gāotiě qù Gāoxióng zhǐyào liǎng xiǎoshí.",
+        "meaning": "Chúng tôi đi tàu cao tốc tới Cao Hùng chỉ mất hai tiếng."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_milu",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "迷路",
+      "simp": "迷路",
+      "pinyin": "mílù",
+      "zhuyin": "ㄇㄧˊ ㄌㄨˋ",
+      "meaning": "Bị lạc đường",
+      "hint": "迷 (mê muội) + 路 (đường) = không tìm được đường ra.",
+      "example": {
+        "trad": "第一次來台北，我在車站裡迷路了。",
+        "simp": "第一次来台北，我在车站里迷路了。",
+        "pinyin": "Dì-yī cì lái Táiběi, wǒ zài chēzhàn lǐ mílù le.",
+        "meaning": "Lần đầu đến Đài Bắc, tôi bị lạc trong nhà ga."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_huanche",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "換車",
+      "simp": "换车",
+      "pinyin": "huànchē",
+      "zhuyin": "ㄏㄨㄢˋ ㄔㄜ",
+      "meaning": "Đổi xe, chuyển tuyến",
+      "hint": "換 (đổi) + 車 (xe/tàu) = chuyển sang tuyến xe khác.",
+      "example": {
+        "trad": "我們要在下一站換車。",
+        "simp": "我们要在下一站换车。",
+        "pinyin": "Wǒmen yào zài xià yí zhàn huànchē.",
+        "meaning": "Chúng ta phải chuyển tuyến ở trạm kế tiếp."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_shangche",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "上車",
+      "simp": "上车",
+      "pinyin": "shàngchē",
+      "zhuyin": "ㄕㄤˋ ㄔㄜ",
+      "meaning": "Lên xe, lên tàu",
+      "hint": "Ngược nghĩa với 下車 (xuống xe).",
+      "example": {
+        "trad": "火車快開了，請大家快點上車！",
+        "simp": "火车快开了，请大家快点上车！",
+        "pinyin": "Huǒchē kuài kāi le, qǐng dàjiā kuàidiǎn shàngchē!",
+        "meaning": "Tàu sắp chạy rồi, mời mọi người mau lên xe!"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_xiache",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "下車",
+      "simp": "下车",
+      "pinyin": "xiàchē",
+      "zhuyin": "ㄒㄧㄚˋ ㄔㄜ",
+      "meaning": "Xuống xe, xuống tàu",
+      "hint": "Khi tới trạm cần dừng thì nói 下車.",
+      "example": {
+        "trad": "請問，去夜市要在哪一站下車？",
+        "simp": "请问，去夜市要在哪一站下车？",
+        "pinyin": "Qǐngwèn, qù yèshì yào zài nǎ yí zhàn xiàchē?",
+        "meaning": "Xin hỏi, đi chợ đêm phải xuống ở trạm nào?"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_chufa",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "出發",
+      "simp": "出发",
+      "pinyin": "chūfā",
+      "zhuyin": "ㄔㄨ ㄈㄚ",
+      "meaning": "Xuất phát, khởi hành",
+      "hint": "Dùng cho cả chuyến du lịch lẫn giờ tàu chạy.",
+      "example": {
+        "trad": "明天早上八點我們準時出發。",
+        "simp": "明天早上八点我们准时出发。",
+        "pinyin": "Míngtiān zǎoshang bā diǎn wǒmen zhǔnshí chūfā.",
+        "meaning": "Sáng mai 8 giờ chúng ta đúng giờ xuất phát."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_zhunshi",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "準時",
+      "simp": "准时",
+      "pinyin": "zhǔnshí",
+      "zhuyin": "ㄓㄨㄣˇ ㄕˊ",
+      "meaning": "Đúng giờ",
+      "hint": "Ngược nghĩa với 遲到 (đến muộn).",
+      "example": {
+        "trad": "雲橋的火車每天都非常準時。",
+        "simp": "云桥的火车每天都非常准时。",
+        "pinyin": "Yúnqiáo de huǒchē měitiān dōu fēicháng zhǔnshí.",
+        "meaning": "Tàu ở Vân Kiều mỗi ngày đều vô cùng đúng giờ."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_chukou",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "出口",
+      "simp": "出口",
+      "pinyin": "chūkǒu",
+      "zhuyin": "ㄔㄨ ㄎㄡˇ",
+      "meaning": "Lối ra (ga tàu, sân bay)",
+      "hint": "出 (ra) + 口 (cửa) — biển xanh/vàng ở mọi ga MRT.",
+      "example": {
+        "trad": "請從二號出口走出去就看到了。",
+        "simp": "请从二号出口走出去就看到了。",
+        "pinyin": "Qǐng cóng èr hào chūkǒu zǒu chūqù jiù kàndào le.",
+        "meaning": "Xin đi ra từ lối ra số 2 là sẽ thấy ngay."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_rukou",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "入口",
+      "simp": "入口",
+      "pinyin": "rùkǒu",
+      "zhuyin": "ㄖㄨˋ ㄎㄡˇ",
+      "meaning": "Lối vào (ga tàu, khu du lịch)",
+      "hint": "入 (vào) + 口 (cửa), đối lập với 出口.",
+      "example": {
+        "trad": "刷悠遊卡就可以從入口進站。",
+        "simp": "刷悠游卡就可以从入口进站。",
+        "pinyin": "Shuā Yōuyóukǎ jiù kěyǐ cóng rùkǒu jìnzhàn.",
+        "meaning": "Quẹt thẻ EasyCard là có thể qua lối vào để vào ga."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_yuetai",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "月台",
+      "simp": "月台",
+      "pinyin": "yuètái",
+      "zhuyin": "ㄩㄝˋ ㄊㄞˊ",
+      "meaning": "Sân ga (Đài Loan)",
+      "hint": "Ở Đài Loan gọi sân ga là 月台 (Trung Quốc hay nói 站台).",
+      "example": {
+        "trad": "往南的火車在第三月台等車。",
+        "simp": "往南的火车在第三月台等车。",
+        "pinyin": "Wǎng nán de huǒchē zài dì-sān yuètái děngchē.",
+        "meaning": "Tàu đi hướng Nam đợi xe ở sân ga số 3."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_maipiao",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "買票",
+      "simp": "买票",
+      "pinyin": "mǎipiào",
+      "zhuyin": "ㄇㄞˇ ㄆㄧㄠˋ",
+      "meaning": "Mua vé (tàu, xe, máy bay)",
+      "hint": "Ghép 買 (mua) + 票 (vé) thành cụm động-tân HSK 2.",
+      "example": {
+        "trad": "現在用手機買票比排隊快多了。",
+        "simp": "现在用手机买票比排队快多了。",
+        "pinyin": "Xiànzài yòng shǒujī mǎipiào bǐ páiduì kuài duō le.",
+        "meaning": "Bây giờ dùng điện thoại mua vé nhanh hơn xếp hàng nhiều."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_wenlu",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "問路",
+      "simp": "问路",
+      "pinyin": "wènlù",
+      "zhuyin": "ㄨㄣˋ ㄌㄨˋ",
+      "meaning": "Hỏi đường",
+      "hint": "Ghép 問 (hỏi) + 路 (đường) — cực hữu ích khi đi du lịch.",
+      "example": {
+        "trad": "找不到飯店的時候，可以向路人問路。",
+        "simp": "找不到饭店的时候，可以向路人问路。",
+        "pinyin": "Zhǎobudào fàndiàn de shíhou, kěyǐ xiàng lùrén wènlù.",
+        "meaning": "Khi không tìm thấy khách sạn, có thể hỏi đường người đi đường."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_gonggongqiche",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "公共汽車",
+      "simp": "公共汽车",
+      "pinyin": "gōnggòng qìchē",
+      "zhuyin": "ㄍㄨㄥ ㄍㄨㄥˋ ㄑㄧˋ ㄔㄜ",
+      "meaning": "Xe buýt (Đài Loan thường gọi là 公車)",
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      },
+      "example": {
+        "trad": "我每天坐公共汽車上班。",
+        "simp": "我每天坐公共汽车上班。",
+        "pinyin": "Wǒ měitiān zuò gōnggòng qìchē shàngbān.",
+        "meaning": "Mỗi ngày tôi đi làm bằng xe buýt."
+      },
+      "hint": "Tiếng Trung Đài Loan thường nói gọn là 公車 (gōngchē)."
+    },
+    {
+      "id": "w2_huochezhan",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "火車站",
+      "simp": "火车站",
+      "pinyin": "huǒchēzhàn",
+      "zhuyin": "ㄏㄨㄛˇ ㄔㄜ ㄓㄢˋ",
+      "meaning": "Ga tàu hỏa",
+      "hint": "火車 (tàu hỏa) + 站 (trạm) = ga tàu hỏa.",
+      "example": {
+        "trad": "請問，火車站離這裡遠嗎？",
+        "simp": "请问，火车站离这里远吗？",
+        "pinyin": "Qǐngwèn, huǒchēzhàn lí zhèlǐ yuǎn ma?",
+        "meaning": "Xin hỏi, ga tàu hỏa cách đây có xa không?"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_feijichang",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "飛機場",
+      "simp": "飞机场",
+      "pinyin": "fēijīchǎng",
+      "zhuyin": "ㄈㄟ ㄐㄧ ㄔㄤˇ",
+      "meaning": "Sân bay",
+      "hint": "飛機 (máy bay) + 場 (sân bãi) = sân bay.",
+      "example": {
+        "trad": "坐捷運去飛機場又快又便宜。",
+        "simp": "坐地铁去飞机场又快又便宜。",
+        "pinyin": "Zuò jiéyùn qù fēijīchǎng yòu kuài yòu piányi.",
+        "meaning": "Đi tàu điện tới sân bay vừa nhanh vừa rẻ."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ditiezhan",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "地鐵站",
+      "simp": "地铁站",
+      "pinyin": "dìtiězhàn",
+      "zhuyin": "ㄉㄧˋ ㄊㄧㄝˇ ㄓㄢˋ",
+      "meaning": "Ga tàu điện ngầm",
+      "hint": "地鐵 (tàu điện ngầm) + 站 (ga).",
+      "example": {
+        "trad": "地鐵站旁邊有一家很好喝的茶店。",
+        "simp": "地铁站旁边有一家很好喝的茶店。",
+        "pinyin": "Dìtiězhàn pángbiān yǒu yì jiā hěn hǎohē de chádiàn.",
+        "meaning": "Bên cạnh ga tàu điện ngầm có một quán trà rất ngon."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_honglvdeng",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "紅綠燈",
+      "simp": "红绿灯",
+      "pinyin": "hónglǜdēng",
+      "zhuyin": "ㄏㄨㄥˊ ㄌㄩˋ ㄉㄥ",
+      "meaning": "Đèn giao thông (xanh-đỏ)",
+      "hint": "紅 (đỏ) + 綠 (xanh) + 燈 (đèn).",
+      "example": {
+        "trad": "往前走，看到紅綠燈再右轉。",
+        "simp": "往前走，看到红绿灯再右转。",
+        "pinyin": "Wǎng qián zǒu, kàndào hónglǜdēng zài yòuzhuǎn.",
+        "meaning": "Đi thẳng phía trước, thấy đèn giao thông rồi rẽ phải."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_guomalu",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "過馬路",
+      "simp": "过马路",
+      "pinyin": "guò mǎlù",
+      "zhuyin": "ㄍㄨㄛˋ ㄇㄚˇ ㄌㄨˋ",
+      "meaning": "Băng qua đường",
+      "hint": "過 (qua) + 馬路 (đường cái/đường lớn).",
+      "example": {
+        "trad": "小朋友過馬路的時候要牽好手。",
+        "simp": "小朋友过马路的时候要牵好手。",
+        "pinyin": "Xiǎopéngyou guò mǎlù de shíhou yào qiānhǎo shǒu.",
+        "meaning": "Các em nhỏ lúc băng qua đường phải nắm tay cẩn thận."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_wangqianzou",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "往前走",
+      "simp": "往前走",
+      "pinyin": "wǎng qián zǒu",
+      "zhuyin": "ㄨㄤˇ ㄑㄧㄢˊ ㄗㄡˇ",
+      "meaning": "Đi thẳng về phía trước",
+      "hint": "往 (hướng về) + 前 (trước) + 走 (đi).",
+      "example": {
+        "trad": "你一直往前走五分鐘就到了。",
+        "simp": "你一直往前走五分钟就到了。",
+        "pinyin": "Nǐ yìzhí wǎng qián zǒu wǔ fēnzhōng jiù dào le.",
+        "meaning": "Bạn cứ đi thẳng về phía trước 5 phút là tới."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_wangyouzhuan",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "往右轉",
+      "simp": "往右转",
+      "pinyin": "wǎng yòu zhuǎn",
+      "zhuyin": "ㄨㄤˇ ㄧㄡˋ ㄓㄨㄢˇ",
+      "meaning": "Rẽ phải",
+      "hint": "往 (hướng về) + 右 (phải) + 轉 (rẽ/quẹo).",
+      "example": {
+        "trad": "過了橋以後往右轉就是郵局。",
+        "simp": "过了桥以后往右转就是邮局。",
+        "pinyin": "Guò le qiáo yǐhòu wǎng yòu zhuǎn jiùshì yóujú.",
+        "meaning": "Qua cầu xong rẽ phải chính là bưu điện."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_wangzuozhuan",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "往左轉",
+      "simp": "往左转",
+      "pinyin": "wǎng zuǒ zhuǎn",
+      "zhuyin": "ㄨㄤˇ ㄗㄨㄛˇ ㄓㄨㄢˇ",
+      "meaning": "Rẽ trái",
+      "hint": "往 (hướng về) + 左 (trái) + 轉 (rẽ/quẹo).",
+      "example": {
+        "trad": "下一個路口往左轉就能看到車站。",
+        "simp": "下一个路口往左转就能看到车站。",
+        "pinyin": "Xià yí gè lùkǒu wǎng zuǒ zhuǎn jiù néng kàndào chēzhàn.",
+        "meaning": "Ngã tư tiếp theo rẽ trái là thấy nhà ga ngay."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_dengyixia",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "等一下",
+      "simp": "等一下",
+      "pinyin": "děng yíxià",
+      "zhuyin": "ㄉㄥˇ ㄧˊ ㄒㄧㄚˋ",
+      "meaning": "Đợi một chút",
+      "hint": "Cụm cửa miệng siêu thông dụng khi chờ xe / chờ bạn.",
+      "example": {
+        "trad": "等一下！我的車票還沒拿到呢！",
+        "simp": "等一下！我的车票还没拿到呢！",
+        "pinyin": "Děng yíxià! Wǒ de chēpiào hái méi nádào ne!",
+        "meaning": "Đợi một chút! Vé tàu của tôi vẫn chưa lấy xong nè!"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_gr_li",
+      "type": "grammar",
+      "lv": 2,
+      "trad": "離",
+      "simp": "离",
+      "pinyin": "lí",
+      "zhuyin": "ㄌㄧˊ",
+      "pattern": "A 離 B 很近 / 很遠",
+      "meaning": "Cách (khoảng cách giữa 2 địa điểm)",
+      "hint": "Dùng giới từ 離 (lí) nối địa điểm A và B trước 遠/近.",
+      "answer": "離",
+      "options": [
+        "離",
+        "從",
+        "往",
+        "到"
+      ],
+      "example": {
+        "trad": "火車站離我家很近。",
+        "simp": "火车站离我家很近。",
+        "pinyin": "Huǒchēzhàn lí wǒ jiā hěn jìn.",
+        "meaning": "Ga tàu hỏa cách nhà tôi rất gần."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_gr_wang",
+      "type": "grammar",
+      "lv": 2,
+      "trad": "往",
+      "simp": "往",
+      "pinyin": "wǎng",
+      "zhuyin": "ㄨㄤˇ",
+      "pattern": "往 + phương hướng + 走 / 轉",
+      "meaning": "Hướng về phía... (chỉ đường)",
+      "hint": "Đặt 往 (wǎng) trước 前/左/右 rồi mới tới động từ 走/轉.",
+      "answer": "往",
+      "options": [
+        "往",
+        "離",
+        "在",
+        "跟"
+      ],
+      "example": {
+        "trad": "看到紅綠燈往右轉就到了。",
+        "simp": "看到红绿灯往右转就到了。",
+        "pinyin": "Kàndào hónglǜdēng wǎng yòu zhuǎn jiù dào le.",
+        "meaning": "Thấy đèn giao thông rồi rẽ phải là tới."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_gr_cong_dao",
+      "type": "grammar",
+      "lv": 2,
+      "trad": "從",
+      "simp": "从",
+      "pinyin": "cóng",
+      "zhuyin": "ㄘㄨㄥˊ",
+      "pattern": "從 A 到 B (Từ A đến B)",
+      "meaning": "Từ (điểm xuất phát / thời điểm bắt đầu)",
+      "hint": "Cặp khung kinh điển HSK 2: 從 (từ) ... 到 (đến).",
+      "answer": "從",
+      "options": [
+        "從",
+        "離",
+        "往",
+        "給"
+      ],
+      "example": {
+        "trad": "從這裡到飛機場要三十分鐘。",
+        "simp": "从这里到飞机场要三十分钟。",
+        "pinyin": "Cóng zhèlǐ dào fēijīchǎng yào sānshí fēnzhōng.",
+        "meaning": "Từ đây đến sân bay mất 30 phút."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_gr_zuo_che",
+      "type": "grammar",
+      "lv": 2,
+      "trad": "坐",
+      "simp": "坐",
+      "pinyin": "zuò",
+      "zhuyin": "ㄗㄨㄛˋ",
+      "pattern": "坐 + phương tiện công cộng",
+      "meaning": "Đi bằng (tàu, máy bay, xe buýt, taxi)",
+      "hint": "Phương tiện mình ngồi làm hành khách luôn dùng 坐 (zuò).",
+      "answer": "坐",
+      "options": [
+        "坐",
+        "開",
+        "騎",
+        "走"
+      ],
+      "example": {
+        "trad": "我們坐高鐵去台北很方便。",
+        "simp": "我们坐高铁去台北很方便。",
+        "pinyin": "Wǒmen zuò gāotiě qù Táiběi hěn fāngbiàn.",
+        "meaning": "Chúng tôi đi tàu cao tốc tới Đài Bắc rất tiện."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_gr_qi_che",
+      "type": "grammar",
+      "lv": 2,
+      "trad": "騎",
+      "simp": "骑",
+      "pinyin": "qí",
+      "zhuyin": "ㄑㄧˊ",
+      "pattern": "騎 + xe 2 bánh / ngựa",
+      "meaning": "Đi (xe đạp, xe máy — cưỡi)",
+      "hint": "Xe hai bánh (自行車, 機車) luôn dùng động từ 騎 (qí).",
+      "answer": "騎",
+      "options": [
+        "騎",
+        "開",
+        "坐",
+        "跑"
+      ],
+      "example": {
+        "trad": "弟弟每天騎腳踏車去學校。",
+        "simp": "弟弟每天骑脚踏车去学校。",
+        "pinyin": "Dìdi měitiān qí jiǎotàchē qù xuéxiào.",
+        "meaning": "Em trai mỗi ngày đạp xe đạp đi học."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_gr_kai_che",
+      "type": "grammar",
+      "lv": 2,
+      "trad": "開",
+      "simp": "开",
+      "pinyin": "kāi",
+      "zhuyin": "ㄎㄞ",
+      "pattern": "開 + ô tô / tàu (tự lái)",
+      "meaning": "Lái (xe ô tô)",
+      "hint": "Tự tay cầm vô-lăng lái ô tô dùng 開 (kāi).",
+      "answer": "開",
+      "options": [
+        "開",
+        "騎",
+        "坐",
+        "走"
+      ],
+      "example": {
+        "trad": "爸爸開車送我去火車站。",
+        "simp": "爸爸开车送我去火车站。",
+        "pinyin": "Bàba kāichē sòng wǒ qù huǒchēzhàn.",
+        "meaning": "Bố lái ô tô đưa tôi ra ga tàu hỏa."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_gr_yuan_jin",
+      "type": "grammar",
+      "lv": 2,
+      "trad": "遠",
+      "simp": "远",
+      "pinyin": "yuǎn",
+      "zhuyin": "ㄩㄢˇ",
+      "pattern": "A 離 B 遠嗎？",
+      "meaning": "Xa (hỏi & đáp khoảng cách)",
+      "hint": "Kết hợp với 離 để hỏi khoảng cách: 離這裡遠嗎？",
+      "answer": "遠",
+      "options": [
+        "遠",
+        "快",
+        "早",
+        "長"
+      ],
+      "example": {
+        "trad": "請問，捷運站離這裡遠嗎？",
+        "simp": "请问，地铁站离这里远吗？",
+        "pinyin": "Qǐngwèn, jiéyùnzhàn lí zhèlǐ yuǎn ma?",
+        "meaning": "Xin hỏi, ga tàu điện cách đây có xa không?"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_gr_guo_malu",
+      "type": "grammar",
+      "lv": 2,
+      "trad": "過",
+      "simp": "过",
+      "pinyin": "guò",
+      "zhuyin": "ㄍㄨㄛˋ",
+      "pattern": "過 + 馬路 / 橋",
+      "meaning": "Băng qua (đường, cầu)",
+      "hint": "Động từ 過 (guò) nghĩa là băng qua, đi qua.",
+      "answer": "過",
+      "options": [
+        "過",
+        "離",
+        "從",
+        "等"
+      ],
+      "example": {
+        "trad": "過馬路的時候要小心看車。",
+        "simp": "过马路的时候要小心看车。",
+        "pinyin": "Guò mǎlù de shíhou yào xiǎoxīn kànchē.",
+        "meaning": "Lúc băng qua đường phải cẩn thận nhìn xe."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    }
+  ]
+}

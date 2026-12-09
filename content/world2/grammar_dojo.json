@@ -1,0 +1,3454 @@
+{
+  "mentorId": "w2_ngokhong",
+  "mentorName": "Tề Thiên Bựa Thánh (Tôn Ngộ Không)",
+  "mapOrder": [
+    "w2_vankieu",
+    "w2_camtu",
+    "w2_tramay",
+    "w2_suoinong",
+    "w2_duocquan",
+    "w2_vodai",
+    "w2_nguyetlau",
+    "w2_thuvien",
+    "w2_hoapho",
+    "w2_daikhao"
+  ],
+  "roasts": {
+    "correct": [
+      "Chuẩn cơm mẹ nấu! Lão Tôn tặng đệ tử 1 ly trà sữa trân châu tinh thần! 🧋",
+      "Ái chà! Đầu óc nhảy số nhanh hơn Cân Đẩu Vân luôn đó! ⚡",
+      "72 phép thần thông cũng phải gọi đệ tử bằng sư phụ! Đỉnh chóp! 🔥",
+      "Đúng phóc! Yêu quái ngữ pháp chạy mất dép rồi! 🐒",
+      "Quá mượt! Kiểu này qua Đài Loan mặc cả không ai dám hét giá đâu! 😎"
+    ],
+    "wrong": [
+      "Ối giời ơi! Ghép kiểu này Trư Bát Giới nghe xong cũng té ghế! 😂",
+      "Khoan đã đệ tử! Gậy Như Ý sắp gõ nhẹ cái đầu rồi đó, nhìn kỹ công thức kìa! 🥢",
+      "Suýt đúng... mà lệch có 1 vạn 8 nghìn dặm thôi à! Thử lại ngay! ☁️",
+      "Chưa chuẩn nha! Lão Tôn lắc đầu muốn rớt kính râm luôn rồi! 🕶️"
+    ]
+  },
+  "maps": {
+    "w2_camtu": {
+      "mapLabel": "Map 2 — Phố Thương Hội Cẩm Tú",
+      "vocabScopeLabel": "Từ vựng giới hạn: Map 1 (Giao thông) + Map 2 (Mua sắm)",
+      "intro": "Tới Phố Cẩm Tú mà không thuộc 6 tuyệt chiêu so sánh & lượng từ thì bị Hoa Nương bán hớ ráng chịu nha đệ tử!",
+      "lessons": [
+        {
+          "id": "g_camtu_bi",
+          "badge": "So sánh hơn",
+          "title": "A 比 B + Tính từ",
+          "formula": "[A] + 比 (bǐ) + [B] + Tính từ",
+          "buaExplain": "Dùng để cà khịa cái này hơn cái kia! Cấm kỵ tối thượng: TUYỆT ĐỐI KHÔNG nhét chữ 很 (rất) vào sau 比, kẻo Lão Tôn thu kính râm lại đó!",
+          "exampleTrad": "這件外套比那件貴。",
+          "exampleSimp": "这件外套比那件贵。",
+          "examplePinyin": "Zhè jiàn wàitào bǐ nà jiàn guì.",
+          "exampleMeaning": "Chiếc áo khoác này đắt hơn chiếc kia.",
+          "trapWrong": "這件外套比那件很貴。",
+          "trapRight": "這件外套比那件貴。",
+          "trapNote": "Sau 比 không dùng 很! Muốn nói 'đắt hơn nhiều' thì thêm 多了 ở cuối: 貴多了.",
+          "example2Trad": "坐捷運比走路快，也很方便。",
+          "example2Simp": "坐捷运比走路快，也很方便。",
+          "example2Pinyin": "Zuò jiéyùn bǐ zǒulù kuài, yě hěn fāngbiàn.",
+          "example2Meaning": "Đi tàu điện ngầm nhanh hơn đi bộ, cũng rất tiện.",
+          "quickTip": "Công thức vàng: A + 比 + B + Adj (cấm 很!). Muốn nhấn mạnh mức độ thì đặt 一點 / 多了 ở cuối."
+        },
+        {
+          "id": "g_camtu_luongtu",
+          "badge": "Lượng từ thời trang",
+          "title": "件 / 條 / 雙 — Mặc đồ cho chuẩn!",
+          "formula": "Số + 件 (áo/quà) | 條 (quần/váy) | 雙 (giày đôi)",
+          "buaExplain": "Đừng bao giờ nói 一件褲子 (một 'áo' quần) hay 一條鞋子 (một 'sợi' giày) nha đệ tử! Quần váy dài ngoằng dùng 條, áo khoác/áo len/quà dùng 件, giày có cặp có đôi dùng 雙!",
+          "exampleTrad": "我想試穿這條褲子和這雙鞋子。",
+          "exampleSimp": "我想试穿这条裤子和这双鞋子。",
+          "examplePinyin": "Wǒ xiǎng shìchuān zhè tiáo kùzi hé zhè shuāng xiézi.",
+          "exampleMeaning": "Tôi muốn mặc thử chiếc quần này và đôi giày này.",
+          "trapWrong": "我要買一件褲子。",
+          "trapRight": "我要買一條褲子。",
+          "trapNote": "褲子 (quần) và 裙子 (váy) đều đi với lượng từ 條 (tiáo)!",
+          "example2Trad": "這件禮物是送你的，這條裙子很好看。",
+          "example2Simp": "这件礼物是送你的，这条裙子很好看。",
+          "example2Pinyin": "Zhè jiàn lǐwù shì sòng nǐ de, zhè tiáo qúnzi hěn hǎokàn.",
+          "example2Meaning": "Món quà này là tặng bạn, chiếc váy này rất đẹp.",
+          "quickTip": "Nhớ nhanh: Áo/Quà = 件 • Quần/Váy/Đường = 條 • Giày/Đôi = 雙."
+        },
+        {
+          "id": "g_camtu_taile",
+          "badge": "Cảm thán chốt đơn",
+          "title": "太 + Tính từ + 了！",
+          "formula": "太 (tài) + Tính từ + 了 (le)！",
+          "buaExplain": "Thấy giá trên trời hay thử đồ đẹp xỉu thì bật ngay combo 太…了! Nhớ có đuôi 了 ở cuối câu thì cảm xúc mới đủ 'cháy' nha!",
+          "exampleTrad": "這件毛衣太貴了，可以便宜點嗎？",
+          "exampleSimp": "这件毛衣太贵了，可以便宜点吗？",
+          "examplePinyin": "Zhè jiàn máoyī tài guì le, kěyǐ piányi diǎn ma?",
+          "exampleMeaning": "Chiếc áo len này đắt quá rồi, có thể rẻ hơn chút không?",
+          "trapWrong": "這雙鞋子太合適。",
+          "trapRight": "這雙鞋子太合適了！",
+          "trapNote": "Câu cảm thán khẳng định với 太 luôn đi cặp với 了 ở cuối câu.",
+          "example2Trad": "這家店今天打八折，太便宜了！",
+          "example2Simp": "这家店今天打八折，太便宜了！",
+          "example2Pinyin": "Zhè jiā diàn jīntiān dǎ bāzhé, tài piányi le!",
+          "example2Meaning": "Cửa hàng này hôm nay giảm 20%, rẻ quá đi mất!",
+          "quickTip": "Khẳng định luôn có 了 ở cuối (太貴了!); phủ định thì bỏ 了 (不太貴)."
+        },
+        {
+          "id": "g_camtu_yidian",
+          "badge": "Bí kíp mặc cả",
+          "title": "Tính từ + 一點",
+          "formula": "Tính từ + 一點 (yìdiǎn)",
+          "buaExplain": "Muốn xin chủ shop bớt giá hoặc đổi size to hơn? Gắn 一點 ngay SAU tính từ! Tiếng Việt nói 'hơn một chút', tiếng Trung đặt 一點 ra sau lưng tính từ nhé!",
+          "exampleTrad": "這件外套可以大一點嗎？",
+          "exampleSimp": "这件外套可以大一点吗？",
+          "examplePinyin": "Zhè jiàn wàitào kěyǐ dà yìdiǎn ma?",
+          "exampleMeaning": "Chiếc áo khoác này có thể to hơn một chút không?",
+          "trapWrong": "可以一點便宜嗎？",
+          "trapRight": "可以便宜一點嗎？",
+          "trapNote": "一點 phải đứng SAU tính từ (便宜一點, 大一點), không đứng trước!",
+          "example2Trad": "這雙鞋子有點小，有大一點的嗎？",
+          "example2Simp": "这双鞋子有点小，有大一点的吗？",
+          "example2Pinyin": "Zhè shuāng xiézi yǒudiǎn xiǎo, yǒu dà yìdiǎn de ma?",
+          "example2Meaning": "Đôi giày này hơi nhỏ, có đôi to hơn một chút không?",
+          "quickTip": "一點 luôn bám đuôi tính từ: 便宜一點 (rẻ hơn chút), 大一點 (to hơn chút)."
+        },
+        {
+          "id": "g_camtu_haishi",
+          "badge": "Câu hỏi lựa chọn",
+          "title": "A 還是 B？",
+          "formula": "Chủ ngữ + [Lựa chọn A] + 還是 (háishi) + [Lựa chọn B]？",
+          "buaExplain": "Hỏi người ta chọn A hay B thì BẮT BUỘC dùng 還是! Cấm lấy 或者 ra đặt câu hỏi — Lão Tôn thấy ai hỏi '刷卡或者現金？' là biến cho đi bộ về ga luôn!",
+          "exampleTrad": "你刷卡還是付現金？",
+          "exampleSimp": "你刷卡还是付现金？",
+          "examplePinyin": "Nǐ shuākǎ háishi fù xiànjīn?",
+          "exampleMeaning": "Bạn quẹt thẻ hay trả tiền mặt?",
+          "trapWrong": "你坐捷運或者走路去？",
+          "trapRight": "你坐捷運還是走路去？",
+          "trapNote": "Câu hỏi lựa chọn 'hay là' luôn dùng 還是 (háishi), không dùng 或者.",
+          "example2Trad": "你要這件紅色的外套，還是那件藍色的？",
+          "example2Simp": "你要这件红色的外套，还是那件蓝色的？",
+          "example2Pinyin": "Nǐ yào zhè jiàn hóngsè de wàitào, háishi nà jiàn lánsè de?",
+          "example2Meaning": "Bạn muốn chiếc áo khoác màu đỏ này hay chiếc màu xanh kia?",
+          "quickTip": "Thấy dấu hỏi (?) có 2 lựa chọn → chọn ngay 還是 (không bao giờ dùng 或者)."
+        },
+        {
+          "id": "g_camtu_yiyang",
+          "badge": "So sánh bằng",
+          "title": "A 跟 B 一樣 (+ Tính từ)",
+          "formula": "[A] + 跟 (gēn) + [B] + 一樣 (yíyàng) + (Tính từ)",
+          "buaExplain": "Hai món giống nhau như anh em song sinh? Kẹp chữ 跟 ở giữa rồi chốt hạ bằng 一樣! Dùng ở Map 1 + Map 2 để so sánh giá hay độ tiện của tàu xe đều cực xịn!",
+          "exampleTrad": "這條裙子跟那條一樣便宜。",
+          "exampleSimp": "这条裙子跟那条一样便宜。",
+          "examplePinyin": "Zhè tiáo qúnzi gēn nà tiáo yíyàng piányi.",
+          "exampleMeaning": "Chiếc váy này rẻ ngang chiếc kia.",
+          "trapWrong": "這雙鞋子一樣那雙鞋子貴。",
+          "trapRight": "這雙鞋子跟那雙鞋子一樣貴。",
+          "trapNote": "Nhớ cấu trúc chuẩn: A 跟 B 一樣 + Tính từ!",
+          "example2Trad": "這件毛衣的價格跟那件一樣。",
+          "example2Simp": "这件毛衣的价格跟那件一样。",
+          "example2Pinyin": "Zhè jiàn máoyī de jiàgé gēn nà jiàn yíyàng.",
+          "example2Meaning": "Giá của chiếc áo len này giống hệt chiếc kia.",
+          "quickTip": "Khung cố định: A 跟 B 一樣 (+ Adj). Phủ định: A 跟 B 不一樣."
+        }
+      ],
+      "scramble": [
+        {
+          "id": "sc_camtu_1",
+          "meaning": "Chiếc áo khoác này đắt hơn chiếc kia.",
+          "tokensTrad": [
+            "這件",
+            "外套",
+            "比",
+            "那件",
+            "貴"
+          ],
+          "tokensSimp": [
+            "这件",
+            "外套",
+            "比",
+            "那件",
+            "贵"
+          ],
+          "pinyin": "Zhè jiàn wàitào bǐ nà jiàn guì.",
+          "hint": "Áp dụng công thức A 比 B + Tính từ."
+        },
+        {
+          "id": "sc_camtu_2",
+          "meaning": "Bạn quẹt thẻ hay dùng tiền mặt?",
+          "tokensTrad": [
+            "你",
+            "刷卡",
+            "還是",
+            "用",
+            "現金",
+            "？"
+          ],
+          "tokensSimp": [
+            "你",
+            "刷卡",
+            "还是",
+            "用",
+            "现金",
+            "？"
+          ],
+          "pinyin": "Nǐ shuākǎ háishi yòng xiànjīn?",
+          "hint": "Câu hỏi lựa chọn đặt 還是 ở giữa 2 phương án."
+        },
+        {
+          "id": "sc_camtu_3",
+          "meaning": "Đi tàu điện ngầm tiện hơn đi bộ.",
+          "tokensTrad": [
+            "坐",
+            "捷運",
+            "比",
+            "走路",
+            "方便"
+          ],
+          "tokensSimp": [
+            "坐",
+            "捷运",
+            "比",
+            "走路",
+            "方便"
+          ],
+          "pinyin": "Zuò jiéyùn bǐ zǒulù fāngbiàn.",
+          "hint": "Ghép từ Map 1 (坐捷運, 走路, 方便) với mẫu 比 của Map 2!"
+        },
+        {
+          "id": "sc_camtu_4",
+          "meaning": "Tôi muốn mặc thử chiếc quần này.",
+          "tokensTrad": [
+            "我",
+            "想",
+            "試穿",
+            "這條",
+            "褲子"
+          ],
+          "tokensSimp": [
+            "我",
+            "想",
+            "试穿",
+            "这条",
+            "裤子"
+          ],
+          "pinyin": "Wǒ xiǎng shìchuān zhè tiáo kùzi.",
+          "hint": "Chủ ngữ + 想 + Động từ + Lượng từ 條 + Danh từ."
+        },
+        {
+          "id": "sc_camtu_5",
+          "meaning": "Đôi giày này quá vừa vặn rồi!",
+          "tokensTrad": [
+            "這雙",
+            "鞋子",
+            "太",
+            "合適",
+            "了"
+          ],
+          "tokensSimp": [
+            "这双",
+            "鞋子",
+            "太",
+            "合适",
+            "了"
+          ],
+          "pinyin": "Zhè shuāng xiézi tài héshì le.",
+          "hint": "Mẫu cảm thán 太 + Tính từ + 了, giày dùng lượng từ 雙."
+        },
+        {
+          "id": "sc_camtu_6",
+          "meaning": "Chiếc áo len này đẹp giống chiếc kia.",
+          "tokensTrad": [
+            "這件",
+            "毛衣",
+            "跟",
+            "那件",
+            "一樣",
+            "好看"
+          ],
+          "tokensSimp": [
+            "这件",
+            "毛衣",
+            "跟",
+            "那件",
+            "一样",
+            "好看"
+          ],
+          "pinyin": "Zhè jiàn máoyī gēn nà jiàn yíyàng hǎokàn.",
+          "hint": "So sánh bằng: A 跟 B 一樣 + Tính từ."
+        }
+      ],
+      "spotError": [
+        {
+          "id": "err_camtu_1",
+          "wrongTrad": "這件外套比那件很貴。",
+          "wrongSimp": "这件外套比那件很贵。",
+          "question": "Lão Tôn phát hiện 1 lỗi kinh điển trong câu so sánh trên! Sửa sao cho chuẩn?",
+          "options": [
+            {
+              "trad": "這件外套比那件貴。",
+              "simp": "这件外套比那件贵。",
+              "correct": true
+            },
+            {
+              "trad": "這件外套很比那件貴。",
+              "simp": "这件外套很比那件贵。",
+              "correct": false
+            },
+            {
+              "trad": "這件外套比那件太貴。",
+              "simp": "这件外套比那件太贵。",
+              "correct": false
+            }
+          ],
+          "explain": "Trong câu so sánh với 比 tuyệt đối KHÔNG thêm 很 hay 太 trước tính từ!"
+        },
+        {
+          "id": "err_camtu_2",
+          "wrongTrad": "我想買一件褲子和一條鞋子。",
+          "wrongSimp": "我想买一件裤子和一条鞋子。",
+          "question": "Ui cha! Lượng từ mặc lộn xộn hết rồi! Chọn câu đúng chuẩn Hoa Nương:",
+          "options": [
+            {
+              "trad": "我想買一條褲子和一雙鞋子。",
+              "simp": "我想买一条裤子和一双鞋子。",
+              "correct": true
+            },
+            {
+              "trad": "我想買一雙褲子和一件鞋子。",
+              "simp": "我想买一双裤子和一件鞋子。",
+              "correct": false
+            },
+            {
+              "trad": "我想買一條褲子和一件鞋子。",
+              "simp": "我想买一条裤子和一件鞋子。",
+              "correct": false
+            }
+          ],
+          "explain": "褲子 (quần) dùng 條, còn 鞋子 (giày đi theo đôi) dùng 雙!"
+        },
+        {
+          "id": "err_camtu_3",
+          "wrongTrad": "這件毛衣可以一點便宜嗎？",
+          "wrongSimp": "这件毛衣可以一点便宜吗？",
+          "question": "Mặc cả ngược đời thế này chủ shop nghe không hiểu đâu! Sửa lại ngay:",
+          "options": [
+            {
+              "trad": "這件毛衣可以便宜一點嗎？",
+              "simp": "这件毛衣可以便宜一点吗？",
+              "correct": true
+            },
+            {
+              "trad": "這件毛衣一點可以便宜嗎？",
+              "simp": "这件毛衣一点可以便宜吗？",
+              "correct": false
+            },
+            {
+              "trad": "這件毛衣便宜嗎一點？",
+              "simp": "这件毛衣便宜吗一点？",
+              "correct": false
+            }
+          ],
+          "explain": "一點 luôn đứng SAU tính từ: 便宜一點 (rẻ hơn một chút)."
+        },
+        {
+          "id": "err_camtu_4",
+          "wrongTrad": "你坐高鐵或者坐公共汽車去？",
+          "wrongSimp": "你坐高铁或者坐公共汽车去？",
+          "question": "Đặt câu hỏi lựa chọn mà dùng 或者 là dính bẫy rồi! Chọn đáp án chuẩn:",
+          "options": [
+            {
+              "trad": "你坐高鐵還是坐公共汽車去？",
+              "simp": "你坐高铁还是坐公共汽车去？",
+              "correct": true
+            },
+            {
+              "trad": "你坐高鐵和坐公共汽車去？",
+              "simp": "你坐高铁和坐公共汽车去？",
+              "correct": false
+            },
+            {
+              "trad": "你坐高鐵比坐公共汽車去？",
+              "simp": "你坐高铁比坐公共汽车去？",
+              "correct": false
+            }
+          ],
+          "explain": "Câu hỏi lựa chọn 'A hay là B?' phải dùng 還是 (háishi)!"
+        },
+        {
+          "id": "err_camtu_5",
+          "wrongTrad": "這條裙子一樣那條裙子貴。",
+          "wrongSimp": "这条裙子一样那条裙子贵。",
+          "question": "Câu so sánh bằng bị rớt mất chữ nối rồi! Sửa giúp Lão Tôn:",
+          "options": [
+            {
+              "trad": "這條裙子跟那條裙子一樣貴。",
+              "simp": "这条裙子跟那条裙子一样贵。",
+              "correct": true
+            },
+            {
+              "trad": "這條裙子比那條裙子一樣貴。",
+              "simp": "这条裙子比那条裙子一样贵。",
+              "correct": false
+            },
+            {
+              "trad": "這條裙子那條裙子一樣貴。",
+              "simp": "这条裙子那条裙子一样贵。",
+              "correct": false
+            }
+          ],
+          "explain": "So sánh bằng luôn theo khung: A 跟 B 一樣 + Tính từ."
+        }
+      ]
+    },
+    "w2_tramay": {
+      "mapLabel": "Map 3 — Quán Trà Mây Chín Tầng",
+      "vocabScopeLabel": "Từ vựng giới hạn: Map 1 (Giao thông) + Map 2 (Mua sắm) + Map 3 (Ẩm thực)",
+      "intro": "Tới Quán Trà Mây là đúng gu Lão Tôn rồi! Học xong 6 chiêu ngữ pháp ẩm thực này là gọi trà sữa, né rau mùi, khen món ngon mượt như bản xứ!",
+      "lessons": [
+        {
+          "id": "g_tramay_guo",
+          "badge": "Trải nghiệm đã từng",
+          "title": "Động từ + 過 (guò)",
+          "formula": "Chủ ngữ + Động từ + 過 (guò) + Tân ngữ",
+          "buaExplain": "Khoe chiến tích từng ăn món ngon hay từng đi đâu đó? Dán ngay chữ 過 sát đít động từ! Phủ định thì dùng 沒 + Động từ + 過 (cấm dùng 不 nha!).",
+          "exampleTrad": "我吃過台灣的牛肉麵和小籠包。",
+          "exampleSimp": "我吃过台湾的牛肉面和小笼包。",
+          "examplePinyin": "Wǒ chīguò Táiwān de niúròumiàn hé xiǎolóngbāo.",
+          "exampleMeaning": "Tôi đã từng ăn mì bò và tiểu long bao của Đài Loan.",
+          "trapWrong": "我不吃過火鍋。",
+          "trapRight": "我沒吃過火鍋。",
+          "trapNote": "Phủ định của trải nghiệm 過 luôn dùng 沒 (沒吃過), không dùng 不!",
+          "example2Trad": "你喝過這家店的招牌烏龍茶嗎？",
+          "example2Simp": "你喝过这家店的招牌乌龙茶吗？",
+          "example2Pinyin": "Nǐ hēguò zhè jiā diàn de zhāopái wūlóngchá ma?",
+          "example2Meaning": "Bạn đã từng uống trà ô long món tủ của quán này chưa?",
+          "quickTip": "Khẳng định: V + 過 • Phủ định: 沒 + V + 過 (cấm 不!) • Hỏi: V + 過…嗎?"
+        },
+        {
+          "id": "g_tramay_gang",
+          "badge": "Vừa mới xong",
+          "title": "剛 + Động từ",
+          "formula": "Chủ ngữ + 剛 (gāng) + Động từ (+ 完/了)",
+          "buaExplain": "Vừa mới ăn no căng bụng hay vừa mới xuống tàu điện? Nhét chữ 剛 đứng NGAY TRƯỚC động từ là ra ngay cảm giác nóng hổi vừa thổi vừa ăn!",
+          "exampleTrad": "我剛下車，現在想去喝珍珠奶茶。",
+          "exampleSimp": "我刚下车，现在想去喝珍珠奶茶。",
+          "examplePinyin": "Wǒ gāng xiàchē, xiànzài xiǎng qù hē zhēnzhū nǎichá.",
+          "exampleMeaning": "Tôi vừa mới xuống xe, giờ muốn đi uống trà sữa trân châu.",
+          "trapWrong": "我點菜剛。",
+          "trapRight": "我剛點菜。",
+          "trapNote": "剛 là phó từ, luôn đứng TRƯỚC động từ!",
+          "example2Trad": "我們剛點菜，還要等一下。",
+          "example2Simp": "我们刚点菜，还要等一下。",
+          "example2Pinyin": "Wǒmen gāng diǎncài, hái yào děng yíxià.",
+          "example2Meaning": "Chúng tôi vừa mới gọi món, còn phải đợi một chút.",
+          "quickTip": "剛 đứng sát TRƯỚC động từ (剛下車, 剛點菜, 剛吃飽)."
+        },
+        {
+          "id": "g_tramay_yuelaiyue",
+          "badge": "Tăng cấp liên tục",
+          "title": "越來越 + Tính từ",
+          "formula": "Chủ ngữ + 越來越 (yuèláiyuè) + Tính từ",
+          "buaExplain": "Càng ăn càng cuốn, càng uống càng ghiền! Lại thêm 1 luật sắt: KHÔNG NHÉT 很 vào giữa 越來越 và tính từ nha đệ tử!",
+          "exampleTrad": "這家店的炒飯越來越好吃了！",
+          "exampleSimp": "这家店的炒饭越来越好吃了！",
+          "examplePinyin": "Zhè jiā diàn de chǎofàn yuèláiyuè hǎochī le!",
+          "exampleMeaning": "Cơm chiên của quán này càng ngày càng ngon!",
+          "trapWrong": "這杯奶茶越來越很好喝。",
+          "trapRight": "這杯奶茶越來越好喝。",
+          "trapNote": "越來越 bản thân đã chỉ mức độ tăng dần nên không đi kèm 很!",
+          "example2Trad": "這裡的捷運越來越方便了。",
+          "example2Simp": "这里的捷运越来越方便了。",
+          "example2Pinyin": "Zhèlǐ de jiéyùn yuèláiyuè fāngbiàn le.",
+          "example2Meaning": "Tàu điện ngầm ở đây càng ngày càng tiện lợi rồi.",
+          "quickTip": "越來越 + Adj (cấm 很!), cuối câu thường có 了 để diễn tả sự thay đổi."
+        },
+        {
+          "id": "g_tramay_xianzai",
+          "badge": "Thứ tự hành động",
+          "title": "先…再… (Làm A trước rồi làm B)",
+          "formula": "Chủ ngữ + 先 (xiān) + [Việc 1]，再 (zài) + [Việc 2]",
+          "buaExplain": "Ăn uống có trước có sau! Xem thực đơn trước rồi mới gọi món, ăn no trước rồi mới tính tiền — đừng có tính tiền rồi mới đi tìm ghế ngồi là Lão Tôn cười xỉu đó!",
+          "exampleTrad": "我們先看菜單，再點菜吧。",
+          "exampleSimp": "我们先看菜单，再点菜吧。",
+          "examplePinyin": "Wǒmen xiān kàn càidān, zài diǎncài ba.",
+          "exampleMeaning": "Chúng ta xem thực đơn trước, rồi gọi món nhé.",
+          "trapWrong": "我們看菜單先，點菜再。",
+          "trapRight": "我們先看菜單，再點菜。",
+          "trapNote": "先 và 再 đều đứng TRƯỚC động từ của vế đó (khác trật tự tiếng Việt!).",
+          "example2Trad": "你先試穿外套，再去結帳吧。",
+          "example2Simp": "你先试穿外套，再去结账吧。",
+          "example2Pinyin": "Nǐ xiān shìchuān wàitào, zài qù jiézhàng ba.",
+          "example2Meaning": "Bạn mặc thử áo khoác trước rồi hãy đi tính tiền nhé.",
+          "quickTip": "先 + Việc 1，再 + Việc 2 — nhớ đẩy 先 và 再 lên TRƯỚC động từ!"
+        },
+        {
+          "id": "g_tramay_bijiao",
+          "badge": "Gu cá nhân",
+          "title": "比較 + Tính từ / 喜歡",
+          "formula": "Chủ ngữ + 比較 (bǐjiào) + Tính từ / 喜歡",
+          "buaExplain": "Không muốn chê thẳng mặt mà muốn nói nhẹ nhàng 'tôi thích trà ô long hơn / món này khá cay'? Tung ngay chữ 比較 — cực kỳ chuẩn phong cách nói chuyện lịch sự ở Đài Loan!",
+          "exampleTrad": "我比較喜歡烏龍茶，不太愛吃甜點。",
+          "exampleSimp": "我比较喜欢乌龙茶，不太爱吃甜点。",
+          "examplePinyin": "Wǒ bǐjiào xǐhuan wūlóngchá, bú tài ài chī tiándiǎn.",
+          "exampleMeaning": "Tôi thích trà ô long hơn, không thích ăn đồ tráng miệng lắm.",
+          "trapWrong": "我喜歡比較奶茶。",
+          "trapRight": "我比較喜歡奶茶。",
+          "trapNote": "比較 đứng TRƯỚC động từ tâm lý (喜歡) hoặc tính từ (好吃, 便宜).",
+          "example2Trad": "這家店的牛肉麵味道比較淡，我很喜歡。",
+          "example2Simp": "这家店的牛肉面味道比较淡，我很喜欢。",
+          "example2Pinyin": "Zhè jiā diàn de niúròumiàn wèidào bǐjiào dàn, wǒ hěn xǐhuan.",
+          "example2Meaning": "Mì bò quán này vị khá thanh, tôi rất thích.",
+          "quickTip": "比較 + Adj / 喜歡: nói gu cá nhân mềm mỏng, tự nhiên đúng kiểu Đài Loan."
+        },
+        {
+          "id": "g_tramay_bie",
+          "badge": "Cấm kỵ & Dặn dò",
+          "title": "別 + Động từ (+ 了)",
+          "formula": "別 (bié) + Động từ / Tính từ (+ 了)",
+          "buaExplain": "Gọi phở hay mì bò mà sợ rau mùi? Hay nhắc bạn đừng đi trễ? Bật chữ 別 ngắn gọn uy lực: 'Đừng...!'",
+          "exampleTrad": "這碗牛肉麵別放香菜，謝謝！",
+          "exampleSimp": "这碗牛肉面别放香菜，谢谢！",
+          "examplePinyin": "Zhè wǎn niúròumiàn bié fàng xiāngcài, xièxie!",
+          "exampleMeaning": "Tô mì bò này đừng bỏ rau mùi, cảm ơn!",
+          "trapWrong": "放別香菜！",
+          "trapRight": "別放香菜！",
+          "trapNote": "別 luôn đứng TRƯỚC động từ để khuyên ngăn hoặc yêu cầu 'đừng làm gì'.",
+          "example2Trad": "別忘了拿收據和袋子！",
+          "example2Simp": "别忘了拿收据和袋子！",
+          "example2Pinyin": "Bié wàng le ná shōujù hé dàizi!",
+          "example2Meaning": "Đừng quên lấy hóa đơn và túi nhé!",
+          "quickTip": "別 + V (+ 了): ngắn gọn, mạnh mẽ hơn 不要 khi nhắc nhở thân mật."
+        }
+      ],
+      "scramble": [
+        {
+          "id": "sc_tramay_1",
+          "meaning": "Tôi đã từng ăn mì bò Đài Loan.",
+          "tokensTrad": [
+            "我",
+            "吃過",
+            "牛肉麵"
+          ],
+          "tokensSimp": [
+            "我",
+            "吃过",
+            "牛肉面"
+          ],
+          "pinyin": "Wǒ chīguò niúròumiàn.",
+          "hint": "Trải nghiệm quá khứ: Chủ ngữ + 吃過 + Món ăn."
+        },
+        {
+          "id": "sc_tramay_2",
+          "meaning": "Chúng ta xem thực đơn trước rồi gọi món.",
+          "tokensTrad": [
+            "我們",
+            "先",
+            "看",
+            "菜單",
+            "再",
+            "點菜"
+          ],
+          "tokensSimp": [
+            "我们",
+            "先",
+            "看",
+            "菜单",
+            "再",
+            "点菜"
+          ],
+          "pinyin": "Wǒmen xiān kàn càidān, zài diǎncài.",
+          "hint": "Đặt 先 trước 看菜單, đặt 再 trước 點菜!"
+        },
+        {
+          "id": "sc_tramay_3",
+          "meaning": "Trà sữa ở đây càng ngày càng ngon.",
+          "tokensTrad": [
+            "這裡的",
+            "奶茶",
+            "越來越",
+            "好喝"
+          ],
+          "tokensSimp": [
+            "这里的",
+            "奶茶",
+            "越来越",
+            "好喝"
+          ],
+          "pinyin": "Zhèlǐ de nǎichá yuèláiyuè hǎohē.",
+          "hint": "Mẫu 越來越 + Tính từ, không thêm 很!"
+        },
+        {
+          "id": "sc_tramay_4",
+          "meaning": "Tôi vừa mới ăn no rồi.",
+          "tokensTrad": [
+            "我",
+            "剛",
+            "吃飽",
+            "了"
+          ],
+          "tokensSimp": [
+            "我",
+            "刚",
+            "吃饱",
+            "了"
+          ],
+          "pinyin": "Wǒ gāng chībǎo le.",
+          "hint": "Phó từ 剛 đứng ngay trước động từ 吃飽."
+        },
+        {
+          "id": "sc_tramay_5",
+          "meaning": "Tôi thích uống trà ô long hơn.",
+          "tokensTrad": [
+            "我",
+            "比較",
+            "喜歡",
+            "喝",
+            "烏龍茶"
+          ],
+          "tokensSimp": [
+            "我",
+            "比较",
+            "喜欢",
+            "喝",
+            "乌龙茶"
+          ],
+          "pinyin": "Wǒ bǐjiào xǐhuan hē wūlóngchá.",
+          "hint": "比較 đứng trước 喜歡!"
+        },
+        {
+          "id": "sc_tramay_6",
+          "meaning": "Đừng đến muộn, chúng ta đi ăn lẩu nhé!",
+          "tokensTrad": [
+            "別",
+            "遲到",
+            "，",
+            "我們",
+            "去吃",
+            "火鍋"
+          ],
+          "tokensSimp": [
+            "别",
+            "迟到",
+            "，",
+            "我们",
+            "去吃",
+            "火锅"
+          ],
+          "pinyin": "Bié chídào, wǒmen qù chī huǒguō.",
+          "hint": "Ghép 遲到 (Map 1) với 別 và 火鍋 (Map 3)!"
+        }
+      ],
+      "spotError": [
+        {
+          "id": "err_tramay_1",
+          "wrongTrad": "我不吃過小籠包。",
+          "wrongSimp": "我不吃过小笼包。",
+          "question": "Phủ định 'chưa từng ăn' mà dùng 不 là sai bài rồi! Sửa ngay:",
+          "options": [
+            {
+              "trad": "我沒吃過小籠包。",
+              "simp": "我没吃过小笼包。",
+              "correct": true
+            },
+            {
+              "trad": "我別吃過小籠包。",
+              "simp": "我别吃过小笼包。",
+              "correct": false
+            },
+            {
+              "trad": "我沒吃小籠包過。",
+              "simp": "我没吃小笼包过。",
+              "correct": false
+            }
+          ],
+          "explain": "Phủ định của 過 luôn là 沒 + Động từ + 過 (我沒吃過)!"
+        },
+        {
+          "id": "err_tramay_2",
+          "wrongTrad": "這家店的炒飯越來越很好吃。",
+          "wrongSimp": "这家店的炒饭越来越很好吃。",
+          "question": "Ối! Lại dính bẫy dư chữ 很 rồi đệ tử! Chọn câu đúng:",
+          "options": [
+            {
+              "trad": "這家店的炒飯越來越好吃。",
+              "simp": "这家店的炒饭越来越好吃。",
+              "correct": true
+            },
+            {
+              "trad": "這家店的炒飯很越來越好吃。",
+              "simp": "这家店的炒饭很越来越好吃。",
+              "correct": false
+            },
+            {
+              "trad": "這家店的炒飯越來越太好吃。",
+              "simp": "这家店的炒饭越来越太好吃。",
+              "correct": false
+            }
+          ],
+          "explain": "Sau 越來越 KHÔNG dùng 很 hay 太!"
+        },
+        {
+          "id": "err_tramay_3",
+          "wrongTrad": "我們吃飯先，結帳再。",
+          "wrongSimp": "我们吃饭先，结账再。",
+          "question": "Dịch y chang trật tự tiếng Việt là bị Lão Tôn bắt bài liền! Sửa lại:",
+          "options": [
+            {
+              "trad": "我們先吃飯，再結帳。",
+              "simp": "我们先吃饭，再结账。",
+              "correct": true
+            },
+            {
+              "trad": "我們再吃飯，先結帳。",
+              "simp": "我们再吃饭，先结账。",
+              "correct": false
+            },
+            {
+              "trad": "先我們吃飯，再我們結帳。",
+              "simp": "先我们吃饭，再我们结账。",
+              "correct": false
+            }
+          ],
+          "explain": "Tiếng Trung đặt 先 và 再 TRƯỚC động từ: 先吃飯，再結帳."
+        },
+        {
+          "id": "err_tramay_4",
+          "wrongTrad": "我喜歡比較喝珍珠奶茶。",
+          "wrongSimp": "我喜欢比较喝珍珠奶茶。",
+          "question": "Chữ 比較 chạy nhầm chỗ rồi! Đặt lại cho mượt:",
+          "options": [
+            {
+              "trad": "我比較喜歡喝珍珠奶茶。",
+              "simp": "我比较喜欢喝珍珠奶茶。",
+              "correct": true
+            },
+            {
+              "trad": "我喜歡喝比較珍珠奶茶。",
+              "simp": "我喜欢喝比较珍珠奶茶。",
+              "correct": false
+            },
+            {
+              "trad": "比較我喜歡喝珍珠奶茶。",
+              "simp": "比较我喜欢喝珍珠奶茶。",
+              "correct": false
+            }
+          ],
+          "explain": "Phó từ 比較 đứng trước 喜歡: 我比較喜歡…"
+        },
+        {
+          "id": "err_tramay_5",
+          "wrongTrad": "我買了剛一杯果汁。",
+          "wrongSimp": "我买了刚一杯果汁。",
+          "question": "Vừa mới mua nước ép mà đặt chữ 剛 ở giữa kỳ quá! Sửa lại:",
+          "options": [
+            {
+              "trad": "我剛買了一杯果汁。",
+              "simp": "我刚买了一杯果汁。",
+              "correct": true
+            },
+            {
+              "trad": "我買了一杯剛果汁。",
+              "simp": "我买了一杯刚果汁。",
+              "correct": false
+            },
+            {
+              "trad": "剛了我買一杯果汁。",
+              "simp": "刚了我买一杯果汁。",
+              "correct": false
+            }
+          ],
+          "explain": "剛 luôn đứng ngay trước động từ 買: 我剛買了一杯果汁."
+        }
+      ]
+    },
+    "w2_suoinong": {
+      "mapLabel": "Map 4 — Làng Suối Khoáng Vân Sơn",
+      "vocabScopeLabel": "Từ vựng giới hạn: Map 1–4 (Giao thông + Mua sắm + Ẩm thực + Thời tiết)",
+      "intro": "Ngâm suối khoáng ấm áp rồi thì vô học ngay 6 tuyệt chiêu ngữ pháp Thời tiết & Câu phức với Lão Tôn! Học xong không bao giờ bị kẹt mưa bão nữa!",
+      "lessons": [
+        {
+          "id": "g_sn_kuaiyao",
+          "badge": "Sắp sửa xảy ra",
+          "title": "快要 + Động từ / Tính từ + 了",
+          "formula": "Chủ ngữ + 快要 (kuàiyào) + V/Adj + 了 (le)",
+          "buaExplain": "Thấy mây đen kéo tới hay bão sắp ập vào? Hô ngay combo 快要…了! Nhớ kẹp chặt chữ 了 ở cuối câu nha — quên 了 là câu cụt ngủn như mất đuôi khỉ đó!",
+          "exampleTrad": "颱風快要來了，我們快回家吧。",
+          "exampleSimp": "台风快要来了，我们快回家吧。",
+          "examplePinyin": "Táifēng kuàiyào lái le, wǒmen kuài huíjiā ba.",
+          "exampleMeaning": "Bão sắp đến rồi, chúng ta mau về nhà thôi.",
+          "example2Trad": "冬天快要到了，記得注意保暖。",
+          "example2Simp": "冬天快要到了，记得注意保暖。",
+          "example2Pinyin": "Dōngtiān kuàiyào dào le, jìde zhùyì bǎonuǎn.",
+          "example2Meaning": "Mùa đông sắp tới rồi, nhớ chú ý giữ ấm.",
+          "trapWrong": "明天快要颱風來了。",
+          "trapRight": "颱風快要來了。",
+          "trapNote": "快要…了 KHÔNG đi kèm mốc thời gian cụ thể như 明天/下個月 (muốn có mốc thời gian cụ thể thì dùng 就要…了).",
+          "quickTip": "Thấy 快要 là cuối câu BẮT BUỘC có 了, và không đặt thời gian cụ thể phía trước!"
+        },
+        {
+          "id": "g_sn_suiran",
+          "badge": "Câu phức tương phản",
+          "title": "雖然…，可是… (Tuy… nhưng…)",
+          "formula": "雖然 (suīrán) + [Vế 1]，可是 (kěshì) + [Vế 2]",
+          "buaExplain": "Trời lạnh cóng nhưng ngâm suối nước nóng lại ấm xỉu? Gắn cặp bài trùng 雖然…可是… vào là mượt ngay! Tiếng Trung rất chuộng đi đủ cả cặp, đừng bỏ rơi 可是 nha!",
+          "exampleTrad": "雖然今天氣溫下降，可是泡溫泉很暖和。",
+          "exampleSimp": "虽然今天气温下降，可是泡温泉很暖和。",
+          "examplePinyin": "Suīrán jīntiān qìwēn xiàjiàng, kěshì pào wēnquán hěn nuǎnhuo.",
+          "exampleMeaning": "Tuy hôm nay nhiệt độ giảm, nhưng ngâm suối nước nóng rất ấm áp.",
+          "example2Trad": "雖然外面在颳風，可是這裡的風景很美。",
+          "example2Simp": "虽然外面在刮风，可是这里的风景很美。",
+          "example2Pinyin": "Suīrán wàimiàn zài guāfēng, kěshì zhèlǐ de fēngjǐng hěn měi.",
+          "example2Meaning": "Tuy bên ngoài đang nổi gió, nhưng phong cảnh ở đây rất đẹp.",
+          "trapWrong": "雖然今天很冷，因此我想去泡溫泉。",
+          "trapRight": "雖然今天很冷，可是我想去泡溫泉。",
+          "trapNote": "雖然 luôn bắt cặp với 可是 hoặc 但是 (tương phản), không bắt cặp với 因此 (kết quả)!",
+          "quickTip": "Cặp đôi vàng tương phản: 雖然…，可是 / 但是…"
+        },
+        {
+          "id": "g_sn_yinci",
+          "badge": "Nguyên nhân – Kết quả",
+          "title": "[Nguyên nhân]，因此 + [Kết quả]",
+          "formula": "[Nguyên nhân]，因此 (yīncǐ) + [Kết quả]",
+          "buaExplain": "Giải thích kiểu 'tại trời mưa bão nên Lão Tôn ở nhà ăn lẩu' cho sang chảnh hơn 所以? Quăng chữ 因此 vào đầu vế kết quả là chuẩn giọng bản xứ HSK 2/A2 ngay!",
+          "exampleTrad": "今天是雨季，因此出門要帶雨傘。",
+          "exampleSimp": "今天是雨季，因此出门要带雨伞。",
+          "examplePinyin": "Jīntiān shì yǔjì, yīncǐ chūmén yào dài yǔsǎn.",
+          "exampleMeaning": "Hôm nay là mùa mưa, vì vậy ra ngoài phải mang ô.",
+          "example2Trad": "早晚溫差很大，因此我帶了一件外套。",
+          "example2Simp": "早晚温差很大，因此我带了一件外套。",
+          "example2Pinyin": "Zǎowǎn wēnchā hěn dà, yīncǐ wǒ dài le yí jiàn wàitào.",
+          "example2Meaning": "Sáng tối chênh lệch nhiệt độ lớn, do đó tôi mang theo một chiếc áo khoác.",
+          "trapWrong": "因此今天颱風來了，我們在家吃火鍋。",
+          "trapRight": "今天颱風來了，因此我們在家吃火鍋。",
+          "trapNote": "因此 luôn đứng ở đầu VẾ KẾT QUẢ (vế 2), không đặt ở đầu vế nguyên nhân!",
+          "quickTip": "Nguyên nhân đứng trước → 因此 + Kết quả đứng sau."
+        },
+        {
+          "id": "g_sn_yue",
+          "badge": "Tăng tiến song song",
+          "title": "越 A 越 B (Càng A càng B)",
+          "formula": "Chủ ngữ + 越 (yuè) + A + 越 (yuè) + B",
+          "buaExplain": "Ngâm suối khoáng càng lâu càng thấy dễ chịu, trời càng tối càng lạnh? Dùng 越…越…! Cẩn thận: 越 đứng TRƯỚC động từ/tính từ, cấm nhét 很 vào sau 越 nha đệ tử!",
+          "exampleTrad": "秋天的風越吹越涼快。",
+          "exampleSimp": "秋天的风越吹越凉快。",
+          "examplePinyin": "Qiūtiān de fēng yuè chuī yuè liángkuai.",
+          "exampleMeaning": "Gió mùa thu càng thổi càng mát mẻ.",
+          "example2Trad": "溫泉越泡越舒服。",
+          "example2Simp": "温泉越泡越舒服。",
+          "example2Pinyin": "Wēnquán yuè pào yuè shūfu.",
+          "example2Meaning": "Suối nước nóng càng ngâm càng dễ chịu.",
+          "trapWrong": "溫泉越泡越很舒服。",
+          "trapRight": "溫泉越泡越舒服。",
+          "trapNote": "Sau 越 tuyệt đối KHÔNG thêm 很!",
+          "quickTip": "越 A 越 B diễn tả B thay đổi theo mức độ của A — không đi với 很."
+        },
+        {
+          "id": "g_sn_zhe",
+          "badge": "Trạng thái đang giữ",
+          "title": "Động từ + 著 (zhe)",
+          "formula": "Chủ ngữ + Động từ + 著 (zhe) + Tân ngữ",
+          "buaExplain": "Mặc sẵn áo khoác trên người, tay cầm sẵn cây ô? Dán chữ 著 ngay sau động từ để đóng băng trạng thái đó lại! Phân biệt: 正在 là đang làm, còn 著 là đang GIỮ nguyên trạng thái!",
+          "exampleTrad": "外面在颳風，他穿著外套帶著雨傘。",
+          "exampleSimp": "外面在刮风，他穿着外套带着雨伞。",
+          "examplePinyin": "Wàimiàn zài guāfēng, tā chuānzhe wàitào dàizhe yǔsǎn.",
+          "exampleMeaning": "Bên ngoài đang có gió, anh ấy mặc áo khoác và mang theo ô.",
+          "example2Trad": "我們坐著喝熱烏龍茶，非常舒服。",
+          "example2Simp": "我们坐着喝热乌龙茶，非常舒服。",
+          "example2Pinyin": "Wǒmen zuòzhe hē rè wūlóngchá, fēicháng shūfu.",
+          "example2Meaning": "Chúng tôi ngồi uống trà ô long nóng, vô cùng dễ chịu.",
+          "trapWrong": "他穿外套著。",
+          "trapRight": "他穿著外套。",
+          "trapNote": "著 luôn bám sát NGAY SAU động từ (穿著, 帶著, 坐著), đứng trước tân ngữ!",
+          "quickTip": "V + 著 + Tân ngữ: nhớ 著 không bao giờ đứng cuối câu sau tân ngữ."
+        },
+        {
+          "id": "g_sn_bidu",
+          "badge": "So sánh chênh lệch cụ thể",
+          "title": "A 比 B + Tính từ + Số lượng (度)",
+          "formula": "[A] + 比 + [B] + Tính từ + [Số lượng cụ thể]",
+          "buaExplain": "Nâng cấp chiêu 比 của Map 2 lên tầm cao mới! Muốn nói hôm nay lạnh hơn hôm qua đúng 3 độ hay đắt hơn 50 tệ? Đặt con số chênh lệch NGAY SAU tính từ!",
+          "exampleTrad": "今天的氣溫比昨天冷三度。",
+          "exampleSimp": "今天的气温比昨天冷三度。",
+          "examplePinyin": "Jīntiān de qìwēn bǐ zuótiān lěng sān dù.",
+          "exampleMeaning": "Nhiệt độ hôm nay lạnh hơn hôm qua 3 độ.",
+          "example2Trad": "這件毛衣比那件貴一百塊。",
+          "example2Simp": "这件毛衣比那件贵一百块。",
+          "example2Pinyin": "Zhè jiàn máoyī bǐ nà jiàn guì yìbǎi kuài.",
+          "example2Meaning": "Chiếc áo len này đắt hơn chiếc kia 100 tệ.",
+          "trapWrong": "今天比昨天三度冷。",
+          "trapRight": "今天比昨天冷三度。",
+          "trapNote": "Số lượng chênh lệch (三度, 一點, 多了) luôn đứng SAU tính từ!",
+          "quickTip": "A 比 B + Adj + Số lượng (冷三度 / 便宜五十塊)."
+        }
+      ],
+      "scramble": [
+        {
+          "id": "sc_sn_1",
+          "meaning": "Bão sắp đến rồi!",
+          "tokensTrad": [
+            "颱風",
+            "快要",
+            "來",
+            "了"
+          ],
+          "tokensSimp": [
+            "台风",
+            "快要",
+            "来",
+            "了"
+          ],
+          "pinyin": "Táifēng kuàiyào lái le.",
+          "hint": "Cấu trúc 快要 + Động từ + 了."
+        },
+        {
+          "id": "sc_sn_2",
+          "meaning": "Tuy hôm nay rất lạnh, nhưng ngâm suối nước nóng rất ấm áp.",
+          "tokensTrad": [
+            "雖然",
+            "今天",
+            "很冷",
+            "，",
+            "可是",
+            "泡溫泉",
+            "很暖和"
+          ],
+          "tokensSimp": [
+            "虽然",
+            "今天",
+            "很冷",
+            "，",
+            "可是",
+            "泡温泉",
+            "很暖和"
+          ],
+          "pinyin": "Suīrán jīntiān hěn lěng, kěshì pào wēnquán hěn nuǎnhuo.",
+          "hint": "Cặp câu phức 雖然…，可是…"
+        },
+        {
+          "id": "sc_sn_3",
+          "meaning": "Nhiệt độ hôm nay lạnh hơn hôm qua ba độ.",
+          "tokensTrad": [
+            "今天的",
+            "氣溫",
+            "比",
+            "昨天",
+            "冷",
+            "三度"
+          ],
+          "tokensSimp": [
+            "今天的",
+            "气温",
+            "比",
+            "昨天",
+            "冷",
+            "三度"
+          ],
+          "pinyin": "Jīntiān de qìwēn bǐ zuótiān lěng sān dù.",
+          "hint": "Đặt số chênh lệch 三度 ngay sau tính từ 冷!"
+        },
+        {
+          "id": "sc_sn_4",
+          "meaning": "Suối nước nóng càng ngâm càng dễ chịu.",
+          "tokensTrad": [
+            "溫泉",
+            "越",
+            "泡",
+            "越",
+            "舒服"
+          ],
+          "tokensSimp": [
+            "温泉",
+            "越",
+            "泡",
+            "越",
+            "舒服"
+          ],
+          "pinyin": "Wēnquán yuè pào yuè shūfu.",
+          "hint": "Mẫu 越 A 越 B không dùng 很!"
+        },
+        {
+          "id": "sc_sn_5",
+          "meaning": "Cô ấy mặc áo khoác ngắm phong cảnh.",
+          "tokensTrad": [
+            "她",
+            "穿著",
+            "外套",
+            "看",
+            "風景"
+          ],
+          "tokensSimp": [
+            "她",
+            "穿着",
+            "外套",
+            "看",
+            "风景"
+          ],
+          "pinyin": "Tā chuānzhe wàitào kàn fēngjǐng.",
+          "hint": "Động từ + 著 + Tân ngữ (穿著外套)."
+        },
+        {
+          "id": "sc_sn_6",
+          "meaning": "Chiều nay có lẽ sẽ nổi gió, nhớ mang theo ô.",
+          "tokensTrad": [
+            "下午",
+            "可能",
+            "會",
+            "颳風",
+            "，",
+            "記得",
+            "帶雨傘"
+          ],
+          "tokensSimp": [
+            "下午",
+            "可能",
+            "会",
+            "刮风",
+            "，",
+            "记得",
+            "带雨伞"
+          ],
+          "pinyin": "Xiàwǔ kěnéng huì guāfēng, jìde dài yǔsǎn.",
+          "hint": "Phỏng đoán thời tiết: 可能 + 會 + Động từ."
+        }
+      ],
+      "spotError": [
+        {
+          "id": "err_sn_1",
+          "wrongTrad": "今天比昨天三度冷。",
+          "wrongSimp": "今天比昨天三度冷。",
+          "question": "Đặt số độ trước tính từ là sai trật tự rồi đệ tử ơi! Sửa lại chuẩn:",
+          "options": [
+            {
+              "trad": "今天比昨天冷三度。",
+              "simp": "今天比昨天冷三度。",
+              "correct": true
+            },
+            {
+              "trad": "今天三度比昨天冷。",
+              "simp": "今天三度比昨天冷。",
+              "correct": false
+            },
+            {
+              "trad": "今天比三度昨天冷。",
+              "simp": "今天比三度昨天冷。",
+              "correct": false
+            }
+          ],
+          "explain": "Trong câu so sánh 比 có số lượng cụ thể, số lượng luôn đứng SAU tính từ (冷三度)!"
+        },
+        {
+          "id": "err_sn_2",
+          "wrongTrad": "秋天的風越吹越很涼快。",
+          "wrongSimp": "秋天的风越吹越很凉快。",
+          "question": "Lại dính bẫy nhét chữ 很 vào sau 越 rồi! Chọn câu đúng:",
+          "options": [
+            {
+              "trad": "秋天的風越吹越涼快。",
+              "simp": "秋天的风越吹越凉快。",
+              "correct": true
+            },
+            {
+              "trad": "秋天的風很越吹越涼快。",
+              "simp": "秋天的风很越吹越凉快。",
+              "correct": false
+            },
+            {
+              "trad": "秋天的風越吹很越涼快。",
+              "simp": "秋天的风越吹很越凉快。",
+              "correct": false
+            }
+          ],
+          "explain": "Mẫu 越 A 越 B đã biểu thị mức độ tăng dần nên tuyệt đối KHÔNG đi kèm 很!"
+        },
+        {
+          "id": "err_sn_3",
+          "wrongTrad": "他穿外套著去看風景。",
+          "wrongSimp": "他穿外套着去看风景。",
+          "question": "Chữ 著 chạy tuốt ra sau cái áo khoác rồi! Kéo về đúng chỗ ngay:",
+          "options": [
+            {
+              "trad": "他穿著外套去看風景。",
+              "simp": "他穿着外套去看风景。",
+              "correct": true
+            },
+            {
+              "trad": "他著穿外套去看風景。",
+              "simp": "他着穿外套去看风景。",
+              "correct": false
+            },
+            {
+              "trad": "他穿外套看風景著。",
+              "simp": "他穿外套看風景著。",
+              "correct": false
+            }
+          ],
+          "explain": "Trợ từ trạng thái 著 luôn bám sát ngay SAU động từ: 穿著外套!"
+        },
+        {
+          "id": "err_sn_4",
+          "wrongTrad": "雖然今天氣溫下降，因此我們去泡溫泉。",
+          "wrongSimp": "虽然今天气温下降，因此我们去泡温泉。",
+          "question": "Ghép 雖然 với 因此 là râu ông nọ cắm cằm bà kia rồi! Sửa lại:",
+          "options": [
+            {
+              "trad": "雖然今天氣溫下降，可是泡溫泉很暖和。",
+              "simp": "虽然今天气温下降，可是泡温泉很暖和。",
+              "correct": true
+            },
+            {
+              "trad": "雖然今天氣溫下降，還是泡溫泉很暖和。",
+              "simp": "虽然今天气温下降，还是泡温泉很暖和。",
+              "correct": false
+            },
+            {
+              "trad": "雖然今天氣溫下降，比泡溫泉很暖和。",
+              "simp": "虽然今天气温下降，比泡温泉很暖和。",
+              "correct": false
+            }
+          ],
+          "explain": "雖然 (tuy) phải đi cặp với 可是 / 但是 (nhưng), không đi với 因此!"
+        },
+        {
+          "id": "err_sn_5",
+          "wrongTrad": "明天快要下雪了。",
+          "wrongSimp": "明天快要下雪了。",
+          "question": "Lão Tôn soi ra 1 bẫy tinh vi của 快要…了! Chọn câu chuẩn nhất:",
+          "options": [
+            {
+              "trad": "快要下雪了！",
+              "simp": "快要下雪了！",
+              "correct": true
+            },
+            {
+              "trad": "明年快要下雪了！",
+              "simp": "明年快要下雪了！",
+              "correct": false
+            },
+            {
+              "trad": "明天快要下雪。",
+              "simp": "明天快要下雪。",
+              "correct": false
+            }
+          ],
+          "explain": "快要…了 chỉ sự việc sắp xảy ra ngay trước mắt, KHÔNG đi với mốc thời gian cụ thể như 明天/明年!"
+        }
+      ]
+    },
+    "w2_duocquan": {
+      "mapLabel": "Map 5 • Dược Quán Liên Hoa (Sức khỏe & Khám bệnh)",
+      "vocabScopeLabel": "Khớp chuẩn 100% từ vựng Map 1–5 (tuyệt đối không rò rỉ từ Map 6–10)",
+      "intro": "Khà khà! Chào mừng tới Dược Quán Liên Hoa! Uống thuốc hay giữ sức khỏe mà nói sai Câu chữ 把 hay nhầm 有點兒 với 一點兒 là thầy thuốc bó tay đó nha! Luyện ngay 6 bí kíp Map 5!",
+      "lessons": [
+        {
+          "id": "g_dq_ba",
+          "badge": "Câu chữ 把 (HSK 2 trọng tâm)",
+          "title": "Chủ ngữ + 把 + Tân ngữ + Động từ + Thành phần khác",
+          "formula": "S + 把 (bǎ) + O + V + 完 / 好 / 給 / 在…",
+          "buaExplain": "Muốn xử lý dứt điểm một vật gì đó (uống hết thuốc, đeo khẩu trang gọn gàng, đưa thẻ BHYT cho y tá) thì lôi ngay 把 ra trước! Nhớ: sau động từ PHẢI có đuôi (完/好/給…), không được để động từ đứng trơ trụi một mình!",
+          "exampleTrad": "請把這包感冒藥吃完。",
+          "exampleSimp": "请把这包感冒药吃完。",
+          "examplePinyin": "Qǐng bǎ zhè bāo gǎnmàoyào chī wán.",
+          "exampleMeaning": "Hãy uống hết gói thuốc cảm này nhé.",
+          "example2Trad": "進診所前，記得把口罩戴好。",
+          "example2Simp": "进诊所前，记得把口罩戴好。",
+          "example2Pinyin": "Jìn zhěnsuǒ qián, jìde bǎ kǒuzhào dàihǎo.",
+          "example2Meaning": "Trước khi vào phòng khám, nhớ đeo khẩu trang cẩn thận.",
+          "trapWrong": "請把感冒藥吃。",
+          "trapRight": "請把感冒藥吃完。",
+          "trapNote": "Câu chữ 把 không được kết thúc bằng động từ đơn lẻ (吃); phải có bổ ngữ kết quả (吃完/喝完/戴好) hoặc 了.",
+          "quickTip": "Hễ dùng 把 là động từ phía sau bắt buộc phải có 'đuôi' (完 / 好 / 了 / 給…)!"
+        },
+        {
+          "id": "g_dq_wanhao",
+          "badge": "Bổ ngữ kết quả",
+          "title": "Động từ + 完 (xong) / 好 (ổn thỏa)",
+          "formula": "V + 完 (wán: hết/xong) | V + 好 (hǎo: xong xuôi, đạt chuẩn)",
+          "buaExplain": "Khám xong là 看完病, uống hết thuốc là 吃完藥, đeo khẩu trang chuẩn chỉnh là 戴好口罩! Kẹp sát 完/好 ngay sau động từ, cấm nhét tân ngữ vào giữa nha đệ tử!",
+          "exampleTrad": "他看完病就去藥局領藥了。",
+          "exampleSimp": "他看完病就去药局领药了。",
+          "examplePinyin": "Tā kàn wán bìng jiù qù yàojú lǐngyào le.",
+          "exampleMeaning": "Anh ấy khám bệnh xong liền sang nhà thuốc lấy thuốc.",
+          "example2Trad": "你把健保卡收好，別弄丟了。",
+          "example2Simp": "你把健保卡收好，别弄丢了。",
+          "example2Pinyin": "Nǐ bǎ jiànbǎokǎ shōuhǎo, bié nòngdiū le.",
+          "example2Meaning": "Bạn cất thẻ BHYT cẩn thận kẻo làm mất nhé.",
+          "trapWrong": "他看病完就回家了。",
+          "trapRight": "他看完病就回家了。",
+          "trapNote": "Bổ ngữ kết quả 完/好 phải dính liền ngay sau động từ chính (看完 + 病), không đặt sau tân ngữ.",
+          "quickTip": "完/好 luôn kẹp chặt ngay sát động từ: 吃完藥, 看完病, 戴好口罩!"
+        },
+        {
+          "id": "g_dq_yinggai",
+          "badge": "Khuyên nhủ vs Bắt buộc",
+          "title": "應該 (nên) vs 必須 (bắt buộc phải)",
+          "formula": "S + 應該 (yīnggāi) / 必須 (bìxū) + Động từ",
+          "buaExplain": "Khuyên nhẹ nhàng kiểu 'bạn nên uống nước ấm' thì dùng 應該. Còn quy định cứng như 'khám bệnh bắt buộc phải mang thẻ BHYT' hay 'phải uống thuốc đúng giờ' thì nện thẳng 必須!",
+          "exampleTrad": "你發燒了，應該馬上請病假休息。",
+          "exampleSimp": "你发烧了，应该马上请病假休息。",
+          "examplePinyin": "Nǐ fāshāo le, yīnggāi mǎshàng qǐng bìngjià xiūxi.",
+          "exampleMeaning": "Bạn bị sốt rồi, nên xin nghỉ ốm nghỉ ngơi ngay.",
+          "example2Trad": "掛號的時候必須帶健保卡。",
+          "example2Simp": "挂号的时候必须带健保卡。",
+          "example2Pinyin": "Guàhào de shíhou bìxū dài jiànbǎokǎ.",
+          "example2Meaning": "Khi đăng ký khám bắt buộc phải mang theo thẻ BHYT.",
+          "trapWrong": "你不必須今天吃藥。",
+          "trapRight": "你不必今天吃藥。/ 你今天不用吃藥。",
+          "trapNote": "Phủ định của 必須 KHÔNG nói 不必須 — phải dùng 不必 hoặc 不用!",
+          "quickTip": "應該 = khuyên nên làm; 必須 = bắt buộc (phủ định dùng 不用/不必)!"
+        },
+        {
+          "id": "g_dq_youdianr",
+          "badge": "Bẫy kinh điển HSK 2",
+          "title": "有點兒 + Tính từ (hơi… một chút)",
+          "formula": "S + 有點兒 (yǒudiǎnr) + Adj (thường mang nghĩa khó chịu/chưa như ý)",
+          "buaExplain": "Hơi đau đầu, hơi khó chịu, hơi sốt? Nhớ đặt 有點兒 TRƯỚC tính từ! Đừng lộn với 一點兒 (đứng SAU tính từ khi so sánh, kiểu 好一點兒: đỡ hơn một chút)!",
+          "exampleTrad": "我今天喉嚨有點兒痛，也有點兒咳嗽。",
+          "exampleSimp": "我今天喉咙有点儿痛，也有点儿咳嗽。",
+          "examplePinyin": "Wǒ jīntiān hóulóng yǒudiǎnr tòng, yě yǒudiǎnr késòu.",
+          "exampleMeaning": "Hôm nay cổ họng mình hơi đau, cũng hơi ho nữa.",
+          "example2Trad": "吃完感冒藥後，覺得有點兒想睡覺。",
+          "example2Simp": "吃完感冒药后，觉得有点儿想睡觉。",
+          "example2Pinyin": "Chī wán gǎnmàoyào hòu, juéde yǒudiǎnr xiǎng shuìjiào.",
+          "example2Meaning": "Uống xong thuốc cảm thấy hơi buồn ngủ.",
+          "trapWrong": "我今天頭疼有點兒。",
+          "trapRight": "我今天有點兒頭疼。",
+          "trapNote": "有點兒 luôn đứng TRƯỚC tính từ/động từ tâm lý (有點兒頭疼, 有點兒難受).",
+          "quickTip": "有點兒 + Adj (đứng TRƯỚC); Adj + 一點兒 (đứng SAU, nghĩa là 'hơn một chút')!"
+        },
+        {
+          "id": "g_dq_buyao",
+          "badge": "Cấm đoán & Can ngăn",
+          "title": "不要…了 & 千萬不要…",
+          "formula": "不要 (búyào) + V + 了 | 千萬 (qiānwàn) + 不要 + V",
+          "buaExplain": "Thấy bạn đang ốm mà còn thức khuya? Hô ngay 不要再熬夜了 (Đừng thức khuya nữa!). Muốn nhấn mạnh cấp độ 'tuyệt đối đừng' thì thêm 千萬 phía trước cho uy lực!",
+          "exampleTrad": "你感冒還沒好，不要再熬夜了！",
+          "exampleSimp": "你感冒还没好，不要再熬夜了！",
+          "examplePinyin": "Nǐ gǎnmào hái méi hǎo, búyào zài áoyè le!",
+          "exampleMeaning": "Bạn bị cảm chưa khỏi đâu, đừng thức khuya nữa!",
+          "example2Trad": "發燒的時候千萬不要自己亂吃藥。",
+          "example2Simp": "发烧的时候千万不要自己乱吃药。",
+          "example2Pinyin": "Fāshāo de shíhou qiānwàn búyào zìjǐ luàn chīyào.",
+          "example2Meaning": "Lúc bị sốt tuyệt đối đừng tự ý uống thuốc bừa bãi.",
+          "trapWrong": "不要吃藥了沒。",
+          "trapRight": "不要亂吃藥了。",
+          "trapNote": "不要…了 là câu cầu khiến khuyên ngăn, cuối câu không thêm 沒 hay 嗎.",
+          "quickTip": "不要…了 = đừng làm gì nữa; 千萬不要 = tuyệt đối đừng!"
+        },
+        {
+          "id": "g_dq_duoshao",
+          "badge": "Lời dặn của Lương Y",
+          "title": "多 / 少 + Động từ (nên làm nhiều / làm ít)",
+          "formula": "多 (duō) / 少 (shǎo) + Động từ (+ Tân ngữ)",
+          "buaExplain": "Khẩu quyết muôn thuở của Lương Y Bạch Mộc: 多喝熱水 (uống nhiều nước ấm), 多注意休息 (nghỉ ngơi nhiều), 少熬夜 (bớt thức khuya)! Trong tiếng Trung, 多/少 đứng TRƯỚC động từ nha!",
+          "exampleTrad": "生病了要多喝熱水，少熬夜。",
+          "exampleSimp": "生病了要多喝热水，少熬夜。",
+          "examplePinyin": "Shēngbìng le yào duō hē rèshuǐ, shǎo áoyè.",
+          "exampleMeaning": "Bị ốm rồi phải uống nhiều nước ấm, bớt thức khuya.",
+          "example2Trad": "你最好多吃健康食物，少喝冰的。",
+          "example2Simp": "你最好多吃健康食物，少喝冰的。",
+          "example2Pinyin": "Nǐ zuìhǎo duō chī jiànkāng shíwù, shǎo hē bīng de.",
+          "example2Meaning": "Bạn tốt nhất nên ăn nhiều đồ lành mạnh, uống ít đồ lạnh.",
+          "trapWrong": "感冒要喝熱水多。",
+          "trapRight": "感冒要多喝熱水。",
+          "trapNote": "Khác tiếng Việt ('uống nước nhiều'), tiếng Trung đặt 多/少 TRƯỚC động từ: 多喝熱水!",
+          "quickTip": "Tiếng Việt nói 'làm nhiều/ít', tiếng Trung đảo ngược: 多/少 + Động từ!"
+        }
+      ],
+      "scramble": [
+        {
+          "id": "sc_dq_1",
+          "meaning": "Hãy uống hết gói thuốc cảm này!",
+          "tokensTrad": [
+            "請",
+            "把",
+            "這包",
+            "感冒藥",
+            "吃完"
+          ],
+          "tokensSimp": [
+            "请",
+            "把",
+            "这包",
+            "感冒药",
+            "吃完"
+          ],
+          "pinyin": "Qǐng bǎ zhè bāo gǎnmàoyào chī wán.",
+          "hint": "Câu chữ 把 + Tân ngữ + V + 完."
+        },
+        {
+          "id": "sc_dq_2",
+          "meaning": "Hôm nay cổ họng mình hơi đau.",
+          "tokensTrad": [
+            "我",
+            "今天",
+            "喉嚨",
+            "有點兒",
+            "痛"
+          ],
+          "tokensSimp": [
+            "我",
+            "今天",
+            "喉咙",
+            "有点儿",
+            "痛"
+          ],
+          "pinyin": "Wǒ jīntiān hóulóng yǒudiǎnr tòng.",
+          "hint": "有點兒 đứng trước tính từ 痛."
+        },
+        {
+          "id": "sc_dq_3",
+          "meaning": "Khi đăng ký khám bắt buộc phải mang thẻ BHYT.",
+          "tokensTrad": [
+            "掛號",
+            "的時候",
+            "必須",
+            "帶",
+            "健保卡"
+          ],
+          "tokensSimp": [
+            "挂号",
+            "的时候",
+            "必须",
+            "带",
+            "健保卡"
+          ],
+          "pinyin": "Guàhào de shíhou bìxū dài jiànbǎokǎ.",
+          "hint": "必須 đứng ngay trước động từ 帶."
+        },
+        {
+          "id": "sc_dq_4",
+          "meaning": "Bị cảm rồi đừng thức khuya nữa!",
+          "tokensTrad": [
+            "感冒了",
+            "不要",
+            "再",
+            "熬夜",
+            "了"
+          ],
+          "tokensSimp": [
+            "感冒了",
+            "不要",
+            "再",
+            "熬夜",
+            "了"
+          ],
+          "pinyin": "Gǎnmào le búyào zài áoyè le.",
+          "hint": "Cấu trúc khuyên ngăn 不要再…了."
+        },
+        {
+          "id": "sc_dq_5",
+          "meaning": "Bác sĩ bảo phải uống nhiều nước ấm.",
+          "tokensTrad": [
+            "醫師",
+            "說",
+            "要",
+            "多喝",
+            "熱水"
+          ],
+          "tokensSimp": [
+            "医师",
+            "说",
+            "要",
+            "多喝",
+            "热水"
+          ],
+          "pinyin": "Yīshī shuō yào duō hē rèshuǐ.",
+          "hint": "多 đứng TRƯỚC động từ 喝."
+        },
+        {
+          "id": "sc_dq_6",
+          "meaning": "Anh ấy khám bệnh xong liền sang nhà thuốc.",
+          "tokensTrad": [
+            "他",
+            "看完病",
+            "就去",
+            "藥局",
+            "了"
+          ],
+          "tokensSimp": [
+            "他",
+            "看完病",
+            "就去",
+            "药局",
+            "了"
+          ],
+          "pinyin": "Tā kàn wán bìng jiù qù yàojú le.",
+          "hint": "Bổ ngữ 完 dính liền ngay sau động từ 看."
+        }
+      ],
+      "spotError": [
+        {
+          "id": "err_dq_1",
+          "wrongTrad": "請把口罩戴。",
+          "wrongSimp": "请把口罩戴。",
+          "question": "Câu chữ 把 thiếu 'đuôi' rồi đệ tử ơi! Sửa sao cho chuẩn?",
+          "options": [
+            {
+              "trad": "請把口罩戴好。",
+              "simp": "请把口罩戴好。",
+              "correct": true
+            },
+            {
+              "trad": "請戴把口罩。",
+              "simp": "请戴把口罩。",
+              "correct": false
+            },
+            {
+              "trad": "把請口罩戴。",
+              "simp": "把请口罩戴。",
+              "correct": false
+            }
+          ],
+          "explain": "Câu chữ 把 bắt buộc có thành phần bổ sung sau động từ (như 戴好 / 吃完 / 喝完)!"
+        },
+        {
+          "id": "err_dq_2",
+          "wrongTrad": "我今天頭疼有點兒。",
+          "wrongSimp": "我今天头疼有点儿。",
+          "question": "Đặt 有點兒 ở cuối câu là dính bẫy dịch từng chữ rồi! Chọn câu đúng:",
+          "options": [
+            {
+              "trad": "我今天有點兒頭疼。",
+              "simp": "我今天有点儿头疼。",
+              "correct": true
+            },
+            {
+              "trad": "我有點兒今天頭疼。",
+              "simp": "我有点儿今天头疼。",
+              "correct": false
+            },
+            {
+              "trad": "我今天頭有點兒疼的。",
+              "simp": "我今天头有点儿疼的。",
+              "correct": false
+            }
+          ],
+          "explain": "有點兒 luôn đứng TRƯỚC tính từ hoặc triệu chứng (有點兒頭疼, 有點兒難受)!"
+        },
+        {
+          "id": "err_dq_3",
+          "wrongTrad": "感冒要喝熱水多。",
+          "wrongSimp": "感冒要喝热水多。",
+          "question": "Sắp xếp ngược kiểu tiếng Việt rồi! Đảo lại chuẩn Trung nào:",
+          "options": [
+            {
+              "trad": "感冒要多喝熱水。",
+              "simp": "感冒要多喝热水。",
+              "correct": true
+            },
+            {
+              "trad": "感冒多要喝熱水。",
+              "simp": "感冒多要喝热水。",
+              "correct": false
+            },
+            {
+              "trad": "多感冒要喝熱水。",
+              "simp": "多感冒要喝热水。",
+              "correct": false
+            }
+          ],
+          "explain": "Khi khuyên làm nhiều/ít, 多 hoặc 少 phải đứng ngay TRƯỚC động từ (多喝熱水, 少熬夜)!"
+        },
+        {
+          "id": "err_dq_4",
+          "wrongTrad": "他看病完就去藥局。",
+          "wrongSimp": "他看病完就去药局。",
+          "question": "Chữ 完 đứng sai chỗ rồi! Kẹp lại cho đúng chuẩn bổ ngữ kết quả:",
+          "options": [
+            {
+              "trad": "他看完病就去藥局。",
+              "simp": "他看完病就去药局。",
+              "correct": true
+            },
+            {
+              "trad": "他完看病就去藥局。",
+              "simp": "他完看病就去药局。",
+              "correct": false
+            },
+            {
+              "trad": "他看病就完去藥局。",
+              "simp": "他看病就完去药局。",
+              "correct": false
+            }
+          ],
+          "explain": "完 là bổ ngữ kết quả, phải đứng dính liền ngay sau động từ chính 看 → 看完病!"
+        },
+        {
+          "id": "err_dq_5",
+          "wrongTrad": "今天你不必須吃藥。",
+          "wrongSimp": "今天你不必须吃药。",
+          "question": "Phủ định của 必須 không nói 不必須 đâu nha! Sửa lại chuẩn:",
+          "options": [
+            {
+              "trad": "今天你不用吃藥。",
+              "simp": "今天你不用吃药。",
+              "correct": true
+            },
+            {
+              "trad": "今天你沒必須吃藥。",
+              "simp": "今天你没必须吃药。",
+              "correct": false
+            },
+            {
+              "trad": "今天你不要必須吃藥。",
+              "simp": "今天你不要必须吃药。",
+              "correct": false
+            }
+          ],
+          "explain": "Phủ định của 必須 luôn dùng 不用 hoặc 不必 (không dùng 不必須)!"
+        }
+      ]
+    },
+    "w2_vodai": {
+      "mapLabel": "Map 6 • Võ Đài Vân Đỉnh (Thể thao & Bổ ngữ trạng thái)",
+      "vocabScopeLabel": "Khớp chuẩn 100% từ vựng Map 1–6 (tuyệt đối không rò rỉ từ Map 7–10)",
+      "intro": "Hây da! Lên tới Võ Đài Vân Đỉnh rồi mà chưa thuộc Bổ ngữ trạng thái V + 得 + Adj hay nhầm 次 với 遍 thì sao đấu nổi Boss Võ Khôi! Vào lò luyện ngay 6 tuyệt chiêu Map 6!",
+      "lessons": [
+        {
+          "id": "g_vd_de",
+          "badge": "Bổ ngữ trạng thái (đỉnh HSK 2)",
+          "title": "Động từ + 得 + Phó từ + Tính từ",
+          "formula": "S + V + 得 (de) + 很/非常 + Adj | Có tân ngữ: S + O + V + 得 + Adj",
+          "buaExplain": "Muốn khen ai đó chạy cực nhanh (跑得很快), đánh cầu lông siêu đỉnh (打得非常好) thì kẹp chữ 得 ngay sau động từ! Nếu động từ có tân ngữ (打籃球), phải lặp động từ (打籃球打得很好) hoặc đưa tân ngữ lên trước (籃球打得很好) nha!",
+          "exampleTrad": "他跑步跑得很快，一定能拿到冠軍。",
+          "exampleSimp": "他跑步跑得很快，一定能拿到冠军。",
+          "examplePinyin": "Tā pǎobù pǎo de hěn kuài, yídìng néng nádào guànjūn.",
+          "exampleMeaning": "Cậu ấy chạy bộ rất nhanh, nhất định giành được quán quân.",
+          "example2Trad": "妹妹畫畫畫得特別好看。",
+          "example2Simp": "妹妹画画画得特别好看。",
+          "example2Pinyin": "Mèimei huàhuà huà de tèbié hǎokàn.",
+          "example2Meaning": "Em gái vẽ tranh đặc biệt đẹp.",
+          "trapWrong": "他打籃球得很好。",
+          "trapRight": "他打籃球打得很好。/ 他籃球打得很好。",
+          "trapNote": "Tuyệt đối KHÔNG đặt 得 sau tân ngữ (打籃球得…); 得 phải dính sát ngay sau động từ (打得)!",
+          "quickTip": "得 luôn dính chặt vào động từ: có tân ngữ thì lặp động từ (打籃球打得很好)!"
+        },
+        {
+          "id": "g_vd_buliao",
+          "badge": "Bổ ngữ khả năng",
+          "title": "V + 得了 (làm nổi) / V + 不了 (không nổi)",
+          "formula": "V + 得了 (déliǎo) | V + 不了 (bùliǎo)",
+          "buaExplain": "Hỏi xem leo nổi núi này không? 爬得了 (leo nổi) hay 爬不了 (chịu, leo không nổi!). Dùng cực sướng cho cả sức lực lẫn thời gian (去不了: không đi được)!",
+          "exampleTrad": "這座山太高了，我今天爬不了。",
+          "exampleSimp": "这座山太高了，我今天爬不了。",
+          "examplePinyin": "Zhè zuò shān tài gāo le, wǒ jīntiān pá bùliǎo.",
+          "exampleMeaning": "Ngọn núi này cao quá, hôm nay mình leo không nổi đâu.",
+          "example2Trad": "每天堅持跑步半小時，你做得了嗎？",
+          "example2Simp": "每天坚持跑步半小时，你做得了吗？",
+          "example2Pinyin": "Měitiān jiānchí pǎobù bàn xiǎoshí, nǐ zuò déliǎo ma?",
+          "example2Meaning": "Mỗi ngày kiên trì chạy bộ nửa tiếng, bạn làm nổi không?",
+          "trapWrong": "我今天不能爬不了這座山。",
+          "trapRight": "我今天爬不了這座山。",
+          "trapNote": "Bản thân V + 不了 đã mang nghĩa 'không thể', KHÔNG thêm 不能 phía trước kẻo thừa phủ định!",
+          "quickTip": "V + 不了 = không làm nổi (cấm ghép chung với 不能)!"
+        },
+        {
+          "id": "g_vd_zhengzai",
+          "badge": "Đang diễn ra",
+          "title": "正在 / 正 + Động từ + 呢",
+          "formula": "S + 正在 / 正 (zhèng) + V (+ O) + 呢 (ne)",
+          "buaExplain": "Muốn tả cảnh ngay lúc này cả đội đang đấu bóng rổ cực căng? Đóng khung ngay 正在…呢 hoặc 正…呢! Có chữ 呢 ở cuối câu nghe tự nhiên chuẩn người bản xứ hẳn!",
+          "exampleTrad": "他們正在球場打籃球呢！",
+          "exampleSimp": "他们正在球场打篮球呢！",
+          "examplePinyin": "Tāmen zhèngzài qiúchǎng dǎ lánqiú ne!",
+          "exampleMeaning": "Họ đang chơi bóng rổ ngoài sân đấy!",
+          "example2Trad": "教練正教大家怎麼熱身呢。",
+          "example2Simp": "教练正教大家怎么热身呢。",
+          "example2Pinyin": "Jiàoliàn zhèng jiāo dàjiā zěnme rèshēn ne.",
+          "example2Meaning": "Huấn luyện viên đang hướng dẫn mọi người cách khởi động đấy.",
+          "trapWrong": "他們正在打籃球了。",
+          "trapRight": "他們正在打籃球呢。",
+          "trapNote": "Đang diễn ra dùng 正在…呢, KHÔNG gắn 了 (đã xong) ở cuối câu!",
+          "quickTip": "Thấy 正在 / 正 là cuối câu hay đi cùng 呢 (không đi cùng 了)!"
+        },
+        {
+          "id": "g_vd_yijing",
+          "badge": "Đã hoàn thành",
+          "title": "已經…了 (đã… rồi) & 剛剛 (vừa mới)",
+          "formula": "S + 已經 (yǐjīng) + V/Adj + 了 | S + 剛剛 (gānggāng) + V",
+          "buaExplain": "Trận đấu đã xong rồi → 比賽已經結束了. Còn mới vừa kết thúc cách đây vài giây nóng hổi → 比賽剛剛結束! Phân biệt rõ để kể chuyện chuẩn nhịp!",
+          "exampleTrad": "我已經堅持去健身房三個月了。",
+          "exampleSimp": "我已经坚持去健身房三个月了。",
+          "examplePinyin": "Wǒ yǐjīng jiānchí qù jiànshēnfáng sān ge yuè le.",
+          "exampleMeaning": "Mình đã kiên trì đi phòng gym được ba tháng rồi.",
+          "example2Trad": "足球比賽剛剛結束，我們隊贏了！",
+          "example2Simp": "足球比赛刚刚结束，我们队赢了！",
+          "example2Pinyin": "Zúqiú bǐsài gānggāng jiéshù, wǒmen duì yíng le!",
+          "example2Meaning": "Trận bóng đá vừa mới kết thúc, đội mình thắng rồi!",
+          "trapWrong": "我已經不跑步了還沒。",
+          "trapRight": "我已經跑完步了。",
+          "trapNote": "已經 khẳng định luôn đi kèm 了 ở cuối câu hoặc sau động từ.",
+          "quickTip": "已經…了 = đã hoàn thành; 剛剛 = vừa mới tức thì!"
+        },
+        {
+          "id": "g_vd_yibian",
+          "badge": "Song song 2 hành động",
+          "title": "一邊 + V1 + 一邊 + V2",
+          "formula": "S + 一邊 (yìbiān) + V1 + 一邊 (yìbiān) + V2",
+          "buaExplain": "Vừa chạy bộ vừa nghe nhạc, vừa đi dạo vừa chụp ảnh? Bật ngay combo 一邊…一邊… cho 2 hành động xảy ra cùng lúc bởi cùng một chủ ngữ nha!",
+          "exampleTrad": "我喜歡一邊跑步一邊聽音樂。",
+          "exampleSimp": "我喜欢一边跑步一边听音乐。",
+          "examplePinyin": "Wǒ xǐhuan yìbiān pǎobù yìbiān tīng yīnyuè.",
+          "exampleMeaning": "Mình thích vừa chạy bộ vừa nghe nhạc.",
+          "example2Trad": "我們一邊散步一邊拍照吧！",
+          "example2Simp": "我们一边散步一边拍照吧！",
+          "example2Pinyin": "Wǒmen yìbiān sànbù yìbiān pāizhào ba!",
+          "example2Meaning": "Tụi mình vừa đi dạo vừa chụp ảnh nhé!",
+          "trapWrong": "我一邊跑步和一邊聽音樂。",
+          "trapRight": "我一邊跑步一邊聽音樂。",
+          "trapNote": "Không chèn 和 hay 跟 vào giữa 一邊…一邊…!",
+          "quickTip": "一邊 V1 一邊 V2 nối trực tiếp hai hành động song song, không cần 和!"
+        },
+        {
+          "id": "g_vd_cibian",
+          "badge": "Lượng từ động tác",
+          "title": "次 (lần nói chung) vs 遍 (lượt từ đầu đến cuối)",
+          "formula": "V + Số lượng + 次 (cì) / 遍 (biàn)",
+          "buaExplain": "Đi phòng gym 3 lần (去三次) chỉ đếm số lần → dùng 次. Còn tập hết bài quyền từ đầu đến cuối 3 lượt (練習三遍) hoặc nghe trọn bài nhạc 2 lượt (聽兩遍) → dùng 遍 mới chuẩn cao thủ!",
+          "exampleTrad": "這個動作教練已經示範了三遍。",
+          "exampleSimp": "这个动作教练已经示范了三遍。",
+          "examplePinyin": "Zhège dòngzuò jiàoliàn yǐjīng shìfàn le sān biàn.",
+          "exampleMeaning": "Động tác này huấn luyện viên đã làm mẫu trọn vẹn ba lượt rồi.",
+          "example2Trad": "我這星期去了三次健身房。",
+          "example2Simp": "我这星期去了三次健身房。",
+          "example2Pinyin": "Wǒ zhè xīngqī qù le sān cì jiànshēnfáng.",
+          "example2Meaning": "Tuần này mình đã đi phòng gym ba lần.",
+          "trapWrong": "我已經看了一遍這場比賽了。",
+          "trapRight": "這場比賽我已經看了一遍了。/ 我已經看過一次了。",
+          "trapNote": "次 đếm số lần xảy ra; 遍 nhấn mạnh quá trình trọn vẹn từ đầu tới cuối.",
+          "quickTip": "次 = đếm lần; 遍 = làm trọn vẹn 1 lượt từ đầu đến cuối (練習兩遍)!"
+        }
+      ],
+      "scramble": [
+        {
+          "id": "sc_vd_1",
+          "meaning": "Cậu ấy đánh cầu lông rất giỏi!",
+          "tokensTrad": [
+            "他",
+            "羽毛球",
+            "打得",
+            "非常",
+            "好"
+          ],
+          "tokensSimp": [
+            "他",
+            "羽毛球",
+            "打得",
+            "非常",
+            "好"
+          ],
+          "pinyin": "Tā yǔmáoqiú dǎ de fēicháng hǎo.",
+          "hint": "Tân ngữ trước + V + 得 + 非常 + Adj."
+        },
+        {
+          "id": "sc_vd_2",
+          "meaning": "Mình thích vừa chạy bộ vừa nghe nhạc.",
+          "tokensTrad": [
+            "我",
+            "喜歡",
+            "一邊跑步",
+            "一邊",
+            "聽音樂"
+          ],
+          "tokensSimp": [
+            "我",
+            "喜欢",
+            "一边跑步",
+            "一边",
+            "听音乐"
+          ],
+          "pinyin": "Wǒ xǐhuan yìbiān pǎobù yìbiān tīng yīnyuè.",
+          "hint": "Cấu trúc 一邊 V1 一邊 V2."
+        },
+        {
+          "id": "sc_vd_3",
+          "meaning": "Ngọn núi này hôm nay mình leo không nổi.",
+          "tokensTrad": [
+            "這座山",
+            "我",
+            "今天",
+            "爬",
+            "不了"
+          ],
+          "tokensSimp": [
+            "这座山",
+            "我",
+            "今天",
+            "爬",
+            "不了"
+          ],
+          "pinyin": "Zhè zuò shān wǒ jīntiān pá bùliǎo.",
+          "hint": "Bổ ngữ khả năng V + 不了."
+        },
+        {
+          "id": "sc_vd_4",
+          "meaning": "Họ đang chơi bóng rổ ở sân tập đấy!",
+          "tokensTrad": [
+            "他們",
+            "正在",
+            "球場",
+            "打籃球",
+            "呢"
+          ],
+          "tokensSimp": [
+            "他们",
+            "正在",
+            "球场",
+            "打篮球",
+            "呢"
+          ],
+          "pinyin": "Tāmen zhèngzài qiúchǎng dǎ lánqiú ne.",
+          "hint": "Cấu trúc đang diễn ra 正在…呢."
+        },
+        {
+          "id": "sc_vd_5",
+          "meaning": "Động tác này huấn luyện viên đã làm mẫu ba lượt.",
+          "tokensTrad": [
+            "這個動作",
+            "教練",
+            "示範了",
+            "三",
+            "遍"
+          ],
+          "tokensSimp": [
+            "这个动作",
+            "教练",
+            "示范了",
+            "三",
+            "遍"
+          ],
+          "pinyin": "Zhège dòngzuò jiàoliàn shìfàn le sān biàn.",
+          "hint": "Số lượng + 遍 đặt sau động từ."
+        },
+        {
+          "id": "sc_vd_6",
+          "meaning": "Ngày mai chắc chắn sẽ giỏi hơn hôm nay!",
+          "tokensTrad": [
+            "明天",
+            "一定會",
+            "比今天",
+            "更",
+            "厲害"
+          ],
+          "tokensSimp": [
+            "明天",
+            "一定会",
+            "比今天",
+            "更",
+            "厉害"
+          ],
+          "pinyin": "Míngtiān yídìng huì bǐ jīntiān gèng lìhai.",
+          "hint": "So sánh nâng cấp 比…更 + Adj."
+        }
+      ],
+      "spotError": [
+        {
+          "id": "err_vd_1",
+          "wrongTrad": "他打籃球得很好。",
+          "wrongSimp": "他打篮球得很好。",
+          "question": "Chữ 得 không được đứng sau tân ngữ 籃球 đâu! Sửa chuẩn:",
+          "options": [
+            {
+              "trad": "他打籃球打得很好。",
+              "simp": "他打篮球打得很好。",
+              "correct": true
+            },
+            {
+              "trad": "他得打籃球很好。",
+              "simp": "他得打篮球很好。",
+              "correct": false
+            },
+            {
+              "trad": "他打得很好籃球。",
+              "simp": "他打得很好篮球。",
+              "correct": false
+            }
+          ],
+          "explain": "Khi có tân ngữ (籃球), phải lặp lại động từ trước 得: 打籃球打得很好 (hoặc 籃球打得很好)!"
+        },
+        {
+          "id": "err_vd_2",
+          "wrongTrad": "我今天不能爬不了山。",
+          "wrongSimp": "我今天不能爬不了山。",
+          "question": "Dùng thừa phủ định rồi đệ tử ơi! Chọn câu đúng:",
+          "options": [
+            {
+              "trad": "我今天爬不了山。",
+              "simp": "我今天爬不了山。",
+              "correct": true
+            },
+            {
+              "trad": "我今天不爬不了山。",
+              "simp": "我今天不爬不了山。",
+              "correct": false
+            },
+            {
+              "trad": "我今天沒爬不了山。",
+              "simp": "我今天没爬不了山。",
+              "correct": false
+            }
+          ],
+          "explain": "V + 不了 bản thân đã mang nghĩa 'không thể làm nổi', tuyệt đối không thêm 不能 phía trước!"
+        },
+        {
+          "id": "err_vd_3",
+          "wrongTrad": "我一邊跑步和一邊聽音樂。",
+          "wrongSimp": "我一边跑步和一边听音乐。",
+          "question": "Dư từ nối ở giữa 一邊…一邊… rồi! Sửa lại cho mượt:",
+          "options": [
+            {
+              "trad": "我一邊跑步一邊聽音樂。",
+              "simp": "我一边跑步一边听音乐。",
+              "correct": true
+            },
+            {
+              "trad": "我跑步一邊聽音樂一邊。",
+              "simp": "我跑步一边听音乐一边。",
+              "correct": false
+            },
+            {
+              "trad": "我一邊跑步也聽音樂。",
+              "simp": "我一边跑步也听音乐。",
+              "correct": false
+            }
+          ],
+          "explain": "一邊 V1 一邊 V2 nối trực tiếp 2 hành động song song, không thêm 和 ở giữa!"
+        },
+        {
+          "id": "err_vd_4",
+          "wrongTrad": "他們正在打籃球了。",
+          "wrongSimp": "他们正在打篮球了。",
+          "question": "Đang chơi bóng rổ mà lại gắn 了 là sai thì rồi! Sửa chuẩn:",
+          "options": [
+            {
+              "trad": "他們正在打籃球呢。",
+              "simp": "他们正在打篮球呢。",
+              "correct": true
+            },
+            {
+              "trad": "他們正在打過籃球。",
+              "simp": "他们正在打过篮球。",
+              "correct": false
+            },
+            {
+              "trad": "他們打籃球正在。",
+              "simp": "他们打篮球正在。",
+              "correct": false
+            }
+          ],
+          "explain": "Hành động đang diễn ra dùng combo 正在…呢, không gắn 了 ở cuối!"
+        },
+        {
+          "id": "err_vd_5",
+          "wrongTrad": "這首歌我聽了兩次遍。",
+          "wrongSimp": "这首歌我听了两次遍。",
+          "question": "Ghép chung cả 次 lẫn 遍 là thừa rồi! Chọn câu chuẩn nhất khi nghe trọn bài 2 lượt:",
+          "options": [
+            {
+              "trad": "這首歌我聽了兩遍。",
+              "simp": "这首歌我听了两遍。",
+              "correct": true
+            },
+            {
+              "trad": "這首歌我兩遍聽了。",
+              "simp": "这首歌我两遍听了。",
+              "correct": false
+            },
+            {
+              "trad": "這首歌我聽遍了兩。",
+              "simp": "这首歌我听遍了两。",
+              "correct": false
+            }
+          ],
+          "explain": "Nghe trọn vẹn từ đầu tới cuối dùng 兩遍 (không ghép chung 次遍)!"
+        }
+      ]
+    },
+    "w2_nguyetlau": {
+      "mapLabel": "Map 7 • Phố Đêm Nguyệt Lâu (Lễ hội & Giao tiếp)",
+      "vocabScopeLabel": "Khớp chuẩn 100% từ vựng Map 1–7 (tuyệt đối không rò rỉ từ Map 8–10)",
+      "intro": "Đêm trăng Nguyệt Lâu rực rỡ quá đi! Muốn mời bạn đi thả đèn trời, chúc lễ hội mượt như dân bản xứ thì phải thuộc làu cặp 就 vs 才, khung nhấn mạnh 是…的 và 除了…以外! Luyện ngay 6 bí kíp Map 7!",
+      "lessons": [
+        {
+          "id": "g_nl_shide",
+          "badge": "Khung nhấn mạnh quá khứ",
+          "title": "是 + Thời gian / Địa điểm / Cách thức + V + 的",
+          "formula": "S + 是 (shì) + [Khi nào / Ở đâu / Ai / Bằng cách nào] + V + 的 (de)",
+          "buaExplain": "Muốn nhấn mạnh 'món quà này LÀ bạn mình tặng', 'tụi mình LÀ quen nhau ở Đài Bắc' thì kẹp ngay khung 是…的! Nhớ: việc đó ĐÃ xảy ra rồi nhé!",
+          "exampleTrad": "這盒月餅是台灣朋友送給我的。",
+          "exampleSimp": "这盒月饼是台湾朋友送给我的。",
+          "examplePinyin": "Zhè hé yuèbǐng shì Táiwān péngyou sòng gěi wǒ de.",
+          "exampleMeaning": "Hộp bánh trung thu này là bạn người Đài Loan tặng cho mình đấy.",
+          "example2Trad": "我們是在元宵節的聚會上認識的。",
+          "example2Simp": "我们是在元宵节的聚会上认识的。",
+          "example2Pinyin": "Wǒmen shì zài Yuánxiāojié de jùhuì shàng rènshi de.",
+          "example2Meaning": "Tụi mình quen nhau tại buổi tụ họp Tết Nguyên Tiêu đấy.",
+          "trapWrong": "這盒月餅台灣朋友送給我是的。",
+          "trapRight": "這盒月餅是台灣朋友送給我的。",
+          "trapNote": "是 đứng TRƯỚC phần muốn nhấn mạnh (người/nơi/thời gian), còn 的 chốt ở cuối câu!",
+          "quickTip": "Nhấn mạnh chi tiết chuyện đã xảy ra: 是 + [chi tiết nhấn mạnh] + V + 的!"
+        },
+        {
+          "id": "g_nl_gei",
+          "badge": "Giới từ hướng đối tượng",
+          "title": "給 + Ai + Động từ (làm gì cho ai)",
+          "formula": "S + 給 (gěi) + Ai + V (+ O)",
+          "buaExplain": "Giới thiệu cho mọi người (給大家介紹), gọi điện cho bạn (給朋友打電話), tặng quà cho ai (給他送禮物) — nhớ đặt 給 + Ai ở TRƯỚC động từ nha đệ tử!",
+          "exampleTrad": "我來給大家介紹一位新朋友。",
+          "exampleSimp": "我来给大家介绍一位新朋友。",
+          "examplePinyin": "Wǒ lái gěi dàjiā jièshào yí wèi xīn péngyou.",
+          "exampleMeaning": "Để mình giới thiệu với mọi người một người bạn mới.",
+          "example2Trad": "春節的時候，長輩會給小朋友發紅包。",
+          "example2Simp": "春节的时候，长辈会给小朋友发红包。",
+          "example2Pinyin": "Chūnjié de shíhou, zhǎngbèi huì gěi xiǎopéngyou fā hóngbāo.",
+          "example2Meaning": "Dịp Tết, người lớn sẽ phát bao lì xì cho trẻ nhỏ.",
+          "trapWrong": "我介紹給大家一位新朋友。",
+          "trapRight": "我給大家介紹一位新朋友。",
+          "trapNote": "Khác tiếng Việt ('giới thiệu cho mọi người'), tiếng Trung đưa 給 + Ai lên TRƯỚC động từ 介紹!",
+          "quickTip": "Làm gì CHO ai: 給 + Ai + Động từ (đứng trước động từ)!"
+        },
+        {
+          "id": "g_nl_dui",
+          "badge": "Thái độ & Quan tâm",
+          "title": "對 + Đối tượng + Tính từ / Động từ",
+          "formula": "S + 對 (duì) + O + 很有興趣 / 很客氣 / 很好",
+          "buaExplain": "Hứng thú với lễ hội (對節日很有興趣), nhiệt tình với bạn bè (對朋友很熱情), tốt cho sức khỏe (對身體很好) — cứ kẹp 對 + Đối tượng ở TRƯỚC tính từ là chuẩn 100%!",
+          "exampleTrad": "我對台灣的元宵節天燈很有興趣。",
+          "exampleSimp": "我对台湾的元宵节天灯很有兴趣。",
+          "examplePinyin": "Wǒ duì Táiwān de Yuánxiāojié tiāndēng hěn yǒu xìngqù.",
+          "exampleMeaning": "Mình rất có hứng thú với đèn trời Tết Nguyên Tiêu ở Đài Loan.",
+          "example2Trad": "台灣朋友對我們非常熱情又客氣。",
+          "example2Simp": "台湾朋友对我们非常热情又客气。",
+          "example2Pinyin": "Táiwān péngyou duì wǒmen fēicháng rèqíng yòu kèqi.",
+          "example2Meaning": "Bạn bè Đài Loan đối với tụi mình rất nhiệt tình và lịch sự.",
+          "trapWrong": "我很有興趣對放天燈。",
+          "trapRight": "我對放天燈很有興趣。",
+          "trapNote": "對 + Đối tượng luôn đứng TRƯỚC cụm tính từ/động từ (對…很有興趣)!",
+          "quickTip": "Thấy 对/對 là đẩy cả cụm 對 + [Ai/Cái gì] lên TRƯỚC tính từ!"
+        },
+        {
+          "id": "g_nl_bang",
+          "badge": "Nhờ vả lịch sự",
+          "title": "幫 + Ai + Động từ (giúp ai làm gì)",
+          "formula": "請 / 可以 + 幫 (bāng) + Ai + V (+ O) + 嗎？",
+          "buaExplain": "Đi phố đêm muốn nhờ bạn chụp ảnh thả đèn trời? Nói ngay 可以幫我拍張照片嗎! Chú ý: 幫忙 là từ ly hợp (giúp đỡ nói chung), khi có tân ngữ 'giúp tôi làm gì' thì dùng gọn chữ 幫 + 我 + V nha!",
+          "exampleTrad": "不好意思，可以幫我們拍張照片嗎？",
+          "exampleSimp": "不好意思，可以帮我们拍张照片吗？",
+          "examplePinyin": "Bù hǎoyìsi, kěyǐ bāng wǒmen pāi zhāng zhàopiàn ma?",
+          "exampleMeaning": "Xin lỗi làm phiền, bạn có thể chụp giúp tụi mình một tấm ảnh không?",
+          "example2Trad": "謝謝你今天幫我準備這麼熱鬧的聚會！",
+          "example2Simp": "谢谢你今天帮我准备这么热闹的聚会！",
+          "example2Pinyin": "Xièxie nǐ jīntiān bāng wǒ zhǔnbèi zhème rènao de jùhuì!",
+          "example2Meaning": "Cảm ơn bạn hôm nay đã giúp mình chuẩn bị buổi tụ họp náo nhiệt thế này!",
+          "trapWrong": "可以幫忙我拍照嗎？",
+          "trapRight": "可以幫我拍照嗎？/ 可以幫我的忙嗎？",
+          "trapNote": "Tuyệt đối KHÔNG nói 幫忙我 — phải tách ra thành 幫我 + V hoặc 幫我的忙!",
+          "quickTip": "Không có '幫忙我'! Nhờ ai làm gì: 幫 + Ai + Động từ!"
+        },
+        {
+          "id": "g_nl_jiucai",
+          "badge": "Cặp bài trùng HSK 2",
+          "title": "就 (sớm/nhanh đã) vs 才 (muộn/mãi mới)",
+          "formula": "Thời gian + 就 (jiù) + V + 了 (sớm) | Thời gian + 才 (cái) + V (muộn, KHÔNG 了)",
+          "buaExplain": "Hẹn 7 giờ mà 6 giờ rưỡi đã tới → 六點半就到了 (khen sớm!). Còn hẹn 7 giờ mà 8 giờ mới lết tới → 八點才到 (chê muộn — cấm thêm 了 cuối câu nha)!",
+          "exampleTrad": "聚會七點開始，他六點半就到了！",
+          "exampleSimp": "聚会七点开始，他六点半就到了！",
+          "examplePinyin": "Jùhuì qī diǎn kāishǐ, tā liù diǎn bàn jiù dào le!",
+          "exampleMeaning": "Buổi tụ họp 7 giờ bắt đầu, 6 giờ rưỡi anh ấy đã tới rồi!",
+          "example2Trad": "我們等了好久，煙火九點才開始。",
+          "example2Simp": "我们等了好久，烟火九点才开始。",
+          "example2Pinyin": "Wǒmen děng le hǎojiǔ, yānhuǒ jiǔ diǎn cái kāishǐ.",
+          "example2Meaning": "Tụi mình đợi mãi, 9 giờ pháo hoa mới bắt đầu.",
+          "trapWrong": "他遲到了，八點才到了。",
+          "trapRight": "他遲到了，八點才到。",
+          "trapNote": "Câu dùng 才 mang nghĩa 'mãi mới' KHÔNG gắn 了 ở cuối câu!",
+          "quickTip": "就 = sớm/nhanh (hay có 了); 才 = muộn/lâu mới (KHÔNG có 了)!"
+        },
+        {
+          "id": "g_nl_chule",
+          "badge": "Mở rộng & Loại trừ",
+          "title": "除了…以外，還/也… (ngoài… ra còn…) & 都…",
+          "formula": "除了 (chúle) + A + 以外 (yǐwài)，還/也 + B (cộng thêm) | 都 + B (loại trừ)",
+          "buaExplain": "Khoe Trung Thu Đài Loan: 除了吃月餅以外，我們還會烤肉 (ngoài ăn bánh trung thu ra CÒN nướng thịt!). Còn 除了他以外，大家都來了 thì là loại trừ (trừ anh ấy ra, ai cũng tới)!",
+          "exampleTrad": "中秋節除了吃月餅以外，我們還會烤肉。",
+          "exampleSimp": "中秋节除了吃月饼以外，我们还会烤肉。",
+          "examplePinyin": "Zhōngqiūjié chúle chī yuèbǐng yǐwài, wǒmen hái huì kǎoròu.",
+          "exampleMeaning": "Trung Thu ngoài ăn bánh trung thu ra, tụi mình còn nướng thịt nữa.",
+          "example2Trad": "除了我以外，大家都去放天燈了。",
+          "example2Simp": "除了我以外，大家都去放天灯了。",
+          "example2Pinyin": "Chúle wǒ yǐwài, dàjiā dōu qù fàng tiāndēng le.",
+          "example2Meaning": "Trừ mình ra, mọi người đều đi thả đèn trời rồi.",
+          "trapWrong": "除了月餅，但是我們還烤肉。",
+          "trapRight": "除了月餅以外，我們還烤肉。",
+          "trapNote": "除了…以外 đi cặp với 還 / 也 (cộng thêm) hoặc 都 (loại trừ), không đi với 但是!",
+          "quickTip": "除了…以外 + 還/也 = cộng thêm; 除了…以外 + 都 = trừ ra!"
+        }
+      ],
+      "scramble": [
+        {
+          "id": "sc_nl_1",
+          "meaning": "Hộp bánh trung thu này là bạn mình tặng đấy.",
+          "tokensTrad": [
+            "這盒月餅",
+            "是",
+            "朋友",
+            "送給我",
+            "的"
+          ],
+          "tokensSimp": [
+            "这盒月饼",
+            "是",
+            "朋友",
+            "送给我",
+            "的"
+          ],
+          "pinyin": "Zhè hé yuèbǐng shì péngyou sòng gěi wǒ de.",
+          "hint": "Khung nhấn mạnh 是 + Ai + V + 的."
+        },
+        {
+          "id": "sc_nl_2",
+          "meaning": "Để mình giới thiệu với mọi người một người bạn mới.",
+          "tokensTrad": [
+            "我來",
+            "給大家",
+            "介紹",
+            "一位",
+            "新朋友"
+          ],
+          "tokensSimp": [
+            "我来",
+            "给大家",
+            "介绍",
+            "一位",
+            "新朋友"
+          ],
+          "pinyin": "Wǒ lái gěi dàjiā jièshào yí wèi xīn péngyou.",
+          "hint": "給 + Ai đặt TRƯỚC động từ 介紹."
+        },
+        {
+          "id": "sc_nl_3",
+          "meaning": "Mình rất có hứng thú với thả đèn trời.",
+          "tokensTrad": [
+            "我",
+            "對",
+            "放天燈",
+            "很有",
+            "興趣"
+          ],
+          "tokensSimp": [
+            "我",
+            "对",
+            "放天灯",
+            "很有",
+            "兴趣"
+          ],
+          "pinyin": "Wǒ duì fàng tiāndēng hěn yǒu xìngqù.",
+          "hint": "對 + Đối tượng đứng TRƯỚC 很有興趣."
+        },
+        {
+          "id": "sc_nl_4",
+          "meaning": "Có thể giúp mình chụp một tấm ảnh không?",
+          "tokensTrad": [
+            "可以",
+            "幫我",
+            "拍張",
+            "照片",
+            "嗎"
+          ],
+          "tokensSimp": [
+            "可以",
+            "帮我",
+            "拍张",
+            "照片",
+            "吗"
+          ],
+          "pinyin": "Kěyǐ bāng wǒ pāi zhāng zhàopiàn ma?",
+          "hint": "Cấu trúc nhờ vả 幫 + Ai + V."
+        },
+        {
+          "id": "sc_nl_5",
+          "meaning": "Ngoài ăn bánh trung thu ra, tụi mình còn nướng thịt.",
+          "tokensTrad": [
+            "除了",
+            "吃月餅",
+            "以外",
+            "我們還",
+            "烤肉"
+          ],
+          "tokensSimp": [
+            "除了",
+            "吃月饼",
+            "以外",
+            "我们还",
+            "烤肉"
+          ],
+          "pinyin": "Chúle chī yuèbǐng yǐwài, wǒmen hái kǎoròu.",
+          "hint": "Cặp 除了…以外 + 還."
+        },
+        {
+          "id": "sc_nl_6",
+          "meaning": "Hẹn 7 giờ mà 6 giờ rưỡi anh ấy đã tới rồi!",
+          "tokensTrad": [
+            "他",
+            "六點半",
+            "就",
+            "到",
+            "了"
+          ],
+          "tokensSimp": [
+            "他",
+            "六点半",
+            "就",
+            "到",
+            "了"
+          ],
+          "pinyin": "Tā liù diǎn bàn jiù dào le.",
+          "hint": "Đến sớm hơn dự kiến dùng 就…了."
+        }
+      ],
+      "spotError": [
+        {
+          "id": "err_nl_1",
+          "wrongTrad": "可以幫忙我拍張照片嗎？",
+          "wrongSimp": "可以帮忙我拍张照片吗？",
+          "question": "Dính bẫy từ ly hợp 幫忙 rồi đệ tử ơi! Sửa chuẩn:",
+          "options": [
+            {
+              "trad": "可以幫我拍張照片嗎？",
+              "simp": "可以帮我拍张照片吗？",
+              "correct": true
+            },
+            {
+              "trad": "可以拍張照片幫忙我嗎？",
+              "simp": "可以拍张照片帮忙我吗？",
+              "correct": false
+            },
+            {
+              "trad": "可以我幫忙拍張照片嗎？",
+              "simp": "可以我帮忙拍张照片吗？",
+              "correct": false
+            }
+          ],
+          "explain": "幫忙 không mang tân ngữ trực tiếp phía sau — phải dùng 幫 + Ai + V (幫我拍張照片)!"
+        },
+        {
+          "id": "err_nl_2",
+          "wrongTrad": "他遲到了，八點才到了。",
+          "wrongSimp": "他迟到了，八点才到了。",
+          "question": "Dùng chữ 才 (muộn mới tới) bị thừa chữ gì ở cuối câu? Chọn câu đúng:",
+          "options": [
+            {
+              "trad": "他遲到了，八點才到。",
+              "simp": "他迟到了，八点才到。",
+              "correct": true
+            },
+            {
+              "trad": "他遲到了，八點就到。",
+              "simp": "他迟到了，八点就到。",
+              "correct": false
+            },
+            {
+              "trad": "他遲到了，才八點到了。",
+              "simp": "他迟到了，才八点到了。",
+              "correct": false
+            }
+          ],
+          "explain": "Câu dùng 才 (mãi mới…) KHÔNG gắn 了 ở cuối câu → 八點才到!"
+        },
+        {
+          "id": "err_nl_3",
+          "wrongTrad": "我很有興趣對台灣節日。",
+          "wrongSimp": "我很有兴趣对台湾节日。",
+          "question": "Đặt cụm 對… sai vị trí kiểu tiếng Việt rồi! Đảo lại cho chuẩn:",
+          "options": [
+            {
+              "trad": "我對台灣節日很有興趣。",
+              "simp": "我对台湾节日很有兴趣。",
+              "correct": true
+            },
+            {
+              "trad": "對台灣節日我很有興趣嗎。",
+              "simp": "对台湾节日我很有兴趣吗。",
+              "correct": false
+            },
+            {
+              "trad": "我很有對台灣節日興趣。",
+              "simp": "我很有对台湾节日兴趣。",
+              "correct": false
+            }
+          ],
+          "explain": "Cụm giới từ 對 + Đối tượng luôn đứng TRƯỚC 很有興趣 → 我對台灣節日很有興趣!"
+        },
+        {
+          "id": "err_nl_4",
+          "wrongTrad": "我介紹給大家這位朋友。",
+          "wrongSimp": "我介绍给大家这位朋友。",
+          "question": "Cụm 給大家 phải đứng ở đâu mới đúng chuẩn tiếng Trung?",
+          "options": [
+            {
+              "trad": "我給大家介紹這位朋友。",
+              "simp": "我给大家介绍这位朋友。",
+              "correct": true
+            },
+            {
+              "trad": "我給這位朋友介紹大家。",
+              "simp": "我给这位朋友介绍大家。",
+              "correct": false
+            },
+            {
+              "trad": "大家給我介紹這位朋友。",
+              "simp": "大家给我介绍这位朋友。",
+              "correct": false
+            }
+          ],
+          "explain": "Làm gì cho ai: 給 + Ai đứng TRƯỚC động từ → 我給大家介紹這位朋友!"
+        },
+        {
+          "id": "err_nl_5",
+          "wrongTrad": "除了月餅以外，但是我們還烤肉。",
+          "wrongSimp": "除了月饼以外，但是我们还烤肉。",
+          "question": "Lắp nhầm từ nối 但是 vào câu 除了…以外 rồi! Sửa chuẩn:",
+          "options": [
+            {
+              "trad": "除了月餅以外，我們還烤肉。",
+              "simp": "除了月饼以外，我们还烤肉。",
+              "correct": true
+            },
+            {
+              "trad": "除了月餅以外，我們所以烤肉。",
+              "simp": "除了月饼以外，我们所以烤肉。",
+              "correct": false
+            },
+            {
+              "trad": "除了月餅以外，因為我們烤肉。",
+              "simp": "除了月饼以外，因为我们烤肉。",
+              "correct": false
+            }
+          ],
+          "explain": "除了…以外 chỉ đi cặp với 還 / 也 (cộng thêm) hoặc 都 (loại trừ), không dùng 但是!"
+        }
+      ]
+    },
+    "w2_thuvien": {
+      "mapLabel": "Map 8 • 📚 Đại Thư Viện Tinh Tượng",
+      "vocabScopeLabel": "Tích lũy từ vựng Map 1–8 (Học tập, Công việc & Kế hoạch HSK 2)",
+      "intro": "Tới Đại Thư Viện Tinh Tượng rồi! Lão Tôn luyện cho đệ tử 6 tuyệt chiêu câu phức & câu bị động chuẩn HSK 2: 如果…就…, 不但…而且…, V+起來/下去, 只要…就…, Câu chữ 被 và 從…到…!",
+      "lessons": [
+        {
+          "id": "g_tv_ruguo",
+          "badge": "Câu điều kiện giả thiết",
+          "title": "如果…就… (Nếu… thì…)",
+          "formula": "如果 (rúguǒ) + [Điều kiện], (S) + 就 (jiù) + [Kết quả]",
+          "buaExplain": "Đặt giả thiết 'nếu chăm ôn bài thì sẽ qua môn' cứ ghép cặp 如果…就…! Lưu ý chí tử: 就 luôn đứng SAU chủ ngữ vế 2, không bao giờ nhảy ra trước chủ ngữ!",
+          "exampleTrad": "如果你每天堅持複習，中文考試就會及格。",
+          "exampleSimp": "如果你每天坚持复习，中文考试就会及格。",
+          "examplePinyin": "Rúguǒ nǐ měitiān jiānchí fùxí, Zhōngwén kǎoshì jiù huì jígé.",
+          "exampleMeaning": "Nếu bạn kiên trì ôn tập mỗi ngày thì kỳ thi tiếng Trung sẽ đậu.",
+          "example2Trad": "如果明天要加班，我就晚一點回家。",
+          "example2Simp": "如果明天要加班，我就晚一点回家。",
+          "example2Pinyin": "Rúguǒ míngtiān yào jiābān, wǒ jiù wǎn yìdiǎn huíjiā.",
+          "example2Meaning": "Nếu ngày mai phải tăng ca thì tôi sẽ về nhà muộn một chút.",
+          "trapWrong": "如果明天要加班，就我晚一點回家。",
+          "trapRight": "如果明天要加班，我就晚一點回家。",
+          "trapNote": "就 là phó từ nên BẮT BUỘC đứng sau chủ ngữ (我就…), không nói 就我…!",
+          "quickTip": "Công thức vàng: 如果 + Điều kiện, S + 就 + Kết quả!"
+        },
+        {
+          "id": "g_tv_budan",
+          "badge": "Câu tăng tiến",
+          "title": "不但…而且… (Không những… mà còn…)",
+          "formula": "S + 不但 (búdàn) + A，而且 (érqiě) + B",
+          "buaExplain": "Khen sếp, khen thư viện hay khoe đồng nghiệp 'không những A mà còn B' thì gọi ngay cặp 不但…而且…! Cùng 1 chủ ngữ thì chủ ngữ đứng TRƯỚC 不但; khác chủ ngữ thì chủ ngữ đứng SAU 不但!",
+          "exampleTrad": "這座圖書館不但書很多，而且環境非常安靜。",
+          "exampleSimp": "这座图书馆不但书很多，而且环境非常安静。",
+          "examplePinyin": "Zhè zuò túshūguǎn búdàn shū hěn duō, érqiě huánjìng fēicháng ānjìng.",
+          "exampleMeaning": "Thư viện này không những nhiều sách mà không gian còn rất yên tĩnh.",
+          "example2Trad": "這份工作不但薪水不錯，而且同事都很親切。",
+          "example2Simp": "这份工作不但薪水不错，而且同事都很亲切。",
+          "example2Pinyin": "Zhè fèn gōngzuò búdàn xīnshuǐ búcuò, érqiě tóngshì dōu hěn qīnqiè.",
+          "example2Meaning": "Công việc này không những lương khá mà đồng nghiệp ai cũng thân thiện.",
+          "trapWrong": "不但她成績很好，而且常常幫同學。",
+          "trapRight": "她不但成績很好，而且常常幫同學。",
+          "trapNote": "Cả 2 vế cùng nói về 她 (cô ấy) nên phải đặt 她 ra trước 不但!",
+          "quickTip": "Cùng chủ ngữ: S + 不但…, 而且…! Khác chủ ngữ: 不但 S1…, 而且 S2…!"
+        },
+        {
+          "id": "g_tv_qilai",
+          "badge": "Bổ ngữ xu hướng mở rộng",
+          "title": "V + 起來 / 下去 (Bắt đầu / Tiếp tục)",
+          "formula": "V + 起來 (qǐlái: bắt đầu / nhìn có vẻ) | V + 下去 (xiàqù: tiếp tục)",
+          "buaExplain": "起來 không chỉ là 'đứng dậy' mà còn có nghĩa 'nhìn/làm có vẻ...' (看起來, 做起來) hoặc bắt đầu làm gì; còn 下去 nghĩa là 'làm tiếp tục đừng bỏ cuộc' (學下去, 寫下去)!",
+          "exampleTrad": "這份報告看起來很難，其實寫起來很快。",
+          "exampleSimp": "这份报告看起来很难，其实写起来很快。",
+          "examplePinyin": "Zhè fèn bàogào kàn qǐlái hěn nán, qíshí xiě qǐlái hěn kuài.",
+          "exampleMeaning": "Bản báo cáo này nhìn có vẻ khó, thật ra viết thì rất nhanh.",
+          "example2Trad": "只要每天練習，你一定可以堅持學下去！",
+          "example2Simp": "只要每天练习，你一定可以坚持学下去！",
+          "example2Pinyin": "Zhǐyào měitiān liànxí, nǐ yídìng kěyǐ jiānchí xué xiàqù!",
+          "example2Meaning": "Chỉ cần luyện mỗi ngày, bạn nhất định có thể kiên trì học tiếp!",
+          "trapWrong": "這個計畫看起來很棒，我們要繼續做起來。",
+          "trapRight": "這個計畫看起來很棒，我們要繼續做下去。",
+          "trapNote": "Muốn diễn tả 'tiếp tục làm' phải dùng V + 下去 (做下去), không dùng 起來!",
+          "quickTip": "看起來 (nhìn có vẻ) • 學下去 (học tiếp tục)!"
+        },
+        {
+          "id": "g_tv_zhiyao",
+          "badge": "Điều kiện đủ",
+          "title": "只要…就… (Chỉ cần… thì…)",
+          "formula": "只要 (zhǐyào) + [Điều kiện đủ], (S) + 就 (jiù) + [Kết quả]",
+          "buaExplain": "Khác với 如果 (giả sử), 只要…就… nhấn mạnh điều kiện cực dễ đạt: 'CHỈ CẦN có X là CHẮC CHẮN được Y'! Ví dụ chỉ cần có thẻ sinh viên là mượn sách miễn phí ngay!",
+          "exampleTrad": "只要有學生證，就可以在圖書館免費借書。",
+          "exampleSimp": "只要有学生证，就可以在图书馆免费借书。",
+          "examplePinyin": "Zhǐyào yǒu xuéshēngzhèng, jiù kěyǐ zài túshūguǎn miǎnfèi jièshū.",
+          "exampleMeaning": "Chỉ cần có thẻ sinh viên là có thể mượn sách miễn phí ở thư viện.",
+          "example2Trad": "只要保持好成績，明年就有機會拿獎學金。",
+          "example2Simp": "只要保持好成绩，明年就有机会拿奖学金。",
+          "example2Pinyin": "Zhǐyào bǎochí hǎo chéngjī, míngnián jiù yǒu jīhuì ná jiǎngxuéjīn.",
+          "example2Meaning": "Chỉ cần giữ vững điểm tốt, năm sau sẽ có cơ hội nhận học bổng.",
+          "trapWrong": "只要努力複習，才一定會及格。",
+          "trapRight": "只要努力複習，就一定會及格。",
+          "trapNote": "只要 luôn đi cặp với 就 (điều kiện đủ), KHÔNG đi với 才 (chỉ 只有 mới đi với 才)!",
+          "quickTip": "Nhớ cặp bất ly thân: 只要…就… (chỉ cần… là…), đừng nhầm với 才!"
+        },
+        {
+          "id": "g_tv_bei",
+          "badge": "Câu bị động cốt lõi",
+          "title": "Câu bị động chữ 被 (bèi)",
+          "formula": "Đối tượng bị tác động + 被 (bèi) + [Người gây ra] + V + [Kết quả / 了]",
+          "buaExplain": "Sách bị mượn mất rồi, báo cáo bị sếp sửa rồi — cứ dùng khung 被! Nhớ quy tắc giống câu chữ 把: sau động từ PHẢI có thành phần kết quả (借走了, 寫完了, 取消了), không để động từ trần trụi!",
+          "exampleTrad": "那本熱門的字典已經被同學借走了。",
+          "exampleSimp": "那本热门的字典已经被同学借走了。",
+          "examplePinyin": "Nà běn rèmén de zìdiǎn yǐjīng bèi tóngxué jièzǒu le.",
+          "exampleMeaning": "Cuốn từ điển nổi tiếng đó đã bị bạn học mượn mất rồi.",
+          "example2Trad": "今天下午的會議被老闆改到明天了。",
+          "example2Simp": "今天下午的会议被老板改到明天了。",
+          "example2Pinyin": "Jīntiān xiàwǔ de huìyì bèi lǎobǎn gǎi dào míngtiān le.",
+          "example2Meaning": "Cuộc họp chiều nay đã bị sếp dời sang ngày mai rồi.",
+          "trapWrong": "我的筆記被他借。",
+          "trapRight": "我的筆記被他借走了。",
+          "trapNote": "Câu chữ 被 phải có kết quả đi kèm sau động từ (借走了 / 拿走了), không dừng trơ trọi ở 借!",
+          "quickTip": "Bị động chuẩn HSK 2: A + 被 + (B) + V + kết quả + 了!"
+        },
+        {
+          "id": "g_tv_congdao",
+          "badge": "Khoảng thời gian & không gian",
+          "title": "從…到… (Từ… đến…)",
+          "formula": "從 (cóng) + [Mốc đầu / Nơi đi] + 到 (dào) + [Mốc cuối / Nơi đến]",
+          "buaExplain": "Nói giờ mở cửa thư viện, lịch làm việc từ thứ Hai đến thứ Sáu hay quãng đường từ ký túc xá đến văn phòng — cứ móc ngay khung 從…到… là chuẩn không cần chỉnh!",
+          "exampleTrad": "大圖書館從早上八點開到晚上十點。",
+          "exampleSimp": "大图书馆从早上八点开到晚上十点。",
+          "examplePinyin": "Dà túshūguǎn cóng zǎoshang bā diǎn kāi dào wǎnshang shí diǎn.",
+          "exampleMeaning": "Đại thư viện mở cửa từ 8 giờ sáng đến 10 giờ tối.",
+          "example2Trad": "我們從星期一到星期五都要在辦公室上班。",
+          "example2Simp": "我们从星期一到星期五都要在办公室上班。",
+          "example2Pinyin": "Wǒmen cóng xīngqīyī dào xīngqīwǔ dōu yào zài bàngōngshì shàngbān.",
+          "example2Meaning": "Chúng tôi từ thứ Hai đến thứ Sáu đều phải đi làm ở văn phòng.",
+          "trapWrong": "我從辦公室去到宿舍只要十分鐘。",
+          "trapRight": "從辦公室到宿舍只要十分鐘。",
+          "trapNote": "Khung cố định là 從 A 到 B, không cần nhét thêm 去 dư thừa ở giữa!",
+          "quickTip": "Mốc thời gian hay quãng đường đều gọn lẹ: 從 A 到 B!"
+        }
+      ],
+      "scramble": [
+        {
+          "id": "sc_tv_1",
+          "meaning": "Nếu bạn ôn tập mỗi ngày thì kỳ thi sẽ đậu.",
+          "tokensTrad": [
+            "如果",
+            "你每天複習",
+            "考試",
+            "就會",
+            "及格"
+          ],
+          "tokensSimp": [
+            "如果",
+            "你每天复习",
+            "考试",
+            "就会",
+            "及格"
+          ],
+          "pinyin": "Rúguǒ nǐ měitiān fùxí, kǎoshì jiù huì jígé.",
+          "hint": "Cặp điều kiện 如果…就… (就 đứng sau chủ ngữ vế 2)."
+        },
+        {
+          "id": "sc_tv_2",
+          "meaning": "Công việc này không những lương khá mà đồng nghiệp còn rất tốt.",
+          "tokensTrad": [
+            "這份工作",
+            "不但",
+            "薪水不錯",
+            "而且",
+            "同事很好"
+          ],
+          "tokensSimp": [
+            "这份工作",
+            "不但",
+            "薪水不错",
+            "而且",
+            "同事很好"
+          ],
+          "pinyin": "Zhè fèn gōngzuò búdàn xīnshuǐ búcuò, érqiě tóngshì hěn hǎo.",
+          "hint": "Cặp tăng tiến 不但…而且…"
+        },
+        {
+          "id": "sc_tv_3",
+          "meaning": "Cuốn từ điển đó đã bị bạn học mượn mất rồi.",
+          "tokensTrad": [
+            "那本字典",
+            "已經",
+            "被同學",
+            "借走了"
+          ],
+          "tokensSimp": [
+            "那本字典",
+            "已经",
+            "被同学",
+            "借走了"
+          ],
+          "pinyin": "Nà běn zìdiǎn yǐjīng bèi tóngxué jièzǒu le.",
+          "hint": "Câu bị động: A + 已經 + 被 + B + V + 走了."
+        },
+        {
+          "id": "sc_tv_4",
+          "meaning": "Chỉ cần giữ vững thành tích tốt là có cơ hội nhận học bổng.",
+          "tokensTrad": [
+            "只要",
+            "保持好成績",
+            "就有機會",
+            "拿獎學金"
+          ],
+          "tokensSimp": [
+            "只要",
+            "保持好成绩",
+            "就有机会",
+            "拿奖学金"
+          ],
+          "pinyin": "Zhǐyào bǎochí hǎo chéngjī, jiù yǒu jīhuì ná jiǎngxuéjīn.",
+          "hint": "Điều kiện đủ: 只要 + điều kiện, 就 + kết quả."
+        },
+        {
+          "id": "sc_tv_5",
+          "meaning": "Bản báo cáo này nhìn có vẻ khó, thật ra viết rất nhanh.",
+          "tokensTrad": [
+            "這份報告",
+            "看起來很難",
+            "其實",
+            "寫起來很快"
+          ],
+          "tokensSimp": [
+            "这份报告",
+            "看起来很难",
+            "其实",
+            "写起来很快"
+          ],
+          "pinyin": "Zhè fèn bàogào kàn qǐlái hěn nán, qíshí xiě qǐlái hěn kuài.",
+          "hint": "Bổ ngữ V + 起來: 看起來… 寫起來…"
+        },
+        {
+          "id": "sc_tv_6",
+          "meaning": "Từ thứ Hai đến thứ Sáu tôi đều ở văn phòng làm việc.",
+          "tokensTrad": [
+            "從星期一",
+            "到星期五",
+            "我都在",
+            "辦公室上班"
+          ],
+          "tokensSimp": [
+            "从星期一",
+            "到星期五",
+            "我都在",
+            "办公室上班"
+          ],
+          "pinyin": "Cóng xīngqīyī dào xīngqīwǔ wǒ dōu zài bàngōngshì shàngbān.",
+          "hint": "Khung thời gian 從…到… đặt ở đầu câu."
+        }
+      ],
+      "spotError": [
+        {
+          "id": "err_tv_1",
+          "wrongTrad": "如果明天要開會，就我早一點到辦公室。",
+          "wrongSimp": "如果明天要开会，就我早一点到办公室。",
+          "question": "Chữ 就 nhảy sai chỗ rồi đệ tử! Chọn câu đúng:",
+          "options": [
+            {
+              "trad": "如果明天要開會，我就早一點到辦公室。",
+              "simp": "如果明天要开会，我就早一点到办公室。",
+              "correct": true
+            },
+            {
+              "trad": "明天如果開會要，就我到辦公室早一點。",
+              "simp": "明天如果开会要，就我到办公室早一点。",
+              "correct": false
+            },
+            {
+              "trad": "如果明天要開會，我早一點就辦公室到。",
+              "simp": "如果明天要开会，我早一点就办公室到。",
+              "correct": false
+            }
+          ],
+          "explain": "Phó từ 就 luôn đứng SAU chủ ngữ vế 2: 我就早一點到辦公室!"
+        },
+        {
+          "id": "err_tv_2",
+          "wrongTrad": "只要你認真準備面試，才一定會成功。",
+          "wrongSimp": "只要你认真准备面试，才一定会成功。",
+          "question": "Ghép nhầm cặp liên từ rồi! 只要 phải đi với từ nào?",
+          "options": [
+            {
+              "trad": "只要你認真準備面試，就一定會成功。",
+              "simp": "只要你认真准备面试，就一定会成功。",
+              "correct": true
+            },
+            {
+              "trad": "只要你認真準備面試，但是會成功。",
+              "simp": "只要你认真准备面试，但是会成功。",
+              "correct": false
+            },
+            {
+              "trad": "只要你認真準備面試，或者會成功。",
+              "simp": "只要你认真准备面试，或者会成功。",
+              "correct": false
+            }
+          ],
+          "explain": "Cặp điều kiện đủ chuẩn là 只要…就… (chỉ cần… thì…), không ghép với 才!"
+        },
+        {
+          "id": "err_tv_3",
+          "wrongTrad": "我的筆記被同事借。",
+          "wrongSimp": "我的笔记被同事借。",
+          "question": "Câu bị động chữ 被 bị cụt đuôi! Sửa chuẩn HSK 2:",
+          "options": [
+            {
+              "trad": "我的筆記被同事借走了。",
+              "simp": "我的笔记被同事借走了。",
+              "correct": true
+            },
+            {
+              "trad": "我的筆記借被同事了。",
+              "simp": "我的笔记借被同事了。",
+              "correct": false
+            },
+            {
+              "trad": "被同事我的筆記借了。",
+              "simp": "被同事我的笔记借了。",
+              "correct": false
+            }
+          ],
+          "explain": "Sau động từ trong câu chữ 被 phải có bổ ngữ kết quả/trợ từ hoàn thành (借走了)!"
+        },
+        {
+          "id": "err_tv_4",
+          "wrongTrad": "不但她會寫履歷，而且經驗很豐富。",
+          "wrongSimp": "不但她会写履历，而且经验很丰富。",
+          "question": "Cùng một chủ ngữ 她 thì 她 phải đứng ở đâu?",
+          "options": [
+            {
+              "trad": "她不但會寫履歷，而且經驗很豐富。",
+              "simp": "她不但会写履历，而且经验很丰富。",
+              "correct": true
+            },
+            {
+              "trad": "不但會寫履歷她，而且經驗很豐富。",
+              "simp": "不但会写履历她，而且经验很丰富。",
+              "correct": false
+            },
+            {
+              "trad": "她會寫履歷不但，而且經驗很豐富。",
+              "simp": "她会写履历不但，而且经验很丰富。",
+              "correct": false
+            }
+          ],
+          "explain": "Khi cả 2 vế chung 1 chủ ngữ, chủ ngữ đứng TRƯỚC 不但: 她不但…, 而且…!"
+        },
+        {
+          "id": "err_tv_5",
+          "wrongTrad": "學習中文很重要，我們要繼續學起來。",
+          "wrongSimp": "学习中文很重要，我们要继续学起来。",
+          "question": "Muốn nói 'tiếp tục học' thì dùng bổ ngữ nào mới chuẩn?",
+          "options": [
+            {
+              "trad": "學習中文很重要，我們要繼續學下去。",
+              "simp": "学习中文很重要，我们要继续学下去。",
+              "correct": true
+            },
+            {
+              "trad": "學習中文很重要，我們要繼續學過來。",
+              "simp": "学习中文很重要，我们要继续学过来。",
+              "correct": false
+            },
+            {
+              "trad": "學習中文很重要，我們要繼續學出去。",
+              "simp": "学习中文很重要，我们要继续学出去。",
+              "correct": false
+            }
+          ],
+          "explain": "V + 下去 diễn tả hành động tiếp diễn không bỏ cuộc (學下去 = học tiếp)!"
+        }
+      ]
+    },
+    "w2_hoapho": {
+      "mapLabel": "Map 9 • 🎡 Đại Lộ Hoa Đăng & Vòng Quay",
+      "vocabScopeLabel": "Tích lũy từ vựng Map 1–9 (Du lịch, Giải trí & Cảm xúc HSK 2)",
+      "intro": "Sắp lên Thiên Cung Đại Khảo rồi đệ tử ơi! Ở Đại Lộ Hoa Đăng, Lão Tôn truyền nốt 6 bí kíp biểu đạt cảm xúc & miêu tả siêu tự nhiên: V+進去/出來, 不是…而是…, 連…都/也…, 一…就…, 讓/叫 và 好像…一樣!",
+      "lessons": [
+        {
+          "id": "g_hp_jinchu",
+          "badge": "Bổ ngữ xu hướng kép",
+          "title": "V + 進去 / 出來 (Đi vào / Đi ra, Lộ ra)",
+          "formula": "V + 進去 (jìnqù: vào xa người nói) | V + 出來 (chūlái: ra gần người nói / lộ ra)",
+          "buaExplain": "Thấy bảo tàng mở cửa thì 走進去 (đi vào trong), thấy mặt trời ló ra hoặc rút máy ảnh ra thì 太陽出來了 / 拿出來! Nhớ mẹo: nếu có tân ngữ nơi chốn (như 博物館), đặt nơi chốn vào GIỮA 進 và 去!",
+          "exampleTrad": "博物館開門了，我們快走進去參觀吧！",
+          "exampleSimp": "博物馆开门了，我们快走进去参观吧！",
+          "examplePinyin": "Bówùguǎn kāimén le, wǒmen kuài zǒu jìnqù cānguān ba!",
+          "exampleMeaning": "Bảo tàng mở cửa rồi, tụi mình mau đi vào tham quan thôi!",
+          "example2Trad": "快把相機拿出來，日出太美了！",
+          "example2Simp": "快把相机拿出来，日出太美了！",
+          "example2Pinyin": "Kuài bǎ xiàngjī ná chūlái, rìchū tài měi le!",
+          "example2Meaning": "Mau lấy máy ảnh ra đi, bình minh đẹp quá trời luôn!",
+          "trapWrong": "我們走進去博物館吧。",
+          "trapRight": "我們走進博物館去吧。",
+          "trapNote": "Khi có danh từ chỉ nơi chốn (博物館), BẮT BUỘC đặt nơi chốn giữa 進 và 去: 走進 + Nơi chốn + 去!",
+          "quickTip": "Không nơi chốn: 走進去! Có nơi chốn: 走進 [Nơi chốn] 去!"
+        },
+        {
+          "id": "g_hp_bushi",
+          "badge": "Câu lựa chọn phủ định – khẳng định",
+          "title": "不是…而是… (Không phải… mà là…)",
+          "formula": "S + 不是 (bú shì) + A，而是 (érshì) + B",
+          "buaExplain": "Đính chính cực gọn gàng: 'tụi mình KHÔNG PHẢI đi theo tour MÀ LÀ đi tự túc'! Dùng 而是 chứ đừng dùng 但是 nhé — cặp 不是…而是… mới chuẩn mực HSK 2!",
+          "exampleTrad": "我們這次不是跟團，而是自己規劃自由行。",
+          "exampleSimp": "我们这次不是跟团，而是自己规划自由行。",
+          "examplePinyin": "Wǒmen zhè cì bú shì gēntuán, érshì zìjǐ guīhuà zìyóuxíng.",
+          "exampleMeaning": "Lần này tụi mình không đi theo tour mà là tự lên lịch du lịch tự túc.",
+          "example2Trad": "他不是生氣，而是擔心你的安全。",
+          "example2Simp": "他不是生气，而是担心你的安全。",
+          "example2Pinyin": "Tā bú shì shēngqì, érshì dānxīn nǐ de ānquán.",
+          "example2Meaning": "Anh ấy không phải tức giận mà là lo lắng cho sự an toàn của bạn.",
+          "trapWrong": "我們不是住飯店，還是住民宿。",
+          "trapRight": "我們不是住飯店，而是住民宿。",
+          "trapNote": "還是 chỉ dùng cho câu hỏi lựa chọn! Câu khẳng định 'không phải A mà là B' phải dùng 不是…而是…!",
+          "quickTip": "Đính chính chuẩn 100%: 不是 A，而是 B (không phải A mà là B)!"
+        },
+        {
+          "id": "g_hp_lian",
+          "badge": "Khung nhấn mạnh cực độ",
+          "title": "連…都 / 也… (Ngay cả… cũng…)",
+          "formula": "連 (lián) + [Đối tượng bất ngờ nhất] + 都 / 也 (dōu / yě) + V / Adj",
+          "buaExplain": "Muốn nhấn mạnh mức độ 'đỉnh nóc kịch trần' — kiểu 'ngay cả người không thích chụp ảnh cũng rút máy ra check-in' — cứ kẹp khung 連…都/也… vào là câu có hồn ngay!",
+          "exampleTrad": "這裡的夜景太美了，連他也拿出相機打卡！",
+          "exampleSimp": "这里的夜景太美了，连他也拿出相机打卡！",
+          "examplePinyin": "Zhèlǐ de yèjǐng tài měi le, lián tā yě náchū xiàngjī dǎkǎ!",
+          "exampleMeaning": "Cảnh đêm ở đây đẹp quá, ngay cả cậu ấy cũng rút máy ảnh ra check-in!",
+          "example2Trad": "他忙得連行李都還沒整理好。",
+          "example2Simp": "他忙得连行李都还没整理好。",
+          "example2Pinyin": "Tā máng de lián xíngli dōu hái méi zhěnglǐ hǎo.",
+          "example2Meaning": "Cậu ấy bận đến nỗi ngay cả hành lý cũng vẫn chưa sắp xếp xong.",
+          "trapWrong": "連護照忘了帶。",
+          "trapRight": "他連護照都忘了帶。",
+          "trapNote": "Đã có 連 ở phía trước thì PHẢI có 都 hoặc 也 ở phía sau để khép khung!",
+          "quickTip": "Hễ thấy 連 là nhớ chốt ngay 都 hoặc 也 ở vế sau!"
+        },
+        {
+          "id": "g_hp_yijiu",
+          "badge": "Hành động nối tiếp tức thì",
+          "title": "一…就… (Vừa… liền… / Hễ… là…)",
+          "formula": "S + 一 (yī) + V1，就 (jiù) + V2",
+          "buaExplain": "Hai việc xảy ra sát rạt nhau trong tích tắc — 'vừa đến homestay là nhắn cho bố mẹ ngay', 'hễ nhìn thấy biển là thấy vui liền' — dùng ngay cặp 一…就…!",
+          "exampleTrad": "一到民宿就傳訊息給爸媽，讓他們放心吧。",
+          "exampleSimp": "一到民宿就传讯息给爸妈，让他们放心吧。",
+          "examplePinyin": "Yí dào mínsù jiù chuán xùnxī gěi bàmā, ràng tāmen fàngxīn ba.",
+          "exampleMeaning": "Vừa tới homestay là nhắn tin cho bố mẹ ngay để bố mẹ yên tâm nhé.",
+          "example2Trad": "我一看到墾丁的海邊，心情就變得很開心。",
+          "example2Simp": "我一看到垦丁的海边，心情就变得很开心。",
+          "example2Pinyin": "Wǒ yí kàndào Kěndīng de hǎibiān, xīnqíng jiù biànde hěn kāixīn.",
+          "example2Meaning": "Tôi hễ nhìn thấy bờ biển Khẩn Đinh là tâm trạng lập tức vui hẳn lên.",
+          "trapWrong": "我一到海邊，才開始拍照。",
+          "trapRight": "我一到海邊，就開始拍照。",
+          "trapNote": "一 luôn đi với 就 (xảy ra lập tức), không đi với 才 (chậm trễ)!",
+          "quickTip": "Tức thì không chần chừ: 一 + Hành động 1 + 就 + Hành động 2!"
+        },
+        {
+          "id": "g_hp_rang",
+          "badge": "Câu kiêm ngữ cảm xúc & sai khiến",
+          "title": "讓 / 叫 + Ai + V / Adj (Khiến cho / Bảo ai)",
+          "formula": "A + 讓 (ràng) + B + [Cảm xúc / Hành động] | A + 叫 (jiào) + B + [Hành động]",
+          "buaExplain": "Nói điều gì KHIẾN ai cảm động, vui vẻ, yên tâm thì dùng 讓 (rất tự nhiên trong tiếng Trung); còn 叫 mang sắc thái bảo/nhờ ai làm gì!",
+          "exampleTrad": "這場精彩的表演讓大家都很感動。",
+          "exampleSimp": "这场精彩的表演让大家都很感动。",
+          "examplePinyin": "Zhè chǎng jīngcǎi de biǎoyǎn ràng dàjiā dōu hěn gǎndòng.",
+          "exampleMeaning": "Màn biểu diễn xuất sắc này khiến mọi người đều rất cảm động.",
+          "example2Trad": "導遊叫我們在摩天輪前面集合拍照。",
+          "example2Simp": "导游叫我们在摩天轮前面集合拍照。",
+          "example2Pinyin": "Dǎoyóu jiào wǒmen zài mótiānlún qiánmiàn jíhé pāizhào.",
+          "example2Meaning": "Hướng dẫn viên bảo tụi mình tập trung chụp ảnh trước vòng quay khổng lồ.",
+          "trapWrong": "這場表演給大家都很感動。",
+          "trapRight": "這場表演讓大家都很感動。",
+          "trapNote": "Diễn tả 'khiến cho ai có cảm xúc gì' phải dùng 讓, không dùng 給!",
+          "quickTip": "Cảm xúc (vui/cảm động/yên tâm): A + 讓 + Ai + Adj!"
+        },
+        {
+          "id": "g_hp_haoxiang",
+          "badge": "So sánh ví von sinh động",
+          "title": "好像…一樣 (Giống như… vậy)",
+          "formula": "A + 好像 (hǎoxiàng) + B + 一樣 (yíyàng) + (Adj)",
+          "buaExplain": "Tả cảnh đẹp như tranh vẽ hay phố hoa đăng đẹp như thế giới cổ tích — cứ ghép 好像…一樣 là câu văn lập tức lung linh gấp bội!",
+          "exampleTrad": "晚上的花燈大道好像童話世界一樣漂亮。",
+          "exampleSimp": "晚上的花灯大道好像童话世界一样漂亮。",
+          "examplePinyin": "Wǎnshang de huādēng dàdào hǎoxiàng tónghuà shìjiè yíyàng piàoliang.",
+          "exampleMeaning": "Đại lộ hoa đăng buổi tối đẹp giống như thế giới cổ tích vậy.",
+          "example2Trad": "阿里山的雲海好像一片白色的大海一樣。",
+          "example2Simp": "阿里山的云海好像一片白色的大海一样。",
+          "example2Pinyin": "Ālǐshān de yúnhǎi hǎoxiàng yí piàn báisè de dàhǎi yíyàng.",
+          "example2Meaning": "Biển mây A Lý Sơn giống như một đại dương trắng xóa vậy.",
+          "trapWrong": "這裡的夜景好像一樣一幅畫。",
+          "trapRight": "這裡的夜景好像一幅畫一樣。",
+          "trapNote": "Đối tượng so sánh (一幅畫) nằm GIỮA 好像 và 一樣: 好像 + B + 一樣!",
+          "quickTip": "Khung ví von chuẩn: A + 好像 + [Hình ảnh ví von] + 一樣!"
+        }
+      ],
+      "scramble": [
+        {
+          "id": "sc_hp_1",
+          "meaning": "Lần này tụi mình không đi theo tour mà là đi du lịch tự túc.",
+          "tokensTrad": [
+            "我們這次",
+            "不是跟團",
+            "而是",
+            "去自由行"
+          ],
+          "tokensSimp": [
+            "我们这次",
+            "不是跟团",
+            "而是",
+            "去自由行"
+          ],
+          "pinyin": "Wǒmen zhè cì bú shì gēntuán, érshì qù zìyóuxíng.",
+          "hint": "Cặp phủ định – khẳng định: 不是…而是…"
+        },
+        {
+          "id": "sc_hp_2",
+          "meaning": "Cảnh đêm ở đây đẹp quá, ngay cả cậu ấy cũng rút máy ảnh ra check-in.",
+          "tokensTrad": [
+            "這裡夜景太美",
+            "連他",
+            "都拿出",
+            "相機打卡"
+          ],
+          "tokensSimp": [
+            "这里夜景太美",
+            "连他",
+            "都拿出",
+            "相机打卡"
+          ],
+          "pinyin": "Zhèlǐ yèjǐng tài měi, lián tā dōu náchū xiàngjī dǎkǎ.",
+          "hint": "Khung nhấn mạnh: 連 + Ai + 都 + V."
+        },
+        {
+          "id": "sc_hp_3",
+          "meaning": "Vừa tới homestay là tôi nhắn tin cho bố mẹ ngay.",
+          "tokensTrad": [
+            "我一到",
+            "民宿",
+            "就傳訊息",
+            "給爸媽"
+          ],
+          "tokensSimp": [
+            "我一到",
+            "民宿",
+            "就传讯息",
+            "给爸妈"
+          ],
+          "pinyin": "Wǒ yí dào mínsù jiù chuán xùnxī gěi bàmā.",
+          "hint": "Tức thì: 一 + V1 + 就 + V2."
+        },
+        {
+          "id": "sc_hp_4",
+          "meaning": "Màn biểu diễn xuất sắc này khiến mọi người đều rất cảm động.",
+          "tokensTrad": [
+            "這場表演",
+            "讓大家",
+            "都非常",
+            "感動"
+          ],
+          "tokensSimp": [
+            "这场表演",
+            "让大家",
+            "都非常",
+            "感动"
+          ],
+          "pinyin": "Zhè chǎng biǎoyǎn ràng dàjiā dōu fēicháng gǎndòng.",
+          "hint": "Câu kiêm ngữ cảm xúc: A + 讓 + B + Adj."
+        },
+        {
+          "id": "sc_hp_5",
+          "meaning": "Cảnh đêm Taipei 101 đẹp giống như một bức tranh vậy.",
+          "tokensTrad": [
+            "這裡的夜景",
+            "好像",
+            "一幅畫",
+            "一樣美"
+          ],
+          "tokensSimp": [
+            "这里的夜景",
+            "好像",
+            "一幅画",
+            "一样美"
+          ],
+          "pinyin": "Zhèlǐ de yèjǐng hǎoxiàng yì fú huà yíyàng měi.",
+          "hint": "Ví von: 好像 + [Hình ảnh] + 一樣 + Adj."
+        },
+        {
+          "id": "sc_hp_6",
+          "meaning": "Bảo tàng mở cửa rồi, tụi mình mau đi vào tham quan thôi.",
+          "tokensTrad": [
+            "博物館開門了",
+            "我們快",
+            "走進去",
+            "參觀吧"
+          ],
+          "tokensSimp": [
+            "博物馆开门了",
+            "我们快",
+            "走进去",
+            "参观吧"
+          ],
+          "pinyin": "Bówùguǎn kāimén le, wǒmen kuài zǒu jìnqù cānguān ba.",
+          "hint": "Bổ ngữ xu hướng: 走進去 (đi vào trong)."
+        }
+      ],
+      "spotError": [
+        {
+          "id": "err_hp_1",
+          "wrongTrad": "我們這次不是住飯店，還是住民宿。",
+          "wrongSimp": "我们这次不是住饭店，还是住民宿。",
+          "question": "Câu đính chính 'không phải A mà là B' sai liên từ rồi! Sửa chuẩn:",
+          "options": [
+            {
+              "trad": "我們這次不是住飯店，而是住民宿。",
+              "simp": "我们这次不是住饭店，而是住民宿。",
+              "correct": true
+            },
+            {
+              "trad": "我們這次不是住飯店，或者住民宿。",
+              "simp": "我们这次不是住饭店，或者住民宿。",
+              "correct": false
+            },
+            {
+              "trad": "我們這次不是住飯店，就住民宿。",
+              "simp": "我们这次不是住饭店，就住民宿。",
+              "correct": false
+            }
+          ],
+          "explain": "Khung cố định 'không phải A mà là B' phải là 不是…而是…, không dùng 還是!"
+        },
+        {
+          "id": "err_hp_2",
+          "wrongTrad": "他太興奮了，連護照忘了帶。",
+          "wrongSimp": "他太兴奋了，连护照忘了带。",
+          "question": "Khung 連 bị thiếu mảnh ghép chốt câu! Chọn câu đúng:",
+          "options": [
+            {
+              "trad": "他太興奮了，連護照都忘了帶。",
+              "simp": "他太兴奋了，连护照都忘了带。",
+              "correct": true
+            },
+            {
+              "trad": "他太興奮了，連忘了帶護照。",
+              "simp": "他太兴奋了，连忘了带护照。",
+              "correct": false
+            },
+            {
+              "trad": "他太興奮了，護照連忘了帶。",
+              "simp": "他太兴奋了，护照连忘了带。",
+              "correct": false
+            }
+          ],
+          "explain": "Khung nhấn mạnh phải đủ cặp 連…都/也… (連護照都忘了帶)!"
+        },
+        {
+          "id": "err_hp_3",
+          "wrongTrad": "我一看到日出，才覺得好感動。",
+          "wrongSimp": "我一看到日出，才觉得好感动。",
+          "question": "Cặp 一 đi với 才 bị lệch pha rồi! Sửa ngay:",
+          "options": [
+            {
+              "trad": "我一看到日出，就覺得好感動。",
+              "simp": "我一看到日出，就觉得好感动。",
+              "correct": true
+            },
+            {
+              "trad": "我一看到日出，還是覺得好感動。",
+              "simp": "我一看到日出，还是觉得好感动。",
+              "correct": false
+            },
+            {
+              "trad": "我一看到日出，而且覺得好感動。",
+              "simp": "我一看到日出，而且觉得好感动。",
+              "correct": false
+            }
+          ],
+          "explain": "Hành động nối tiếp ngay lập tức phải dùng cặp 一…就…, không dùng 才!"
+        },
+        {
+          "id": "err_hp_4",
+          "wrongTrad": "花燈夜景好像一樣童話世界。",
+          "wrongSimp": "花灯夜景好像一样童话世界。",
+          "question": "Chữ 一樣 chạy sai chỗ rồi đệ tử ơi! Chọn câu chuẩn:",
+          "options": [
+            {
+              "trad": "花燈夜景好像童話世界一樣。",
+              "simp": "花灯夜景好像童话世界一样。",
+              "correct": true
+            },
+            {
+              "trad": "花燈夜景一樣好像童話世界。",
+              "simp": "花灯夜景一样好像童话世界。",
+              "correct": false
+            },
+            {
+              "trad": "花燈夜景童話世界好像一樣。",
+              "simp": "花灯夜景童话世界好像一样。",
+              "correct": false
+            }
+          ],
+          "explain": "Đối tượng ví von đứng giữa khung: 好像 + 童話世界 + 一樣!"
+        },
+        {
+          "id": "err_hp_5",
+          "wrongTrad": "這場演唱會給所有粉絲都非常開心。",
+          "wrongSimp": "这场演唱会给所有粉丝都非常开心。",
+          "question": "Nói 'khiến cho ai rất vui' không dùng 給! Sửa chuẩn:",
+          "options": [
+            {
+              "trad": "這場演唱會讓所有粉絲都非常開心。",
+              "simp": "这场演唱会让所有粉丝都非常开心。",
+              "correct": true
+            },
+            {
+              "trad": "這場演唱會把所有粉絲都非常開心。",
+              "simp": "这场演唱会把所有粉丝都非常开心。",
+              "correct": false
+            },
+            {
+              "trad": "這場演唱會被所有粉絲都非常開心。",
+              "simp": "这场演唱会被所有粉丝都非常开心。",
+              "correct": false
+            }
+          ],
+          "explain": "Diễn tả nguyên nhân gây ra cảm xúc phải dùng 讓 (讓所有粉絲都非常開心)!"
+        }
+      ]
+    },
+    "w2_daikhao": {
+      "mapLabel": "Map 10 • 👑 Thiên Cung Đại Khảo Vân Hải",
+      "vocabScopeLabel": "Tổng ôn toàn diện 400 mục từ & 6 cặp bẫy kinh điển HSK 2 / TOCFL A2",
+      "intro": "Đỉnh cao Thiên Cung Đại Khảo đây rồi! Trước khi đệ tử bước vào ải Boss Chung Kết, Lão Tôn chốt hạ 6 cặp bẫy dễ nhầm nhất toàn kỳ thi HSK 2: 過 vs 了, 就 vs 才, 一點 vs 有點兒, 把 vs 被, 還是 vs 或者 và V得 vs V完!",
+      "lessons": [
+        {
+          "id": "g_dk_guole",
+          "badge": "Phân biệt bẫy #1",
+          "title": "過 (guò) vs 了 (le)",
+          "formula": "V + 過 (đã từng trải nghiệm, nay kết thúc) | V + 了 (đã làm xong / thay đổi trạng thái)",
+          "buaExplain": "Hỏi 'bạn đã từng đi Đài Nam chưa?' thì dùng 過 (nhấn mạnh kinh nghiệm, giờ không còn ở đó); nói 'tôi đến Đài Nam rồi (giờ vẫn đang ở đó hoặc vừa làm xong)' thì dùng 了!",
+          "exampleTrad": "我曾經去過台南，那裡的歷史文化非常迷人。",
+          "exampleSimp": "我曾经去过台南，那里的历史文化非常迷人。",
+          "examplePinyin": "Wǒ céngjīng qùguo Táinán, nàlǐ de lìshǐ wénhuà fēicháng mírén.",
+          "exampleMeaning": "Tôi đã từng đi Đài Nam rồi, lịch sử văn hóa ở đó vô cùng cuốn hút.",
+          "example2Trad": "我們終於通過了雲海大考，拿到了證書！",
+          "example2Simp": "我们终于通过了云海大考，拿到了证书！",
+          "example2Pinyin": "Wǒmen zhōngyú tōngguò le Yúnhǎi Dàkǎo, nádào le zhèngshū!",
+          "example2Meaning": "Cuối cùng tụi mình cũng đã vượt qua Đại Khảo Vân Hải và nhận được chứng chỉ!",
+          "trapWrong": "我曾經去台南了三次。",
+          "trapRight": "我曾經去過三次台南。",
+          "trapNote": "Đã có 曾經 (đã từng) và nhấn mạnh số lần trải nghiệm thì dùng 過 (去過), không dùng 了!",
+          "quickTip": "Kinh nghiệm quá khứ = V + 過 • Hoàn thành/hiện trạng mới = V + 了!"
+        },
+        {
+          "id": "g_dk_jiucai",
+          "badge": "Phân biệt bẫy #2",
+          "title": "就 (jiù) vs 才 (cái)",
+          "formula": "Thời gian + 就 + V + 了 (sớm, nhanh, dễ) | Thời gian + 才 + V (muộn, chậm, khó — KHÔNG dùng 了)",
+          "buaExplain": "Cùng 1 mốc giờ nhưng thái độ ngược hoàn toàn: 7 giờ ĐÃ đến rồi (khen sớm) → 七點就到了; tận 9 giờ MỚI đến (chê muộn) → 九點才到! Nhớ câu thần chú: 才 KHÔNG BAO GIỜ kéo thêm 了 ở cuối!",
+          "exampleTrad": "他很有禮貌，開考前二十分鐘就到了。",
+          "exampleSimp": "他很有礼貌，开考前二十分钟就到了。",
+          "examplePinyin": "Tā hěn yǒu lǐmào, kāikǎo qián èrshí fēnzhōng jiù dào le.",
+          "exampleMeaning": "Cậu ấy rất lịch sự, trước giờ thi 20 phút đã có mặt rồi.",
+          "example2Trad": "我練習了三遍才完全理解這個重點。",
+          "example2Simp": "我练习了三遍才完全理解这个重点。",
+          "example2Pinyin": "Wǒ liànxí le sān biàn cái wánquán lǐjiě zhège zhòngdiǎn.",
+          "example2Meaning": "Mình luyện đến ba lượt mới hiểu trọn vẹn trọng điểm này.",
+          "trapWrong": "他九點才到了，趕快向大家道歉。",
+          "trapRight": "他九點才到，趕快向大家道歉。",
+          "trapNote": "Câu dùng 才 mang nghĩa 'mới chịu/muộn' tuyệt đối KHÔNG thêm 了 ở cuối động từ!",
+          "quickTip": "Sớm/nhanh = 就…了 • Muộn/khó = 才 (cấm dính 了)!"
+        },
+        {
+          "id": "g_dk_yidian",
+          "badge": "Phân biệt bẫy #3",
+          "title": "Adj + 一點 vs 有點兒 + Adj",
+          "formula": "Adj + 一點 (hơn một chút — so sánh/yêu cầu) | 有點兒 + Adj (hơi… — chê nhẹ/phàn nàn)",
+          "buaExplain": "Đứng TRƯỚC tính từ là 有點兒 (hơi khó, hơi căng thẳng — sắc thái chê nhẹ); đứng SAU tính từ là 一點 (rõ hơn một chút, chậm hơn một chút — sắc thái đề nghị/so sánh)!",
+          "exampleTrad": "這道挑戰題有點兒難，不過只要冷靜就能解開。",
+          "exampleSimp": "这道挑战题有点儿难，不过只要冷静就能解开。",
+          "examplePinyin": "Zhè dào tiǎozhàntí yǒudiǎnr nán, búguò zhǐyào lěngjìng jiù néng jiěkāi.",
+          "exampleMeaning": "Câu thử thách này hơi khó một chút, nhưng chỉ cần bình tĩnh là giải được.",
+          "example2Trad": "溝通的時候語氣溫柔一點，結果會好很多。",
+          "example2Simp": "沟通的时候语气温柔一点，结果会好很多。",
+          "example2Pinyin": "Gōutōng de shíhou yǔqì wēnróu yìdiǎn, jiéguǒ huì hǎo hěnduō.",
+          "example2Meaning": "Khi giao tiếp giọng điệu nhẹ nhàng hơn một chút thì kết quả sẽ tốt hơn nhiều.",
+          "trapWrong": "這題一點難，請你幫我解釋。",
+          "trapRight": "這題有點兒難，請你幫我解釋。",
+          "trapNote": "Đứng trước tính từ để than nhẹ 'hơi khó' phải dùng 有點兒 / 有點, không dùng 一點!",
+          "quickTip": "Trước Adj = 有點兒 (hơi…) • Sau Adj = 一點 (…hơn chút)!"
+        },
+        {
+          "id": "g_dk_babei",
+          "badge": "Phân biệt bẫy #4",
+          "title": "Câu chữ 把 (Chủ động) vs Câu chữ 被 (Bị động)",
+          "formula": "Người làm + 把 + Vật + V + kết quả | Vật + 被 + Người làm + V + kết quả",
+          "buaExplain": "Cả hai đều yêu cầu động từ PHẢI có kết quả phía sau, nhưng hướng hành động ngược 180 độ: 把 là 'AI ĐÓ đem cái gì xử lý thế nào' (chủ động), còn 被 là 'CÁI GÌ bị ai đó làm thế nào' (bị động)!",
+          "exampleTrad": "我已經把所有重點都整理好了。",
+          "exampleSimp": "我已经把所有重点都整理好了。",
+          "examplePinyin": "Wǒ yǐjīng bǎ suǒyǒu zhòngdiǎn dōu zhěnglǐ hǎo le.",
+          "exampleMeaning": "Tôi đã sắp xếp xong xuôi toàn bộ trọng điểm rồi.",
+          "example2Trad": "那個誤會已經被大家溝通解決了。",
+          "example2Simp": "那个误会已经被大家沟通解决了。",
+          "example2Pinyin": "Nàge wùhuì yǐjīng bèi dàjiā gōutōng jiějué le.",
+          "example2Meaning": "Hiểu lầm đó đã được mọi người trao đổi giải quyết xong rồi.",
+          "trapWrong": "證書把大主考頒給我了。",
+          "trapRight": "證書被大主考頒給我了。",
+          "trapNote": "證書 (chứng chỉ) là vật nhận hành động nên phải dùng 被 (hoặc đảo lại: 大主考把證書頒給我了)!",
+          "quickTip": "Người làm đứng đầu = 把 • Vật chịu tác động đứng đầu = 被!"
+        },
+        {
+          "id": "g_dk_haishi",
+          "badge": "Phân biệt bẫy #5",
+          "title": "還是 (háishi) vs 或者 (huòzhě)",
+          "formula": "Câu hỏi lựa chọn: A 還是 B？ | Câu trần thuật / gợi ý: A 或者 B。",
+          "buaExplain": "Cả hai đều dịch là 'hay là / hoặc là' nhưng đi thi cực hay gài bẫy: thấy dấu hỏi (?) lựa chọn → 還是; câu kể, lời khuyên, không phải câu hỏi → 或者!",
+          "exampleTrad": "這個選擇你到底想聽我的建議，還是自己決定？",
+          "exampleSimp": "这个选择你到底想听我的建议，还是自己决定？",
+          "examplePinyin": "Zhège xuǎnzé nǐ dàodǐ xiǎng tīng wǒ de jiànyì, háishi zìjǐ juédìng?",
+          "exampleMeaning": "Lựa chọn này rốt cuộc bạn muốn nghe gợi ý của tôi hay tự quyết định?",
+          "example2Trad": "考前你可以複習筆記，或者再挑戰一次道館。",
+          "example2Simp": "考前你可以复习笔记，或者再挑战一次道馆。",
+          "example2Pinyin": "Kǎoqián nǐ kěyǐ fùxí bǐjì, huòzhě zài tiǎozhàn yí cì dàoguǎn.",
+          "example2Meaning": "Trước kỳ thi bạn có thể ôn vở ghi hoặc thử thách võ quán thêm một lần nữa.",
+          "trapWrong": "明天你去圖書館或者去公園？",
+          "trapRight": "明天你去圖書館還是去公園？",
+          "trapNote": "Đây là câu hỏi lựa chọn có dấu hỏi (?), BẮT BUỘC dùng 還是 thay vì 或者!",
+          "quickTip": "Câu hỏi (?) = 還是 • Câu kể / gợi ý (。) = 或者!"
+        },
+        {
+          "id": "g_dk_dewan",
+          "badge": "Phân biệt bẫy #6",
+          "title": "V + 得 (Trình độ) vs V + 完 (Hoàn tất)",
+          "formula": "V + 得 + 很 + Adj (đánh giá mức độ giỏi/nhanh) | V + 完 + 了 (đã làm xong hết)",
+          "buaExplain": "Khen ai đó làm TỐT/NHANH thì dùng V + 得 (說得很流利, 進步得很快); báo cáo đã làm XONG HẾT khối lượng rồi thì dùng V + 完 (做完了, 讀完了) — đừng trộn hai cái lại nhé!",
+          "exampleTrad": "經過努力練習，你的中文現在進步得非常快！",
+          "exampleSimp": "经过努力练习，你的中文现在进步得非常快！",
+          "examplePinyin": "Jīngguò nǔlì liànxí, nǐ de Zhōngwén xiànzài jìnbù de fēicháng kuài!",
+          "exampleMeaning": "Qua nỗ lực luyện tập, tiếng Trung của bạn hiện giờ tiến bộ cực kỳ nhanh!",
+          "example2Trad": "我已經把四百個詞彙全部複習完了！",
+          "example2Simp": "我已经把四百个词汇全部复习完了！",
+          "example2Pinyin": "Wǒ yǐjīng bǎ sìbǎi ge cíhuì quánbù fùxí wán le!",
+          "example2Meaning": "Tôi đã ôn xong toàn bộ 400 từ vựng rồi!",
+          "trapWrong": "她中文說完很流利。",
+          "trapRight": "她中文說得很流利。",
+          "trapNote": "Đánh giá trình độ 'nói rất trôi chảy' dùng bổ ngữ trình độ V + 得 (說得很流利), không dùng 完!",
+          "quickTip": "Khen giỏi/nhanh = V + 得 + Adj • Làm hết/xong = V + 完!"
+        }
+      ],
+      "scramble": [
+        {
+          "id": "sc_dk_1",
+          "meaning": "Tôi đã từng đi Đài Nam rồi, văn hóa lịch sử rất cuốn hút.",
+          "tokensTrad": [
+            "我曾經",
+            "去過台南",
+            "歷史文化",
+            "很迷人"
+          ],
+          "tokensSimp": [
+            "我曾经",
+            "去过台南",
+            "历史文化",
+            "很迷人"
+          ],
+          "pinyin": "Wǒ céngjīng qùguo Táinán, lìshǐ wénhuà hěn mírén.",
+          "hint": "Trải nghiệm quá khứ: 曾經 + V + 過."
+        },
+        {
+          "id": "sc_dk_2",
+          "meaning": "Tôi luyện ba lượt mới hiểu trọn vẹn trọng điểm này.",
+          "tokensTrad": [
+            "我練習了",
+            "三遍",
+            "才理解",
+            "這個重點"
+          ],
+          "tokensSimp": [
+            "我练习了",
+            "三遍",
+            "才理解",
+            "这个重点"
+          ],
+          "pinyin": "Wǒ liànxí le sān biàn cái lǐjiě zhège zhòngdiǎn.",
+          "hint": "Dùng 才 (không kèm 了 ở cuối) để nhấn mạnh khó/mới hiểu."
+        },
+        {
+          "id": "sc_dk_3",
+          "meaning": "Câu thử thách này hơi khó, nhưng chỉ cần bình tĩnh là giải được.",
+          "tokensTrad": [
+            "這道挑戰",
+            "有點兒難",
+            "不過冷靜",
+            "就能解開"
+          ],
+          "tokensSimp": [
+            "这道挑战",
+            "有点儿难",
+            "不过冷静",
+            "就能解开"
+          ],
+          "pinyin": "Zhè dào tiǎozhàn yǒudiǎnr nán, búguò lěngjìng jiù néng jiěkāi.",
+          "hint": "有點兒 đứng TRƯỚC tính từ 難."
+        },
+        {
+          "id": "sc_dk_4",
+          "meaning": "Tôi đã sắp xếp xong toàn bộ trọng điểm rồi.",
+          "tokensTrad": [
+            "我已經",
+            "把所有重點",
+            "都整理",
+            "好了"
+          ],
+          "tokensSimp": [
+            "我已经",
+            "把所有重点",
+            "都整理",
+            "好了"
+          ],
+          "pinyin": "Wǒ yǐjīng bǎ suǒyǒu zhòngdiǎn dōu zhěnglǐ hǎo le.",
+          "hint": "Câu chữ 把: S + 已經 + 把 + O + V + 好了."
+        },
+        {
+          "id": "sc_dk_5",
+          "meaning": "Lựa chọn này rốt cuộc bạn muốn nghe gợi ý hay tự quyết định?",
+          "tokensTrad": [
+            "這個選擇",
+            "你到底",
+            "聽建議",
+            "還是自己決定"
+          ],
+          "tokensSimp": [
+            "这个选择",
+            "你到底",
+            "听建议",
+            "还是自己决定"
+          ],
+          "pinyin": "Zhège xuǎnzé nǐ dàodǐ tīng jiànyì, háishi zìjǐ juédìng?",
+          "hint": "Câu hỏi lựa chọn dùng 到底… 還是…"
+        },
+        {
+          "id": "sc_dk_6",
+          "meaning": "Quả nhiên nỗ lực của bạn hôm nay đã đạt kết quả tốt.",
+          "tokensTrad": [
+            "你的努力",
+            "今天果然",
+            "得到了",
+            "好結果"
+          ],
+          "tokensSimp": [
+            "你的努力",
+            "今天果然",
+            "得到了",
+            "好结果"
+          ],
+          "pinyin": "Nǐ de nǔlì jīntiān guǒrán dédào le hǎo jiéguǒ.",
+          "hint": "Phó từ 果然 (quả nhiên) đứng trước động từ."
+        }
+      ],
+      "spotError": [
+        {
+          "id": "err_dk_1",
+          "wrongTrad": "他遲到了，九點才到了考場。",
+          "wrongSimp": "他迟到了，九点才到了考场。",
+          "question": "Bẫy kinh điển của chữ 才! Sửa câu chuẩn:",
+          "options": [
+            {
+              "trad": "他遲到了，九點才到考場。",
+              "simp": "他迟到了，九点才到考场。",
+              "correct": true
+            },
+            {
+              "trad": "他遲到了，才九點到了考場。",
+              "simp": "他迟到了，才九点到了考场。",
+              "correct": false
+            },
+            {
+              "trad": "他遲到了，九點到才了考場。",
+              "simp": "他迟到了，九点到才了考场。",
+              "correct": false
+            }
+          ],
+          "explain": "Phó từ 才 nhấn mạnh sự muộn màng KHÔNG đi kèm trợ từ 了 ngay sau động từ!"
+        },
+        {
+          "id": "err_dk_2",
+          "wrongTrad": "這道題目一點難，我需要再想想。",
+          "wrongSimp": "这道题目一点难，我需要再想想。",
+          "question": "Nhầm giữa 一點 và 有點兒 rồi! Chọn câu đúng:",
+          "options": [
+            {
+              "trad": "這道題目有點兒難，我需要再想想。",
+              "simp": "这道题目有点儿难，我需要再想想。",
+              "correct": true
+            },
+            {
+              "trad": "這道題目難有點兒，我需要再想想。",
+              "simp": "这道题目难有点儿，我需要再想想。",
+              "correct": false
+            },
+            {
+              "trad": "這道題目有點一點難，我需要再想想。",
+              "simp": "这道题目有点一点难，我需要再想想。",
+              "correct": false
+            }
+          ],
+          "explain": "Đứng TRƯỚC tính từ để than nhẹ 'hơi khó' phải dùng 有點兒 (有點兒難)!"
+        },
+        {
+          "id": "err_dk_3",
+          "wrongTrad": "你明天要學文化或者學歷史？",
+          "wrongSimp": "你明天要学文化或者学历史？",
+          "question": "Câu hỏi lựa chọn bị dùng sai liên từ! Sửa chuẩn:",
+          "options": [
+            {
+              "trad": "你明天要學文化還是學歷史？",
+              "simp": "你明天要学文化还是学历史？",
+              "correct": true
+            },
+            {
+              "trad": "你明天要學文化而是學歷史？",
+              "simp": "你明天要学文化而是学历史？",
+              "correct": false
+            },
+            {
+              "trad": "你明天要學文化而且學歷史？",
+              "simp": "你明天要学文化而且学历史？",
+              "correct": false
+            }
+          ],
+          "explain": "Câu hỏi lựa chọn có dấu hỏi (?) BẮT BUỘC dùng 還是, còn 或者 chỉ dùng trong câu trần thuật!"
+        },
+        {
+          "id": "err_dk_4",
+          "wrongTrad": "她經過努力練習，中文進步完很快。",
+          "wrongSimp": "她经过努力练习，中文进步完很快。",
+          "question": "Nhầm bổ ngữ kết quả 完 với bổ ngữ trình độ 得! Sửa ngay:",
+          "options": [
+            {
+              "trad": "她經過努力練習，中文進步得很快。",
+              "simp": "她经过努力练习，中文进步得很快。",
+              "correct": true
+            },
+            {
+              "trad": "她經過努力練習，中文很快進步得。",
+              "simp": "她经过努力练习，中文很快进步得。",
+              "correct": false
+            },
+            {
+              "trad": "她經過努力練習，中文進步了很快。",
+              "simp": "她经过努力练习，中文进步了很快。",
+              "correct": false
+            }
+          ],
+          "explain": "Khen mức độ 'tiến bộ rất nhanh' phải dùng V + 得 + 很 + Adj (進步得很快)!"
+        },
+        {
+          "id": "err_dk_5",
+          "wrongTrad": "我曾經看這部歷史電影了兩次。",
+          "wrongSimp": "我曾经看这部历史电影了两次。",
+          "question": "Diễn tả trải nghiệm 'đã từng xem hai lần' dùng 過 hay 了?",
+          "options": [
+            {
+              "trad": "我曾經看過兩次這部歷史電影。",
+              "simp": "我曾经看过两次这部历史电影。",
+              "correct": true
+            },
+            {
+              "trad": "我曾經看了過兩次這部歷史電影。",
+              "simp": "我曾经看了过两次这部历史电影。",
+              "correct": false
+            },
+            {
+              "trad": "我曾經把看這部歷史電影兩次。",
+              "simp": "我曾经把看这部历史电影两次。",
+              "correct": false
+            }
+          ],
+          "explain": "Có 曾經 (đã từng) và nhấn mạnh trải nghiệm quá khứ phải dùng V + 過 (看過)!"
+        }
+      ]
+    }
+  },
+  "voices": {
+    "open": [
+      {
+        "id": "w2_wk_open",
+        "text": "Vô lò luyện ngữ pháp của Lão Tôn nào! Sai là bị cười ráng chịu nha!"
+      }
+    ],
+    "win": [
+      {
+        "id": "w2_wk_win",
+        "text": "Quá dữ! Học xong nhớ đãi Lão Tôn ly trà sữa full topping nha!"
+      }
+    ],
+    "ok": [
+      {
+        "id": "w2_wk_ok_1",
+        "text": "Ái chà, chuẩn cơm mẹ nấu luôn đệ tử! 🧋"
+      },
+      {
+        "id": "w2_wk_ok_2",
+        "text": "Ghê gớm nha! Nhanh hơn cả Cân Đẩu Vân luôn! ⚡"
+      },
+      {
+        "id": "w2_wk_ok_3",
+        "text": "Đúng phóc! Tặng đệ tử ly trà sữa tinh thần nè! 🧋"
+      },
+      {
+        "id": "w2_wk_ok_4",
+        "text": "Đỉnh chóp! Yêu quái ngữ pháp chạy mất dép rồi! 🔥"
+      }
+    ],
+    "wrong": [
+      {
+        "id": "w2_wk_wrong_1",
+        "text": "Hahaha! Trời đất ơi, sai bét nhè rồi đệ tử ơi! Nhìn lại công thức đi! 😂"
+      },
+      {
+        "id": "w2_wk_wrong_2",
+        "text": "Hahaha! Ghép kiểu này Bát Giới nghe xong cũng xỉu ngang! 🤣"
+      },
+      {
+        "id": "w2_wk_wrong_3",
+        "text": "Ối giời ơi, lệch có một vạn tám nghìn dặm thôi à! ☁️😂"
+      },
+      {
+        "id": "w2_wk_wrong_4",
+        "text": "Cười rớt kính râm luôn! Lão Tôn lấy Gậy Như Ý gõ nhẹ cái nha! 🕶️🥢"
+      }
+    ]
+  },
+  "roadmap": [
+    {
+      "mapId": "w2_camtu",
+      "title": "Map 2 • Phố Cẩm Tú",
+      "points": [
+        "A 比 B + Adj",
+        "件/條/雙",
+        "太…了",
+        "Adj + 一點",
+        "A 還是 B？",
+        "A 跟 B 一樣"
+      ]
+    },
+    {
+      "mapId": "w2_tramay",
+      "title": "Map 3 • Quán Trà Mây",
+      "points": [
+        "V + 過",
+        "剛 + V",
+        "越來越 + Adj",
+        "先…再…",
+        "比較 + Adj/喜歡",
+        "別 + V"
+      ]
+    },
+    {
+      "mapId": "w2_suoinong",
+      "title": "Map 4 • Suối Khoáng",
+      "points": [
+        "快要…了",
+        "雖然…但是…",
+        "因為…所以…",
+        "越 A 越 B",
+        "V + 著",
+        "比 + Số lượng"
+      ]
+    },
+    {
+      "mapId": "w2_duocquan",
+      "title": "Map 5 • Dược Quán",
+      "points": [
+        "Câu chữ 把",
+        "V + 完/好",
+        "應該/必須",
+        "有點兒 + Adj",
+        "不要…了",
+        "多/少 + V"
+      ]
+    },
+    {
+      "mapId": "w2_vodai",
+      "title": "Map 6 • Võ Đài",
+      "points": [
+        "V + 得 + Adj",
+        "V + 得了/不了",
+        "正在…呢",
+        "已經…了",
+        "一邊…一邊…",
+        "次 / 遍"
+      ]
+    },
+    {
+      "mapId": "w2_nguyetlau",
+      "title": "Map 7 • Nguyệt Lâu",
+      "points": [
+        "是…的",
+        "給 + Ai + V",
+        "對… + Adj",
+        "幫 + Ai + V",
+        "就 vs 才",
+        "除了…以外"
+      ]
+    },
+    {
+      "mapId": "w2_thuvien",
+      "title": "Map 8 • Thư Viện",
+      "points": [
+        "如果…就…",
+        "不但…而且…",
+        "V + 起來/下去",
+        "只要…就…",
+        "Câu bị động 被",
+        "從…到…"
+      ]
+    },
+    {
+      "mapId": "w2_hoapho",
+      "title": "Map 9 • Hoa Phố",
+      "points": [
+        "V + 進去/出來",
+        "不是…而是…",
+        "連…都/也…",
+        "一…就…",
+        "讓 / 叫",
+        "好像…一樣"
+      ]
+    },
+    {
+      "mapId": "w2_daikhao",
+      "title": "Map 10 • Đại Khảo",
+      "points": [
+        "過 vs 了",
+        "就 vs 才",
+        "一點 vs 有點兒",
+        "把 vs 被",
+        "還是 vs 或者",
+        "V得 vs V完"
+      ]
+    }
+  ]
+}

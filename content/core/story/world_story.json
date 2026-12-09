@@ -1,0 +1,510 @@
+{
+  "chapters": [
+    {
+      "id": "ch00_thien_dia_giao_gioi",
+      "order": 1,
+      "title": "Mở đầu: Vết Nứt Thiên Thư Cổ Tự",
+      "speakerNpcId": "nabee",
+      "unlockConditions": [],
+      "rewardNote": "Chương mở đầu hành trình.",
+      "lines": [
+        {
+          "speaker": "Thiên Địa Giao Giới",
+          "text": "Một đêm trăng khuyết, Thiên Thư Cổ Tự bảo vệ Học Viện bất ngờ vỡ tan thành hàng trăm mảnh Linh Tự bay rải khắp mười phương trời đất."
+        },
+        {
+          "speaker": "Thiên Địa Giao Giới",
+          "text": "Từ khe nứt không gian, bạn bị kéo vào thế giới chữ Hán cổ! Năm bảo vật linh thiêng cùng bừng sáng — Linh Thú bạn chạm vào sẽ kết khế ước đồng hành cùng bạn thu hồi Thiên Thư."
+        },
+        {
+          "speaker": "Cô Nhung (Nabee)",
+          "text": "Phía dưới tầng mây kia là Mặc Viên Cổ Tự! Mau chọn Linh Thú Bản Mệnh rồi đáp xuống gặp cô Nhung nhé!"
+        }
+      ]
+    },
+    {
+      "id": "ch_origin_maclong",
+      "order": 2,
+      "title": "Khế ước Mặc Long: Nghiên Mực Ngàn Năm",
+      "speakerNpcId": "truong_lao",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "pet_maclong"
+        }
+      ],
+      "rewardNote": "Mở khóa khi chọn Mặc Long làm Linh Thú Bản Mệnh.",
+      "lines": [
+        {
+          "speaker": "Trưởng Lão Nghiên Mực",
+          "text": "Ồ! Nghiên mực trấn viện ngàn năm nay mới rung chuyển! {PET} đã chọn bạn làm chủ nhân khế ước."
+        },
+        {
+          "speaker": "Trưởng Lão Nghiên Mực",
+          "text": "Mỗi nét chữ bạn nhớ sâu sẽ hóa thành linh mực, đánh thức sức mạnh Thái Cổ Long ẩn bên trong {PET}!"
+        }
+      ]
+    },
+    {
+      "id": "ch_origin_baotuhung",
+      "order": 3,
+      "title": "Khế ước Bao Tử Hùng: Hơi Ấm Chợ Đêm",
+      "speakerNpcId": "nabee",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "pet_baotuhung"
+        }
+      ],
+      "rewardNote": "Mở khóa khi chọn Bao Tử Hùng làm Linh Thú Bản Mệnh.",
+      "lines": [
+        {
+          "speaker": "Cô Nhung (Nabee)",
+          "text": "Trời ơi dễ thương xỉu! {PET} vừa chui ra khỏi xửng bánh bao thơm lừng là đã chạy ngay tới ôm chân bạn rồi!"
+        },
+        {
+          "speaker": "Cô Nhung (Nabee)",
+          "text": "Đừng thấy bé tròn tròn mà coi thường nha — {PET} ăn chữ Hán càng nhiều, công lực Ngự Trù Kim Đỉnh càng mạnh đó!"
+        }
+      ]
+    },
+    {
+      "id": "ch_origin_holydenlong",
+      "order": 4,
+      "title": "Khế ước Hồ Ly Đèn Lồng: Ánh Lửa Phố Cổ",
+      "speakerNpcId": "dao_hoa",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "pet_holydenlong"
+        }
+      ],
+      "rewardNote": "Mở khóa khi chọn Hồ Ly Đèn Lồng làm Linh Thú Bản Mệnh.",
+      "lines": [
+        {
+          "speaker": "Đào Hoa Tiên Tử",
+          "text": "Ánh lửa từ chiếc đèn lồng cổ đã chọn bạn! {PET} lanh lợi lắm, chuyên soi sáng những chữ Hán hay bị nhầm lẫn."
+        },
+        {
+          "speaker": "Đào Hoa Tiên Tử",
+          "text": "Có {PET} dẫn đường, dù là phố đêm mịt mù hay rừng chữ khó đến đâu cũng không làm khó nổi hai bạn!"
+        }
+      ]
+    },
+    {
+      "id": "ch_origin_cogiapsu",
+      "order": 5,
+      "title": "Khế ước Cơ Giáp Sư: Bản Vẽ Lỗ Ban",
+      "speakerNpcId": "truong_lao",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "pet_cogiapsu"
+        }
+      ],
+      "rewardNote": "Mở khóa khi chọn Cơ Giáp Sư làm Linh Thú Bản Mệnh.",
+      "lines": [
+        {
+          "speaker": "Trưởng Lão Nghiên Mực",
+          "text": "Kỳ lạ thay! Lõi Linh Thạch từ thời Đại Sư Lỗ Ban đã khởi động ngay khi cảm nhận nhịp tim của bạn — {PET} đã thức tỉnh!"
+        },
+        {
+          "speaker": "Trưởng Lão Nghiên Mực",
+          "text": "Mỗi bộ thủ chữ Hán ghép vào {PET} như một bánh răng chuẩn xác, chuẩn bị đón chờ cỗ máy tối thượng đi nhé!"
+        }
+      ]
+    },
+    {
+      "id": "ch_origin_tienhactruc",
+      "order": 6,
+      "title": "Khế ước Tiên Hạc Trúc: Sáo Trúc Bích Phượng",
+      "speakerNpcId": "ly_bach",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "pet_tienhactruc"
+        }
+      ],
+      "rewardNote": "Mở khóa khi chọn Tiên Hạc Trúc làm Linh Thú Bản Mệnh.",
+      "lines": [
+        {
+          "speaker": "Thi Tiên Lý Bạch",
+          "text": "Hảo phong thái! Chồi măng ngọc Bích Phượng nở cánh đón bạn — {PET} là linh thú có đôi tai cảm âm thanh điệu nhạy bén nhất thế gian!"
+        },
+        {
+          "speaker": "Thi Tiên Lý Bạch",
+          "text": "Hãy cùng {PET} bay khắp mười vùng đất, gom lại âm vận cổ ngữ đã thất lạc!"
+        }
+      ]
+    },
+    {
+      "id": "ch01_mac_vien_khoi_nguyen",
+      "order": 7,
+      "title": "Chương 1: Biến Cố Tại Mặc Viên Cổ Tự",
+      "speakerNpcId": "nabee",
+      "unlockConditions": [],
+      "rewardNote": "Mở khóa ngay khi bước vào Mặc Viên.",
+      "lines": [
+        {
+          "speaker": "Cô Nhung (Nabee)",
+          "text": "Chào mừng bạn và {PET} tới Mặc Viên Cổ Tự! Đêm qua, Ma Tôn Thành Ngữ đã làm nứt phong ấn khiến Thiên Thư Cổ Tự vỡ tung thành hàng trăm mảnh chữ."
+        },
+        {
+          "speaker": "Cô Nhung (Nabee)",
+          "text": "Nếu không thu hồi đủ Linh Tự HSK 1 / A1, cánh cổng sang Thế Giới II sẽ mãi đóng kín. Hãy bắt đầu nhặt những viên chữ đầu tiên quanh sân trúc ngay nào!"
+        }
+      ]
+    },
+    {
+      "id": "ch02_nam_chu_dau_tien",
+      "order": 8,
+      "title": "Chương 2: Ba Nét Mực Thức Tỉnh",
+      "speakerNpcId": "truong_lao",
+      "unlockConditions": [
+        {
+          "type": "words_mastered",
+          "count": 3
+        }
+      ],
+      "rewardNote": "Thuộc vững 3 chữ Hán đầu tiên để mở khóa.",
+      "lines": [
+        {
+          "speaker": "Trưởng Lão Nghiên Mực",
+          "text": "Khá lắm! Chỉ mới 3 mảnh chữ đầu tiên mà ấn ký trên người {PET} đã phát sáng rực rỡ — đúng là thiên tài trăm năm có một!"
+        },
+        {
+          "speaker": "Trưởng Lão Nghiên Mực",
+          "text": "Nhưng đừng chủ quan: chữ mới học rất dễ bị Ma Khí xóa nhòa. Thấy viên vàng phát sáng thì nhớ ôn lại ngay để khóa chặt vào trí nhớ nhé!"
+        }
+      ]
+    },
+    {
+      "id": "ch03_dao_hoa_chi_am",
+      "order": 9,
+      "title": "Chương 3: La Bàn Mây Dưới Tán Đào Hoa",
+      "speakerNpcId": "dao_hoa",
+      "unlockConditions": [
+        {
+          "type": "min_stage",
+          "petId": "maclong",
+          "lv": 2
+        }
+      ],
+      "rewardNote": "Nuôi Linh Thú tiến hóa lên Lv.2 để mở khóa.",
+      "lines": [
+        {
+          "speaker": "Đào Hoa Tiên Tử",
+          "text": "Cánh hoa đào Mặc Viên hôm nay rơi ngập sân để chúc mừng {PET} đột phá lên Lv.2 rồi nè!"
+        },
+        {
+          "speaker": "Đào Hoa Tiên Tử",
+          "text": "Ta vừa bắt được tín hiệu một mảnh Thiên Thư rơi xuống phía đông trên tầng mây — hãy đưa {PET} qua cổng ✦ lên Vân Đỉnh Thư Viện hỏi thăm Thi Tiên Lý Bạch ngay!"
+        }
+      ]
+    },
+    {
+      "id": "ch04_van_dinh_thi_tu",
+      "order": 10,
+      "title": "Chương 4: Manh Mối Trên Vân Đỉnh Thư Viện",
+      "speakerNpcId": "ly_bach",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "vandinh"
+        }
+      ],
+      "rewardNote": "Đặt chân tới Vân Đỉnh Thư Viện để mở khóa.",
+      "lines": [
+        {
+          "speaker": "Thi Tiên Lý Bạch",
+          "text": "Ha ha! Bạn và {PET} lên tới tận biển mây rồi ư? Ta đang nhâm nhi trà nóng thì thấy một luồng sáng chữ Hán bay vèo xuống dưới núi!"
+        },
+        {
+          "speaker": "Thi Tiên Lý Bạch",
+          "text": "Nhìn hướng khói thơm bốc lên ngùn ngụt kia kìa — chắc chắn mảnh chữ đã rơi trúng Chợ Đêm Ẩm Thực rồi! Mau xuống đó kẻo A Trân bỏ luôn vào nồi trân châu!"
+        }
+      ]
+    },
+    {
+      "id": "ch05_bi_mat_mac_than_long",
+      "order": 11,
+      "title": "Chương 5: Huyền Thoại Ngũ Linh Thú Thái Cổ",
+      "speakerNpcId": "mac_huong",
+      "unlockConditions": [
+        {
+          "type": "min_stage",
+          "petId": "maclong",
+          "lv": 3
+        }
+      ],
+      "rewardNote": "Nuôi Linh Thú tiến hóa lên Lv.3 để mở khóa.",
+      "lines": [
+        {
+          "speaker": "Mặc Hương Quận Chúa",
+          "text": "Khoan đã! Nhìn vầng sáng quanh {PET} lúc đột phá Lv.3 kìa... đó chính là ấn ký của Ngũ Linh Thú Thái Cổ trong tàng thư bí mật!"
+        },
+        {
+          "speaker": "Mặc Hương Quận Chúa",
+          "text": "Ngàn năm trước, năm vị Linh Thú từng hợp lực phong ấn Ma Tôn Thành Ngữ. Nếu bạn thu đủ Linh Tự khắp 10 vùng đất, {PET} sẽ kế thừa sức mạnh phá giới!"
+        }
+      ]
+    },
+    {
+      "id": "ch06_cho_dem_am_thuc",
+      "order": 12,
+      "title": "Chương 6: Vụ Án Trà Sữa Chợ Đêm",
+      "speakerNpcId": "a_tran",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "chodem"
+        }
+      ],
+      "rewardNote": "Ghé thăm Chợ Đêm Ẩm Thực để mở khóa.",
+      "lines": [
+        {
+          "speaker": "A Trân Trà Sữa",
+          "text": "Ủa hai bạn tới đúng lúc ghê! Hồi sáng có viên chữ Hán phát sáng rơi cái tõm vô bình lắc của tui, làm ly trà sữa ngon chấn động luôn!"
+        },
+        {
+          "speaker": "A Trân Trà Sữa",
+          "text": "Tui tặng lại mảnh chữ cho {PET} nè! Nghe đồn Tô Đông Pha bên Ngọc Thiện Các cũng vừa nhặt được một mảnh chữ bay vào nồi thịt kho đó!"
+        }
+      ]
+    },
+    {
+      "id": "ch07_ngoc_thien_cac",
+      "order": 13,
+      "title": "Chương 7: Yến Tiệc Thịt Kho Ngọc Thiện Các",
+      "speakerNpcId": "to_dong_pha",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "ngocthien"
+        }
+      ],
+      "rewardNote": "Ghé thăm Ngọc Thiện Các để mở khóa.",
+      "lines": [
+        {
+          "speaker": "Tô Đông Pha",
+          "text": "Thơm quá đi mất! Nồi thịt kho Đông Pha vừa chín tới thì {PET} nhà bạn đã đánh hơi chạy tới tận cửa rồi!"
+        },
+        {
+          "speaker": "Tô Đông Pha",
+          "text": "Vừa nãy ta thấy một dải ánh sáng thanh điệu bay sang Phố Hoa Đăng — mau tới gặp nghệ nhân A Minh trước khi đèn lồng cả phố bay mất!"
+        }
+      ]
+    },
+    {
+      "id": "ch08_pho_hoa_dang",
+      "order": 14,
+      "title": "Chương 8: Ngọn Đèn Thanh Điệu Phố Hoa Đăng",
+      "speakerNpcId": "a_minh",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "hoadang"
+        }
+      ],
+      "rewardNote": "Ghé thăm Phố Hoa Đăng để mở khóa.",
+      "lines": [
+        {
+          "speaker": "Nghệ Nhân A Minh",
+          "text": "Cứu với! Ma Khí làm rối hết 4 thanh điệu trên đèn lồng của tôi rồi — khách đọc nhầm 'mā' thành 'mǎ' cười nghiêng ngả cả phố!"
+        },
+        {
+          "speaker": "Nghệ Nhân A Minh",
+          "text": "Nhờ bạn và {PET} chỉnh lại chuẩn xác nên đèn sáng rực lại rồi! Con đường ánh trăng dẫn tới Nguyệt Hoa Đình đã hiện ra phía trước kìa!"
+        }
+      ]
+    },
+    {
+      "id": "ch09_nguyet_hoa_dinh",
+      "order": 15,
+      "title": "Chương 9: Mật Thư Dưới Ánh Trăng Nguyệt Hoa Đình",
+      "speakerNpcId": "nguyet_anh",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "nguyethoa"
+        }
+      ],
+      "rewardNote": "Ghé thăm Nguyệt Hoa Đình để mở khóa.",
+      "lines": [
+        {
+          "speaker": "Nguyệt Ảnh Tiên Tử",
+          "text": "Dưới ánh trăng tĩnh lặng, những mảnh chữ bạn và {PET} thu thập vừa ghép thành một bản đồ bí mật phản chiếu trên mặt hồ."
+        },
+        {
+          "speaker": "Nguyệt Ảnh Tiên Tử",
+          "text": "Bản đồ chỉ thẳng tới Xưởng Lỗ Ban — chỉ có Đại Sư Lỗ Ban mới giải mã được cơ quan bộ thủ đang khóa cánh cổng cổ!"
+        }
+      ]
+    },
+    {
+      "id": "ch10_xuong_lo_ban",
+      "order": 16,
+      "title": "Chương 10: Cơ Quan Bộ Thủ Tại Xưởng Lỗ Ban",
+      "speakerNpcId": "lo_ban",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "xuongloban"
+        }
+      ],
+      "rewardNote": "Ghé thăm Xưởng Lỗ Ban để mở khóa.",
+      "lines": [
+        {
+          "speaker": "Đại Sư Lỗ Ban",
+          "text": "Tuyệt tác! Chữ Hán cũng giống hệt cơ giáp của ta — ghép đúng bộ thủ là khớp rụp, sai một nét là bung ốc ngay!"
+        },
+        {
+          "speaker": "Đại Sư Lỗ Ban",
+          "text": "Ta đã giải mã xong bản đồ cho {PET}! Tọa độ tiếp theo là Thiên Cơ Điện, nơi Quân Sư Thiên Cơ đang theo dõi đường đi của Ma Tôn!"
+        }
+      ]
+    },
+    {
+      "id": "ch11_thien_co_dien",
+      "order": 17,
+      "title": "Chương 11: Tinh Đồ Ngữ Pháp Thiên Cơ Điện",
+      "speakerNpcId": "thien_co",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "thienco"
+        }
+      ],
+      "rewardNote": "Ghé thăm Thiên Cơ Điện để mở khóa.",
+      "lines": [
+        {
+          "speaker": "Quân Sư Thiên Cơ",
+          "text": "Quả nhiên không ngoài dự đoán! Tinh đồ vừa chỉ ra nguồn Ma Khí đang rò rỉ từ phía sau rừng trúc Trúc Lâm Cầm Viện."
+        },
+        {
+          "speaker": "Quân Sư Thiên Cơ",
+          "text": "Muốn phá trận của Ma Tôn, bạn phải vững cả từ vựng lẫn ngữ pháp câu — mau tới Trúc Lâm nhờ Cầm Sư Kê Khang mở đường!"
+        }
+      ]
+    },
+    {
+      "id": "ch12_truc_lam_cam_vien",
+      "order": 18,
+      "title": "Chương 12: Khúc Quảng Lăng Phá Mê Vụ",
+      "speakerNpcId": "ke_khang",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "truclam"
+        }
+      ],
+      "rewardNote": "Ghé thăm Trúc Lâm Cầm Viện để mở khóa.",
+      "lines": [
+        {
+          "speaker": "Cầm Sư Kê Khang",
+          "text": "Tâm tĩnh thì chữ tự khắc sâu. Lắng nghe một khúc cổ cầm để rũ bỏ mệt mỏi, {PET} nhà bạn cũng đang lắc lư theo nhịp kìa!"
+        },
+        {
+          "speaker": "Cầm Sư Kê Khang",
+          "text": "Mê vụ đã tan — phía trước chính là thánh địa cuối cùng của mười vùng đất: Bích Phượng Tiên Cảnh!"
+        }
+      ]
+    },
+    {
+      "id": "ch13_bich_phuong_tien_canh",
+      "order": 19,
+      "title": "Chương 13: Thánh Địa Bích Phượng Tiên Cảnh",
+      "speakerNpcId": "thanh_loan",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "bichphuong"
+        }
+      ],
+      "rewardNote": "Ghé thăm Bích Phượng Tiên Cảnh để mở khóa.",
+      "lines": [
+        {
+          "speaker": "Thanh Loan Tiên Quân",
+          "text": "Đi qua đủ mười vùng đất mà vẫn giữ vững nhịp học — bạn và {PET} thật sự xứng đáng là truyền nhân của Học Viện Ngũ Linh Thú!"
+        },
+        {
+          "speaker": "Thanh Loan Tiên Quân",
+          "text": "Giờ trước mắt bạn còn hai đại thử thách: đột kích Huyết Mặc Ma Vực để rèn bản lĩnh, và tiến vào Cống Viện Khảo Thí để nhận danh hiệu!"
+        }
+      ]
+    },
+    {
+      "id": "ch14_huyet_mac_ma_vuc",
+      "order": 20,
+      "title": "Chương 14: Huyết Mặc Ma Vực — Thách Đấu Ma Tôn",
+      "speakerNpcId": "ma_ton",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "huyetmac"
+        }
+      ],
+      "rewardNote": "Đặt chân vào Huyết Mặc Ma Vực để mở khóa.",
+      "lines": [
+        {
+          "speaker": "Ma Tôn Thành Ngữ",
+          "text": "Hừm! Dám dẫn {PET} xông thẳng vào lãnh địa thành ngữ ngàn năm của bản tôn ư? Gan to lắm!"
+        },
+        {
+          "speaker": "Ma Tôn Thành Ngữ",
+          "text": "Trả lời đúng thì nhận gấp 3 linh khí để thăng cấp thần tốc — còn sai 3 câu liên tiếp thì mời ngồi thiền 15 phút tiêu hóa chữ nhé!"
+        }
+      ]
+    },
+    {
+      "id": "ch15_cong_vien_khao_thi",
+      "order": 21,
+      "title": "Chương 15: Cống Viện Khảo Thí — Phê Bút Ban Danh",
+      "speakerNpcId": "chu_khao",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "congvien"
+        }
+      ],
+      "rewardNote": "Đặt chân vào Cống Viện Khảo Thí để mở khóa.",
+      "lines": [
+        {
+          "speaker": "Chủ Khảo Đại Nhân",
+          "text": "Tĩnh lặng! Trước công đường Cống Viện, chỉ có thực lực mới được ghi tên lên bảng vàng!"
+        },
+        {
+          "speaker": "Chủ Khảo Đại Nhân",
+          "text": "Vượt qua 20 câu khảo thí (15 giây/câu), bản quan sẽ đích thân phê bút chu sa ban đặc quyền ĐẶT TÊN RIÊNG cho {PET}!"
+        }
+      ]
+    },
+    {
+      "id": "ch22_pha_gioi_the_gioi_1",
+      "order": 22,
+      "title": "Chương Kết Thế Giới I: Cánh Cổng Phá Giới (HSK 2 / A2)",
+      "speakerNpcId": "nabee",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "world1_cleared"
+        }
+      ],
+      "rewardNote": "Vượt qua Đại Khảo Vượt Thế Giới I (35 câu chuẩn HSK 1 / A1) tại Cô Nhung để mở khóa!",
+      "lines": [
+        {
+          "speaker": "Cô Nhung (Nabee)",
+          "text": "Chấn động cả Học Viện! Bạn và {PET} đã chinh phục trọn vẹn 35 câu Đại Khảo Phá Giới HSK 1 / TOCFL A1!"
+        },
+        {
+          "speaker": "Trưởng Lão Nghiên Mực",
+          "text": "Toàn bộ mảnh Thiên Thư Thế Giới I đã tái hợp! Ma Tôn đã bị đẩy lùi, còn Ấn Ký Phá Giới đang bừng sáng trên đỉnh Mặc Viên!"
+        },
+        {
+          "speaker": "Cô Nhung (Nabee)",
+          "text": "Phía sau tầng mây, Cánh Cổng Thế Giới II (HSK 2 / TOCFL A2) đang dần hé mở — hẹn gặp hai bạn ở chương sử thi tiếp theo!"
+        }
+      ]
+    }
+  ]
+}

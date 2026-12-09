@@ -1,0 +1,695 @@
+{
+  "fileId": "w2_thoitiet",
+  "topic": "w2_thoitiet",
+  "examTag": "HSK2",
+  "items": [
+    {
+      "id": "w2_tt_01",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "春天",
+      "simp": "春天",
+      "pinyin": "chūntiān",
+      "zhuyin": "ㄔㄨㄣ ㄊㄧㄢ",
+      "meaning": "Mùa xuân",
+      "example": {
+        "trad": "春天的時候，山上的花開得很美。",
+        "simp": "春天的时候，山上的花开得很美。",
+        "pinyin": "Chūntiān de shíhou, shānshàng de huā kāi de hěn měi.",
+        "meaning": "Vào mùa xuân, hoa trên núi nở rất đẹp."
+      }
+    },
+    {
+      "id": "w2_tt_02",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "夏天",
+      "simp": "夏天",
+      "pinyin": "xiàtiān",
+      "zhuyin": "ㄒㄧㄚˋ ㄊㄧㄢ",
+      "meaning": "Mùa hè",
+      "example": {
+        "trad": "台灣的夏天很熱，大家喜歡喝冷飲料。",
+        "simp": "台湾的夏天很热，大家喜欢喝冷饮料。",
+        "pinyin": "Táiwān de xiàtiān hěn rè, dàjiā xǐhuan hē lěng yǐnliào.",
+        "meaning": "Mùa hè ở Đài Loan rất nóng, mọi người thích uống đồ uống lạnh."
+      }
+    },
+    {
+      "id": "w2_tt_03",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "秋天",
+      "simp": "秋天",
+      "pinyin": "qiūtiān",
+      "zhuyin": "ㄑㄧㄡ ㄊㄧㄢ",
+      "meaning": "Mùa thu",
+      "example": {
+        "trad": "秋天很涼快，最適合去旅行。",
+        "simp": "秋天很凉快，最适合去旅行。",
+        "pinyin": "Qiūtiān hěn liángkuai, zuì shìhé qù lǚxíng.",
+        "meaning": "Mùa thu rất mát mẻ, thích hợp nhất để đi du lịch."
+      }
+    },
+    {
+      "id": "w2_tt_04",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "冬天",
+      "simp": "冬天",
+      "pinyin": "dōngtiān",
+      "zhuyin": "ㄉㄨㄥ ㄊㄧㄢ",
+      "meaning": "Mùa đông",
+      "example": {
+        "trad": "冬天去泡溫泉非常舒服。",
+        "simp": "冬天去泡温泉非常舒服。",
+        "pinyin": "Dōngtiān qù pào wēnquán fēicháng shūfu.",
+        "meaning": "Mùa đông đi ngâm suối nước nóng vô cùng dễ chịu."
+      }
+    },
+    {
+      "id": "w2_tt_05",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "晴天",
+      "simp": "晴天",
+      "pinyin": "qíngtiān",
+      "zhuyin": "ㄑㄧㄥˊ ㄊㄧㄢ",
+      "meaning": "Trời nắng, ngày nắng",
+      "example": {
+        "trad": "今天是晴天，我們出去走路吧。",
+        "simp": "今天是晴天，我们出去走路吧。",
+        "pinyin": "Jīntiān shì qíngtiān, wǒmen chūqù zǒulù ba.",
+        "meaning": "Hôm nay trời nắng, chúng ta ra ngoài đi bộ nhé."
+      }
+    },
+    {
+      "id": "w2_tt_06",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "陰天",
+      "simp": "阴天",
+      "pinyin": "yīntiān",
+      "zhuyin": "ㄧㄣ ㄊㄧㄢ",
+      "meaning": "Trời âm u, nhiều mây",
+      "example": {
+        "trad": "今天是陰天，沒有出太陽。",
+        "simp": "今天是阴天，没有出太阳。",
+        "pinyin": "Jīntiān shì yīntiān, méiyǒu chū tàiyáng.",
+        "meaning": "Hôm nay trời âm u, không có nắng."
+      }
+    },
+    {
+      "id": "w2_tt_07",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "颳風",
+      "simp": "刮风",
+      "pinyin": "guāfēng",
+      "zhuyin": "ㄍㄨㄚ ㄈㄥ",
+      "meaning": "Nổi gió, có gió thổi",
+      "example": {
+        "trad": "外面在颳風，記得穿外套。",
+        "simp": "外面在刮风，记得穿外套。",
+        "pinyin": "Wàimiàn zài guāfēng, jìde chuān wàitào.",
+        "meaning": "Bên ngoài đang có gió, nhớ mặc áo khoác."
+      }
+    },
+    {
+      "id": "w2_tt_08",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "雨季",
+      "simp": "雨季",
+      "pinyin": "yǔjì",
+      "zhuyin": "ㄩˇ ㄐㄧˋ",
+      "meaning": "Mùa mưa",
+      "example": {
+        "trad": "雨季的時候，每天都要帶雨傘。",
+        "simp": "雨季的时候，每天都要带雨伞。",
+        "pinyin": "Yǔjì de shíhou, měitiān dōu yào dài yǔsǎn.",
+        "meaning": "Vào mùa mưa, mỗi ngày đều phải mang ô."
+      }
+    },
+    {
+      "id": "w2_tt_09",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "下雪",
+      "simp": "下雪",
+      "pinyin": "xiàxuě",
+      "zhuyin": "ㄒㄧㄚˋ ㄒㄩㄝˇ",
+      "meaning": "Tuyết rơi",
+      "example": {
+        "trad": "冬天高山上偶爾會下雪。",
+        "simp": "冬天高山上偶尔会下雪。",
+        "pinyin": "Dōngtiān gāoshān shàng ǒu'ěr huì xiàxuě.",
+        "meaning": "Mùa đông trên núi cao thỉnh thoảng sẽ có tuyết rơi."
+      }
+    },
+    {
+      "id": "w2_tt_10",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "颱風",
+      "simp": "台风",
+      "pinyin": "táifēng",
+      "zhuyin": "ㄊㄞˊ ㄈㄥ",
+      "meaning": "Bão (bão nhiệt đới)",
+      "example": {
+        "trad": "颱風快要來了，不要出去旅行。",
+        "simp": "台风快要来了，不要出去旅行。",
+        "pinyin": "Táifēng kuàiyào lái le, búyào chūqù lǚxíng.",
+        "meaning": "Bão sắp đến rồi, đừng ra ngoài du lịch."
+      }
+    },
+    {
+      "id": "w2_tt_11",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "溫泉",
+      "simp": "温泉",
+      "pinyin": "wēnquán",
+      "zhuyin": "ㄨㄣ ㄑㄩㄢˊ",
+      "meaning": "Suối nước nóng, suối khoáng",
+      "example": {
+        "trad": "北投的溫泉非常有名。",
+        "simp": "北投的温泉非常有名。",
+        "pinyin": "Běitóu de wēnquán fēicháng yǒumíng.",
+        "meaning": "Suối nước nóng Bắc Đầu vô cùng nổi tiếng."
+      }
+    },
+    {
+      "id": "w2_tt_12",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "風景",
+      "simp": "风景",
+      "pinyin": "fēngjǐng",
+      "zhuyin": "ㄈㄥ ㄐㄧㄥˇ",
+      "meaning": "Phong cảnh",
+      "example": {
+        "trad": "雲山村的風景非常好看。",
+        "simp": "云山村的风景非常好看。",
+        "pinyin": "Yúnshāncūn de fēngjǐng fēicháng hǎokàn.",
+        "meaning": "Phong cảnh làng Vân Sơn vô cùng đẹp."
+      }
+    },
+    {
+      "id": "w2_tt_13",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "季節",
+      "simp": "季节",
+      "pinyin": "jìjié",
+      "zhuyin": "ㄐㄧˋ ㄐㄧㄝˊ",
+      "meaning": "Mùa (trong năm)",
+      "example": {
+        "trad": "你最喜歡哪個季節？",
+        "simp": "你最喜欢哪个季节？",
+        "pinyin": "Nǐ zuì xǐhuan nǎge jìjié?",
+        "meaning": "Bạn thích mùa nào nhất?"
+      }
+    },
+    {
+      "id": "w2_tt_14",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "氣溫",
+      "simp": "气温",
+      "pinyin": "qìwēn",
+      "zhuyin": "ㄑㄧˋ ㄨㄣ",
+      "meaning": "Nhiệt độ không khí",
+      "example": {
+        "trad": "今天的氣溫大概二十度。",
+        "simp": "今天的气温大概二十度。",
+        "pinyin": "Jīntiān de qìwēn dàgài èrshí dù.",
+        "meaning": "Nhiệt độ hôm nay khoảng hai mươi độ."
+      }
+    },
+    {
+      "id": "w2_tt_15",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "雨傘",
+      "simp": "雨伞",
+      "pinyin": "yǔsǎn",
+      "zhuyin": "ㄩˇ ㄙㄢˇ",
+      "meaning": "Cái ô, cây dù",
+      "example": {
+        "trad": "出門前別忘了帶雨傘。",
+        "simp": "出门前别忘了带雨伞。",
+        "pinyin": "Chūmén qián bié wàng le dài yǔsǎn.",
+        "meaning": "Trước khi ra ngoài đừng quên mang ô."
+      }
+    },
+    {
+      "id": "w2_tt_16",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "太陽",
+      "simp": "太阳",
+      "pinyin": "tàiyáng",
+      "zhuyin": "ㄊㄞˋ ㄧㄤˊ",
+      "meaning": "Mặt trời, ánh nắng",
+      "example": {
+        "trad": "今天的太陽很大，天氣很暖和。",
+        "simp": "今天的太阳很大，天气很暖和。",
+        "pinyin": "Jīntiān de tàiyáng hěn dà, tiānqì hěn nuǎnhuo.",
+        "meaning": "Hôm nay mặt trời lớn, thời tiết rất ấm áp."
+      }
+    },
+    {
+      "id": "w2_tt_17",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "霧",
+      "simp": "雾",
+      "pinyin": "wù",
+      "zhuyin": "ㄨˋ",
+      "meaning": "Sương mù",
+      "example": {
+        "trad": "早上山上的霧很大，開車要安全。",
+        "simp": "早上山上的雾很大，开车要安全。",
+        "pinyin": "Zǎoshang shānshàng de wù hěn dà, kāichē yào ānquán.",
+        "meaning": "Buổi sáng trên núi sương mù dày, lái xe phải an toàn."
+      }
+    },
+    {
+      "id": "w2_tt_18",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "彩虹",
+      "simp": "彩虹",
+      "pinyin": "cǎihóng",
+      "zhuyin": "ㄘㄞˇ ㄏㄨㄥˊ",
+      "meaning": "Cầu vồng",
+      "example": {
+        "trad": "雨停了，天空中出現了一道彩虹！",
+        "simp": "雨停了，天空中出现了一道彩虹！",
+        "pinyin": "Yǔ tíng le, tiānkōng zhōng chūxiàn le yídào cǎihóng!",
+        "meaning": "Mưa tạnh rồi, trên bầu trời xuất hiện một cầu vồng!"
+      }
+    },
+    {
+      "id": "w2_tt_19",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "舒服",
+      "simp": "舒服",
+      "pinyin": "shūfu",
+      "zhuyin": "ㄕㄨ ㄈㄨ˙",
+      "meaning": "Dễ chịu, thoải mái",
+      "example": {
+        "trad": "秋天的天氣不冷也不熱，真舒服。",
+        "simp": "秋天的天气不冷也不热，真舒服。",
+        "pinyin": "Qiūtiān de tiānqì bù lěng yě bú rè, zhēn shūfu.",
+        "meaning": "Thời tiết mùa thu không lạnh cũng không nóng, thật dễ chịu."
+      }
+    },
+    {
+      "id": "w2_tt_20",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "涼快",
+      "simp": "凉快",
+      "pinyin": "liángkuai",
+      "zhuyin": "ㄌㄧㄤˊ ㄎㄨㄞ˙",
+      "meaning": "Mát mẻ",
+      "example": {
+        "trad": "晚上的風吹過來，覺得很涼快。",
+        "simp": "晚上的风吹过来，觉得很凉快。",
+        "pinyin": "Wǎnshang de fēng chuī guòlái, juéde hěn liángkuai.",
+        "meaning": "Gió buổi tối thổi qua, cảm thấy rất mát mẻ."
+      }
+    },
+    {
+      "id": "w2_tt_21",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "暖和",
+      "simp": "暖和",
+      "pinyin": "nuǎnhuo",
+      "zhuyin": "ㄋㄨㄢˇ ㄏㄨㄛ˙",
+      "meaning": "Ấm áp",
+      "example": {
+        "trad": "泡完溫泉，全身都很暖和。",
+        "simp": "泡完温泉，全身都很暖和。",
+        "pinyin": "Pào wán wēnquán, quánshēn dōu hěn nuǎnhuo.",
+        "meaning": "Ngâm suối nước nóng xong, cả người đều rất ấm áp."
+      }
+    },
+    {
+      "id": "w2_tt_22",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "濕度",
+      "simp": "湿度",
+      "pinyin": "shīdù",
+      "zhuyin": "ㄕ ㄉㄨˋ",
+      "meaning": "Độ ẩm",
+      "example": {
+        "trad": "台北的濕度比較高。",
+        "simp": "台北的湿度比较高。",
+        "pinyin": "Táiběi de shīdù bǐjiào gāo.",
+        "meaning": "Độ ẩm ở Đài Bắc khá cao."
+      }
+    },
+    {
+      "id": "w2_tt_23",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "天氣預報",
+      "simp": "天气预报",
+      "pinyin": "tiānqì yùbào",
+      "zhuyin": "ㄊㄧㄢ ㄑㄧˋ ㄩˋ ㄅㄠˋ",
+      "meaning": "Dự báo thời tiết",
+      "example": {
+        "trad": "天氣預報說明天會出太陽。",
+        "simp": "天气预报说明天会出太阳。",
+        "pinyin": "Tiānqì yùbào shuō míngtiān huì chū tàiyáng.",
+        "meaning": "Dự báo thời tiết nói ngày mai trời sẽ nắng."
+      }
+    },
+    {
+      "id": "w2_tt_24",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "泡溫泉",
+      "simp": "泡温泉",
+      "pinyin": "pào wēnquán",
+      "zhuyin": "ㄆㄠˋ ㄨㄣ ㄑㄩㄢˊ",
+      "meaning": "Ngâm suối nước nóng",
+      "example": {
+        "trad": "週末我們坐捷運去泡溫泉吧。",
+        "simp": "周末我们坐捷运去泡温泉吧。",
+        "pinyin": "Zhōumò wǒmen zuò jiéyùn qù pào wēnquán ba.",
+        "meaning": "Cuối tuần chúng ta đi tàu điện ngầm đi ngâm suối nước nóng nhé."
+      }
+    },
+    {
+      "id": "w2_tt_25",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "氣溫下降",
+      "simp": "气温下降",
+      "pinyin": "qìwēn xiàjiàng",
+      "zhuyin": "ㄑㄧˋ ㄨㄣ ㄒㄧㄚˋ ㄐㄧㄤˋ",
+      "meaning": "Nhiệt độ giảm xuống",
+      "example": {
+        "trad": "明天氣溫下降，記得多穿一件毛衣。",
+        "simp": "明天气温下降，记得多穿一件毛衣。",
+        "pinyin": "Míngtiān qìwēn xiàjiàng, jìde duō chuān yí jiàn máoyī.",
+        "meaning": "Ngày mai nhiệt độ giảm, nhớ mặc thêm một chiếc áo len."
+      }
+    },
+    {
+      "id": "w2_tt_26",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "出太陽",
+      "simp": "出太阳",
+      "pinyin": "chū tàiyáng",
+      "zhuyin": "ㄔㄨ ㄊㄞˋ ㄧㄤˊ",
+      "meaning": "Trời hửng nắng, mặt trời ló dạng",
+      "example": {
+        "trad": "下午出太陽了，天氣變暖和了。",
+        "simp": "下午出太阳了，天气变暖和了。",
+        "pinyin": "Xiàwǔ chū tàiyáng le, tiānqì biàn nuǎnhuo le.",
+        "meaning": "Buổi chiều trời nắng rồi, thời tiết trở nên ấm áp hơn."
+      }
+    },
+    {
+      "id": "w2_tt_27",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "帶雨傘",
+      "simp": "带雨伞",
+      "pinyin": "dài yǔsǎn",
+      "zhuyin": "ㄉㄞˋ ㄩˇ ㄙㄢˇ",
+      "meaning": "Mang theo ô / dù",
+      "example": {
+        "trad": "今天是陰天，你最好帶雨傘。",
+        "simp": "今天是阴天，你最好带雨伞。",
+        "pinyin": "Jīntiān shì yīntiān, nǐ zuìhǎo dài yǔsǎn.",
+        "meaning": "Hôm nay trời âm u, tốt nhất bạn nên mang theo ô."
+      }
+    },
+    {
+      "id": "w2_tt_28",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "風景很美",
+      "simp": "风景很美",
+      "pinyin": "fēngjǐng hěn měi",
+      "zhuyin": "ㄈㄥ ㄐㄧㄥˇ ㄏㄣˇ ㄇㄟˇ",
+      "meaning": "Phong cảnh rất đẹp",
+      "example": {
+        "trad": "秋天的風景很美，很多人在這裡旅行。",
+        "simp": "秋天的风景很美，很多人在这里旅行。",
+        "pinyin": "Qiūtiān de fēngjǐng hěn měi, hěnduō rén zài zhèlǐ lǚxíng.",
+        "meaning": "Phong cảnh mùa thu rất đẹp, rất nhiều người đi du lịch ở đây."
+      }
+    },
+    {
+      "id": "w2_tt_29",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "四季如春",
+      "simp": "四季如春",
+      "pinyin": "sìjì rúchūn",
+      "zhuyin": "ㄙˋ ㄐㄧˋ ㄖㄨˊ ㄔㄨㄣ",
+      "meaning": "Bốn mùa như xuân (khí hậu ôn hoà)",
+      "example": {
+        "trad": "這個地方四季如春，住起來很舒服。",
+        "simp": "这个地方四季如春，住起来很舒服。",
+        "pinyin": "Zhège dìfang sìjì rúchūn, zhù qǐlái hěn shūfu.",
+        "meaning": "Nơi này bốn mùa như xuân, sống rất dễ chịu."
+      }
+    },
+    {
+      "id": "w2_tt_30",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "有點冷",
+      "simp": "有点冷",
+      "pinyin": "yǒudiǎn lěng",
+      "zhuyin": "ㄧㄡˇ ㄉㄧㄢˇ ㄌㄥˇ",
+      "meaning": "Hơi lạnh một chút",
+      "example": {
+        "trad": "晚上有點冷，我們先去喝熱烏龍茶吧。",
+        "simp": "晚上有点冷，我们先去喝热乌龙茶吧。",
+        "pinyin": "Wǎnshang yǒudiǎn lěng, wǒmen xiān qù hē rè wūlóngchá ba.",
+        "meaning": "Buổi tối hơi lạnh, chúng ta đi uống trà ô long nóng trước nhé."
+      }
+    },
+    {
+      "id": "w2_tt_31",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "注意保暖",
+      "simp": "注意保暖",
+      "pinyin": "zhùyì bǎonuǎn",
+      "zhuyin": "ㄓㄨˋ ㄧˋ ㄅㄠˇ ㄋㄨㄢˇ",
+      "meaning": "Chú ý giữ ấm",
+      "example": {
+        "trad": "冬天來了，大家要注意保暖。",
+        "simp": "冬天来了，大家要注意保暖。",
+        "pinyin": "Dōngtiān lái le, dàjiā yào zhùyì bǎonuǎn.",
+        "meaning": "Mùa đông đến rồi, mọi người chú ý giữ ấm nhé."
+      }
+    },
+    {
+      "id": "w2_tt_32",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "早晚溫差",
+      "simp": "早晚温差",
+      "pinyin": "zǎowǎn wēnchā",
+      "zhuyin": "ㄗㄠˇ ㄨㄢˇ ㄨㄣ ㄔㄚ",
+      "meaning": "Chênh lệch nhiệt độ sáng tối",
+      "example": {
+        "trad": "秋天早晚溫差很大，要帶外套。",
+        "simp": "秋天早晚温差很大，要带外套。",
+        "pinyin": "Qiūtiān zǎowǎn wēnchā hěn dà, yào dài wàitào.",
+        "meaning": "Mùa thu sáng tối chênh lệch nhiệt độ lớn, cần mang áo khoác."
+      }
+    },
+    {
+      "id": "w2_tt_33",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "快要",
+      "simp": "快要",
+      "pinyin": "kuàiyào",
+      "zhuyin": "ㄎㄨㄞˋ ㄧㄠˋ",
+      "meaning": "Sắp sửa (快要…了)",
+      "options": [
+        "快要",
+        "剛",
+        "已經",
+        "比較"
+      ],
+      "example": {
+        "trad": "天黑了，快要颳風了。",
+        "simp": "天黑了，快要刮风了。",
+        "pinyin": "Tiān hēi le, kuàiyào guāfēng le.",
+        "meaning": "Trời tối rồi, sắp nổi gió rồi."
+      }
+    },
+    {
+      "id": "w2_tt_34",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "雖然",
+      "simp": "虽然",
+      "pinyin": "suīrán",
+      "zhuyin": "ㄙㄨㄟ ㄖㄢˊ",
+      "meaning": "Tuy rằng (雖然…可是…)",
+      "options": [
+        "雖然",
+        "因此",
+        "快要",
+        "比較"
+      ],
+      "example": {
+        "trad": "雖然今天很冷，可是泡溫泉很暖和。",
+        "simp": "虽然今天很冷，可是泡温泉很暖和。",
+        "pinyin": "Suīrán jīntiān hěn lěng, kěshì pào wēnquán hěn nuǎnhuo.",
+        "meaning": "Tuy hôm nay rất lạnh, nhưng ngâm suối nước nóng rất ấm áp."
+      }
+    },
+    {
+      "id": "w2_tt_35",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "可是",
+      "simp": "可是",
+      "pinyin": "kěshì",
+      "zhuyin": "ㄎㄜˇ ㄕˋ",
+      "meaning": "Nhưng mà (đi cặp với 雖然)",
+      "options": [
+        "可是",
+        "因此",
+        "還是",
+        "快要"
+      ],
+      "example": {
+        "trad": "外面的霧很大，可是風景很美。",
+        "simp": "外面的雾很大，可是风景很美。",
+        "pinyin": "Wàimiàn de wù hěn dà, kěshì fēngjǐng hěn měi.",
+        "meaning": "Bên ngoài sương mù dày, nhưng phong cảnh rất đẹp."
+      }
+    },
+    {
+      "id": "w2_tt_36",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "因此",
+      "simp": "因此",
+      "pinyin": "yīncǐ",
+      "zhuyin": "ㄧㄣ ㄘˇ",
+      "meaning": "Vì vậy, do đó (chỉ kết quả)",
+      "options": [
+        "因此",
+        "雖然",
+        "可是",
+        "還是"
+      ],
+      "example": {
+        "trad": "今天颱風來了，因此我們在家吃火鍋。",
+        "simp": "今天台风来了，因此我们在家吃火锅。",
+        "pinyin": "Jīntiān táifēng lái le, yīncǐ wǒmen zài jiā chī huǒguō.",
+        "meaning": "Hôm nay bão đến, vì vậy chúng tôi ở nhà ăn lẩu."
+      }
+    },
+    {
+      "id": "w2_tt_37",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "越",
+      "simp": "越",
+      "pinyin": "yuè",
+      "zhuyin": "ㄩㄝˋ",
+      "meaning": "Càng... càng... (越 A 越 B)",
+      "options": [
+        "越",
+        "比",
+        "剛",
+        "別"
+      ],
+      "example": {
+        "trad": "溫泉泡得越久，身體覺得更暖和。",
+        "simp": "温泉泡得越久，身体觉得更暖和。",
+        "pinyin": "Wēnquán pào de yuè jiǔ, shēntǐ juéde gèng nuǎnhuo.",
+        "meaning": "Ngâm suối nước nóng càng lâu, cơ thể thấy càng ấm áp."
+      }
+    },
+    {
+      "id": "w2_tt_38",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "著",
+      "simp": "着",
+      "pinyin": "zhe",
+      "zhuyin": "ㄓㄜ˙",
+      "meaning": "Đang giữ trạng thái (V + 著)",
+      "options": [
+        "著",
+        "過",
+        "了",
+        "呢"
+      ],
+      "example": {
+        "trad": "她穿著厚外套在外面看風景。",
+        "simp": "她穿着厚外套在外面看风景。",
+        "pinyin": "Tā chuānzhe hòu wàitào zài wàimiàn kàn fēngjǐng.",
+        "meaning": "Cô ấy mặc chiếc áo khoác dày đứng ngắm cảnh bên ngoài."
+      }
+    },
+    {
+      "id": "w2_tt_39",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "度",
+      "simp": "度",
+      "pinyin": "dù",
+      "zhuyin": "ㄉㄨˋ",
+      "meaning": "Độ (đơn vị nhiệt độ / so sánh 比…冷三度)",
+      "options": [
+        "度",
+        "件",
+        "條",
+        "雙"
+      ],
+      "example": {
+        "trad": "今天的氣溫比昨天冷三度。",
+        "simp": "今天的气温比昨天冷三度。",
+        "pinyin": "Jīntiān de qìwēn bǐ zuótiān lěng sān dù.",
+        "meaning": "Nhiệt độ hôm nay lạnh hơn hôm qua ba độ."
+      }
+    },
+    {
+      "id": "w2_tt_40",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "可能",
+      "simp": "可能",
+      "pinyin": "kěnéng",
+      "zhuyin": "ㄎㄜˇ ㄋㄥˊ",
+      "meaning": "Có thể, có lẽ (phỏng đoán thời tiết)",
+      "options": [
+        "可能",
+        "剛",
+        "別",
+        "先"
+      ],
+      "example": {
+        "trad": "下午可能會颳風，你帶雨傘吧。",
+        "simp": "下午可能会刮风，你带雨伞吧。",
+        "pinyin": "Xiàwǔ kěnéng huì guāfēng, nǐ dài yǔsǎn ba.",
+        "meaning": "Buổi chiều có lẽ sẽ có gió lớn, bạn mang theo ô nhé."
+      }
+    }
+  ]
+}

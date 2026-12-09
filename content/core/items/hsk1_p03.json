@@ -1,0 +1,612 @@
+{
+  "fileId": "hsk1_p03",
+  "topic": "w1_chodem",
+  "examTag": "HSK1",
+  "items": [
+    {
+      "id": "w_hsk1_chi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "吃",
+      "simp": "吃",
+      "pinyin": "chī",
+      "zhuyin": "ㄔ",
+      "meaning": "Ăn",
+      "hint": "Có bộ Khẩu (口) chỉ hành động ăn uống",
+      "example": {
+        "trad": "吃飯",
+        "simp": "吃饭",
+        "pinyin": "chī fàn",
+        "meaning": "Ăn cơm"
+      }
+    },
+    {
+      "id": "w_hsk1_he",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "喝",
+      "simp": "喝",
+      "pinyin": "hē",
+      "zhuyin": "ㄏㄜ",
+      "meaning": "Uống",
+      "hint": "Có bộ Khẩu (口) chỉ hành động uống nước",
+      "example": {
+        "trad": "喝茶",
+        "simp": "喝茶",
+        "pinyin": "hē chá",
+        "meaning": "Uống trà"
+      }
+    },
+    {
+      "id": "w_hsk1_cai",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "菜",
+      "simp": "菜",
+      "pinyin": "cài",
+      "zhuyin": "ㄘㄞˋ",
+      "meaning": "Rau / Món ăn",
+      "hint": "Bộ Thảo (艹) chỉ rau củ, món ăn",
+      "example": {
+        "trad": "中國菜",
+        "simp": "中国菜",
+        "pinyin": "Zhōngguó cài",
+        "meaning": "Món ăn Trung Quốc"
+      }
+    },
+    {
+      "id": "w_hsk1_mifan",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "米飯",
+      "simp": "米饭",
+      "pinyin": "mǐfàn",
+      "zhuyin": "ㄇㄧˇ ㄈㄢˋ",
+      "meaning": "Cơm trắng",
+      "hint": "Mễ (米 - gạo) + Phạn (飯 - cơm)",
+      "example": {
+        "trad": "吃米飯",
+        "simp": "吃米饭",
+        "pinyin": "chī mǐfàn",
+        "meaning": "Ăn cơm"
+      }
+    },
+    {
+      "id": "w_hsk1_pingguo",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "蘋果",
+      "simp": "苹果",
+      "pinyin": "píngguǒ",
+      "zhuyin": "ㄆㄧㄥˊ ㄍㄨㄛˇ",
+      "meaning": "Quả táo",
+      "hint": "Bộ Thảo (艹) + Quả (果)",
+      "example": {
+        "trad": "吃蘋果",
+        "simp": "吃苹果",
+        "pinyin": "chī píngguǒ",
+        "meaning": "Ăn táo"
+      }
+    },
+    {
+      "id": "w_hsk1_shuiguo",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "水果",
+      "simp": "水果",
+      "pinyin": "shuǐguǒ",
+      "zhuyin": "ㄕㄨㄟˇ ㄍㄨㄛˇ",
+      "meaning": "Trái cây / Hoa quả",
+      "example": {
+        "trad": "多吃水果對身體好",
+        "simp": "多吃水果对身体好",
+        "pinyin": "duō chī shuǐguǒ duì shēntǐ hǎo",
+        "meaning": "Ăn nhiều trái cây tốt cho sức khỏe"
+      }
+    },
+    {
+      "id": "w_hsk1_xigua",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "西瓜",
+      "simp": "西瓜",
+      "pinyin": "xīguā",
+      "zhuyin": "ㄒㄧ ㄍㄨㄚ",
+      "meaning": "Dưa hấu",
+      "example": {
+        "trad": "夏天的西瓜最甜了",
+        "simp": "夏天的西瓜最甜了",
+        "pinyin": "xiàtiān de xīguā zuì tián le",
+        "meaning": "Dưa hấu mùa hè là ngọt nhất"
+      }
+    },
+    {
+      "id": "w_hsk1_mianbao",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "麵包",
+      "simp": "面包",
+      "pinyin": "miànbāo",
+      "zhuyin": "ㄇㄧㄢˋ ㄅㄠ",
+      "meaning": "Bánh mì",
+      "example": {
+        "trad": "我早上吃麵包喝牛奶",
+        "simp": "我早上吃面包喝牛奶",
+        "pinyin": "wǒ zǎoshàng chī miànbāo hē niúnǎi",
+        "meaning": "Buổi sáng tôi ăn bánh mì uống sữa"
+      }
+    },
+    {
+      "id": "w_hsk1_miantiao",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "麵條",
+      "simp": "面条",
+      "pinyin": "miàntiáo",
+      "zhuyin": "ㄇㄧㄢˋ ㄊㄧㄠˊ",
+      "meaning": "Mì sợi",
+      "example": {
+        "trad": "這碗麵條真好吃",
+        "simp": "这碗面条真好吃",
+        "pinyin": "zhè wǎn miàntiáo zhēn hǎochī",
+        "meaning": "Bát mì này thật ngon"
+      }
+    },
+    {
+      "id": "w_hsk1_jidan",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "雞蛋",
+      "simp": "鸡蛋",
+      "pinyin": "jīdàn",
+      "zhuyin": "ㄐㄧ ㄉㄢˋ",
+      "meaning": "Trứng gà",
+      "example": {
+        "trad": "我每天吃一個雞蛋",
+        "simp": "我每天吃一个鸡蛋",
+        "pinyin": "wǒ měitiān chī yígè jīdàn",
+        "meaning": "Mỗi ngày tôi ăn một quả trứng gà"
+      }
+    },
+    {
+      "id": "w_hsk1_niunai",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "牛奶",
+      "simp": "牛奶",
+      "pinyin": "niúnǎi",
+      "zhuyin": "ㄋㄧㄡˊ ㄋㄞˇ",
+      "meaning": "Sữa bò",
+      "example": {
+        "trad": "喝杯熱牛奶再睡覺",
+        "simp": "喝杯热牛奶再睡觉",
+        "pinyin": "hē bēi rè niúnǎi zài shuìjiào",
+        "meaning": "Uống ly sữa nóng rồi hãy ngủ"
+      }
+    },
+    {
+      "id": "w_hsk1_kafei",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "咖啡",
+      "simp": "咖啡",
+      "pinyin": "kāfēi",
+      "zhuyin": "ㄎㄚ ㄈㄟ",
+      "meaning": "Cà phê",
+      "example": {
+        "trad": "你要喝冰咖啡嗎？",
+        "simp": "你要喝冰咖啡吗？",
+        "pinyin": "nǐ yào hē bīng kāfēi ma?",
+        "meaning": "Bạn có muốn uống cà phê đá không?"
+      }
+    },
+    {
+      "id": "w_hsk1_cha",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "茶",
+      "simp": "茶",
+      "pinyin": "chá",
+      "zhuyin": "ㄔㄚˊ",
+      "meaning": "Trà",
+      "hint": "Người (人) ở giữa cỏ (艹) và cây (木): hái trà",
+      "example": {
+        "trad": "喝茶",
+        "simp": "喝茶",
+        "pinyin": "hē chá",
+        "meaning": "Uống trà"
+      }
+    },
+    {
+      "id": "w_hsk1_baozi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "包子",
+      "simp": "包子",
+      "pinyin": "bāozi",
+      "zhuyin": "ㄅㄠ ˙ㄗ",
+      "meaning": "Bánh bao",
+      "example": {
+        "trad": "熱騰騰的包子好好吃",
+        "simp": "热腾腾的包子好好吃",
+        "pinyin": "rèténgténg de bāozi hǎo hǎochī",
+        "meaning": "Bánh bao nóng hổi ngon quá đi"
+      }
+    },
+    {
+      "id": "w_hsk1_jiaozi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "餃子",
+      "simp": "饺子",
+      "pinyin": "jiǎozi",
+      "zhuyin": "ㄐㄧㄠˇ ˙ㄗ",
+      "meaning": "Sủi cảo / Há cảo",
+      "example": {
+        "trad": "過年家裡會包餃子",
+        "simp": "过年家里会包饺子",
+        "pinyin": "guònián jiālǐ huì bāo jiǎozi",
+        "meaning": "Tết ở nhà thường gói sủi cảo"
+      }
+    },
+    {
+      "id": "w_hsk1_rou",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "肉",
+      "simp": "肉",
+      "pinyin": "ròu",
+      "zhuyin": "ㄖㄡˋ",
+      "meaning": "Thịt",
+      "example": {
+        "trad": "這道菜沒有放肉",
+        "simp": "这道菜没有放肉",
+        "pinyin": "zhè dào cài méiyǒu fàng ròu",
+        "meaning": "Món này không có bỏ thịt"
+      }
+    },
+    {
+      "id": "w_hsk1_haochi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "好吃",
+      "simp": "好吃",
+      "pinyin": "hǎochī",
+      "zhuyin": "ㄏㄠˇ ㄔ",
+      "meaning": "Ngon miệng",
+      "example": {
+        "trad": "這個包子真好吃",
+        "simp": "这个包子真好吃",
+        "pinyin": "zhège bāozi zhēn hǎochī",
+        "meaning": "Chiếc bánh bao này thật ngon"
+      }
+    },
+    {
+      "id": "w_hsk1_fandian",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "飯店",
+      "simp": "饭店",
+      "pinyin": "fàndiàn",
+      "zhuyin": "ㄈㄢˋ ㄉㄧㄢˋ",
+      "meaning": "Nhà hàng / Khách sạn",
+      "hint": "Phạn (飯 - cơm) + Điếm (店 - tiệm)",
+      "example": {
+        "trad": "這家飯店很好吃",
+        "simp": "这家饭店很好吃",
+        "pinyin": "zhè jiā fàndiàn hěn hǎochī",
+        "meaning": "Nhà hàng này rất ngon"
+      }
+    },
+    {
+      "id": "w_hsk1_fanguan",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "飯館",
+      "simp": "饭馆",
+      "pinyin": "fànguǎn",
+      "zhuyin": "ㄈㄢˋ ㄍㄨㄢˇ",
+      "meaning": "Quán ăn / Nhà hàng nhỏ",
+      "hint": "Quán (館) bán cơm (飯)",
+      "example": {
+        "trad": "學校旁邊有一家飯館",
+        "simp": "学校旁边有一家饭馆",
+        "pinyin": "xuéxiào pángbiān yǒu yì jiā fànguǎn",
+        "meaning": "Bên cạnh trường có một quán ăn"
+      }
+    },
+    {
+      "id": "w_hsk1_canting",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "餐廳",
+      "simp": "餐厅",
+      "pinyin": "cāntīng",
+      "zhuyin": "ㄘㄢ ㄊㄧㄥ",
+      "meaning": "Nhà hàng / Phòng ăn",
+      "hint": "Từ cực phổ biến tại Đài Loan cho nhà hàng",
+      "example": {
+        "trad": "這家餐廳的菜很好吃",
+        "simp": "这家餐厅的菜很好吃",
+        "pinyin": "zhè jiā cāntīng de cài hěn hǎochī",
+        "meaning": "Đồ ăn ở nhà hàng này rất ngon"
+      }
+    },
+    {
+      "id": "w_hsk1_shangdian",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "商店",
+      "simp": "商店",
+      "pinyin": "shāngdiàn",
+      "zhuyin": "ㄕㄤ ㄉㄧㄢˋ",
+      "meaning": "Cửa hàng",
+      "hint": "Thương (商 - buôn bán) + Điếm (店)",
+      "example": {
+        "trad": "我去商店買東西",
+        "simp": "我去商店买东西",
+        "pinyin": "wǒ qù shāngdiàn mǎi dōngxī",
+        "meaning": "Tôi đi cửa hàng mua đồ"
+      }
+    },
+    {
+      "id": "w_hsk1_chaoshi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "超市",
+      "simp": "超市",
+      "pinyin": "chāoshì",
+      "zhuyin": "ㄔㄠ ㄕˋ",
+      "meaning": "Siêu thị",
+      "example": {
+        "trad": "媽媽去超市買水果",
+        "simp": "妈妈去超市买水果",
+        "pinyin": "māma qù chāoshì mǎi shuǐguǒ",
+        "meaning": "Mẹ đi siêu thị mua trái cây"
+      }
+    },
+    {
+      "id": "w_hsk1_mai",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "買",
+      "simp": "买",
+      "pinyin": "mǎi",
+      "zhuyin": "ㄇㄞˇ",
+      "meaning": "Mua",
+      "hint": "Chữ Phồn thể có bộ Bối (貝 - tiền tệ)",
+      "example": {
+        "trad": "買蘋果",
+        "simp": "买苹果",
+        "pinyin": "mǎi píngguǒ",
+        "meaning": "Mua táo"
+      }
+    },
+    {
+      "id": "w_hsk1_mai_sell",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "賣",
+      "simp": "卖",
+      "pinyin": "mài",
+      "zhuyin": "ㄇㄞˋ",
+      "meaning": "Bán",
+      "example": {
+        "trad": "這家店賣很多水果",
+        "simp": "这家店卖很多水果",
+        "pinyin": "zhè jiā diàn mài hěn duō shuǐguǒ",
+        "meaning": "Cửa hàng này bán rất nhiều trái cây"
+      }
+    },
+    {
+      "id": "w_hsk1_qian",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "錢",
+      "simp": "钱",
+      "pinyin": "qián",
+      "zhuyin": "ㄑㄧㄢˊ",
+      "meaning": "Tiền",
+      "hint": "Bộ Kim (金/钅) chỉ tiền kim loại",
+      "example": {
+        "trad": "多少錢？",
+        "simp": "多少钱？",
+        "pinyin": "duōshao qián?",
+        "meaning": "Bao nhiêu tiền?"
+      }
+    },
+    {
+      "id": "w_hsk1_kuai",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "塊",
+      "simp": "块",
+      "pinyin": "kuài",
+      "zhuyin": "ㄎㄨㄞˋ",
+      "meaning": "Đồng (tiền) / Miếng",
+      "example": {
+        "trad": "這杯奶茶五十塊",
+        "simp": "这杯奶茶五十块",
+        "pinyin": "zhè bēi nǎichá wǔshí kuài",
+        "meaning": "Ly trà sữa này năm mươi đồng"
+      }
+    },
+    {
+      "id": "w_hsk1_gui",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "貴",
+      "simp": "贵",
+      "pinyin": "guì",
+      "zhuyin": "ㄍㄨㄟˋ",
+      "meaning": "Đắt",
+      "example": {
+        "trad": "這個包包有點貴",
+        "simp": "这个包包有点贵",
+        "pinyin": "zhège bāobāo yǒudiǎn guì",
+        "meaning": "Chiếc túi này hơi đắt"
+      }
+    },
+    {
+      "id": "w_hsk1_pianyi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "便宜",
+      "simp": "便宜",
+      "pinyin": "piányi",
+      "zhuyin": "ㄆㄧㄢˊ ˙ㄧ",
+      "meaning": "Rẻ",
+      "example": {
+        "trad": "這裡的水果很便宜",
+        "simp": "这里的水果很便宜",
+        "pinyin": "zhèlǐ de shuǐguǒ hěn piányi",
+        "meaning": "Trái cây ở đây rất rẻ"
+      }
+    },
+    {
+      "id": "w_hsk1_dongxi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "東西",
+      "simp": "东西",
+      "pinyin": "dōngxī",
+      "zhuyin": "ㄉㄨㄥ ㄒㄧ",
+      "meaning": "Đồ vật / Thứ",
+      "hint": "Đông (東) + Tây (西) ghép lại nghĩa là đồ đạc",
+      "example": {
+        "trad": "我買了很多東西",
+        "simp": "我买了很多东西",
+        "pinyin": "wǒ mǎi le hěn duō dōngxī",
+        "meaning": "Tôi đã mua rất nhiều đồ"
+      },
+      "pinyinSimp": "dōngxi"
+    },
+    {
+      "id": "w_hsk1_beizi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "杯子",
+      "simp": "杯子",
+      "pinyin": "bēizi",
+      "zhuyin": "ㄅㄟ ˙ㄗ",
+      "meaning": "Cái cốc / Cái ly",
+      "hint": "Bộ Mộc (木) + Bất (不)",
+      "example": {
+        "trad": "一個杯子",
+        "simp": "一个杯子",
+        "pinyin": "yī gè bēizi",
+        "meaning": "Một cái cốc"
+      }
+    },
+    {
+      "id": "w_hsk1_duo",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "多",
+      "simp": "多",
+      "pinyin": "duō",
+      "zhuyin": "ㄉㄨㄛ",
+      "meaning": "Nhiều",
+      "hint": "Hai chữ Tịch (夕) chồng lên nhau = nhiều",
+      "example": {
+        "trad": "人很多",
+        "simp": "人很多",
+        "pinyin": "rén hěn duō",
+        "meaning": "Rất đông người"
+      }
+    },
+    {
+      "id": "w_hsk1_shao",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "少",
+      "simp": "少",
+      "pinyin": "shǎo",
+      "zhuyin": "ㄕㄠˇ",
+      "meaning": "Ít",
+      "hint": "Chữ Tiểu (小) thêm nét phẩy: rất ít",
+      "example": {
+        "trad": "水很少",
+        "simp": "水很少",
+        "pinyin": "shuǐ hěn shǎo",
+        "meaning": "Nước rất ít"
+      }
+    }
+  ]
+}

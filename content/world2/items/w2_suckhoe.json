@@ -1,0 +1,694 @@
+{
+  "fileId": "w2_suckhoe",
+  "topic": "w2_suckhoe",
+  "items": [
+    {
+      "id": "w2_sk_01",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "身體",
+      "simp": "身体",
+      "pinyin": "shēntǐ",
+      "zhuyin": "ㄕㄣ ㄊㄧˇ",
+      "meaning": "Cơ thể, sức khỏe",
+      "example": {
+        "trad": "天氣變冷了，你要好好照顧身體。",
+        "simp": "天气变冷了，你要好好照顾身体。",
+        "pinyin": "Tiānqì biàn lěng le, nǐ yào hǎohāo zhàogù shēntǐ.",
+        "meaning": "Trời trở lạnh rồi, bạn phải chăm sóc sức khỏe thật tốt nhé."
+      }
+    },
+    {
+      "id": "w2_sk_02",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "生病",
+      "simp": "生病",
+      "pinyin": "shēngbìng",
+      "zhuyin": "ㄕㄥ ㄅㄧㄥˋ",
+      "meaning": "Bị ốm, đổ bệnh",
+      "example": {
+        "trad": "他昨天淋雨了，今天早上就生病了。",
+        "simp": "他昨天淋雨了，今天早上就生病了。",
+        "pinyin": "Tā zuótiān línyǔ le, jīntiān zǎoshang jiù shēngbìng le.",
+        "meaning": "Hôm qua anh ấy dầm mưa, sáng nay đã bị ốm rồi."
+      }
+    },
+    {
+      "id": "w2_sk_03",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "感冒",
+      "simp": "感冒",
+      "pinyin": "gǎnmào",
+      "zhuyin": "ㄍㄢˇ ㄇㄠˋ",
+      "meaning": "Cảm cúm",
+      "example": {
+        "trad": "我最近有點兒感冒，一直在打噴嚏。",
+        "simp": "我最近有点儿感冒，一直在打喷嚏。",
+        "pinyin": "Wǒ zuìjìn yǒudiǎnr gǎnmào, yìzhí zài dǎ pēntì.",
+        "meaning": "Gần đây mình hơi bị cảm cúm, cứ hắt hơi mãi."
+      }
+    },
+    {
+      "id": "w2_sk_04",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "發燒",
+      "simp": "发烧",
+      "pinyin": "fāshāo",
+      "zhuyin": "ㄈㄚ ㄕㄠ",
+      "meaning": "Bị sốt",
+      "example": {
+        "trad": "孩子發燒到三十八度五，快帶他去看病。",
+        "simp": "孩子发烧到三十八度五，快带他去看病。",
+        "pinyin": "Háizi fāshāo dào sānshíbā dù wǔ, kuài dài tā qù kànbìng.",
+        "meaning": "Em bé sốt tới 38,5 độ rồi, mau đưa bé đi khám bệnh đi."
+      }
+    },
+    {
+      "id": "w2_sk_05",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "咳嗽",
+      "simp": "咳嗽",
+      "pinyin": "késòu",
+      "zhuyin": "ㄎㄜˊ ㄙㄡˋ",
+      "meaning": "Ho",
+      "example": {
+        "trad": "你咳嗽好幾天了，應該去診所檢查一下。",
+        "simp": "你咳嗽好几天了，应该去诊所检查一下。",
+        "pinyin": "Nǐ késòu hǎo jǐ tiān le, yīnggāi qù zhěnsuǒ jiǎnchá yíxià.",
+        "meaning": "Bạn ho mấy ngày rồi, nên tới phòng khám kiểm tra một chút."
+      }
+    },
+    {
+      "id": "w2_sk_06",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "頭疼",
+      "simp": "头疼",
+      "pinyin": "tóuténg",
+      "zhuyin": "ㄊㄡˊ ㄊㄥˊ",
+      "meaning": "Đau đầu",
+      "example": {
+        "trad": "昨晚沒睡好，今天早上起床覺得頭疼。",
+        "simp": "昨晚没睡好，今天早上起床觉得头疼。",
+        "pinyin": "Zuówǎn méi shuìhǎo, jīntiān zǎoshang qǐchuáng juéde tóuténg.",
+        "meaning": "Tối qua ngủ không ngon, sáng nay thức dậy thấy đau đầu."
+      }
+    },
+    {
+      "id": "w2_sk_07",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "肚子疼",
+      "simp": "肚子疼",
+      "pinyin": "dùzi téng",
+      "zhuyin": "ㄉㄨˋ ˙ㄗ ㄊㄥˊ",
+      "meaning": "Đau bụng",
+      "example": {
+        "trad": "我吃了太多冰的，現在肚子疼得厲害。",
+        "simp": "我吃了太多冰的，现在肚子疼得厉害。",
+        "pinyin": "Wǒ chī le tài duō bīng de, xiànzài dùzi téng de lìhai.",
+        "meaning": "Mình ăn nhiều đồ lạnh quá, giờ đau bụng dữ dội."
+      }
+    },
+    {
+      "id": "w2_sk_08",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "喉嚨",
+      "simp": "喉咙",
+      "pinyin": "hóulóng",
+      "zhuyin": "ㄏㄡˊ ㄌㄨㄥˊ",
+      "meaning": "Cổ họng",
+      "example": {
+        "trad": "我喉嚨很痛，連喝水都有點兒難受。",
+        "simp": "我喉咙很痛，连喝水都有点儿难受。",
+        "pinyin": "Wǒ hóulóng hěn tòng, lián hēshuǐ dōu yǒudiǎnr nánshòu.",
+        "meaning": "Cổ họng mình đau lắm, đến uống nước cũng hơi khó chịu."
+      }
+    },
+    {
+      "id": "w2_sk_09",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "診所",
+      "simp": "诊所",
+      "pinyin": "zhěnsuǒ",
+      "zhuyin": "ㄓㄣˇ ㄙㄨㄛˇ",
+      "meaning": "Phòng khám",
+      "example": {
+        "trad": "家附近有一家口碑很好的耳鼻喉診所。",
+        "simp": "家附近有一家口碑很好的耳鼻喉诊所。",
+        "pinyin": "Jiā fùjìn yǒu yì jiā kǒubēi hěn hǎo de ěrbíhóu zhěnsuǒ.",
+        "meaning": "Gần nhà có một phòng khám tai mũi họng rất có tiếng."
+      }
+    },
+    {
+      "id": "w2_sk_10",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "藥局",
+      "simp": "药局",
+      "pinyin": "yàojú",
+      "zhuyin": "ㄧㄠˋ ㄐㄩˊ",
+      "meaning": "Nhà thuốc, hiệu thuốc",
+      "example": {
+        "trad": "看完病後，我拿著處方去對面的藥局領藥。",
+        "simp": "看完病后，我拿着处方去对面的药局领药。",
+        "pinyin": "Kàn wán bìng hòu, wǒ názhe chǔfāng qù duìmiàn de yàojú lǐngyào.",
+        "meaning": "Khám xong, mình cầm đơn sang nhà thuốc đối diện lấy thuốc."
+      }
+    },
+    {
+      "id": "w2_sk_11",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "護士",
+      "simp": "护士",
+      "pinyin": "hùshì",
+      "zhuyin": "ㄏㄨˋ ㄕˋ",
+      "meaning": "Y tá, điều dưỡng",
+      "example": {
+        "trad": "這位護士小姐非常溫柔，打針一點也不痛。",
+        "simp": "这位护士小姐非常温柔，打针一点也不痛。",
+        "pinyin": "Zhè wèi hùshì xiǎojiě fēicháng wēnróu, dǎzhēn yìdiǎn yě bú tòng.",
+        "meaning": "Cô y tá này rất dịu dàng, tiêm thuốc chẳng đau chút nào."
+      }
+    },
+    {
+      "id": "w2_sk_12",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "看病",
+      "simp": "看病",
+      "pinyin": "kànbìng",
+      "zhuyin": "ㄎㄢˋ ㄅㄧㄥˋ",
+      "meaning": "Đi khám bệnh",
+      "example": {
+        "trad": "在台灣看病記得一定要帶健保卡。",
+        "simp": "在台湾看病记得一定要带健保卡。",
+        "pinyin": "Zài Táiwān kànbìng jìde yídìng yào dài jiànbǎokǎ.",
+        "meaning": "Ở Đài Loan đi khám bệnh nhớ nhất định phải mang thẻ BHYT."
+      }
+    },
+    {
+      "id": "w2_sk_13",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "吃藥",
+      "simp": "吃药",
+      "pinyin": "chīyào",
+      "zhuyin": "ㄔ ㄧㄠˋ",
+      "meaning": "Uống thuốc",
+      "example": {
+        "trad": "醫師說每天三餐飯後都要準時吃藥。",
+        "simp": "医师说每天三餐饭后都要准时吃药。",
+        "pinyin": "Yīshī shuō měitiān sāncān fànhòu dōu yào zhǔnshí chīyào.",
+        "meaning": "Bác sĩ dặn mỗi ngày sau ba bữa ăn đều phải uống thuốc đúng giờ."
+      }
+    },
+    {
+      "id": "w2_sk_14",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "打針",
+      "simp": "打针",
+      "pinyin": "dǎzhēn",
+      "zhuyin": "ㄉㄚˇ ㄓㄣ",
+      "meaning": "Tiêm thuốc, chích thuốc",
+      "example": {
+        "trad": "燒得太高了，可能要打針才退得快。",
+        "simp": "烧得太高了，可能要打针才退得快。",
+        "pinyin": "Shāo de tài gāo le, kěnéng yào dǎzhēn cái tuì de kuài.",
+        "meaning": "Sốt cao quá rồi, có lẽ phải tiêm mới hạ sốt nhanh được."
+      }
+    },
+    {
+      "id": "w2_sk_15",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "掛號",
+      "simp": "挂号",
+      "pinyin": "guàhào",
+      "zhuyin": "ㄍㄨㄚˋ ㄏㄠˋ",
+      "meaning": "Đăng ký khám, lấy số",
+      "example": {
+        "trad": "這家診所可以先用手機線上掛號，不用久等。",
+        "simp": "这家诊所可以先用手机线上挂号，不用久等。",
+        "pinyin": "Zhè jiā zhěnsuǒ kěyǐ xiān yòng shǒujī xiànshàng guàhào, búyòng jiǔděng.",
+        "meaning": "Phòng khám này có thể đăng ký trực tuyến trước bằng điện thoại, không cần đợi lâu."
+      }
+    },
+    {
+      "id": "w2_sk_16",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "檢查",
+      "simp": "检查",
+      "pinyin": "jiǎnchá",
+      "zhuyin": "ㄐㄧㄢˇ ㄔㄚˊ",
+      "meaning": "Kiểm tra, khám sức khỏe",
+      "example": {
+        "trad": "我每年都會安排一次全身健康檢查。",
+        "simp": "我每年都会安排一次全身健康检查。",
+        "pinyin": "Wǒ měinián dōu huì ānpái yí cì quánshēn jiànkāng jiǎnchá.",
+        "meaning": "Mỗi năm mình đều sắp xếp khám sức khỏe tổng quát một lần."
+      }
+    },
+    {
+      "id": "w2_sk_17",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "健康",
+      "simp": "健康",
+      "pinyin": "jiànkāng",
+      "zhuyin": "ㄐㄧㄢˋ ㄎㄤ",
+      "meaning": "Khỏe mạnh, sức khỏe",
+      "example": {
+        "trad": "多吃青菜少熬夜，身體才會越來越健康。",
+        "simp": "多吃青菜少熬夜，身体才会越来越健康。",
+        "pinyin": "Duō chī qīngcài shǎo áoyè, shēntǐ cái huì yuèláiyuè jiànkāng.",
+        "meaning": "Ăn nhiều rau xanh, bớt thức khuya thì cơ thể mới ngày càng khỏe mạnh."
+      }
+    },
+    {
+      "id": "w2_sk_18",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "難受",
+      "simp": "难受",
+      "pinyin": "nánshòu",
+      "zhuyin": "ㄋㄢˊ ㄕㄡˋ",
+      "meaning": "Khó chịu, mệt mỏi",
+      "example": {
+        "trad": "我今天覺得全身沒力氣，非常難受。",
+        "simp": "我今天觉得全身没力气，非常难受。",
+        "pinyin": "Wǒ jīntiān juéde quánshēn méi lìqi, fēicháng nánshòu.",
+        "meaning": "Hôm nay mình thấy toàn thân không có sức, rất khó chịu."
+      }
+    },
+    {
+      "id": "w2_sk_19",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "過敏",
+      "simp": "过敏",
+      "pinyin": "guòmǐn",
+      "zhuyin": "ㄍㄨㄛˋ ㄇㄧㄣˇ",
+      "meaning": "Dị ứng",
+      "example": {
+        "trad": "請問你對任何藥物或海鮮過敏嗎？",
+        "simp": "请问你对任何药物或海鲜过敏吗？",
+        "pinyin": "Qǐngwèn nǐ duì rènhé yàowù huò hǎixiān guòmǐn ma?",
+        "meaning": "Xin hỏi bạn có bị dị ứng với loại thuốc hay hải sản nào không?"
+      }
+    },
+    {
+      "id": "w2_sk_20",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "口罩",
+      "simp": "口罩",
+      "pinyin": "kǒuzhào",
+      "zhuyin": "ㄎㄡˇ ㄓㄠˋ",
+      "meaning": "Khẩu trang",
+      "example": {
+        "trad": "進醫院看病的時候，請把口罩戴好。",
+        "simp": "进医院看病的时候，请把口罩戴好。",
+        "pinyin": "Jìn yīyuàn kànbìng de shíhou, qǐng bǎ kǒuzhào dàihǎo.",
+        "meaning": "Khi vào bệnh viện khám bệnh, vui lòng đeo khẩu trang cẩn thận."
+      }
+    },
+    {
+      "id": "w2_sk_21",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "熬夜",
+      "simp": "熬夜",
+      "pinyin": "áoyè",
+      "zhuyin": "ㄠˊ ㄧㄝˋ",
+      "meaning": "Thức khuya",
+      "example": {
+        "trad": "不要再熬夜滑手機了，早點睡吧！",
+        "simp": "不要再熬夜滑手机了，早点睡吧！",
+        "pinyin": "Búyào zài áoyè huá shǒujī le, zǎodiǎn shuì ba!",
+        "meaning": "Đừng thức khuya lướt điện thoại nữa, đi ngủ sớm đi!"
+      }
+    },
+    {
+      "id": "w2_sk_22",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "中醫",
+      "simp": "中医",
+      "pinyin": "zhōngyī",
+      "zhuyin": "ㄓㄨㄥ ㄧ",
+      "meaning": "Đông y, bác sĩ Đông y",
+      "example": {
+        "trad": "我最近常失眠，想去中醫診所調理身體。",
+        "simp": "我最近常失眠，想去中医诊所调理身体。",
+        "pinyin": "Wǒ zuìjìn cháng shīmián, xiǎng qù zhōngyī zhěnsuǒ tiáolǐ shēntǐ.",
+        "meaning": "Dạo này mình hay mất ngủ, muốn tới phòng khám Đông y điều dưỡng cơ thể."
+      }
+    },
+    {
+      "id": "w2_sk_23",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "健保卡",
+      "simp": "健保卡",
+      "pinyin": "jiànbǎokǎ",
+      "zhuyin": "ㄐㄧㄢˋ ㄅㄠˇ ㄎㄚˇ",
+      "meaning": "Thẻ Bảo hiểm Y tế (Đài Loan)",
+      "example": {
+        "trad": "掛號的時候，請把健保卡交給櫃檯護士。",
+        "simp": "挂号的时候，请把健保卡交给柜台护士。",
+        "pinyin": "Guàhào de shíhou, qǐng bǎ jiànbǎokǎ jiāogěi guìtái hùshì.",
+        "meaning": "Khi đăng ký khám, vui lòng đưa thẻ BHYT cho y tá ở quầy."
+      }
+    },
+    {
+      "id": "w2_sk_24",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "量體溫",
+      "simp": "量体温",
+      "pinyin": "liáng tǐwēn",
+      "zhuyin": "ㄌㄧㄤˊ ㄊㄧˇ ㄨㄣ",
+      "meaning": "Đo nhiệt độ cơ thể",
+      "example": {
+        "trad": "先幫你量體溫，看看有沒有發燒。",
+        "simp": "先帮你量体温，看看有没有发烧。",
+        "pinyin": "Xiān bāng nǐ liáng tǐwēn, kànkan yǒu méiyǒu fāshāo.",
+        "meaning": "Đo nhiệt độ cho bạn trước xem có bị sốt không nhé."
+      }
+    },
+    {
+      "id": "w2_sk_25",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "多喝熱水",
+      "simp": "多喝热水",
+      "pinyin": "duō hē rèshuǐ",
+      "zhuyin": "ㄉㄨㄛ ㄏㄜ ㄖㄜˋ ㄕㄨㄟˇ",
+      "meaning": "Uống nhiều nước ấm",
+      "example": {
+        "trad": "感冒的時候要多喝熱水，少吃炸物。",
+        "simp": "感冒的时候要多喝热水，少吃炸物。",
+        "pinyin": "Gǎnmào de shíhou yào duō hē rèshuǐ, shǎo chī zháwù.",
+        "meaning": "Khi bị cảm nên uống nhiều nước ấm, ăn ít đồ chiên rán."
+      }
+    },
+    {
+      "id": "w2_sk_26",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "按時吃藥",
+      "simp": "按时吃药",
+      "pinyin": "ànshí chīyào",
+      "zhuyin": "ㄢˋ ㄕˊ ㄔ ㄧㄠˋ",
+      "meaning": "Uống thuốc đúng giờ",
+      "example": {
+        "trad": "你必須按時吃藥，感冒才會好得快。",
+        "simp": "你必须按时吃药，感冒才会好得快。",
+        "pinyin": "Nǐ bìxū ànshí chīyào, gǎnmào cái huì hǎo de kuài.",
+        "meaning": "Bạn bắt buộc phải uống thuốc đúng giờ thì cảm mới mau khỏi."
+      }
+    },
+    {
+      "id": "w2_sk_27",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "注意休息",
+      "simp": "注意休息",
+      "pinyin": "zhùyì xiūxi",
+      "zhuyin": "ㄓㄨˋ ㄧˋ ㄒㄧㄡ ˙ㄒㄧ",
+      "meaning": "Chú ý nghỉ ngơi",
+      "example": {
+        "trad": "這幾天工作太累了，記得注意休息。",
+        "simp": "这几天工作太累了，记得注意休息。",
+        "pinyin": "Zhè jǐ tiān gōngzuò tài lèi le, jìde zhùyì xiūxi.",
+        "meaning": "Mấy hôm nay làm việc mệt quá rồi, nhớ chú ý nghỉ ngơi."
+      }
+    },
+    {
+      "id": "w2_sk_28",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "請病假",
+      "simp": "请病假",
+      "pinyin": "qǐng bìngjià",
+      "zhuyin": "ㄑㄧㄥˇ ㄅㄧㄥˋ ㄐㄧㄚˋ",
+      "meaning": "Xin nghỉ ốm",
+      "example": {
+        "trad": "我發燒頭疼，今天得向老師請病假。",
+        "simp": "我发烧头疼，今天得向老师请病假。",
+        "pinyin": "Wǒ fāshāo tóuténg, jīntiān děi xiàng lǎoshī qǐng bìngjià.",
+        "meaning": "Mình bị sốt và đau đầu, hôm nay phải xin thầy cô nghỉ ốm."
+      }
+    },
+    {
+      "id": "w2_sk_29",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "感冒藥",
+      "simp": "感冒药",
+      "pinyin": "gǎnmàoyào",
+      "zhuyin": "ㄍㄢˇ ㄇㄠˋ ㄧㄠˋ",
+      "meaning": "Thuốc cảm cúm",
+      "example": {
+        "trad": "吃完這包感冒藥可能會想睡覺，不要開車喔。",
+        "simp": "吃完这包感冒药可能会想睡觉，不要开车喔。",
+        "pinyin": "Chī wán zhè bāo gǎnmàoyào kěnéng huì xiǎng shuìjiào, búyào kāichē ō.",
+        "meaning": "Uống xong gói thuốc cảm này có thể buồn ngủ, đừng lái xe nhé."
+      }
+    },
+    {
+      "id": "w2_sk_30",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "身體好多了",
+      "simp": "身体好多了",
+      "pinyin": "shēntǐ hǎo duō le",
+      "zhuyin": "ㄕㄣ ㄊㄧˇ ㄏㄠˇ ㄉㄨㄛ ˙ㄌㄜ",
+      "meaning": "Sức khỏe đỡ hơn nhiều rồi",
+      "example": {
+        "trad": "休息了兩天，我現在身體好多了，謝謝關心！",
+        "simp": "休息了两天，我现在身体好多了，谢谢关心！",
+        "pinyin": "Xiūxi le liǎng tiān, wǒ xiànzài shēntǐ hǎo duō le, xièxie guānxīn!",
+        "meaning": "Nghỉ ngơi hai ngày, giờ sức khỏe mình đỡ hơn nhiều rồi, cảm ơn đã quan tâm!"
+      }
+    },
+    {
+      "id": "w2_sk_31",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "早睡早起",
+      "simp": "早睡早起",
+      "pinyin": "zǎoshuì zǎoqǐ",
+      "zhuyin": "ㄗㄠˇ ㄕㄨㄟˋ ㄗㄠˇ ㄑㄧˇ",
+      "meaning": "Ngủ sớm dậy sớm",
+      "example": {
+        "trad": "養成早睡早起的習慣對健康很有幫助。",
+        "simp": "养成早睡早起的习惯对健康很有帮助。",
+        "pinyin": "Yǎngchéng zǎoshuì zǎoqǐ de xíguàn duì jiànkāng hěn yǒu bāngzhù.",
+        "meaning": "Tạo thói quen ngủ sớm dậy sớm rất có ích cho sức khỏe."
+      }
+    },
+    {
+      "id": "w2_sk_32",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "早日康復",
+      "simp": "早日康复",
+      "pinyin": "zǎorì kāngfù",
+      "zhuyin": "ㄗㄠˇ ㄖˋ ㄎㄤ ㄈㄨˋ",
+      "meaning": "Chúc mau bình phục",
+      "example": {
+        "trad": "聽說你感冒了，祝你早日康復！",
+        "simp": "听说你感冒了，祝你早日康复！",
+        "pinyin": "Tīngshuō nǐ gǎnmào le, zhù nǐ zǎorì kāngfù!",
+        "meaning": "Nghe nói bạn bị cảm rồi, chúc bạn mau bình phục nhé!"
+      }
+    },
+    {
+      "id": "w2_sk_33",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "把",
+      "simp": "把",
+      "pinyin": "bǎ",
+      "zhuyin": "ㄅㄚˇ",
+      "meaning": "Câu chữ 把 (đem/lấy... làm gì)",
+      "options": [
+        "把",
+        "被",
+        "比",
+        "離"
+      ],
+      "example": {
+        "trad": "請把這碗熱湯喝完再休息。",
+        "simp": "请把这碗热汤喝完再休息。",
+        "pinyin": "Qǐng bǎ zhè wǎn rètāng hē wán zài xiūxi.",
+        "meaning": "Hãy uống hết bát canh nóng này rồi hãy nghỉ ngơi."
+      }
+    },
+    {
+      "id": "w2_sk_34",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "應該",
+      "simp": "应该",
+      "pinyin": "yīnggāi",
+      "zhuyin": "ㄧㄥ ㄍㄞ",
+      "meaning": "Nên, cần phải (khuyên nhủ)",
+      "options": [
+        "應該",
+        "雖然",
+        "剛才",
+        "越來越"
+      ],
+      "example": {
+        "trad": "你發燒了，應該馬上去診所看病。",
+        "simp": "你发烧了，应该马上去诊所看病。",
+        "pinyin": "Nǐ fāshāo le, yīnggāi mǎshàng qù zhěnsuǒ kànbìng.",
+        "meaning": "Bạn bị sốt rồi, nên đi phòng khám khám bệnh ngay."
+      }
+    },
+    {
+      "id": "w2_sk_35",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "必須",
+      "simp": "必须",
+      "pinyin": "bìxū",
+      "zhuyin": "ㄅㄧˋ ㄒㄩ",
+      "meaning": "Bắt buộc phải (yêu cầu cứng)",
+      "options": [
+        "必須",
+        "有點兒",
+        "快要",
+        "以前"
+      ],
+      "example": {
+        "trad": "看病掛號的時候必須出示健保卡。",
+        "simp": "看病挂号的时候必须出示健保卡。",
+        "pinyin": "Kànbìng guàhào de shíhou bìxū chūshì jiànbǎokǎ.",
+        "meaning": "Khi đăng ký khám bệnh bắt buộc phải xuất trình thẻ BHYT."
+      }
+    },
+    {
+      "id": "w2_sk_36",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "有點兒",
+      "simp": "有点儿",
+      "pinyin": "yǒudiǎnr",
+      "zhuyin": "ㄧㄡˇ ㄉㄧㄢˇ ㄦ",
+      "meaning": "Hơi, có chút (đứng trước Adj)",
+      "options": [
+        "有點兒",
+        "一點兒",
+        "非常",
+        "已經"
+      ],
+      "example": {
+        "trad": "我今天覺得喉嚨有點兒痛。",
+        "simp": "我今天觉得喉咙有点儿痛。",
+        "pinyin": "Wǒ jīntiān juéde hóulóng yǒudiǎnr tòng.",
+        "meaning": "Hôm nay mình thấy cổ họng hơi đau."
+      }
+    },
+    {
+      "id": "w2_sk_37",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "不要",
+      "simp": "不要",
+      "pinyin": "búyào",
+      "zhuyin": "ㄅㄨˊ ㄧㄠˋ",
+      "meaning": "Đừng (不要…了: đừng ... nữa)",
+      "options": [
+        "不要",
+        "應該",
+        "雖然",
+        "比較"
+      ],
+      "example": {
+        "trad": "身體還沒好，不要再熬夜工作了！",
+        "simp": "身体还没好，不要再熬夜工作了！",
+        "pinyin": "Shēntǐ hái méi hǎo, búyào zài áoyè gōngzuò le!",
+        "meaning": "Sức khỏe chưa khỏi hẳn, đừng thức khuya làm việc nữa!"
+      }
+    },
+    {
+      "id": "w2_sk_38",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "完",
+      "simp": "完",
+      "pinyin": "wán",
+      "zhuyin": "ㄨㄢˊ",
+      "meaning": "Bổ ngữ kết quả: xong, hết (V + 完)",
+      "options": [
+        "完",
+        "著",
+        "過",
+        "把"
+      ],
+      "example": {
+        "trad": "他剛吃完藥就去睡覺了。",
+        "simp": "他刚吃完药就去睡觉了。",
+        "pinyin": "Tā gāng chī wán yào jiù qù shuìjiào le.",
+        "meaning": "Anh ấy vừa uống thuốc xong là đi ngủ ngay."
+      }
+    },
+    {
+      "id": "w2_sk_39",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "最好",
+      "simp": "最好",
+      "pinyin": "zuìhǎo",
+      "zhuyin": "ㄗㄨㄟˋ ㄏㄠˇ",
+      "meaning": "Tốt nhất là nên...",
+      "options": [
+        "最好",
+        "千萬",
+        "已經",
+        "快要"
+      ],
+      "example": {
+        "trad": "感冒期間你最好多喝熱水、多休息。",
+        "simp": "感冒期间你最好多喝热水、多休息。",
+        "pinyin": "Gǎnmào qījiān nǐ zuìhǎo duō hē rèshuǐ, duō xiūxi.",
+        "meaning": "Trong lúc bị cảm bạn tốt nhất nên uống nhiều nước ấm, nghỉ ngơi nhiều."
+      }
+    },
+    {
+      "id": "w2_sk_40",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "千萬",
+      "simp": "千万",
+      "pinyin": "qiānwàn",
+      "zhuyin": "ㄑㄧㄢ ㄨㄢˋ",
+      "meaning": "Nhất định, tuyệt đối (千萬不要)",
+      "options": [
+        "千萬",
+        "有點兒",
+        "以前",
+        "越來越"
+      ],
+      "example": {
+        "trad": "生病的時候千萬不要自己亂吃藥！",
+        "simp": "生病的时候千万不要自己乱吃药！",
+        "pinyin": "Shēngbìng de shíhou qiānwàn búyào zìjǐ luàn chīyào!",
+        "meaning": "Lúc bị ốm tuyệt đối đừng tự ý uống thuốc bừa bãi!"
+      }
+    }
+  ]
+}

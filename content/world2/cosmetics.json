@@ -1,0 +1,89 @@
+{
+  "cosmetics": [
+    {
+      "id": "w2_title_vanhai_tanbinh",
+      "name": "Hành Khách Tàu Mây",
+      "slot": "title",
+      "description": "Danh hiệu kỷ niệm đặt chân tới Quần Đảo Vân Hải (HSK 2 / A2).",
+      "badge": "🚄 Hành Khách Tàu Mây"
+    },
+    {
+      "id": "w2_aura_vanmay",
+      "name": "Hào Quang Biển Mây",
+      "slot": "aura",
+      "description": "Làn mây ánh vàng bao quanh Linh Thú Vân Hải.",
+      "badge": "☁️ Hào Quang Biển Mây",
+      "cssClass": "aura-vanmay"
+    },
+    {
+      "id": "w2_title_camtu_thuonggia",
+      "name": "Cao Thủ Mặc Cả",
+      "slot": "title",
+      "description": "Danh hiệu bậc thầy trả giá HSK 2 tại Phố Thương Hội Cẩm Tú.",
+      "badge": "🛍️ Cao Thủ Mặc Cả"
+    },
+    {
+      "id": "w2_aura_camtu_denlong",
+      "name": "Hào Quang Đèn Lồng Cẩm Tú",
+      "slot": "aura",
+      "cssClass": "aura-camtu-denlong",
+      "description": "Ánh đèn lồng đỏ-vàng hoàng hôn lung linh bao quanh Linh Thú.",
+      "badge": "🏮 Đèn Lồng Cẩm Tú"
+    },
+    {
+      "id": "w2_title_tramay_thucung",
+      "name": "Thực Thần Trà Mây",
+      "slot": "title",
+      "description": "Danh hiệu sành ăn & gọi trà sữa chuẩn Đài Loan tại Quán Trà Mây Chín Tầng.",
+      "badge": "🧋 Thực Thần Trà Mây"
+    },
+    {
+      "id": "w2_aura_suoikhoang",
+      "name": "Hào Quang Ngọc Bích Trà Mây",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Làn khói trà ô long & ánh ngọc bích dịu mắt bao quanh Linh Thú.",
+      "badge": "🍵 Ngọc Bích Trà Mây"
+    },
+    {
+      "id": "w2_title_suoinong_thoitiet",
+      "slot": "title",
+      "name": "Lữ Khách Suối Khoáng",
+      "badge": "♨️",
+      "titleText": "Lữ Khách Suối Khoáng",
+      "description": "Danh hiệu hoàn thành Hải Đăng #4 tại Làng Suối Khoáng Vân Sơn."
+    },
+    {
+      "id": "w2_aura_vondinh",
+      "name": "Hào Quang Lôi Đài Vân Đỉnh",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Khí thế lôi đài bùng cháy & ánh kim quang quán quân bao quanh Linh Thú.",
+      "badge": "🥋 Lôi Đài Vân Đỉnh"
+    },
+    {
+      "id": "w2_aura_tinhtuong",
+      "name": "Hào Quang Tinh Tượng Thư Viện",
+      "slot": "aura",
+      "cssClass": "aura-vanmay",
+      "description": "Ánh sao tinh tượng & vầng sáng trí tuệ bao quanh Linh Thú.",
+      "badge": "✨ Tinh Tượng Thư Viện"
+    },
+    {
+      "id": "w2_title_trangnguyen_vanhai",
+      "name": "Trạng Nguyên Vân Hải",
+      "slot": "title",
+      "badge": "👑 Trạng Nguyên Vân Hải",
+      "titleText": "Trạng Nguyên Vân Hải",
+      "description": "Danh hiệu tối cao dành cho học viên vượt qua Thiên Cung Đại Khảo Vân Hải (HSK 2 / TOCFL A2)."
+    },
+    {
+      "id": "w2_aura_thiencung",
+      "name": "Hào Quang Thiên Cung Vân Hải",
+      "slot": "aura",
+      "cssClass": "aura-vanmay",
+      "badge": "🌟 Thiên Cung Vân Hải",
+      "description": "Kim quang Thiên Cung & mây ngũ sắc tôn vinh Trạng Nguyên vượt Thế Giới II."
+    }
+  ]
+}

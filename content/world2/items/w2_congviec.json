@@ -1,0 +1,646 @@
+{
+  "fileId": "w2_congviec",
+  "topic": "w2_congviec",
+  "items": [
+    {
+      "id": "w2_cv_01",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "借書",
+      "simp": "借书",
+      "pinyin": "jièshū",
+      "zhuyin": "ㄐㄧㄝˋ ㄕㄨ",
+      "meaning": "Mượn sách",
+      "example": {
+        "trad": "我今天去大圖書館借書，準備期末報告。",
+        "simp": "我今天去大图书馆借书，准备期末报告。",
+        "pinyin": "Wǒ jīntiān qù dà túshūguǎn jièshū, zhǔnbèi qīmò bàogào.",
+        "meaning": "Hôm nay tôi đến đại thư viện mượn sách để chuẩn bị báo cáo cuối kỳ."
+      }
+    },
+    {
+      "id": "w2_cv_02",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "還書",
+      "simp": "还书",
+      "pinyin": "huánshū",
+      "zhuyin": "ㄏㄨㄢˊ ㄕㄨ",
+      "meaning": "Trả sách",
+      "example": {
+        "trad": "記得星期五以前要還書，不然會被罰款喔。",
+        "simp": "记得星期五以前要还书，不然会被罚款喔。",
+        "pinyin": "Jìde xīngqīwǔ yǐqián yào huánshū, bùrán huì bèi fákuǎn o.",
+        "meaning": "Nhớ trả sách trước thứ Sáu nhé, không thì sẽ bị phạt tiền đấy."
+      }
+    },
+    {
+      "id": "w2_cv_03",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "筆記",
+      "simp": "笔记",
+      "pinyin": "bǐjì",
+      "zhuyin": "ㄅㄧˇ ㄐㄧˋ",
+      "meaning": "Ghi chép, vở ghi",
+      "example": {
+        "trad": "書琪的課堂筆記寫得既整齊又清楚。",
+        "simp": "书琪的课堂笔记写得既整齐又清楚。",
+        "pinyin": "Shūqí de kètáng bǐjì xiě de jì zhěngqí yòu qīngchu.",
+        "meaning": "Vở ghi trên lớp của Thư Kỳ viết vừa gọn gàng vừa rõ ràng."
+      }
+    },
+    {
+      "id": "w2_cv_04",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "字典",
+      "simp": "字典",
+      "pinyin": "zìdiǎn",
+      "zhuyin": "ㄗˋ ㄉㄧㄢˇ",
+      "meaning": "Từ điển",
+      "example": {
+        "trad": "遇到不認識的漢字，可以查手機裡的線上字典。",
+        "simp": "遇到不认识的汉字，可以查手机里的线上字典。",
+        "pinyin": "Yùdào bú rènshi de Hànzì, kěyǐ chá shǒujī lǐ de xiànshàng zìdiǎn.",
+        "meaning": "Gặp chữ Hán không biết thì có thể tra từ điển trực tuyến trên điện thoại."
+      }
+    },
+    {
+      "id": "w2_cv_05",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "課本",
+      "simp": "课本",
+      "pinyin": "kèběn",
+      "zhuyin": "ㄎㄜˋ ㄅㄣˇ",
+      "meaning": "Sách giáo khoa",
+      "example": {
+        "trad": "請大家把課本翻到第三十頁，我們一起讀課文。",
+        "simp": "请大家把课本翻到第三十页，我们一起读课文。",
+        "pinyin": "Qǐng dàjiā bǎ kèběn fān dào dì sānshí yè, wǒmen yìqǐ dú kèwén.",
+        "meaning": "Mời cả lớp mở sách giáo khoa trang 30, chúng ta cùng đọc bài khóa."
+      }
+    },
+    {
+      "id": "w2_cv_06",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "功課",
+      "simp": "功课",
+      "pinyin": "gōngkè",
+      "zhuyin": "ㄍㄨㄥ ㄎㄜˋ",
+      "meaning": "Bài tập về nhà",
+      "example": {
+        "trad": "今晚的功課雖然有點多，但我決定先寫完再休息。",
+        "simp": "今晚的功课虽然有点多，但我决定先写完再休息。",
+        "pinyin": "Jīnwǎn de gōngkè suīrán yǒudiǎn duō, dàn wǒ juédìng xiān xiě wán zài xiūxi.",
+        "meaning": "Bài tập tối nay tuy hơi nhiều nhưng mình quyết định làm xong trước rồi mới nghỉ."
+      }
+    },
+    {
+      "id": "w2_cv_07",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "考試",
+      "simp": "考试",
+      "pinyin": "kǎoshì",
+      "zhuyin": "ㄎㄠˇ ㄕˋ",
+      "meaning": "Thi cử, kỳ thi",
+      "example": {
+        "trad": "下星期就是中文期末考試了，大家都在圖書館唸書。",
+        "simp": "下星期就是中文期末考试了，大家都在图书馆念书。",
+        "pinyin": "Xià xīngqī jiù shì Zhōngwén qīmò kǎoshì le, dàjiā dōu zài túshūguǎn niànshū.",
+        "meaning": "Tuần sau là kỳ thi cuối kỳ tiếng Trung rồi, ai cũng đang học ở thư viện."
+      }
+    },
+    {
+      "id": "w2_cv_08",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "成績",
+      "simp": "成绩",
+      "pinyin": "chéngjī",
+      "zhuyin": "ㄔㄥˊ ㄐㄧ",
+      "meaning": "Điểm số, thành tích",
+      "example": {
+        "trad": "這次聽力測驗的成績出來了，我拿了九十五分！",
+        "simp": "这次听力测验的成绩出来了，我拿了九十五分！",
+        "pinyin": "Zhè cì tīnglì cèyàn de chéngjī chūlái le, wǒ ná le jiǔshíwǔ fēn!",
+        "meaning": "Điểm bài kiểm tra nghe lần này có rồi, mình được 95 điểm!"
+      }
+    },
+    {
+      "id": "w2_cv_09",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "及格",
+      "simp": "及格",
+      "pinyin": "jígé",
+      "zhuyin": "ㄐㄧˊ ㄍㄜˊ",
+      "meaning": "Đạt điểm đậu, qua môn",
+      "example": {
+        "trad": "在台灣的大學，通常六十分以上才算及格。",
+        "simp": "在台湾的大学，通常六十分以上才算及格。",
+        "pinyin": "Zài Táiwān de dàxué, tōngcháng liùshí fēn yǐshàng cái suàn jígé.",
+        "meaning": "Ở đại học Đài Loan, thông thường từ 60 điểm trở lên mới tính là qua môn."
+      }
+    },
+    {
+      "id": "w2_cv_10",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "複習",
+      "simp": "复习",
+      "pinyin": "fùxí",
+      "zhuyin": "ㄈㄨˋ ㄒㄧˊ",
+      "meaning": "Ôn tập",
+      "example": {
+        "trad": "每天睡前複習十分鐘生詞，記性會好很多。",
+        "simp": "每天睡前复习十分钟生词，记性会好很多。",
+        "pinyin": "Měitiān shuìqián fùxí shí fēnzhōng shēngcí, jìxìng huì hǎo hěnduō.",
+        "meaning": "Mỗi ngày ôn tập từ mới 10 phút trước khi ngủ, trí nhớ sẽ tốt hơn nhiều."
+      }
+    },
+    {
+      "id": "w2_cv_11",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "預習",
+      "simp": "预习",
+      "pinyin": "yùxí",
+      "zhuyin": "ㄩˋ ㄒㄧˊ",
+      "meaning": "Chuẩn bị bài trước",
+      "example": {
+        "trad": "上課前先預習新文法，老師講的時候就更容易懂。",
+        "simp": "上课前先预习新文法，老师讲的时候就更容易懂。",
+        "pinyin": "Shàngkè qián xiān yùxí xīn wénfǎ, lǎoshī jiǎng de shíhou jiù gèng róngyì dǒng.",
+        "meaning": "Xem trước ngữ pháp mới trước khi vào lớp thì lúc thầy cô giảng sẽ dễ hiểu hơn."
+      }
+    },
+    {
+      "id": "w2_cv_12",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "問題",
+      "simp": "问题",
+      "pinyin": "wèntí",
+      "zhuyin": "ㄨㄣˋ ㄊㄧˊ",
+      "meaning": "Câu hỏi, vấn đề",
+      "example": {
+        "trad": "如果還有任何問題，下課後歡迎隨時來問我。",
+        "simp": "如果还有任何问题，下课后欢迎随时来问我。",
+        "pinyin": "Rúguǒ hái yǒu rènhé wèntí, xiàkè hòu huānyíng suíshí lái wèn wǒ.",
+        "meaning": "Nếu còn bất kỳ câu hỏi nào, sau giờ học cứ thoải mái đến hỏi tôi nhé."
+      }
+    },
+    {
+      "id": "w2_cv_13",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "答案",
+      "simp": "答案",
+      "pinyin": "dá'àn",
+      "zhuyin": "ㄉㄚˊ ㄢˋ",
+      "meaning": "Đáp án, câu trả lời",
+      "example": {
+        "trad": "請先自己想一想，不要急著看後面的答案。",
+        "simp": "请先自己想一想，不要急着看后面的答案。",
+        "pinyin": "Qǐng xiān zìjǐ xiǎng yì xiǎng, búyào jízhe kàn hòumiàn de dá'àn.",
+        "meaning": "Hãy tự suy nghĩ trước đã, đừng vội xem đáp án ở phía sau."
+      }
+    },
+    {
+      "id": "w2_cv_14",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "討論",
+      "simp": "讨论",
+      "pinyin": "tǎolùn",
+      "zhuyin": "ㄊㄠˇ ㄌㄨㄣˋ",
+      "meaning": "Thảo luận",
+      "example": {
+        "trad": "下午兩點我們在討論室一起討論分組作業。",
+        "simp": "下午两点我们在讨论室一起讨论分组作业。",
+        "pinyin": "Xiàwǔ liǎng diǎn wǒmen zài tǎolùnshì yìqǐ tǎolùn fēnzǔ zuòyè.",
+        "meaning": "Hai giờ chiều chúng ta cùng thảo luận bài tập nhóm trong phòng thảo luận."
+      }
+    },
+    {
+      "id": "w2_cv_15",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "報告",
+      "simp": "报告",
+      "pinyin": "bàogào",
+      "zhuyin": "ㄅㄠˋ ㄍㄠˋ",
+      "meaning": "Báo cáo, bài thuyết trình",
+      "example": {
+        "trad": "這份市場分析報告已經整理好了，隨時可以上台。",
+        "simp": "这份市场分析报告已经整理好了，随时可以上台。",
+        "pinyin": "Zhè fèn shìchǎng fēnxī bàogào yǐjīng zhěnglǐ hǎo le, suíshí kěyǐ shàngtái.",
+        "meaning": "Bản báo cáo phân tích thị trường này đã chuẩn bị xong, lúc nào cũng có thể lên thuyết trình."
+      }
+    },
+    {
+      "id": "w2_cv_16",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "辦公室",
+      "simp": "办公室",
+      "pinyin": "bàngōngshì",
+      "zhuyin": "ㄅㄢˋ ㄍㄨㄥ ㄕˋ",
+      "meaning": "Văn phòng",
+      "example": {
+        "trad": "我們公司的辦公室在十樓，窗外就能看到台北101。",
+        "simp": "我们公司的办公室在十楼，窗外就能看到台北101。",
+        "pinyin": "Wǒmen gōngsī de bàngōngshì zài shí lóu, chuāngwài jiù néng kàndào Táiběi yīlíngyī.",
+        "meaning": "Văn phòng công ty chúng tôi ở tầng 10, nhìn ra cửa sổ là thấy ngay Taipei 101."
+      }
+    },
+    {
+      "id": "w2_cv_17",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "開會",
+      "simp": "开会",
+      "pinyin": "kāihuì",
+      "zhuyin": "ㄎㄞ ㄏㄨㄟˋ",
+      "meaning": "Họp, mở cuộc họp",
+      "example": {
+        "trad": "主管正在開會，請您先在會客室稍等一下。",
+        "simp": "主管正在开会，请您先在会客室稍等一下。",
+        "pinyin": "Zhǔguǎn zhèngzài kāihuì, qǐng nín xiān zài huìkèshì shāoděng yíxià.",
+        "meaning": "Sếp đang họp, mời anh/chị chờ một chút ở phòng tiếp khách ạ."
+      }
+    },
+    {
+      "id": "w2_cv_18",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "老闆",
+      "simp": "老板",
+      "pinyin": "lǎobǎn",
+      "zhuyin": "ㄌㄠˇ ㄅㄢˇ",
+      "meaning": "Ông chủ, sếp",
+      "example": {
+        "trad": "我們老闆不但很親切，還常請大家喝下午茶。",
+        "simp": "我们老板不但很亲切，还常请大家喝下午茶。",
+        "pinyin": "Wǒmen lǎobǎn búdàn hěn qīnqiè, hái cháng qǐng dàjiā hē xiàwǔchá.",
+        "meaning": "Sếp chúng tôi không những rất thân thiện mà còn hay mời cả nhóm uống trà chiều."
+      }
+    },
+    {
+      "id": "w2_cv_19",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "同事",
+      "simp": "同事",
+      "pinyin": "tóngshì",
+      "zhuyin": "ㄊㄨㄥˊ ㄕˋ",
+      "meaning": "Đồng nghiệp",
+      "example": {
+        "trad": "新來的同事工作很認真，大家都很喜歡跟他合作。",
+        "simp": "新来的同事工作很认真，大家都很喜欢跟他合作。",
+        "pinyin": "Xīnlái de tóngshì gōngzuò hěn rènzhēn, dàjiā dōu hěn xǐhuan gēn tā hézuò.",
+        "meaning": "Đồng nghiệp mới làm việc rất chăm chỉ, mọi người đều rất thích hợp tác với cậu ấy."
+      }
+    },
+    {
+      "id": "w2_cv_20",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "加班",
+      "simp": "加班",
+      "pinyin": "jiābān",
+      "zhuyin": "ㄐㄧㄚ ㄅㄢ",
+      "meaning": "Tăng ca, làm thêm giờ",
+      "example": {
+        "trad": "這週專案快截止了，我們可能得加班兩天。",
+        "simp": "这周专案快截止了，我们可能得加班两天。",
+        "pinyin": "Zhè zhōu zhuān'àn kuài jiézhǐ le, wǒmen kěnéng děi jiābān liǎng tiān.",
+        "meaning": "Tuần này dự án sắp đến hạn rồi, chắc tụi mình phải tăng ca hai hôm."
+      }
+    },
+    {
+      "id": "w2_cv_21",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "請假",
+      "simp": "请假",
+      "pinyin": "qǐngjià",
+      "zhuyin": "ㄑㄧㄥˇ ㄐㄧㄚˋ",
+      "meaning": "Xin nghỉ phép",
+      "example": {
+        "trad": "他今天身體不太舒服，所以跟公司請假半天。",
+        "simp": "他今天身体不太舒服，所以跟公司请假半天。",
+        "pinyin": "Tā jīntiān shēntǐ bú tài shūfu, suǒyǐ gēn gōngsī qǐngjià bàntiān.",
+        "meaning": "Hôm nay anh ấy không được khỏe nên đã xin công ty nghỉ phép nửa ngày."
+      }
+    },
+    {
+      "id": "w2_cv_22",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "打算",
+      "simp": "打算",
+      "pinyin": "dǎsuàn",
+      "zhuyin": "ㄉㄚˇ ㄙㄨㄢˋ",
+      "meaning": "Dự định, tính toán",
+      "example": {
+        "trad": "你畢業以後打算留在台灣工作，還是回國發展？",
+        "simp": "你毕业以后打算留在台湾工作，还是回国发展？",
+        "pinyin": "Nǐ bìyè yǐhòu dǎsuàn liú zài Táiwān gōngzuò, háishi huíguó fāzhǎn?",
+        "meaning": "Sau khi tốt nghiệp bạn dự định ở lại Đài Loan làm việc hay về nước phát triển?"
+      }
+    },
+    {
+      "id": "w2_cv_23",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "獎學金",
+      "simp": "奖学金",
+      "pinyin": "jiǎngxuéjīn",
+      "zhuyin": "ㄐㄧㄤˇ ㄒㄩㄝˊ ㄐㄧㄣ",
+      "meaning": "Học bổng",
+      "example": {
+        "trad": "只要保持好成績，明年就有機會申請台灣獎學金。",
+        "simp": "只要保持好成绩，明年就有机会申请台湾奖学金。",
+        "pinyin": "Zhǐyào bǎochí hǎo chéngjī, míngnián jiù yǒu jīhuì shēnqǐng Táiwān jiǎngxuéjīn.",
+        "meaning": "Chỉ cần giữ vững thành tích tốt, năm sau sẽ có cơ hội xin học bổng Đài Loan."
+      }
+    },
+    {
+      "id": "w2_cv_24",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "畢業",
+      "simp": "毕业",
+      "pinyin": "bìyè",
+      "zhuyin": "ㄅㄧˋ ㄧㄝˋ",
+      "meaning": "Tốt nghiệp",
+      "example": {
+        "trad": "六月是台灣的畢業季，校園裡到處都是鳳凰花。",
+        "simp": "六月是台湾的毕业季，校园里到处都是凤凰花。",
+        "pinyin": "Liùyuè shì Táiwān de bìyèjì, xiàoyuán lǐ dàochù dōu shì fènghuánghuā.",
+        "meaning": "Tháng Sáu là mùa tốt nghiệp ở Đài Loan, khắp sân trường đâu đâu cũng thấy hoa phượng."
+      }
+    },
+    {
+      "id": "w2_cv_25",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "面試",
+      "simp": "面试",
+      "pinyin": "miànshì",
+      "zhuyin": "ㄇㄧㄢˋ ㄕˋ",
+      "meaning": "Phỏng vấn",
+      "example": {
+        "trad": "明天早上十點有一場重要面試，我今晚要早點睡。",
+        "simp": "明天早上十点有一场重要面试，我今晚要早点睡。",
+        "pinyin": "Míngtiān zǎoshang shí diǎn yǒu yì chǎng zhòngyào miànshì, wǒ jīnwǎn yào zǎodiǎn shuì.",
+        "meaning": "Sáng mai 10 giờ có một buổi phỏng vấn quan trọng, tối nay mình phải ngủ sớm."
+      }
+    },
+    {
+      "id": "w2_cv_26",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "履歷",
+      "simp": "履历",
+      "pinyin": "lǚlì",
+      "zhuyin": "ㄌㄩˇ ㄌㄧˋ",
+      "meaning": "Sơ yếu lý lịch, CV",
+      "example": {
+        "trad": "投遞履歷以前，記得把自己的語言證照寫清楚。",
+        "simp": "投递履历以前，记得把自己的语言证照写清楚。",
+        "pinyin": "Tóudì lǚlì yǐqián, jìde bǎ zìjǐ de yǔyán zhèngzhào xiě qīngchu.",
+        "meaning": "Trước khi nộp CV, nhớ ghi rõ các chứng chỉ ngoại ngữ của bản thân nhé."
+      }
+    },
+    {
+      "id": "w2_cv_27",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "實習",
+      "simp": "实习",
+      "pinyin": "shíxí",
+      "zhuyin": "ㄕˊ ㄒㄧˊ",
+      "meaning": "Thực tập",
+      "example": {
+        "trad": "暑假期間我去一家科技公司實習，學到了很多實務技能。",
+        "simp": "暑假期间我去一家科技公司实习，学到了很多实务技能。",
+        "pinyin": "Shǔjià qījiān wǒ qù yì jiā kējì gōngsī shíxí, xuédào le hěnduō shíwù jìnéng.",
+        "meaning": "Trong kỳ nghỉ hè mình đi thực tập ở một công ty công nghệ và học được rất nhiều kỹ năng thực tế."
+      }
+    },
+    {
+      "id": "w2_cv_28",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "薪水",
+      "simp": "薪水",
+      "pinyin": "xīnshuǐ",
+      "zhuyin": "ㄒㄧㄣ ㄕㄨㄟˇ",
+      "meaning": "Tiền lương",
+      "example": {
+        "trad": "這份工作不但薪水不錯，而且同事之間氣氛很好。",
+        "simp": "这份工作不但薪水不错，而且同事之间气氛很好。",
+        "pinyin": "Zhè fèn gōngzuò búdàn xīnshuǐ búcuò, érqiě tóngshì zhījiān qìfēn hěn hǎo.",
+        "meaning": "Công việc này không những lương khá mà không khí giữa các đồng nghiệp cũng rất tốt."
+      }
+    },
+    {
+      "id": "w2_cv_29",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "出差",
+      "simp": "出差",
+      "pinyin": "chūchāi",
+      "zhuyin": "ㄔㄨ ㄔㄞ",
+      "meaning": "Đi công tác",
+      "example": {
+        "trad": "經理下個禮拜要搭高鐵去高雄出差三天。",
+        "simp": "经理下个礼拜要搭高铁去高雄出差三天。",
+        "pinyin": "Jīnglǐ xià ge lǐbài yào dā Gāotiě qù Gāoxióng chūchāi sān tiān.",
+        "meaning": "Tuần sau giám đốc sẽ đi tàu cao tốc HSR xuống Cao Hùng công tác ba ngày."
+      }
+    },
+    {
+      "id": "w2_cv_30",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "計畫",
+      "simp": "计划",
+      "pinyin": "jìhuà",
+      "zhuyin": "ㄐㄧˋ ㄏㄨㄚˋ",
+      "meaning": "Kế hoạch",
+      "example": {
+        "trad": "我們已經擬好了這學期的中文學習計畫。",
+        "simp": "我们已经拟好了这学期的中文学习计划。",
+        "pinyin": "Wǒmen yǐjīng nǐhǎo le zhè xuéqī de Zhōngwén xuéxí jìhuà.",
+        "meaning": "Chúng tôi đã lập xong kế hoạch học tiếng Trung cho học kỳ này."
+      }
+    },
+    {
+      "id": "w2_cv_31",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "目標",
+      "simp": "目标",
+      "pinyin": "mùbiāo",
+      "zhuyin": "ㄇㄨˋ ㄅㄧㄠ",
+      "meaning": "Mục tiêu",
+      "example": {
+        "trad": "我今年的目標是順利通過華語文能力測驗 A2 級！",
+        "simp": "我今年的目标是顺利通过华语文能力测验 A2 级！",
+        "pinyin": "Wǒ jīnnián de mùbiāo shì shùnlì tōngguò Huáyǔwén Nénglì Cèyàn A2 jí!",
+        "meaning": "Mục tiêu năm nay của mình là vượt qua kỳ thi TOCFL cấp A2 thật suôn sẻ!"
+      }
+    },
+    {
+      "id": "w2_cv_32",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "經驗",
+      "simp": "经验",
+      "pinyin": "jīngyàn",
+      "zhuyin": "ㄐㄧㄥ ㄧㄢˋ",
+      "meaning": "Kinh nghiệm",
+      "example": {
+        "trad": "累積實習經驗對剛畢業的新鮮人非常有幫助。",
+        "simp": "累积实习经验对刚毕业的新鲜人非常有帮助。",
+        "pinyin": "Lěijī shíxí jīngyàn duì gāng bìyè de xīnxiānrén fēicháng yǒu bāngzhù.",
+        "meaning": "Tích lũy kinh nghiệm thực tập cực kỳ có ích cho sinh viên mới ra trường."
+      }
+    },
+    {
+      "id": "w2_cv_33",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "如果",
+      "simp": "如果",
+      "pinyin": "rúguǒ",
+      "zhuyin": "ㄖㄨˊ ㄍㄨㄛˇ",
+      "meaning": "Nếu, giả sử (如果…就…)",
+      "example": {
+        "trad": "如果你每天堅持複習，中文就會進步得很快。",
+        "simp": "如果你每天坚持复习，中文就会进步得很快。",
+        "pinyin": "Rúguǒ nǐ měitiān jiānchí fùxí, Zhōngwén jiù huì jìnbù de hěn kuài.",
+        "meaning": "Nếu bạn kiên trì ôn tập mỗi ngày thì tiếng Trung sẽ tiến bộ rất nhanh."
+      }
+    },
+    {
+      "id": "w2_cv_34",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "不但",
+      "simp": "不但",
+      "pinyin": "búdàn",
+      "zhuyin": "ㄅㄨˊ ㄉㄢˋ",
+      "meaning": "Không những (不但…而且…)",
+      "example": {
+        "trad": "這座圖書館不但書很多，而且環境非常安靜。",
+        "simp": "这座图书馆不但书很多，而且环境非常安静。",
+        "pinyin": "Zhè zuò túshūguǎn búdàn shū hěn duō, érqiě huánjìng fēicháng ānjìng.",
+        "meaning": "Thư viện này không những có rất nhiều sách mà không gian còn cực kỳ yên tĩnh."
+      }
+    },
+    {
+      "id": "w2_cv_35",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "而且",
+      "simp": "而且",
+      "pinyin": "érqiě",
+      "zhuyin": "ㄦˊ ㄑㄧㄝˇ",
+      "meaning": "Mà còn, hơn nữa (不但…而且…)",
+      "example": {
+        "trad": "她不但成績優秀，而且常常熱心幫同學補習。",
+        "simp": "她不但成绩优秀，而且常常热心帮同学补习。",
+        "pinyin": "Tā búdàn chéngjī yōuxiù, érqiě chángcháng rèxīn bāng tóngxué bǔxí.",
+        "meaning": "Bạn ấy không những học giỏi mà còn hay nhiệt tình kèm thêm cho bạn cùng lớp."
+      }
+    },
+    {
+      "id": "w2_cv_36",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "只要",
+      "simp": "只要",
+      "pinyin": "zhǐyào",
+      "zhuyin": "ㄓˇ ㄧㄠˋ",
+      "meaning": "Chỉ cần (只要…就…)",
+      "example": {
+        "trad": "只要有學生證，就可以免費進大圖書館借書。",
+        "simp": "只要有学生证，就可以免费进大图书馆借书。",
+        "pinyin": "Zhǐyào yǒu xuéshēngzhèng, jiù kěyǐ miǎnfèi jìn dà túshūguǎn jièshū.",
+        "meaning": "Chỉ cần có thẻ sinh viên là có thể vào đại thư viện mượn sách miễn phí."
+      }
+    },
+    {
+      "id": "w2_cv_37",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "被",
+      "simp": "被",
+      "pinyin": "bèi",
+      "zhuyin": "ㄅㄟˋ",
+      "meaning": "Bị, được (Câu bị động A 被 B + V)",
+      "example": {
+        "trad": "那本熱門的字典已經被其他同學借走了。",
+        "simp": "那本热门的字典已经被其他同学借走了。",
+        "pinyin": "Nà běn rèmén de zìdiǎn yǐjīng bèi qítā tóngxué jièzǒu le.",
+        "meaning": "Cuốn từ điển bán chạy đó đã bị bạn học khác mượn mất rồi."
+      }
+    },
+    {
+      "id": "w2_cv_38",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "起來",
+      "simp": "起来",
+      "pinyin": "qǐlái",
+      "zhuyin": "ㄑㄧˇ ㄌㄞˊ",
+      "meaning": "Lên, bắt đầu (Bổ ngữ V + 起來)",
+      "example": {
+        "trad": "這份報告看起來很複雜，其實做起來並不難。",
+        "simp": "这份报告看起来很复杂，其实做起来并不难。",
+        "pinyin": "Zhè fèn bàogào kàn qǐlái hěn fùzá, qíshí zuò qǐlái bìng bù nán.",
+        "meaning": "Bản báo cáo này nhìn có vẻ phức tạp, thật ra làm thì không hề khó."
+      }
+    },
+    {
+      "id": "w2_cv_39",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "下去",
+      "simp": "下去",
+      "pinyin": "xiàqù",
+      "zhuyin": "ㄒㄧㄚˋ ㄑㄩˋ",
+      "meaning": "Tiếp tục (Bổ ngữ V + 下去)",
+      "example": {
+        "trad": "學習語言最重要的是每天堅持學下去。",
+        "simp": "学习语言最重要的是每天坚持学下去。",
+        "pinyin": "Xuéxí yǔyán zuì zhòngyào de shì měitiān jiānchí xué xiàqù.",
+        "meaning": "Điều quan trọng nhất khi học ngoại ngữ là kiên trì học tiếp mỗi ngày."
+      }
+    },
+    {
+      "id": "w2_cv_40",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "或者",
+      "simp": "或者",
+      "pinyin": "huòzhě",
+      "zhuyin": "ㄏㄨㄛˋ ㄓㄜˇ",
+      "meaning": "Hoặc là (dùng trong câu trần thuật)",
+      "example": {
+        "trad": "週末我打算在宿舍複習功課，或者去咖啡廳寫報告。",
+        "simp": "周末我打算在宿舍复习功课，或者去咖啡厅写报告。",
+        "pinyin": "Zhōumò wǒ dǎsuàn zài sùshè fùxí gōngkè, huòzhě qù kāfēitīng xiě bàogào.",
+        "meaning": "Cuối tuần mình dự định ôn bài ở ký túc xá, hoặc ra quán cà phê viết báo cáo."
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "packId": "core",
+  "name": "Nabee Core — Khởi Nguyên Hán Tự",
+  "version": "1.1.0",
+  "creator": "Nhung nói tiếng Trung",
+  "handle": "@Nhungnoitiengtrung",
+  "topics": [
+    "maclong",
+    "w1_thuvien",
+    "w1_chodem",
+    "w1_ngocthien",
+    "w1_hoadang",
+    "w1_nguyethoa",
+    "w1_loban",
+    "w1_thienco",
+    "w1_truclam",
+    "w1_bichphuong",
+    "idiom_abyss"
+  ],
+  "itemFiles": [
+    "items/hsk1_p01.json",
+    "items/hsk1_p02.json",
+    "items/hsk1_p03.json",
+    "items/hsk1_p04.json",
+    "items/hsk1_p05.json",
+    "items/hsk1_p06.json",
+    "items/hsk1_p07_core_plus.json",
+    "items/hsk1_p08_thienco.json",
+    "items/hsk1_p09_truclam.json",
+    "items/hsk1_p10_bichphuong.json",
+    "items/idioms_hard.json"
+  ]
+}

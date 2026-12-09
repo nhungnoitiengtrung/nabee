@@ -1,0 +1,588 @@
+{
+  "fileId": "hsk1_p06",
+  "topic": "w1_nguyethoa",
+  "examTag": "HSK1",
+  "items": [
+    {
+      "id": "w_hsk1_qing",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "請",
+      "simp": "请",
+      "pinyin": "qǐng",
+      "zhuyin": "ㄑㄧㄥˇ",
+      "meaning": "Mời / Xin vui lòng",
+      "hint": "Lời nói (言/讠) trong trẻo lịch sự (青)",
+      "example": {
+        "trad": "請坐",
+        "simp": "请坐",
+        "pinyin": "qǐng zuò",
+        "meaning": "Mời ngồi"
+      }
+    },
+    {
+      "id": "w_hsk1_qingwen",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "請問",
+      "simp": "请问",
+      "pinyin": "qǐngwèn",
+      "zhuyin": "ㄑㄧㄥˇ ㄨㄣˋ",
+      "meaning": "Xin hỏi",
+      "hint": "Mở đầu lịch sự khi hỏi đường hoặc hỏi thăm",
+      "example": {
+        "trad": "請問，火車站怎麼走？",
+        "simp": "请问，火车站怎么走？",
+        "pinyin": "qǐngwèn, huǒchēzhàn zěnme zǒu?",
+        "meaning": "Xin hỏi, đi đến ga tàu hỏa thế nào ạ?"
+      }
+    },
+    {
+      "id": "w_hsk1_buhaoyisi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "不好意思",
+      "simp": "不好意思",
+      "pinyin": "bùhǎoyìsi",
+      "zhuyin": "ㄅㄨˋ ㄏㄠˇ ㄧˋ ˙ㄙ",
+      "meaning": "Ngại quá / Xin lỗi nhé",
+      "hint": "Câu cửa miệng siêu phổ biến ở Đài Loan khi nhờ vả",
+      "example": {
+        "trad": "不好意思，請問現在幾點？",
+        "simp": "不好意思，请问现在几点？",
+        "pinyin": "bùhǎoyìsi, qǐngwèn xiànzài jǐ diǎn?",
+        "meaning": "Xin lỗi cho mình hỏi bây giờ mấy giờ rồi ạ?"
+      }
+    },
+    {
+      "id": "w_hsk1_wei_hello",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "喂",
+      "simp": "喂",
+      "pinyin": "wéi",
+      "zhuyin": "ㄨㄟˊ",
+      "meaning": "A lô (nghe điện thoại)",
+      "hint": "Từ mở đầu khi nhấc máy điện thoại",
+      "example": {
+        "trad": "喂，請問是王老師嗎？",
+        "simp": "喂，请问是王老师吗？",
+        "pinyin": "wéi, qǐngwèn shì Wáng lǎoshī ma?",
+        "meaning": "A lô, xin hỏi có phải thầy Vương không ạ?"
+      },
+      "pinyinSimp": "wèi"
+    },
+    {
+      "id": "w_hsk1_dadianhua",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "打電話",
+      "simp": "打电话",
+      "pinyin": "dǎ diànhuà",
+      "zhuyin": "ㄉㄚˇ ㄉㄧㄢˋ ㄏㄨㄚˋ",
+      "meaning": "Gọi điện thoại",
+      "hint": "Đả (打 - bấm) + Điện thoại (電話)",
+      "example": {
+        "trad": "我給媽媽打電話",
+        "simp": "我给妈妈打电话",
+        "pinyin": "wǒ gěi māma dǎ diànhuà",
+        "meaning": "Tôi gọi điện cho mẹ"
+      }
+    },
+    {
+      "id": "w_hsk1_gaosu",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "告訴",
+      "simp": "告诉",
+      "pinyin": "gàosu",
+      "zhuyin": "ㄍㄠˋ ˙ㄙㄨ",
+      "meaning": "Nói cho biết / Bảo",
+      "example": {
+        "trad": "請告訴我你的名字",
+        "simp": "请告诉我你的名字",
+        "pinyin": "qǐng gàosu wǒ nǐ de míngzi",
+        "meaning": "Xin hãy cho tôi biết tên của bạn"
+      }
+    },
+    {
+      "id": "w_hsk1_bangzhu",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "幫助",
+      "simp": "帮助",
+      "pinyin": "bāngzhù",
+      "zhuyin": "ㄅㄤ ㄓㄨˋ",
+      "meaning": "Giúp đỡ",
+      "example": {
+        "trad": "謝謝你幫助我",
+        "simp": "谢谢你帮助我",
+        "pinyin": "xièxie nǐ bāngzhù wǒ",
+        "meaning": "Cảm ơn bạn đã giúp đỡ tôi"
+      }
+    },
+    {
+      "id": "w_hsk1_xiwang",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "希望",
+      "simp": "希望",
+      "pinyin": "xīwàng",
+      "zhuyin": "ㄒㄧ ㄨㄤˋ",
+      "meaning": "Hy vọng",
+      "example": {
+        "trad": "我希望明天是晴天",
+        "simp": "我希望明天是晴天",
+        "pinyin": "wǒ xīwàng míngtiān shì qíngtiān",
+        "meaning": "Tôi hy vọng ngày mai trời nắng"
+      }
+    },
+    {
+      "id": "w_hsk1_juede",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "覺得",
+      "simp": "觉得",
+      "pinyin": "juéde",
+      "zhuyin": "ㄐㄩㄝˊ ˙ㄉㄜ",
+      "meaning": "Cảm thấy / Cho rằng",
+      "example": {
+        "trad": "我覺得中文很有趣",
+        "simp": "我觉得中文很有趣",
+        "pinyin": "wǒ juéde Zhōngwén hěn yǒuqù",
+        "meaning": "Tôi cảm thấy tiếng Trung rất thú vị"
+      }
+    },
+    {
+      "id": "w_hsk1_xiang",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "想",
+      "simp": "想",
+      "pinyin": "xiǎng",
+      "zhuyin": "ㄒㄧㄤˇ",
+      "meaning": "Muốn / Nghĩ / Nhớ",
+      "hint": "Có bộ Tâm (心) ở dưới: suy nghĩ trong lòng",
+      "example": {
+        "trad": "我想喝水",
+        "simp": "我想喝水",
+        "pinyin": "wǒ xiǎng hē shuǐ",
+        "meaning": "Tôi muốn uống nước"
+      }
+    },
+    {
+      "id": "w_hsk1_ai",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "愛",
+      "simp": "爱",
+      "pinyin": "ài",
+      "zhuyin": "ㄞˋ",
+      "meaning": "Yêu thương",
+      "hint": "Chữ Phồn thể có bộ Tâm (心) ở chính giữa: yêu bằng cả trái tim",
+      "example": {
+        "trad": "我愛你",
+        "simp": "我爱你",
+        "pinyin": "wǒ ài nǐ",
+        "meaning": "Tôi yêu bạn"
+      }
+    },
+    {
+      "id": "w_hsk1_xihuan",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "喜歡",
+      "simp": "喜欢",
+      "pinyin": "xǐhuān",
+      "zhuyin": "ㄒㄧˇ ㄏㄨㄢ",
+      "meaning": "Thích",
+      "hint": "Hỷ (喜 - vui) + Hoan (歡 - thích thú)",
+      "example": {
+        "trad": "我喜歡喝茶",
+        "simp": "我喜欢喝茶",
+        "pinyin": "wǒ xǐhuān hē chá",
+        "meaning": "Tôi thích uống trà"
+      },
+      "pinyinSimp": "xǐhuan"
+    },
+    {
+      "id": "w_hsk1_gaoxing",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "高興",
+      "simp": "高兴",
+      "pinyin": "gāoxìng",
+      "zhuyin": "ㄍㄠ ㄒㄧㄥˋ",
+      "meaning": "Vui mừng",
+      "hint": "Cao (高) + Hưng (興): phấn khởi",
+      "example": {
+        "trad": "我很高興",
+        "simp": "我很高兴",
+        "pinyin": "wǒ hěn gāoxìng",
+        "meaning": "Tôi rất vui"
+      }
+    },
+    {
+      "id": "w_hsk1_kuaile",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "快樂",
+      "simp": "快乐",
+      "pinyin": "kuàilè",
+      "zhuyin": "ㄎㄨㄞˋ ㄌㄜˋ",
+      "meaning": "Vui vẻ / Hạnh phúc",
+      "example": {
+        "trad": "祝你每天都快樂",
+        "simp": "祝你每天都快乐",
+        "pinyin": "zhù nǐ měitiān dōu kuàilè",
+        "meaning": "Chúc bạn mỗi ngày đều vui vẻ"
+      }
+    },
+    {
+      "id": "w_hsk1_piaoliang",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "漂亮",
+      "simp": "漂亮",
+      "pinyin": "piàoliàng",
+      "zhuyin": "ㄆㄧㄠˋ ㄌㄧㄤˋ",
+      "meaning": "Xinh đẹp",
+      "hint": "Dùng khen người hoặc đồ vật đẹp",
+      "example": {
+        "trad": "衣服很漂亮",
+        "simp": "衣服很漂亮",
+        "pinyin": "yīfú hěn piàoliàng",
+        "meaning": "Quần áo rất đẹp"
+      },
+      "pinyinSimp": "piàoliang"
+    },
+    {
+      "id": "w_hsk1_tianqi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "天氣",
+      "simp": "天气",
+      "pinyin": "tiānqì",
+      "zhuyin": "ㄊㄧㄢ ㄑㄧˋ",
+      "meaning": "Thời tiết",
+      "hint": "Thiên (天 - trời) + Khí (氣)",
+      "example": {
+        "trad": "天氣很熱",
+        "simp": "天气很热",
+        "pinyin": "tiānqì hěn rè",
+        "meaning": "Thời tiết rất nóng"
+      }
+    },
+    {
+      "id": "w_hsk1_leng",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "冷",
+      "simp": "冷",
+      "pinyin": "lěng",
+      "zhuyin": "ㄌㄥˇ",
+      "meaning": "Lạnh",
+      "hint": "Bộ Băng (两点水 冫) chỉ sự lạnh giá",
+      "example": {
+        "trad": "今天很冷",
+        "simp": "今天很冷",
+        "pinyin": "jīntiān hěn lěng",
+        "meaning": "Hôm nay rất lạnh"
+      }
+    },
+    {
+      "id": "w_hsk1_re",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "熱",
+      "simp": "热",
+      "pinyin": "rè",
+      "zhuyin": "ㄖㄜˋ",
+      "meaning": "Nóng",
+      "hint": "Bốn chấm lửa (灬) ở dưới: rất nóng",
+      "example": {
+        "trad": "茶很熱",
+        "simp": "茶很热",
+        "pinyin": "chá hěn rè",
+        "meaning": "Trà rất nóng"
+      }
+    },
+    {
+      "id": "w_hsk1_xiayu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "下雨",
+      "simp": "下雨",
+      "pinyin": "xiàyǔ",
+      "zhuyin": "ㄒㄧㄚˋ ㄩˇ",
+      "meaning": "Trời mưa",
+      "hint": "Hạ (下 - rơi xuống) + Vũ (雨 - mưa)",
+      "example": {
+        "trad": "今天下雨了",
+        "simp": "今天下雨了",
+        "pinyin": "jīntiān xiàyǔ le",
+        "meaning": "Hôm nay trời mưa rồi"
+      }
+    },
+    {
+      "id": "w_hsk1_mang",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "忙",
+      "simp": "忙",
+      "pinyin": "máng",
+      "zhuyin": "ㄇㄤˊ",
+      "meaning": "Bận rộn",
+      "example": {
+        "trad": "我最近工作很忙",
+        "simp": "我最近工作很忙",
+        "pinyin": "wǒ zuìjìn gōngzuò hěn máng",
+        "meaning": "Dạo này công việc của tôi rất bận"
+      }
+    },
+    {
+      "id": "w_hsk1_lei",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "累",
+      "simp": "累",
+      "pinyin": "lèi",
+      "zhuyin": "ㄌㄟˋ",
+      "meaning": "Mệt mỏi",
+      "example": {
+        "trad": "走了一天真累呀",
+        "simp": "走了一天真累呀",
+        "pinyin": "zǒu le yìtiān zhēn lèi ya",
+        "meaning": "Đi bộ cả ngày thật mệt quá"
+      }
+    },
+    {
+      "id": "w_hsk1_xiuxi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "休息",
+      "simp": "休息",
+      "pinyin": "xiūxí",
+      "zhuyin": "ㄒㄧㄡ ㄒㄧˊ",
+      "meaning": "Nghỉ ngơi",
+      "pinyinSimp": "xiūxi",
+      "example": {
+        "trad": "累了就先休息一下",
+        "simp": "累了就先休息一下",
+        "pinyin": "lèi le jiù xiān xiūxí yíxià",
+        "meaning": "Mệt rồi thì nghỉ ngơi một chút nhé"
+      }
+    },
+    {
+      "id": "w_hsk1_mei",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "沒",
+      "simp": "没",
+      "pinyin": "méi",
+      "zhuyin": "ㄇㄟˊ",
+      "meaning": "Chưa / Không có",
+      "hint": "Dùng phủ định Có (沒有) hoặc quá khứ",
+      "example": {
+        "trad": "沒有錢",
+        "simp": "没有钱",
+        "pinyin": "méiyǒu qián",
+        "meaning": "Không có tiền"
+      }
+    },
+    {
+      "id": "w_hsk1_meiyou",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "沒有",
+      "simp": "没有",
+      "pinyin": "méiyǒu",
+      "zhuyin": "ㄇㄟˊ ㄧㄡˇ",
+      "meaning": "Không có / Chưa",
+      "hint": "Phủ định của 有 (có), không dùng 不有",
+      "example": {
+        "trad": "我今天沒有課",
+        "simp": "我今天没有课",
+        "pinyin": "wǒ jīntiān méiyǒu kè",
+        "meaning": "Hôm nay tôi không có tiết học"
+      }
+    },
+    {
+      "id": "w_hsk1_you",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "有",
+      "simp": "有",
+      "pinyin": "yǒu",
+      "zhuyin": "ㄧㄡˇ",
+      "meaning": "Có",
+      "hint": "Bàn tay cầm miếng thịt (月): sở hữu",
+      "example": {
+        "trad": "我有一本書",
+        "simp": "我有一本书",
+        "pinyin": "wǒ yǒu yī běn shū",
+        "meaning": "Tôi có một quyển sách"
+      }
+    },
+    {
+      "id": "w_hsk1_zenme",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "怎麼",
+      "simp": "怎么",
+      "pinyin": "zěnme",
+      "zhuyin": "ㄗㄣˇ ˙ㄇㄜ",
+      "meaning": "Như thế nào / Sao vậy",
+      "hint": "Hỏi cách thức hoặc nguyên nhân",
+      "example": {
+        "trad": "這個字怎麼讀？",
+        "simp": "这个字怎么读？",
+        "pinyin": "zhège zì zěnme dú?",
+        "meaning": "Chữ này đọc thế nào?"
+      }
+    },
+    {
+      "id": "w_hsk1_zenmeyang",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "怎麼樣",
+      "simp": "怎么样",
+      "pinyin": "zěnmeyàng",
+      "zhuyin": "ㄗㄣˇ ˙ㄇㄜ ㄧㄤˋ",
+      "meaning": "Thế nào? (hỏi cảm nhận)",
+      "hint": "Hỏi ý kiến, tình trạng hoặc chất lượng",
+      "example": {
+        "trad": "今天天氣怎麼樣？",
+        "simp": "今天天气怎么样？",
+        "pinyin": "jīntiān tiānqì zěnmeyàng?",
+        "meaning": "Thời tiết hôm nay thế nào?"
+      }
+    },
+    {
+      "id": "w_hsk1_shenme",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "什麼",
+      "simp": "什么",
+      "pinyin": "shénme",
+      "zhuyin": "ㄕㄣˊ ˙ㄇㄜ",
+      "meaning": "Cái gì",
+      "hint": "Từ để hỏi thông dụng nhất",
+      "example": {
+        "trad": "這是什麼？",
+        "simp": "这是什么？",
+        "pinyin": "zhè shì shénme?",
+        "meaning": "Đây là cái gì?"
+      }
+    },
+    {
+      "id": "w_hsk1_zhen",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "真",
+      "simp": "真",
+      "pinyin": "zhēn",
+      "zhuyin": "ㄓㄣ",
+      "meaning": "Thật sự",
+      "example": {
+        "trad": "你今天真漂亮！",
+        "simp": "你今天真漂亮！",
+        "pinyin": "nǐ jīntiān zhēn piàoliàng!",
+        "meaning": "Hôm nay bạn thật xinh đẹp!"
+      }
+    },
+    {
+      "id": "w_hsk1_feichang",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "非常",
+      "simp": "非常",
+      "pinyin": "fēicháng",
+      "zhuyin": "ㄈㄟ ㄔㄤˊ",
+      "meaning": "Vô cùng / Rất",
+      "example": {
+        "trad": "今天天氣非常好",
+        "simp": "今天天气非常好",
+        "pinyin": "jīntiān tiānqì fēicháng hǎo",
+        "meaning": "Thời tiết hôm nay cực kỳ đẹp"
+      }
+    },
+    {
+      "id": "w_hsk1_yidian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "一點",
+      "simp": "一点",
+      "pinyin": "yìdiǎn",
+      "zhuyin": "ㄧˋ ㄉㄧㄢˇ",
+      "meaning": "Một chút / Một ít",
+      "hint": "Một chút / một ít (ví dụ: 一點水, 一點中文)",
+      "example": {
+        "trad": "我會說一點中文",
+        "simp": "我会说一点中文",
+        "pinyin": "wǒ huì shuō yìdiǎn Zhōngwén",
+        "meaning": "Tôi biết nói một chút tiếng Trung"
+      }
+    }
+  ]
+}

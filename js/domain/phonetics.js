@@ -1,0 +1,1 @@
+function r({box:a=1,phase:s="ask",policy:l="always",hintUsed:i=!1,showZhuyinPref:n=!1,pureHanzi:t=!1}={}){const f=Math.max(1,Number(a||1));let e=!1;return i?e=!0:t?e=s==="intro":l==="always"?e=!0:l==="fade"?s==="intro"?e=!0:s==="reveal"?e=f<=3:e=f<=1:l==="hidden"&&(e=!1),{show:e,showPinyin:e,showZhuyin:e&&!!n}}export{r as resolvePhonetic};

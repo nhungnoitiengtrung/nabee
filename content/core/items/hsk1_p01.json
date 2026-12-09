@@ -1,0 +1,431 @@
+{
+  "fileId": "hsk1_p01",
+  "topic": "maclong",
+  "examTag": "HSK1",
+  "items": [
+    {
+      "id": "w_hsk1_shui",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "水",
+      "simp": "水",
+      "pinyin": "shuǐ",
+      "zhuyin": "ㄕㄨㄟˇ",
+      "meaning": "Nước",
+      "hint": "Tượng hình dòng nước chảy uốn lượn",
+      "example": {
+        "trad": "喝水",
+        "simp": "喝水",
+        "pinyin": "hē shuǐ",
+        "meaning": "Uống nước"
+      }
+    },
+    {
+      "id": "w_hsk1_huo",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "火",
+      "simp": "火",
+      "pinyin": "huǒ",
+      "zhuyin": "ㄏㄨㄛˇ",
+      "meaning": "Lửa",
+      "hint": "Tượng hình ngọn lửa đang cháy",
+      "example": {
+        "trad": "大火",
+        "simp": "大火",
+        "pinyin": "dà huǒ",
+        "meaning": "Ngọn lửa lớn"
+      }
+    },
+    {
+      "id": "w_hsk1_shan",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "山",
+      "simp": "山",
+      "pinyin": "shān",
+      "zhuyin": "ㄕㄢ",
+      "meaning": "Núi",
+      "hint": "Tượng hình ba đỉnh núi nhấp nhô",
+      "example": {
+        "trad": "爬山",
+        "simp": "爬山",
+        "pinyin": "pá shān",
+        "meaning": "Leo núi"
+      }
+    },
+    {
+      "id": "w_hsk1_mu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "木",
+      "simp": "木",
+      "pinyin": "mù",
+      "zhuyin": "ㄇㄨˋ",
+      "meaning": "Cây / Gỗ",
+      "hint": "Tượng hình thân cây có cành và rễ",
+      "example": {
+        "trad": "木頭",
+        "simp": "木头",
+        "pinyin": "mùtou",
+        "meaning": "Gỗ"
+      }
+    },
+    {
+      "id": "w_hsk1_ri",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "日",
+      "simp": "日",
+      "pinyin": "rì",
+      "zhuyin": "ㄖˋ",
+      "meaning": "Mặt trời / Ngày",
+      "hint": "Tượng hình vầng mặt trời tròn",
+      "example": {
+        "trad": "生日",
+        "simp": "生日",
+        "pinyin": "shēngrì",
+        "meaning": "Sinh nhật"
+      }
+    },
+    {
+      "id": "w_hsk1_yue",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "月",
+      "simp": "月",
+      "pinyin": "yuè",
+      "zhuyin": "ㄩㄝˋ",
+      "meaning": "Mặt trăng / Tháng",
+      "hint": "Tượng hình vầng trăng khuyết",
+      "example": {
+        "trad": "月亮",
+        "simp": "月亮",
+        "pinyin": "yuèliang",
+        "meaning": "Mặt trăng"
+      }
+    },
+    {
+      "id": "w_hsk1_feng",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "風",
+      "simp": "风",
+      "pinyin": "fēng",
+      "zhuyin": "ㄈㄥ",
+      "meaning": "Gió",
+      "hint": "Cánh buồm đón luồng khí thổi qua",
+      "example": {
+        "trad": "大風",
+        "simp": "大风",
+        "pinyin": "dà fēng",
+        "meaning": "Gió lớn"
+      }
+    },
+    {
+      "id": "w_hsk1_ren",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "人",
+      "simp": "人",
+      "pinyin": "rén",
+      "zhuyin": "ㄖㄣˊ",
+      "meaning": "Người",
+      "hint": "Tượng hình dáng người đang bước đi",
+      "example": {
+        "trad": "好人",
+        "simp": "好人",
+        "pinyin": "hǎo rén",
+        "meaning": "Người tốt"
+      }
+    },
+    {
+      "id": "w_hsk1_kou",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "口",
+      "simp": "口",
+      "pinyin": "kǒu",
+      "zhuyin": "ㄎㄡˇ",
+      "meaning": "Miệng",
+      "hint": "Tượng hình khuôn miệng đang mở",
+      "example": {
+        "trad": "人口",
+        "simp": "人口",
+        "pinyin": "rénkǒu",
+        "meaning": "Dân số"
+      }
+    },
+    {
+      "id": "w_hsk1_shou",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "手",
+      "simp": "手",
+      "pinyin": "shǒu",
+      "zhuyin": "ㄕㄡˇ",
+      "meaning": "Bàn tay",
+      "hint": "Tượng hình năm ngón tay xòe ra",
+      "example": {
+        "trad": "洗手",
+        "simp": "洗手",
+        "pinyin": "xǐ shǒu",
+        "meaning": "Rửa tay"
+      }
+    },
+    {
+      "id": "w_hsk1_mu_eye",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "目",
+      "simp": "目",
+      "pinyin": "mù",
+      "zhuyin": "ㄇㄨˋ",
+      "meaning": "Mắt",
+      "hint": "Tượng hình con mắt đặt dọc",
+      "example": {
+        "trad": "目標",
+        "simp": "目标",
+        "pinyin": "mùbiāo",
+        "meaning": "Mục tiêu"
+      }
+    },
+    {
+      "id": "w_hsk1_men",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "門",
+      "simp": "门",
+      "pinyin": "mén",
+      "zhuyin": "ㄇㄣˊ",
+      "meaning": "Cánh cửa",
+      "hint": "Tượng hình hai cánh cửa gỗ lớn mở ra hai bên",
+      "example": {
+        "trad": "開門",
+        "simp": "开门",
+        "pinyin": "kāi mén",
+        "meaning": "Mở cửa"
+      }
+    },
+    {
+      "id": "w_hsk1_wo",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "我",
+      "simp": "我",
+      "pinyin": "wǒ",
+      "zhuyin": "ㄨㄛˇ",
+      "meaning": "Tôi / Mình",
+      "hint": "Đại từ nhân xưng ngôi thứ nhất",
+      "example": {
+        "trad": "我是學生",
+        "simp": "我是学生",
+        "pinyin": "wǒ shì xuéshēng",
+        "meaning": "Tôi là học sinh"
+      }
+    },
+    {
+      "id": "w_hsk1_ni",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "你",
+      "simp": "你",
+      "pinyin": "nǐ",
+      "zhuyin": "ㄋㄧˇ",
+      "meaning": "Bạn / Anh / Chị",
+      "hint": "Bộ Nhân (亻) chỉ người đối diện",
+      "example": {
+        "trad": "你好",
+        "simp": "你好",
+        "pinyin": "nǐ hǎo",
+        "meaning": "Xin chào"
+      }
+    },
+    {
+      "id": "w_hsk1_ta_m",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "他",
+      "simp": "他",
+      "pinyin": "tā",
+      "zhuyin": "ㄊㄚ",
+      "meaning": "Anh ấy / Ông ấy",
+      "hint": "Bộ Nhân (亻) chỉ nam giới ngôi 3",
+      "example": {
+        "trad": "他是老師",
+        "simp": "他是老师",
+        "pinyin": "tā shì lǎoshī",
+        "meaning": "Anh ấy là giáo viên"
+      }
+    },
+    {
+      "id": "w_hsk1_ta_f",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "她",
+      "simp": "她",
+      "pinyin": "tā",
+      "zhuyin": "ㄊㄚ",
+      "meaning": "Cô ấy / Chị ấy",
+      "hint": "Bộ Nữ (女) chỉ nữ giới ngôi 3",
+      "example": {
+        "trad": "她很漂亮",
+        "simp": "她很漂亮",
+        "pinyin": "tā hěn piàoliàng",
+        "meaning": "Cô ấy rất xinh đẹp"
+      }
+    },
+    {
+      "id": "w_hsk1_women",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "我們",
+      "simp": "我们",
+      "pinyin": "wǒmen",
+      "zhuyin": "ㄨㄛˇ ˙ㄇㄣ",
+      "meaning": "Chúng tôi / Chúng ta",
+      "hint": "我 (tôi) + 們 (số nhiều)",
+      "example": {
+        "trad": "我們一起學中文吧",
+        "simp": "我们一起学中文吧",
+        "pinyin": "wǒmen yìqǐ xué Zhōngwén ba",
+        "meaning": "Chúng ta cùng học tiếng Trung nhé"
+      }
+    },
+    {
+      "id": "w_hsk1_men_pl",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "們",
+      "simp": "们",
+      "pinyin": "men",
+      "zhuyin": "˙ㄇㄣ",
+      "meaning": "Chúng / Các (số nhiều)",
+      "hint": "Thêm sau đại từ chỉ người số nhiều",
+      "example": {
+        "trad": "我們",
+        "simp": "我们",
+        "pinyin": "wǒmen",
+        "meaning": "Chúng tôi"
+      }
+    },
+    {
+      "id": "w_hsk1_hao",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "好",
+      "simp": "好",
+      "pinyin": "hǎo",
+      "zhuyin": "ㄏㄠˇ",
+      "meaning": "Tốt / Đẹp",
+      "hint": "Bộ Nữ (女) + Tử (子): sum vầy tốt đẹp",
+      "example": {
+        "trad": "你好",
+        "simp": "你好",
+        "pinyin": "nǐ hǎo",
+        "meaning": "Xin chào"
+      }
+    },
+    {
+      "id": "w_hsk1_xie",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "謝謝",
+      "simp": "谢谢",
+      "pinyin": "xièxie",
+      "zhuyin": "ㄒㄧㄝˋ ˙ㄒㄧㄝ",
+      "meaning": "Cảm ơn",
+      "hint": "Câu nói lịch sự quen thuộc nhất mỗi ngày",
+      "example": {
+        "trad": "非常謝謝你",
+        "simp": "非常谢谢你",
+        "pinyin": "fēicháng xièxie nǐ",
+        "meaning": "Cảm ơn bạn rất nhiều"
+      }
+    },
+    {
+      "id": "w_hsk1_zaijian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "再見",
+      "simp": "再见",
+      "pinyin": "zàijiàn",
+      "zhuyin": "ㄗㄞˋ ㄐㄧㄢˋ",
+      "meaning": "Tạm biệt",
+      "hint": "Hẹn gặp (見) lại (再)",
+      "example": {
+        "trad": "明天見，再見！",
+        "simp": "明天见，再见！",
+        "pinyin": "míngtiān jiàn, zàijiàn!",
+        "meaning": "Hẹn gặp ngày mai, tạm biệt!"
+      }
+    },
+    {
+      "id": "w_hsk1_bukeqi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "不客氣",
+      "simp": "不客气",
+      "pinyin": "búkèqì",
+      "zhuyin": "ㄅㄨˊ ㄎㄜˋ ㄑㄧˋ",
+      "meaning": "Không có gì / Đừng khách sáo",
+      "hint": "Đáp lại khi ai đó nói 謝謝 (cảm ơn)",
+      "example": {
+        "trad": "不客氣，這是我應該做的",
+        "simp": "不客气，这是我应该做的",
+        "pinyin": "búkèqì, zhè shì wǒ yīnggāi zuò de",
+        "meaning": "Đừng khách sáo, đây là việc tôi nên làm"
+      },
+      "pinyinSimp": "bù kèqi"
+    },
+    {
+      "id": "w_hsk1_duibuqi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "對不起",
+      "simp": "对不起",
+      "pinyin": "duìbuqǐ",
+      "zhuyin": "ㄉㄨㄟˋ ˙ㄅㄨ ㄑㄧˇ",
+      "meaning": "Xin lỗi",
+      "hint": "Câu xin lỗi lịch sự thông dụng nhất",
+      "example": {
+        "trad": "對不起，我遲到了",
+        "simp": "对不起，我迟到了",
+        "pinyin": "duìbuqǐ, wǒ chídào le",
+        "meaning": "Xin lỗi, tôi đến muộn rồi"
+      }
+    },
+    {
+      "id": "w_hsk1_meiguanxi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "沒關係",
+      "simp": "没关系",
+      "pinyin": "méi guānxi",
+      "zhuyin": "ㄇㄟˊ ㄍㄨㄢ ˙ㄒㄧ",
+      "meaning": "Không sao đâu",
+      "example": {
+        "trad": "沒關係，下次再加油！",
+        "simp": "没关系，下次再加油！",
+        "pinyin": "méi guānxi, xià cì zài jiāyóu!",
+        "meaning": "Không sao đâu, lần sau cố gắng tiếp nhé!"
+      }
+    }
+  ]
+}

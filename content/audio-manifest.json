@@ -1,0 +1,3918 @@
+{
+  "vocab": {
+    "id_001": {
+      "path": "content/core/audio/vocab/id_001.mp3",
+      "hash": "6da3c86759"
+    },
+    "id_002": {
+      "path": "content/core/audio/vocab/id_002.mp3",
+      "hash": "933572a42b"
+    },
+    "id_003": {
+      "path": "content/core/audio/vocab/id_003.mp3",
+      "hash": "ac0c794405"
+    },
+    "id_004": {
+      "path": "content/core/audio/vocab/id_004.mp3",
+      "hash": "81fd6a5b24"
+    },
+    "id_005": {
+      "path": "content/core/audio/vocab/id_005.mp3",
+      "hash": "def4e775a7"
+    },
+    "id_006": {
+      "path": "content/core/audio/vocab/id_006.mp3",
+      "hash": "26ec68e5c2"
+    },
+    "id_007": {
+      "path": "content/core/audio/vocab/id_007.mp3",
+      "hash": "ea09cf0daa"
+    },
+    "id_008": {
+      "path": "content/core/audio/vocab/id_008.mp3",
+      "hash": "ed525747d3"
+    },
+    "id_009": {
+      "path": "content/core/audio/vocab/id_009.mp3",
+      "hash": "f75e339927"
+    },
+    "id_010": {
+      "path": "content/core/audio/vocab/id_010.mp3",
+      "hash": "432b2ab834"
+    },
+    "id_011": {
+      "path": "content/core/audio/vocab/id_011.mp3",
+      "hash": "bc6aadd6bd"
+    },
+    "id_012": {
+      "path": "content/core/audio/vocab/id_012.mp3",
+      "hash": "86e6b02d9e"
+    },
+    "id_013": {
+      "path": "content/core/audio/vocab/id_013.mp3",
+      "hash": "fedb1b38ac"
+    },
+    "id_014": {
+      "path": "content/core/audio/vocab/id_014.mp3",
+      "hash": "370ece3936"
+    },
+    "id_015": {
+      "path": "content/core/audio/vocab/id_015.mp3",
+      "hash": "334a8e0cd6"
+    },
+    "id_016": {
+      "path": "content/core/audio/vocab/id_016.mp3",
+      "hash": "e6270f16d4"
+    },
+    "id_017": {
+      "path": "content/core/audio/vocab/id_017.mp3",
+      "hash": "cc30c5cce9"
+    },
+    "id_018": {
+      "path": "content/core/audio/vocab/id_018.mp3",
+      "hash": "c93ec3fa19"
+    },
+    "id_019": {
+      "path": "content/core/audio/vocab/id_019.mp3",
+      "hash": "3763e3bf9e"
+    },
+    "id_020": {
+      "path": "content/core/audio/vocab/id_020.mp3",
+      "hash": "b9769b27f3"
+    },
+    "id_021": {
+      "path": "content/core/audio/vocab/id_021.mp3",
+      "hash": "e214d3f7c0"
+    },
+    "id_022": {
+      "path": "content/core/audio/vocab/id_022.mp3",
+      "hash": "2b1fc60d36"
+    },
+    "id_023": {
+      "path": "content/core/audio/vocab/id_023.mp3",
+      "hash": "05b97f1fe2"
+    },
+    "id_024": {
+      "path": "content/core/audio/vocab/id_024.mp3",
+      "hash": "796c8ac45e"
+    },
+    "id_025": {
+      "path": "content/core/audio/vocab/id_025.mp3",
+      "hash": "e9b6eb849c"
+    },
+    "npc_a_minh_vi1": {
+      "path": "content/core/audio/vocab/npc_a_minh_vi1.mp3",
+      "hash": "1c66db5442"
+    },
+    "npc_a_minh_vi2": {
+      "path": "content/core/audio/vocab/npc_a_minh_vi2.mp3",
+      "hash": "add894e4ea"
+    },
+    "npc_a_minh_zh1": {
+      "path": "content/core/audio/vocab/npc_a_minh_zh1.mp3",
+      "hash": "baf89c5341"
+    },
+    "npc_a_minh_zh2": {
+      "path": "content/core/audio/vocab/npc_a_minh_zh2.mp3",
+      "hash": "6268737057"
+    },
+    "npc_a_tran_vi1": {
+      "path": "content/core/audio/vocab/npc_a_tran_vi1.mp3",
+      "hash": "a8e987a36c"
+    },
+    "npc_a_tran_vi2": {
+      "path": "content/core/audio/vocab/npc_a_tran_vi2.mp3",
+      "hash": "196e3fb990"
+    },
+    "npc_a_tran_zh1": {
+      "path": "content/core/audio/vocab/npc_a_tran_zh1.mp3",
+      "hash": "81d79a7cd4"
+    },
+    "npc_a_tran_zh2": {
+      "path": "content/core/audio/vocab/npc_a_tran_zh2.mp3",
+      "hash": "1206cc5052"
+    },
+    "npc_an_si_vi1": {
+      "path": "content/core/audio/vocab/npc_an_si_vi1.mp3",
+      "hash": "d9ce27c59c"
+    },
+    "npc_an_si_vi2": {
+      "path": "content/core/audio/vocab/npc_an_si_vi2.mp3",
+      "hash": "ddb2859531"
+    },
+    "npc_an_si_zh1": {
+      "path": "content/core/audio/vocab/npc_an_si_zh1.mp3",
+      "hash": "b94a9b85f7"
+    },
+    "npc_an_si_zh2": {
+      "path": "content/core/audio/vocab/npc_an_si_zh2.mp3",
+      "hash": "652476ba9b"
+    },
+    "npc_ba_nha_vi1": {
+      "path": "content/core/audio/vocab/npc_ba_nha_vi1.mp3",
+      "hash": "02d64f92d4"
+    },
+    "npc_ba_nha_vi2": {
+      "path": "content/core/audio/vocab/npc_ba_nha_vi2.mp3",
+      "hash": "2fb86a9c35"
+    },
+    "npc_chu_khao_vi1": {
+      "path": "content/core/audio/vocab/npc_chu_khao_vi1.mp3",
+      "hash": "ffa2302a26"
+    },
+    "npc_chu_khao_vi2": {
+      "path": "content/core/audio/vocab/npc_chu_khao_vi2.mp3",
+      "hash": "90a855b4ff"
+    },
+    "npc_chu_khao_zh1": {
+      "path": "content/core/audio/vocab/npc_chu_khao_zh1.mp3",
+      "hash": "de3ae9b799"
+    },
+    "npc_chu_khao_zh2": {
+      "path": "content/core/audio/vocab/npc_chu_khao_zh2.mp3",
+      "hash": "2abb728169"
+    },
+    "npc_dao_hoa_vi1": {
+      "path": "content/core/audio/vocab/npc_dao_hoa_vi1.mp3",
+      "hash": "c30aacf31b"
+    },
+    "npc_dao_hoa_vi2": {
+      "path": "content/core/audio/vocab/npc_dao_hoa_vi2.mp3",
+      "hash": "0ce261edfc"
+    },
+    "npc_dao_hoa_zh1": {
+      "path": "content/core/audio/vocab/npc_dao_hoa_zh1.mp3",
+      "hash": "74c24db069"
+    },
+    "npc_dao_hoa_zh2": {
+      "path": "content/core/audio/vocab/npc_dao_hoa_zh2.mp3",
+      "hash": "3e56de5ec0"
+    },
+    "npc_ke_khang_vi1": {
+      "path": "content/core/audio/vocab/npc_ke_khang_vi1.mp3",
+      "hash": "490ec068eb"
+    },
+    "npc_ke_khang_vi2": {
+      "path": "content/core/audio/vocab/npc_ke_khang_vi2.mp3",
+      "hash": "89e91e998a"
+    },
+    "npc_lo_ban_vi1": {
+      "path": "content/core/audio/vocab/npc_lo_ban_vi1.mp3",
+      "hash": "26616b8ca4"
+    },
+    "npc_lo_ban_vi2": {
+      "path": "content/core/audio/vocab/npc_lo_ban_vi2.mp3",
+      "hash": "87cfc5e6e2"
+    },
+    "npc_lo_ban_zh1": {
+      "path": "content/core/audio/vocab/npc_lo_ban_zh1.mp3",
+      "hash": "d89a8f7581"
+    },
+    "npc_lo_ban_zh2": {
+      "path": "content/core/audio/vocab/npc_lo_ban_zh2.mp3",
+      "hash": "80c6b9b08c"
+    },
+    "npc_ly_bach_vi1": {
+      "path": "content/core/audio/vocab/npc_ly_bach_vi1.mp3",
+      "hash": "9efc003ccb"
+    },
+    "npc_ly_bach_vi2": {
+      "path": "content/core/audio/vocab/npc_ly_bach_vi2.mp3",
+      "hash": "cb88bffa49"
+    },
+    "npc_ly_bach_zh1": {
+      "path": "content/core/audio/vocab/npc_ly_bach_zh1.mp3",
+      "hash": "c47e249a39"
+    },
+    "npc_ly_bach_zh2": {
+      "path": "content/core/audio/vocab/npc_ly_bach_zh2.mp3",
+      "hash": "1293e4a30b"
+    },
+    "npc_ma_ton_vi1": {
+      "path": "content/core/audio/vocab/npc_ma_ton_vi1.mp3",
+      "hash": "bbce327927"
+    },
+    "npc_ma_ton_vi2": {
+      "path": "content/core/audio/vocab/npc_ma_ton_vi2.mp3",
+      "hash": "beb279c5bc"
+    },
+    "npc_ma_ton_zh1": {
+      "path": "content/core/audio/vocab/npc_ma_ton_zh1.mp3",
+      "hash": "fb8916b690"
+    },
+    "npc_ma_ton_zh2": {
+      "path": "content/core/audio/vocab/npc_ma_ton_zh2.mp3",
+      "hash": "5b71a8a8cf"
+    },
+    "npc_mac_huong_vi1": {
+      "path": "content/core/audio/vocab/npc_mac_huong_vi1.mp3",
+      "hash": "9926a30266"
+    },
+    "npc_mac_huong_vi2": {
+      "path": "content/core/audio/vocab/npc_mac_huong_vi2.mp3",
+      "hash": "633ed1d68c"
+    },
+    "npc_mac_huong_zh1": {
+      "path": "content/core/audio/vocab/npc_mac_huong_zh1.mp3",
+      "hash": "b84b7af3af"
+    },
+    "npc_mac_huong_zh2": {
+      "path": "content/core/audio/vocab/npc_mac_huong_zh2.mp3",
+      "hash": "8dfb8ffd6c"
+    },
+    "npc_nabee_vi1": {
+      "path": "content/core/audio/vocab/npc_nabee_vi1.mp3",
+      "hash": "8e1653dea4"
+    },
+    "npc_nabee_vi2": {
+      "path": "content/core/audio/vocab/npc_nabee_vi2.mp3",
+      "hash": "48a1b15a7d"
+    },
+    "npc_nabee_zh1": {
+      "path": "content/core/audio/vocab/npc_nabee_zh1.mp3",
+      "hash": "acf08c0e17"
+    },
+    "npc_nabee_zh2": {
+      "path": "content/core/audio/vocab/npc_nabee_zh2.mp3",
+      "hash": "b20d0c561d"
+    },
+    "npc_nguyet_anh_vi1": {
+      "path": "content/core/audio/vocab/npc_nguyet_anh_vi1.mp3",
+      "hash": "9a79f084f1"
+    },
+    "npc_nguyet_anh_vi2": {
+      "path": "content/core/audio/vocab/npc_nguyet_anh_vi2.mp3",
+      "hash": "da21c0babd"
+    },
+    "npc_nguyet_anh_zh1": {
+      "path": "content/core/audio/vocab/npc_nguyet_anh_zh1.mp3",
+      "hash": "a97f1a87cb"
+    },
+    "npc_nguyet_anh_zh2": {
+      "path": "content/core/audio/vocab/npc_nguyet_anh_zh2.mp3",
+      "hash": "0c0b6fd665"
+    },
+    "npc_thanh_loan_vi1": {
+      "path": "content/core/audio/vocab/npc_thanh_loan_vi1.mp3",
+      "hash": "07dffa2dde"
+    },
+    "npc_thanh_loan_vi2": {
+      "path": "content/core/audio/vocab/npc_thanh_loan_vi2.mp3",
+      "hash": "8aad7dc63e"
+    },
+    "npc_thanh_loan_zh1": {
+      "path": "content/core/audio/vocab/npc_thanh_loan_zh1.mp3",
+      "hash": "7b178cc7a1"
+    },
+    "npc_thanh_loan_zh2": {
+      "path": "content/core/audio/vocab/npc_thanh_loan_zh2.mp3",
+      "hash": "2b9cec2af4"
+    },
+    "npc_thien_co_vi1": {
+      "path": "content/core/audio/vocab/npc_thien_co_vi1.mp3",
+      "hash": "03c671ad91"
+    },
+    "npc_thien_co_vi2": {
+      "path": "content/core/audio/vocab/npc_thien_co_vi2.mp3",
+      "hash": "b0e9db8bba"
+    },
+    "npc_thien_co_zh1": {
+      "path": "content/core/audio/vocab/npc_thien_co_zh1.mp3",
+      "hash": "e4142b19c5"
+    },
+    "npc_thien_co_zh2": {
+      "path": "content/core/audio/vocab/npc_thien_co_zh2.mp3",
+      "hash": "e32da1aadd"
+    },
+    "npc_to_dong_pha_vi1": {
+      "path": "content/core/audio/vocab/npc_to_dong_pha_vi1.mp3",
+      "hash": "8486a0205b"
+    },
+    "npc_to_dong_pha_vi2": {
+      "path": "content/core/audio/vocab/npc_to_dong_pha_vi2.mp3",
+      "hash": "c6d9108214"
+    },
+    "npc_to_dong_pha_zh1": {
+      "path": "content/core/audio/vocab/npc_to_dong_pha_zh1.mp3",
+      "hash": "11fcc2cb69"
+    },
+    "npc_to_dong_pha_zh2": {
+      "path": "content/core/audio/vocab/npc_to_dong_pha_zh2.mp3",
+      "hash": "5e17f1ff03"
+    },
+    "npc_truong_lao_vi1": {
+      "path": "content/core/audio/vocab/npc_truong_lao_vi1.mp3",
+      "hash": "e90c694bd9"
+    },
+    "npc_truong_lao_vi2": {
+      "path": "content/core/audio/vocab/npc_truong_lao_vi2.mp3",
+      "hash": "72af378716"
+    },
+    "npc_truong_lao_zh1": {
+      "path": "content/core/audio/vocab/npc_truong_lao_zh1.mp3",
+      "hash": "806ab23412"
+    },
+    "npc_truong_lao_zh2": {
+      "path": "content/core/audio/vocab/npc_truong_lao_zh2.mp3",
+      "hash": "a6f8251e54"
+    },
+    "sfx_boss_ouch": {
+      "path": "content/core/audio/vocab/sfx_boss_ouch.mp3",
+      "hash": "d9f1c8dd2b"
+    },
+    "sfx_boss_ouch_f1": {
+      "path": "content/core/audio/vocab/sfx_boss_ouch_f1.mp3",
+      "hash": "30d29c4a4e"
+    },
+    "sfx_boss_ouch_f2": {
+      "path": "content/core/audio/vocab/sfx_boss_ouch_f2.mp3",
+      "hash": "ab572776a3"
+    },
+    "sfx_boss_ouch_f3": {
+      "path": "content/core/audio/vocab/sfx_boss_ouch_f3.mp3",
+      "hash": "73a6f8bd35"
+    },
+    "sfx_boss_ouch_m1": {
+      "path": "content/core/audio/vocab/sfx_boss_ouch_m1.mp3",
+      "hash": "a594881ebb"
+    },
+    "sfx_boss_ouch_m2": {
+      "path": "content/core/audio/vocab/sfx_boss_ouch_m2.mp3",
+      "hash": "1bf1f3e9bb"
+    },
+    "sfx_boss_ouch_m3": {
+      "path": "content/core/audio/vocab/sfx_boss_ouch_m3.mp3",
+      "hash": "1324e044a7"
+    },
+    "sfx_boss_smug_f1": {
+      "path": "content/core/audio/vocab/sfx_boss_smug_f1.mp3",
+      "hash": "46256ece7e"
+    },
+    "sfx_boss_smug_f2": {
+      "path": "content/core/audio/vocab/sfx_boss_smug_f2.mp3",
+      "hash": "a6a804bb1e"
+    },
+    "sfx_boss_smug_f3": {
+      "path": "content/core/audio/vocab/sfx_boss_smug_f3.mp3",
+      "hash": "a7a05f4963"
+    },
+    "sfx_boss_smug_laugh": {
+      "path": "content/core/audio/vocab/sfx_boss_smug_laugh.mp3",
+      "hash": "062e72793c"
+    },
+    "sfx_boss_smug_m1": {
+      "path": "content/core/audio/vocab/sfx_boss_smug_m1.mp3",
+      "hash": "b337238f79"
+    },
+    "sfx_boss_smug_m2": {
+      "path": "content/core/audio/vocab/sfx_boss_smug_m2.mp3",
+      "hash": "6f83495f62"
+    },
+    "sfx_boss_smug_m3": {
+      "path": "content/core/audio/vocab/sfx_boss_smug_m3.mp3",
+      "hash": "f9ec7ab712"
+    },
+    "sfx_correct_1": {
+      "path": "content/core/audio/vocab/sfx_correct_1.mp3",
+      "hash": "99e32daa5a"
+    },
+    "sfx_correct_2": {
+      "path": "content/core/audio/vocab/sfx_correct_2.mp3",
+      "hash": "4c998770a6"
+    },
+    "sfx_correct_3": {
+      "path": "content/core/audio/vocab/sfx_correct_3.mp3",
+      "hash": "5098e5c302"
+    },
+    "sfx_correct_4": {
+      "path": "content/core/audio/vocab/sfx_correct_4.mp3",
+      "hash": "2a00124d4a"
+    },
+    "sfx_correct_5": {
+      "path": "content/core/audio/vocab/sfx_correct_5.mp3",
+      "hash": "cabe75943d"
+    },
+    "sfx_wrong_1": {
+      "path": "content/core/audio/vocab/sfx_wrong_1.mp3",
+      "hash": "6d36e5e467"
+    },
+    "sfx_wrong_2": {
+      "path": "content/core/audio/vocab/sfx_wrong_2.mp3",
+      "hash": "f7db101b20"
+    },
+    "sfx_wrong_3": {
+      "path": "content/core/audio/vocab/sfx_wrong_3.mp3",
+      "hash": "76dbae4d4f"
+    },
+    "studio_modal_auth": {
+      "path": "content/core/audio/vocab/studio_modal_auth.mp3",
+      "hash": "a765401bc4"
+    },
+    "studio_modal_boss": {
+      "path": "content/core/audio/vocab/studio_modal_boss.mp3",
+      "hash": "999763c1aa"
+    },
+    "studio_modal_chat": {
+      "path": "content/core/audio/vocab/studio_modal_chat.mp3",
+      "hash": "9231f21ba1"
+    },
+    "studio_modal_chest": {
+      "path": "content/core/audio/vocab/studio_modal_chest.mp3",
+      "hash": "e071d1c9c2"
+    },
+    "studio_modal_lb": {
+      "path": "content/core/audio/vocab/studio_modal_lb.mp3",
+      "hash": "357422321f"
+    },
+    "studio_modal_map": {
+      "path": "content/core/audio/vocab/studio_modal_map.mp3",
+      "hash": "ac75ab6bb9"
+    },
+    "studio_modal_npc": {
+      "path": "content/core/audio/vocab/studio_modal_npc.mp3",
+      "hash": "959ee92ca4"
+    },
+    "studio_modal_quests": {
+      "path": "content/core/audio/vocab/studio_modal_quests.mp3",
+      "hash": "93910a2bf9"
+    },
+    "studio_modal_quiz_answer": {
+      "path": "content/core/audio/vocab/studio_modal_quiz_answer.mp3",
+      "hash": "3e9c3a517d"
+    },
+    "studio_modal_quiz_warmup": {
+      "path": "content/core/audio/vocab/studio_modal_quiz_warmup.mp3",
+      "hash": "1f99628bcb"
+    },
+    "studio_npc_a_minh": {
+      "path": "content/core/audio/vocab/studio_npc_a_minh.mp3",
+      "hash": "636036ae00"
+    },
+    "studio_npc_a_minh_vi": {
+      "path": "content/core/audio/vocab/studio_npc_a_minh_vi.mp3",
+      "hash": "c9e809a17b"
+    },
+    "studio_npc_a_minh_zh": {
+      "path": "content/core/audio/vocab/studio_npc_a_minh_zh.mp3",
+      "hash": "ed96c110d2"
+    },
+    "studio_npc_a_tran": {
+      "path": "content/core/audio/vocab/studio_npc_a_tran.mp3",
+      "hash": "87ab80f26c"
+    },
+    "studio_npc_a_tran_vi": {
+      "path": "content/core/audio/vocab/studio_npc_a_tran_vi.mp3",
+      "hash": "767a458d05"
+    },
+    "studio_npc_a_tran_zh": {
+      "path": "content/core/audio/vocab/studio_npc_a_tran_zh.mp3",
+      "hash": "375a074dfd"
+    },
+    "studio_npc_ba_nha": {
+      "path": "content/core/audio/vocab/studio_npc_ba_nha.mp3",
+      "hash": "cdf681114e"
+    },
+    "studio_npc_ba_nha_vi": {
+      "path": "content/core/audio/vocab/studio_npc_ba_nha_vi.mp3",
+      "hash": "d3956f86f6"
+    },
+    "studio_npc_ba_nha_zh": {
+      "path": "content/core/audio/vocab/studio_npc_ba_nha_zh.mp3",
+      "hash": "d3b82585bf"
+    },
+    "studio_npc_chu_khao": {
+      "path": "content/core/audio/vocab/studio_npc_chu_khao.mp3",
+      "hash": "dc5e3a0f7e"
+    },
+    "studio_npc_chu_khao_vi": {
+      "path": "content/core/audio/vocab/studio_npc_chu_khao_vi.mp3",
+      "hash": "5560af80fa"
+    },
+    "studio_npc_chu_khao_zh": {
+      "path": "content/core/audio/vocab/studio_npc_chu_khao_zh.mp3",
+      "hash": "6623fff4a9"
+    },
+    "studio_npc_dao_hoa": {
+      "path": "content/core/audio/vocab/studio_npc_dao_hoa.mp3",
+      "hash": "e15e25664b"
+    },
+    "studio_npc_dao_hoa_vi": {
+      "path": "content/core/audio/vocab/studio_npc_dao_hoa_vi.mp3",
+      "hash": "9b1e6490e4"
+    },
+    "studio_npc_dao_hoa_zh": {
+      "path": "content/core/audio/vocab/studio_npc_dao_hoa_zh.mp3",
+      "hash": "b47691d82e"
+    },
+    "studio_npc_ke_khang": {
+      "path": "content/core/audio/vocab/studio_npc_ke_khang.mp3",
+      "hash": "d1fd37569d"
+    },
+    "studio_npc_ke_khang_vi": {
+      "path": "content/core/audio/vocab/studio_npc_ke_khang_vi.mp3",
+      "hash": "54aaf62ce2"
+    },
+    "studio_npc_ke_khang_zh": {
+      "path": "content/core/audio/vocab/studio_npc_ke_khang_zh.mp3",
+      "hash": "0d04428ace"
+    },
+    "studio_npc_lo_ban": {
+      "path": "content/core/audio/vocab/studio_npc_lo_ban.mp3",
+      "hash": "3fe9185266"
+    },
+    "studio_npc_lo_ban_vi": {
+      "path": "content/core/audio/vocab/studio_npc_lo_ban_vi.mp3",
+      "hash": "a5bd8aa6ff"
+    },
+    "studio_npc_lo_ban_zh": {
+      "path": "content/core/audio/vocab/studio_npc_lo_ban_zh.mp3",
+      "hash": "36cdca16d0"
+    },
+    "studio_npc_ly_bach": {
+      "path": "content/core/audio/vocab/studio_npc_ly_bach.mp3",
+      "hash": "393584eca6"
+    },
+    "studio_npc_ly_bach_vi": {
+      "path": "content/core/audio/vocab/studio_npc_ly_bach_vi.mp3",
+      "hash": "b49fe013c8"
+    },
+    "studio_npc_ly_bach_zh": {
+      "path": "content/core/audio/vocab/studio_npc_ly_bach_zh.mp3",
+      "hash": "39a71a58b4"
+    },
+    "studio_npc_ma_ton": {
+      "path": "content/core/audio/vocab/studio_npc_ma_ton.mp3",
+      "hash": "1ef78bc354"
+    },
+    "studio_npc_ma_ton_vi": {
+      "path": "content/core/audio/vocab/studio_npc_ma_ton_vi.mp3",
+      "hash": "b22cacd5e7"
+    },
+    "studio_npc_ma_ton_zh": {
+      "path": "content/core/audio/vocab/studio_npc_ma_ton_zh.mp3",
+      "hash": "a6632175f3"
+    },
+    "studio_npc_mac_huong": {
+      "path": "content/core/audio/vocab/studio_npc_mac_huong.mp3",
+      "hash": "95f4eb1137"
+    },
+    "studio_npc_mac_huong_vi": {
+      "path": "content/core/audio/vocab/studio_npc_mac_huong_vi.mp3",
+      "hash": "f498d2d4cb"
+    },
+    "studio_npc_mac_huong_zh": {
+      "path": "content/core/audio/vocab/studio_npc_mac_huong_zh.mp3",
+      "hash": "b9ed287ae0"
+    },
+    "studio_npc_nabee": {
+      "path": "content/core/audio/vocab/studio_npc_nabee.mp3",
+      "hash": "c5aadca79c"
+    },
+    "studio_npc_nabee_bi_vi": {
+      "path": "content/core/audio/vocab/studio_npc_nabee_bi_vi.mp3",
+      "hash": "f254b99e04"
+    },
+    "studio_npc_nabee_bi_zh": {
+      "path": "content/core/audio/vocab/studio_npc_nabee_bi_zh.mp3",
+      "hash": "f765d8795c"
+    },
+    "studio_npc_nabee_enc1": {
+      "path": "content/core/audio/vocab/studio_npc_nabee_enc1.mp3",
+      "hash": "1b705b19d3"
+    },
+    "studio_npc_nabee_enc2": {
+      "path": "content/core/audio/vocab/studio_npc_nabee_enc2.mp3",
+      "hash": "b425533245"
+    },
+    "studio_npc_nabee_tip1": {
+      "path": "content/core/audio/vocab/studio_npc_nabee_tip1.mp3",
+      "hash": "cb2285a48a"
+    },
+    "studio_npc_nabee_tip2": {
+      "path": "content/core/audio/vocab/studio_npc_nabee_tip2.mp3",
+      "hash": "9673c8170a"
+    },
+    "studio_npc_nabee_tip3": {
+      "path": "content/core/audio/vocab/studio_npc_nabee_tip3.mp3",
+      "hash": "1d389f7b8b"
+    },
+    "studio_npc_nguyet_anh": {
+      "path": "content/core/audio/vocab/studio_npc_nguyet_anh.mp3",
+      "hash": "789d24befe"
+    },
+    "studio_npc_nguyet_anh_vi": {
+      "path": "content/core/audio/vocab/studio_npc_nguyet_anh_vi.mp3",
+      "hash": "93efa9e5c8"
+    },
+    "studio_npc_nguyet_anh_zh": {
+      "path": "content/core/audio/vocab/studio_npc_nguyet_anh_zh.mp3",
+      "hash": "ef28cfd2f8"
+    },
+    "studio_npc_thanh_loan": {
+      "path": "content/core/audio/vocab/studio_npc_thanh_loan.mp3",
+      "hash": "c54cbbb76c"
+    },
+    "studio_npc_thanh_loan_vi": {
+      "path": "content/core/audio/vocab/studio_npc_thanh_loan_vi.mp3",
+      "hash": "b16ef679ce"
+    },
+    "studio_npc_thanh_loan_zh": {
+      "path": "content/core/audio/vocab/studio_npc_thanh_loan_zh.mp3",
+      "hash": "db82b0ab03"
+    },
+    "studio_npc_thien_co": {
+      "path": "content/core/audio/vocab/studio_npc_thien_co.mp3",
+      "hash": "724af6b65a"
+    },
+    "studio_npc_thien_co_vi": {
+      "path": "content/core/audio/vocab/studio_npc_thien_co_vi.mp3",
+      "hash": "211da8b0dd"
+    },
+    "studio_npc_thien_co_zh": {
+      "path": "content/core/audio/vocab/studio_npc_thien_co_zh.mp3",
+      "hash": "614d590e7f"
+    },
+    "studio_npc_to_dong_pha": {
+      "path": "content/core/audio/vocab/studio_npc_to_dong_pha.mp3",
+      "hash": "5082a02fc4"
+    },
+    "studio_npc_to_dong_pha_vi": {
+      "path": "content/core/audio/vocab/studio_npc_to_dong_pha_vi.mp3",
+      "hash": "e3f45ef29c"
+    },
+    "studio_npc_to_dong_pha_zh": {
+      "path": "content/core/audio/vocab/studio_npc_to_dong_pha_zh.mp3",
+      "hash": "5415e3547b"
+    },
+    "studio_npc_truong_lao": {
+      "path": "content/core/audio/vocab/studio_npc_truong_lao.mp3",
+      "hash": "9c3c0a0cc0"
+    },
+    "studio_npc_truong_lao_vi": {
+      "path": "content/core/audio/vocab/studio_npc_truong_lao_vi.mp3",
+      "hash": "02bd937563"
+    },
+    "studio_npc_truong_lao_zh": {
+      "path": "content/core/audio/vocab/studio_npc_truong_lao_zh.mp3",
+      "hash": "6e73615595"
+    },
+    "studio_pet_baotuhung_vi": {
+      "path": "content/core/audio/vocab/studio_pet_baotuhung_vi.mp3",
+      "hash": "c1301700f6"
+    },
+    "studio_pet_baotuhung_zh": {
+      "path": "content/core/audio/vocab/studio_pet_baotuhung_zh.mp3",
+      "hash": "69fd078374"
+    },
+    "studio_pet_cogiapsu_vi": {
+      "path": "content/core/audio/vocab/studio_pet_cogiapsu_vi.mp3",
+      "hash": "410030b79f"
+    },
+    "studio_pet_cogiapsu_zh": {
+      "path": "content/core/audio/vocab/studio_pet_cogiapsu_zh.mp3",
+      "hash": "4e02f2a9b4"
+    },
+    "studio_pet_holydenlong_vi": {
+      "path": "content/core/audio/vocab/studio_pet_holydenlong_vi.mp3",
+      "hash": "31f7bf24e9"
+    },
+    "studio_pet_holydenlong_zh": {
+      "path": "content/core/audio/vocab/studio_pet_holydenlong_zh.mp3",
+      "hash": "575138e850"
+    },
+    "studio_pet_maclong_vi": {
+      "path": "content/core/audio/vocab/studio_pet_maclong_vi.mp3",
+      "hash": "857994bf37"
+    },
+    "studio_pet_maclong_zh": {
+      "path": "content/core/audio/vocab/studio_pet_maclong_zh.mp3",
+      "hash": "098a2e498e"
+    },
+    "studio_pet_tienhactruc_vi": {
+      "path": "content/core/audio/vocab/studio_pet_tienhactruc_vi.mp3",
+      "hash": "daa412e0e3"
+    },
+    "studio_pet_tienhactruc_zh": {
+      "path": "content/core/audio/vocab/studio_pet_tienhactruc_zh.mp3",
+      "hash": "e1fdb843a3"
+    },
+    "studio_tour_auth": {
+      "path": "content/core/audio/vocab/studio_tour_auth.mp3",
+      "hash": "b14b497c75"
+    },
+    "studio_tour_chat": {
+      "path": "content/core/audio/vocab/studio_tour_chat.mp3",
+      "hash": "6dd2049c14"
+    },
+    "studio_tour_done": {
+      "path": "content/core/audio/vocab/studio_tour_done.mp3",
+      "hash": "f7933ad415"
+    },
+    "studio_tour_evo": {
+      "path": "content/core/audio/vocab/studio_tour_evo.mp3",
+      "hash": "f0f1404dc1"
+    },
+    "studio_tour_lb": {
+      "path": "content/core/audio/vocab/studio_tour_lb.mp3",
+      "hash": "59ce27c64a"
+    },
+    "studio_tour_prologue_intro": {
+      "path": "content/core/audio/vocab/studio_tour_prologue_intro.mp3",
+      "hash": "8bb8180ab6"
+    },
+    "studio_tour_prologue_select": {
+      "path": "content/core/audio/vocab/studio_tour_prologue_select.mp3",
+      "hash": "36416591a6"
+    },
+    "studio_tour_step1": {
+      "path": "content/core/audio/vocab/studio_tour_step1.mp3",
+      "hash": "eb163b747b"
+    },
+    "studio_tour_step2": {
+      "path": "content/core/audio/vocab/studio_tour_step2.mp3",
+      "hash": "30c54f105b"
+    },
+    "studio_tour_step3": {
+      "path": "content/core/audio/vocab/studio_tour_step3.mp3",
+      "hash": "4913e61c92"
+    },
+    "studio_tour_step4": {
+      "path": "content/core/audio/vocab/studio_tour_step4.mp3",
+      "hash": "bd532f8d9b"
+    },
+    "studio_tour_step5": {
+      "path": "content/core/audio/vocab/studio_tour_step5.mp3",
+      "hash": "2933a53bb2"
+    },
+    "studio_tour_step6": {
+      "path": "content/core/audio/vocab/studio_tour_step6.mp3",
+      "hash": "47a10c1614"
+    },
+    "studio_tour_step7": {
+      "path": "content/core/audio/vocab/studio_tour_step7.mp3",
+      "hash": "c0fae19145"
+    },
+    "w_hsk1_ai": {
+      "path": "content/core/audio/vocab/w_hsk1_ai.mp3",
+      "hash": "9695eeb487"
+    },
+    "w_hsk1_ai_short": {
+      "path": "content/core/audio/vocab/w_hsk1_ai_short.mp3",
+      "hash": "303450fd4f"
+    },
+    "w_hsk1_ba": {
+      "path": "content/core/audio/vocab/w_hsk1_ba.mp3",
+      "hash": "269538fa87"
+    },
+    "w_hsk1_ba_2": {
+      "path": "content/core/audio/vocab/w_hsk1_ba_2.mp3",
+      "hash": "588805ef00"
+    },
+    "w_hsk1_baba": {
+      "path": "content/core/audio/vocab/w_hsk1_baba.mp3",
+      "hash": "5f950bc3dd"
+    },
+    "w_hsk1_bai": {
+      "path": "content/core/audio/vocab/w_hsk1_bai.mp3",
+      "hash": "87671376b8"
+    },
+    "w_hsk1_bai_white": {
+      "path": "content/core/audio/vocab/w_hsk1_bai_white.mp3",
+      "hash": "d798d84635"
+    },
+    "w_hsk1_ban": {
+      "path": "content/core/audio/vocab/w_hsk1_ban.mp3",
+      "hash": "06bd6a2606"
+    },
+    "w_hsk1_bangzhu": {
+      "path": "content/core/audio/vocab/w_hsk1_bangzhu.mp3",
+      "hash": "bd97940ed1"
+    },
+    "w_hsk1_baozi": {
+      "path": "content/core/audio/vocab/w_hsk1_baozi.mp3",
+      "hash": "a5ef7e597f"
+    },
+    "w_hsk1_beijing": {
+      "path": "content/core/audio/vocab/w_hsk1_beijing.mp3",
+      "hash": "858bf486f7"
+    },
+    "w_hsk1_beizi": {
+      "path": "content/core/audio/vocab/w_hsk1_beizi.mp3",
+      "hash": "95811a2167"
+    },
+    "w_hsk1_ben": {
+      "path": "content/core/audio/vocab/w_hsk1_ben.mp3",
+      "hash": "c9ffcb868f"
+    },
+    "w_hsk1_bieren": {
+      "path": "content/core/audio/vocab/w_hsk1_bieren.mp3",
+      "hash": "819d18ada4"
+    },
+    "w_hsk1_bingren": {
+      "path": "content/core/audio/vocab/w_hsk1_bingren.mp3",
+      "hash": "b96f68e84c"
+    },
+    "w_hsk1_bu": {
+      "path": "content/core/audio/vocab/w_hsk1_bu.mp3",
+      "hash": "92da8d61c3"
+    },
+    "w_hsk1_buhaoyisi": {
+      "path": "content/core/audio/vocab/w_hsk1_buhaoyisi.mp3",
+      "hash": "bc23c7bb87"
+    },
+    "w_hsk1_bukeqi": {
+      "path": "content/core/audio/vocab/w_hsk1_bukeqi.mp3",
+      "hash": "1bc61f17ab"
+    },
+    "w_hsk1_cai": {
+      "path": "content/core/audio/vocab/w_hsk1_cai.mp3",
+      "hash": "236ba99933"
+    },
+    "w_hsk1_cai_2": {
+      "path": "content/core/audio/vocab/w_hsk1_cai_2.mp3",
+      "hash": "8c29eaa1e5"
+    },
+    "w_hsk1_canting": {
+      "path": "content/core/audio/vocab/w_hsk1_canting.mp3",
+      "hash": "673a3f48ab"
+    },
+    "w_hsk1_cha": {
+      "path": "content/core/audio/vocab/w_hsk1_cha.mp3",
+      "hash": "46ffc3d7bf"
+    },
+    "w_hsk1_chang": {
+      "path": "content/core/audio/vocab/w_hsk1_chang.mp3",
+      "hash": "cd3448dc16"
+    },
+    "w_hsk1_changge": {
+      "path": "content/core/audio/vocab/w_hsk1_changge.mp3",
+      "hash": "59a0ed5b00"
+    },
+    "w_hsk1_chaoshi": {
+      "path": "content/core/audio/vocab/w_hsk1_chaoshi.mp3",
+      "hash": "6c40da9b7e"
+    },
+    "w_hsk1_che": {
+      "path": "content/core/audio/vocab/w_hsk1_che.mp3",
+      "hash": "e8633958c2"
+    },
+    "w_hsk1_chezhan": {
+      "path": "content/core/audio/vocab/w_hsk1_chezhan.mp3",
+      "hash": "5141a59352"
+    },
+    "w_hsk1_chi": {
+      "path": "content/core/audio/vocab/w_hsk1_chi.mp3",
+      "hash": "bb69f6d438"
+    },
+    "w_hsk1_chu": {
+      "path": "content/core/audio/vocab/w_hsk1_chu.mp3",
+      "hash": "b46ea797f1"
+    },
+    "w_hsk1_chuan": {
+      "path": "content/core/audio/vocab/w_hsk1_chuan.mp3",
+      "hash": "ede3904468"
+    },
+    "w_hsk1_chuzu": {
+      "path": "content/core/audio/vocab/w_hsk1_chuzu.mp3",
+      "hash": "37f89347f2"
+    },
+    "w_hsk1_ci": {
+      "path": "content/core/audio/vocab/w_hsk1_ci.mp3",
+      "hash": "e7136378d4"
+    },
+    "w_hsk1_cuo": {
+      "path": "content/core/audio/vocab/w_hsk1_cuo.mp3",
+      "hash": "89983e2d18"
+    },
+    "w_hsk1_da": {
+      "path": "content/core/audio/vocab/w_hsk1_da.mp3",
+      "hash": "21b795c2fa"
+    },
+    "w_hsk1_dadianhua": {
+      "path": "content/core/audio/vocab/w_hsk1_dadianhua.mp3",
+      "hash": "0bd2dc68a6"
+    },
+    "w_hsk1_dajia": {
+      "path": "content/core/audio/vocab/w_hsk1_dajia.mp3",
+      "hash": "adfcfb6aae"
+    },
+    "w_hsk1_danshi": {
+      "path": "content/core/audio/vocab/w_hsk1_danshi.mp3",
+      "hash": "10124c7d13"
+    },
+    "w_hsk1_dao": {
+      "path": "content/core/audio/vocab/w_hsk1_dao.mp3",
+      "hash": "b0174a3af1"
+    },
+    "w_hsk1_de": {
+      "path": "content/core/audio/vocab/w_hsk1_de.mp3",
+      "hash": "49bb905277"
+    },
+    "w_hsk1_deng": {
+      "path": "content/core/audio/vocab/w_hsk1_deng.mp3",
+      "hash": "710b946c4c"
+    },
+    "w_hsk1_di": {
+      "path": "content/core/audio/vocab/w_hsk1_di.mp3",
+      "hash": "622a770788"
+    },
+    "w_hsk1_dian": {
+      "path": "content/core/audio/vocab/w_hsk1_dian.mp3",
+      "hash": "90f77936a5"
+    },
+    "w_hsk1_dian_time": {
+      "path": "content/core/audio/vocab/w_hsk1_dian_time.mp3",
+      "hash": "d61004439e"
+    },
+    "w_hsk1_diannao": {
+      "path": "content/core/audio/vocab/w_hsk1_diannao.mp3",
+      "hash": "f1118898da"
+    },
+    "w_hsk1_dianshi": {
+      "path": "content/core/audio/vocab/w_hsk1_dianshi.mp3",
+      "hash": "b406f3529c"
+    },
+    "w_hsk1_dianying": {
+      "path": "content/core/audio/vocab/w_hsk1_dianying.mp3",
+      "hash": "d49827007d"
+    },
+    "w_hsk1_didi": {
+      "path": "content/core/audio/vocab/w_hsk1_didi.mp3",
+      "hash": "fd0dc61b89"
+    },
+    "w_hsk1_dongxi": {
+      "path": "content/core/audio/vocab/w_hsk1_dongxi.mp3",
+      "hash": "f9b38bea2e"
+    },
+    "w_hsk1_dou": {
+      "path": "content/core/audio/vocab/w_hsk1_dou.mp3",
+      "hash": "9784d60872"
+    },
+    "w_hsk1_du": {
+      "path": "content/core/audio/vocab/w_hsk1_du.mp3",
+      "hash": "8846651310"
+    },
+    "w_hsk1_duan": {
+      "path": "content/core/audio/vocab/w_hsk1_duan.mp3",
+      "hash": "8fda110c01"
+    },
+    "w_hsk1_dui": {
+      "path": "content/core/audio/vocab/w_hsk1_dui.mp3",
+      "hash": "89916b77a8"
+    },
+    "w_hsk1_duibuqi": {
+      "path": "content/core/audio/vocab/w_hsk1_duibuqi.mp3",
+      "hash": "7d7247f64f"
+    },
+    "w_hsk1_duo": {
+      "path": "content/core/audio/vocab/w_hsk1_duo.mp3",
+      "hash": "a1468012e6"
+    },
+    "w_hsk1_duoshao": {
+      "path": "content/core/audio/vocab/w_hsk1_duoshao.mp3",
+      "hash": "9b99e63bec"
+    },
+    "w_hsk1_er": {
+      "path": "content/core/audio/vocab/w_hsk1_er.mp3",
+      "hash": "801f9a8f46"
+    },
+    "w_hsk1_erzi": {
+      "path": "content/core/audio/vocab/w_hsk1_erzi.mp3",
+      "hash": "7b73aae820"
+    },
+    "w_hsk1_fandian": {
+      "path": "content/core/audio/vocab/w_hsk1_fandian.mp3",
+      "hash": "3128732b77"
+    },
+    "w_hsk1_fang": {
+      "path": "content/core/audio/vocab/w_hsk1_fang.mp3",
+      "hash": "aba7202253"
+    },
+    "w_hsk1_fangjian": {
+      "path": "content/core/audio/vocab/w_hsk1_fangjian.mp3",
+      "hash": "151585c0e4"
+    },
+    "w_hsk1_fanguan": {
+      "path": "content/core/audio/vocab/w_hsk1_fanguan.mp3",
+      "hash": "d83bc9478a"
+    },
+    "w_hsk1_feichang": {
+      "path": "content/core/audio/vocab/w_hsk1_feichang.mp3",
+      "hash": "68f7de9ca6"
+    },
+    "w_hsk1_feiji": {
+      "path": "content/core/audio/vocab/w_hsk1_feiji.mp3",
+      "hash": "fbd45edc32"
+    },
+    "w_hsk1_feng": {
+      "path": "content/core/audio/vocab/w_hsk1_feng.mp3",
+      "hash": "d264bb25db"
+    },
+    "w_hsk1_fenzhong": {
+      "path": "content/core/audio/vocab/w_hsk1_fenzhong.mp3",
+      "hash": "4b4bdfc0c7"
+    },
+    "w_hsk1_gao": {
+      "path": "content/core/audio/vocab/w_hsk1_gao.mp3",
+      "hash": "c173144a3f"
+    },
+    "w_hsk1_gaosu": {
+      "path": "content/core/audio/vocab/w_hsk1_gaosu.mp3",
+      "hash": "04fd302fd3"
+    },
+    "w_hsk1_gaoxing": {
+      "path": "content/core/audio/vocab/w_hsk1_gaoxing.mp3",
+      "hash": "b1bee349fc"
+    },
+    "w_hsk1_ge": {
+      "path": "content/core/audio/vocab/w_hsk1_ge.mp3",
+      "hash": "758f6f3a05"
+    },
+    "w_hsk1_gege": {
+      "path": "content/core/audio/vocab/w_hsk1_gege.mp3",
+      "hash": "afb15d7c9c"
+    },
+    "w_hsk1_gei": {
+      "path": "content/core/audio/vocab/w_hsk1_gei.mp3",
+      "hash": "72734e9bdc"
+    },
+    "w_hsk1_gongren": {
+      "path": "content/core/audio/vocab/w_hsk1_gongren.mp3",
+      "hash": "0d1cfe7504"
+    },
+    "w_hsk1_gongsi": {
+      "path": "content/core/audio/vocab/w_hsk1_gongsi.mp3",
+      "hash": "72a21c5ffa"
+    },
+    "w_hsk1_gongyuan": {
+      "path": "content/core/audio/vocab/w_hsk1_gongyuan.mp3",
+      "hash": "4126825c57"
+    },
+    "w_hsk1_gongzuo": {
+      "path": "content/core/audio/vocab/w_hsk1_gongzuo.mp3",
+      "hash": "a45b7070fa"
+    },
+    "w_hsk1_gou": {
+      "path": "content/core/audio/vocab/w_hsk1_gou.mp3",
+      "hash": "207c5fb7fa"
+    },
+    "w_hsk1_gui": {
+      "path": "content/core/audio/vocab/w_hsk1_gui.mp3",
+      "hash": "456f8355c1"
+    },
+    "w_hsk1_guo": {
+      "path": "content/core/audio/vocab/w_hsk1_guo.mp3",
+      "hash": "8dbda9a7d0"
+    },
+    "w_hsk1_guo_pass": {
+      "path": "content/core/audio/vocab/w_hsk1_guo_pass.mp3",
+      "hash": "45fa853800"
+    },
+    "w_hsk1_hai": {
+      "path": "content/core/audio/vocab/w_hsk1_hai.mp3",
+      "hash": "b9912550fe"
+    },
+    "w_hsk1_haizi": {
+      "path": "content/core/audio/vocab/w_hsk1_haizi.mp3",
+      "hash": "1f358fdfb9"
+    },
+    "w_hsk1_hanyu": {
+      "path": "content/core/audio/vocab/w_hsk1_hanyu.mp3",
+      "hash": "e7f94ad86b"
+    },
+    "w_hsk1_hao": {
+      "path": "content/core/audio/vocab/w_hsk1_hao.mp3",
+      "hash": "dd37bea28a"
+    },
+    "w_hsk1_hao_date": {
+      "path": "content/core/audio/vocab/w_hsk1_hao_date.mp3",
+      "hash": "566b2b72bb"
+    },
+    "w_hsk1_haochi": {
+      "path": "content/core/audio/vocab/w_hsk1_haochi.mp3",
+      "hash": "2922eb464d"
+    },
+    "w_hsk1_he": {
+      "path": "content/core/audio/vocab/w_hsk1_he.mp3",
+      "hash": "83abbad4cf"
+    },
+    "w_hsk1_he_and": {
+      "path": "content/core/audio/vocab/w_hsk1_he_and.mp3",
+      "hash": "7abd536495"
+    },
+    "w_hsk1_hei": {
+      "path": "content/core/audio/vocab/w_hsk1_hei.mp3",
+      "hash": "4640ed9e81"
+    },
+    "w_hsk1_hen": {
+      "path": "content/core/audio/vocab/w_hsk1_hen.mp3",
+      "hash": "7cf73f559d"
+    },
+    "w_hsk1_hong": {
+      "path": "content/core/audio/vocab/w_hsk1_hong.mp3",
+      "hash": "b3941a939d"
+    },
+    "w_hsk1_houmian": {
+      "path": "content/core/audio/vocab/w_hsk1_houmian.mp3",
+      "hash": "15cfc9f701"
+    },
+    "w_hsk1_huang": {
+      "path": "content/core/audio/vocab/w_hsk1_huang.mp3",
+      "hash": "5e7be3b290"
+    },
+    "w_hsk1_hui_can": {
+      "path": "content/core/audio/vocab/w_hsk1_hui_can.mp3",
+      "hash": "0ab4aa2ac7"
+    },
+    "w_hsk1_hui_ret": {
+      "path": "content/core/audio/vocab/w_hsk1_hui_ret.mp3",
+      "hash": "695ecef26c"
+    },
+    "w_hsk1_huida": {
+      "path": "content/core/audio/vocab/w_hsk1_huida.mp3",
+      "hash": "818134c674"
+    },
+    "w_hsk1_huo": {
+      "path": "content/core/audio/vocab/w_hsk1_huo.mp3",
+      "hash": "6706d9d88e"
+    },
+    "w_hsk1_huoche": {
+      "path": "content/core/audio/vocab/w_hsk1_huoche.mp3",
+      "hash": "dbe5c98c4c"
+    },
+    "w_hsk1_huochezhan": {
+      "path": "content/core/audio/vocab/w_hsk1_huochezhan.mp3",
+      "hash": "e9f5f92819"
+    },
+    "w_hsk1_ji": {
+      "path": "content/core/audio/vocab/w_hsk1_ji.mp3",
+      "hash": "2da965c028"
+    },
+    "w_hsk1_jia": {
+      "path": "content/core/audio/vocab/w_hsk1_jia.mp3",
+      "hash": "f0c5366bfc"
+    },
+    "w_hsk1_jian": {
+      "path": "content/core/audio/vocab/w_hsk1_jian.mp3",
+      "hash": "9f7791e0d7"
+    },
+    "w_hsk1_jiao": {
+      "path": "content/core/audio/vocab/w_hsk1_jiao.mp3",
+      "hash": "1534226980"
+    },
+    "w_hsk1_jiaoshi": {
+      "path": "content/core/audio/vocab/w_hsk1_jiaoshi.mp3",
+      "hash": "8ad162203e"
+    },
+    "w_hsk1_jiaozi": {
+      "path": "content/core/audio/vocab/w_hsk1_jiaozi.mp3",
+      "hash": "c2299ff658"
+    },
+    "w_hsk1_jiaren": {
+      "path": "content/core/audio/vocab/w_hsk1_jiaren.mp3",
+      "hash": "8b1ce725f5"
+    },
+    "w_hsk1_jichang": {
+      "path": "content/core/audio/vocab/w_hsk1_jichang.mp3",
+      "hash": "c43ee4d2ee"
+    },
+    "w_hsk1_jichengche": {
+      "path": "content/core/audio/vocab/w_hsk1_jichengche.mp3",
+      "hash": "cbbd0dab96"
+    },
+    "w_hsk1_jidan": {
+      "path": "content/core/audio/vocab/w_hsk1_jidan.mp3",
+      "hash": "86e789fed1"
+    },
+    "w_hsk1_jiejie": {
+      "path": "content/core/audio/vocab/w_hsk1_jiejie.mp3",
+      "hash": "3ab252b766"
+    },
+    "w_hsk1_jieshu": {
+      "path": "content/core/audio/vocab/w_hsk1_jieshu.mp3",
+      "hash": "419b44bb33"
+    },
+    "w_hsk1_jin": {
+      "path": "content/core/audio/vocab/w_hsk1_jin.mp3",
+      "hash": "02945ad285"
+    },
+    "w_hsk1_jin_near": {
+      "path": "content/core/audio/vocab/w_hsk1_jin_near.mp3",
+      "hash": "fb7517e3b9"
+    },
+    "w_hsk1_jinnian": {
+      "path": "content/core/audio/vocab/w_hsk1_jinnian.mp3",
+      "hash": "87f83c58b7"
+    },
+    "w_hsk1_jintian": {
+      "path": "content/core/audio/vocab/w_hsk1_jintian.mp3",
+      "hash": "648573a0ae"
+    },
+    "w_hsk1_jiu": {
+      "path": "content/core/audio/vocab/w_hsk1_jiu.mp3",
+      "hash": "0e486f43c6"
+    },
+    "w_hsk1_jiu_old": {
+      "path": "content/core/audio/vocab/w_hsk1_jiu_old.mp3",
+      "hash": "7f40942d55"
+    },
+    "w_hsk1_jiu_then": {
+      "path": "content/core/audio/vocab/w_hsk1_jiu_then.mp3",
+      "hash": "d5f5738ef8"
+    },
+    "w_hsk1_juede": {
+      "path": "content/core/audio/vocab/w_hsk1_juede.mp3",
+      "hash": "62005b08b0"
+    },
+    "w_hsk1_kafei": {
+      "path": "content/core/audio/vocab/w_hsk1_kafei.mp3",
+      "hash": "5de923a94b"
+    },
+    "w_hsk1_kai": {
+      "path": "content/core/audio/vocab/w_hsk1_kai.mp3",
+      "hash": "e781da8a90"
+    },
+    "w_hsk1_kaishi": {
+      "path": "content/core/audio/vocab/w_hsk1_kaishi.mp3",
+      "hash": "d28263eb34"
+    },
+    "w_hsk1_kan": {
+      "path": "content/core/audio/vocab/w_hsk1_kan.mp3",
+      "hash": "3e6d9ee311"
+    },
+    "w_hsk1_kanjian": {
+      "path": "content/core/audio/vocab/w_hsk1_kanjian.mp3",
+      "hash": "08c2baa449"
+    },
+    "w_hsk1_kou": {
+      "path": "content/core/audio/vocab/w_hsk1_kou.mp3",
+      "hash": "890a88fd9e"
+    },
+    "w_hsk1_kuai": {
+      "path": "content/core/audio/vocab/w_hsk1_kuai.mp3",
+      "hash": "f88e13f495"
+    },
+    "w_hsk1_kuai_fast": {
+      "path": "content/core/audio/vocab/w_hsk1_kuai_fast.mp3",
+      "hash": "34d5ddc163"
+    },
+    "w_hsk1_kuaile": {
+      "path": "content/core/audio/vocab/w_hsk1_kuaile.mp3",
+      "hash": "def9c6c61e"
+    },
+    "w_hsk1_lai": {
+      "path": "content/core/audio/vocab/w_hsk1_lai.mp3",
+      "hash": "e40154bcc4"
+    },
+    "w_hsk1_lan": {
+      "path": "content/core/audio/vocab/w_hsk1_lan.mp3",
+      "hash": "f052721993"
+    },
+    "w_hsk1_laoshi": {
+      "path": "content/core/audio/vocab/w_hsk1_laoshi.mp3",
+      "hash": "b55c0f7bbc"
+    },
+    "w_hsk1_le": {
+      "path": "content/core/audio/vocab/w_hsk1_le.mp3",
+      "hash": "75a964aa45"
+    },
+    "w_hsk1_lei": {
+      "path": "content/core/audio/vocab/w_hsk1_lei.mp3",
+      "hash": "25f1702c0b"
+    },
+    "w_hsk1_leng": {
+      "path": "content/core/audio/vocab/w_hsk1_leng.mp3",
+      "hash": "3e959044f0"
+    },
+    "w_hsk1_li_in": {
+      "path": "content/core/audio/vocab/w_hsk1_li_in.mp3",
+      "hash": "4211c066b8"
+    },
+    "w_hsk1_liang": {
+      "path": "content/core/audio/vocab/w_hsk1_liang.mp3",
+      "hash": "4875bba38f"
+    },
+    "w_hsk1_limian": {
+      "path": "content/core/audio/vocab/w_hsk1_limian.mp3",
+      "hash": "8387b86dc2"
+    },
+    "w_hsk1_ling": {
+      "path": "content/core/audio/vocab/w_hsk1_ling.mp3",
+      "hash": "825667c66c"
+    },
+    "w_hsk1_liu": {
+      "path": "content/core/audio/vocab/w_hsk1_liu.mp3",
+      "hash": "16466fb959"
+    },
+    "w_hsk1_lu": {
+      "path": "content/core/audio/vocab/w_hsk1_lu.mp3",
+      "hash": "7111c395b9"
+    },
+    "w_hsk1_ma": {
+      "path": "content/core/audio/vocab/w_hsk1_ma.mp3",
+      "hash": "31445864a0"
+    },
+    "w_hsk1_ma_q": {
+      "path": "content/core/audio/vocab/w_hsk1_ma_q.mp3",
+      "hash": "313e636185"
+    },
+    "w_hsk1_mai": {
+      "path": "content/core/audio/vocab/w_hsk1_mai.mp3",
+      "hash": "a83f98d5a0"
+    },
+    "w_hsk1_mai_sell": {
+      "path": "content/core/audio/vocab/w_hsk1_mai_sell.mp3",
+      "hash": "98fa956ae1"
+    },
+    "w_hsk1_mama": {
+      "path": "content/core/audio/vocab/w_hsk1_mama.mp3",
+      "hash": "a55e0831d1"
+    },
+    "w_hsk1_man": {
+      "path": "content/core/audio/vocab/w_hsk1_man.mp3",
+      "hash": "fde37ac3b3"
+    },
+    "w_hsk1_mang": {
+      "path": "content/core/audio/vocab/w_hsk1_mang.mp3",
+      "hash": "1f91719f97"
+    },
+    "w_hsk1_mao": {
+      "path": "content/core/audio/vocab/w_hsk1_mao.mp3",
+      "hash": "a2cb83ad45"
+    },
+    "w_hsk1_mei": {
+      "path": "content/core/audio/vocab/w_hsk1_mei.mp3",
+      "hash": "c725edc6b5"
+    },
+    "w_hsk1_meiguanxi": {
+      "path": "content/core/audio/vocab/w_hsk1_meiguanxi.mp3",
+      "hash": "00576a0dcc"
+    },
+    "w_hsk1_meimei": {
+      "path": "content/core/audio/vocab/w_hsk1_meimei.mp3",
+      "hash": "5084cce200"
+    },
+    "w_hsk1_meitian": {
+      "path": "content/core/audio/vocab/w_hsk1_meitian.mp3",
+      "hash": "47258c222f"
+    },
+    "w_hsk1_meiyou": {
+      "path": "content/core/audio/vocab/w_hsk1_meiyou.mp3",
+      "hash": "49244c8124"
+    },
+    "w_hsk1_men": {
+      "path": "content/core/audio/vocab/w_hsk1_men.mp3",
+      "hash": "6352aab19a"
+    },
+    "w_hsk1_men_pl": {
+      "path": "content/core/audio/vocab/w_hsk1_men_pl.mp3",
+      "hash": "ff8a04d0fb"
+    },
+    "w_hsk1_mianbao": {
+      "path": "content/core/audio/vocab/w_hsk1_mianbao.mp3",
+      "hash": "16dec77ed9"
+    },
+    "w_hsk1_miantiao": {
+      "path": "content/core/audio/vocab/w_hsk1_miantiao.mp3",
+      "hash": "bc3237fabb"
+    },
+    "w_hsk1_mifan": {
+      "path": "content/core/audio/vocab/w_hsk1_mifan.mp3",
+      "hash": "77e6a12996"
+    },
+    "w_hsk1_ming": {
+      "path": "content/core/audio/vocab/w_hsk1_ming.mp3",
+      "hash": "aa3f272cc0"
+    },
+    "w_hsk1_mingnian": {
+      "path": "content/core/audio/vocab/w_hsk1_mingnian.mp3",
+      "hash": "5772ed78df"
+    },
+    "w_hsk1_mingtian": {
+      "path": "content/core/audio/vocab/w_hsk1_mingtian.mp3",
+      "hash": "89edb38258"
+    },
+    "w_hsk1_mingzi": {
+      "path": "content/core/audio/vocab/w_hsk1_mingzi.mp3",
+      "hash": "8007c95dd9"
+    },
+    "w_hsk1_mu": {
+      "path": "content/core/audio/vocab/w_hsk1_mu.mp3",
+      "hash": "5107daec98"
+    },
+    "w_hsk1_mu_eye": {
+      "path": "content/core/audio/vocab/w_hsk1_mu_eye.mp3",
+      "hash": "e4386c2cf0"
+    },
+    "w_hsk1_na": {
+      "path": "content/core/audio/vocab/w_hsk1_na.mp3",
+      "hash": "9f880bfff3"
+    },
+    "w_hsk1_na_q": {
+      "path": "content/core/audio/vocab/w_hsk1_na_q.mp3",
+      "hash": "ce584edd56"
+    },
+    "w_hsk1_na_that": {
+      "path": "content/core/audio/vocab/w_hsk1_na_that.mp3",
+      "hash": "946056cf1f"
+    },
+    "w_hsk1_nainai": {
+      "path": "content/core/audio/vocab/w_hsk1_nainai.mp3",
+      "hash": "f8e8c66b24"
+    },
+    "w_hsk1_nali": {
+      "path": "content/core/audio/vocab/w_hsk1_nali.mp3",
+      "hash": "302b46793d"
+    },
+    "w_hsk1_nan": {
+      "path": "content/core/audio/vocab/w_hsk1_nan.mp3",
+      "hash": "419896d014"
+    },
+    "w_hsk1_nan_hard": {
+      "path": "content/core/audio/vocab/w_hsk1_nan_hard.mp3",
+      "hash": "20ffc747ab"
+    },
+    "w_hsk1_nanpengyou": {
+      "path": "content/core/audio/vocab/w_hsk1_nanpengyou.mp3",
+      "hash": "ee73f07d8a"
+    },
+    "w_hsk1_nar": {
+      "path": "content/core/audio/vocab/w_hsk1_nar.mp3",
+      "hash": "bc4f7fe637"
+    },
+    "w_hsk1_ne": {
+      "path": "content/core/audio/vocab/w_hsk1_ne.mp3",
+      "hash": "0b8d4bd0e8"
+    },
+    "w_hsk1_neng": {
+      "path": "content/core/audio/vocab/w_hsk1_neng.mp3",
+      "hash": "2f1b839c08"
+    },
+    "w_hsk1_ni": {
+      "path": "content/core/audio/vocab/w_hsk1_ni.mp3",
+      "hash": "a3015f8c9a"
+    },
+    "w_hsk1_nian": {
+      "path": "content/core/audio/vocab/w_hsk1_nian.mp3",
+      "hash": "1d5414706d"
+    },
+    "w_hsk1_niunai": {
+      "path": "content/core/audio/vocab/w_hsk1_niunai.mp3",
+      "hash": "0ba61b2f6b"
+    },
+    "w_hsk1_nv": {
+      "path": "content/core/audio/vocab/w_hsk1_nv.mp3",
+      "hash": "b8dfb46b6e"
+    },
+    "w_hsk1_nver": {
+      "path": "content/core/audio/vocab/w_hsk1_nver.mp3",
+      "hash": "9330aad1b5"
+    },
+    "w_hsk1_nvpengyou": {
+      "path": "content/core/audio/vocab/w_hsk1_nvpengyou.mp3",
+      "hash": "df9d113241"
+    },
+    "w_hsk1_pangbian": {
+      "path": "content/core/audio/vocab/w_hsk1_pangbian.mp3",
+      "hash": "167f48516c"
+    },
+    "w_hsk1_pao": {
+      "path": "content/core/audio/vocab/w_hsk1_pao.mp3",
+      "hash": "29b6f317ed"
+    },
+    "w_hsk1_pengyou": {
+      "path": "content/core/audio/vocab/w_hsk1_pengyou.mp3",
+      "hash": "56b0e74d2e"
+    },
+    "w_hsk1_pianyi": {
+      "path": "content/core/audio/vocab/w_hsk1_pianyi.mp3",
+      "hash": "cd28c4189d"
+    },
+    "w_hsk1_piao": {
+      "path": "content/core/audio/vocab/w_hsk1_piao.mp3",
+      "hash": "d523c5a27a"
+    },
+    "w_hsk1_piaoliang": {
+      "path": "content/core/audio/vocab/w_hsk1_piaoliang.mp3",
+      "hash": "fd2161107c"
+    },
+    "w_hsk1_pingguo": {
+      "path": "content/core/audio/vocab/w_hsk1_pingguo.mp3",
+      "hash": "ca08601d20"
+    },
+    "w_hsk1_qi": {
+      "path": "content/core/audio/vocab/w_hsk1_qi.mp3",
+      "hash": "c16c6fa224"
+    },
+    "w_hsk1_qian": {
+      "path": "content/core/audio/vocab/w_hsk1_qian.mp3",
+      "hash": "a34ab34f06"
+    },
+    "w_hsk1_qian_thousand": {
+      "path": "content/core/audio/vocab/w_hsk1_qian_thousand.mp3",
+      "hash": "1b0e387e0e"
+    },
+    "w_hsk1_qianmian": {
+      "path": "content/core/audio/vocab/w_hsk1_qianmian.mp3",
+      "hash": "3ca7c6d209"
+    },
+    "w_hsk1_qing": {
+      "path": "content/core/audio/vocab/w_hsk1_qing.mp3",
+      "hash": "fc3fa78b76"
+    },
+    "w_hsk1_qingwen": {
+      "path": "content/core/audio/vocab/w_hsk1_qingwen.mp3",
+      "hash": "503e7b5178"
+    },
+    "w_hsk1_qu": {
+      "path": "content/core/audio/vocab/w_hsk1_qu.mp3",
+      "hash": "d5d3eab1fb"
+    },
+    "w_hsk1_qunian": {
+      "path": "content/core/audio/vocab/w_hsk1_qunian.mp3",
+      "hash": "c4621e3a6a"
+    },
+    "w_hsk1_re": {
+      "path": "content/core/audio/vocab/w_hsk1_re.mp3",
+      "hash": "3253cdadac"
+    },
+    "w_hsk1_ren": {
+      "path": "content/core/audio/vocab/w_hsk1_ren.mp3",
+      "hash": "a60c72ff32"
+    },
+    "w_hsk1_renshi": {
+      "path": "content/core/audio/vocab/w_hsk1_renshi.mp3",
+      "hash": "29ce6ee087"
+    },
+    "w_hsk1_ri": {
+      "path": "content/core/audio/vocab/w_hsk1_ri.mp3",
+      "hash": "41095180d4"
+    },
+    "w_hsk1_rongyi": {
+      "path": "content/core/audio/vocab/w_hsk1_rongyi.mp3",
+      "hash": "6d47d3033a"
+    },
+    "w_hsk1_rou": {
+      "path": "content/core/audio/vocab/w_hsk1_rou.mp3",
+      "hash": "8cbf690787"
+    },
+    "w_hsk1_san": {
+      "path": "content/core/audio/vocab/w_hsk1_san.mp3",
+      "hash": "76b51df2bb"
+    },
+    "w_hsk1_sen": {
+      "path": "content/core/audio/vocab/w_hsk1_sen.mp3",
+      "hash": "efc8595599"
+    },
+    "w_hsk1_shan": {
+      "path": "content/core/audio/vocab/w_hsk1_shan.mp3",
+      "hash": "f4a538cec5"
+    },
+    "w_hsk1_shang": {
+      "path": "content/core/audio/vocab/w_hsk1_shang.mp3",
+      "hash": "e87af121d0"
+    },
+    "w_hsk1_shangban": {
+      "path": "content/core/audio/vocab/w_hsk1_shangban.mp3",
+      "hash": "12403fb5d8"
+    },
+    "w_hsk1_shangbian": {
+      "path": "content/core/audio/vocab/w_hsk1_shangbian.mp3",
+      "hash": "27c6e80a8a"
+    },
+    "w_hsk1_shangdian": {
+      "path": "content/core/audio/vocab/w_hsk1_shangdian.mp3",
+      "hash": "bf9eac2d2d"
+    },
+    "w_hsk1_shangke": {
+      "path": "content/core/audio/vocab/w_hsk1_shangke.mp3",
+      "hash": "414bec7cb9"
+    },
+    "w_hsk1_shangwu": {
+      "path": "content/core/audio/vocab/w_hsk1_shangwu.mp3",
+      "hash": "12a8c324fa"
+    },
+    "w_hsk1_shao": {
+      "path": "content/core/audio/vocab/w_hsk1_shao.mp3",
+      "hash": "c44a5e4361"
+    },
+    "w_hsk1_shei": {
+      "path": "content/core/audio/vocab/w_hsk1_shei.mp3",
+      "hash": "186e963c41"
+    },
+    "w_hsk1_shengri": {
+      "path": "content/core/audio/vocab/w_hsk1_shengri.mp3",
+      "hash": "05423a4ae2"
+    },
+    "w_hsk1_shenme": {
+      "path": "content/core/audio/vocab/w_hsk1_shenme.mp3",
+      "hash": "56992ccbad"
+    },
+    "w_hsk1_shi": {
+      "path": "content/core/audio/vocab/w_hsk1_shi.mp3",
+      "hash": "6c2491e3a0"
+    },
+    "w_hsk1_shi_be": {
+      "path": "content/core/audio/vocab/w_hsk1_shi_be.mp3",
+      "hash": "f7b283a578"
+    },
+    "w_hsk1_shi_num": {
+      "path": "content/core/audio/vocab/w_hsk1_shi_num.mp3",
+      "hash": "8d6d3f9d9e"
+    },
+    "w_hsk1_shihou": {
+      "path": "content/core/audio/vocab/w_hsk1_shihou.mp3",
+      "hash": "8ddbd283d7"
+    },
+    "w_hsk1_shijian": {
+      "path": "content/core/audio/vocab/w_hsk1_shijian.mp3",
+      "hash": "7c2410564b"
+    },
+    "w_hsk1_shou": {
+      "path": "content/core/audio/vocab/w_hsk1_shou.mp3",
+      "hash": "9ef23c90ba"
+    },
+    "w_hsk1_shouji": {
+      "path": "content/core/audio/vocab/w_hsk1_shouji.mp3",
+      "hash": "61c895ea20"
+    },
+    "w_hsk1_shu": {
+      "path": "content/core/audio/vocab/w_hsk1_shu.mp3",
+      "hash": "9e0384a2cf"
+    },
+    "w_hsk1_shui": {
+      "path": "content/core/audio/vocab/w_hsk1_shui.mp3",
+      "hash": "15af57778d"
+    },
+    "w_hsk1_shuiguo": {
+      "path": "content/core/audio/vocab/w_hsk1_shuiguo.mp3",
+      "hash": "215d6cb024"
+    },
+    "w_hsk1_shuijiao": {
+      "path": "content/core/audio/vocab/w_hsk1_shuijiao.mp3",
+      "hash": "f810d86718"
+    },
+    "w_hsk1_shuo": {
+      "path": "content/core/audio/vocab/w_hsk1_shuo.mp3",
+      "hash": "60b77bb5bb"
+    },
+    "w_hsk1_shuohua": {
+      "path": "content/core/audio/vocab/w_hsk1_shuohua.mp3",
+      "hash": "7d4af08b9a"
+    },
+    "w_hsk1_si": {
+      "path": "content/core/audio/vocab/w_hsk1_si.mp3",
+      "hash": "ccc8fe4519"
+    },
+    "w_hsk1_song": {
+      "path": "content/core/audio/vocab/w_hsk1_song.mp3",
+      "hash": "8774abdab2"
+    },
+    "w_hsk1_sui": {
+      "path": "content/core/audio/vocab/w_hsk1_sui.mp3",
+      "hash": "444cb67546"
+    },
+    "w_hsk1_suoyi": {
+      "path": "content/core/audio/vocab/w_hsk1_suoyi.mp3",
+      "hash": "6b1ab796c2"
+    },
+    "w_hsk1_ta_f": {
+      "path": "content/core/audio/vocab/w_hsk1_ta_f.mp3",
+      "hash": "5d077d205f"
+    },
+    "w_hsk1_ta_m": {
+      "path": "content/core/audio/vocab/w_hsk1_ta_m.mp3",
+      "hash": "b2f848b71e"
+    },
+    "w_hsk1_tai": {
+      "path": "content/core/audio/vocab/w_hsk1_tai.mp3",
+      "hash": "1435e0563d"
+    },
+    "w_hsk1_tianqi": {
+      "path": "content/core/audio/vocab/w_hsk1_tianqi.mp3",
+      "hash": "a424bf2fb8"
+    },
+    "w_hsk1_tiaowu": {
+      "path": "content/core/audio/vocab/w_hsk1_tiaowu.mp3",
+      "hash": "748d88d8fe"
+    },
+    "w_hsk1_ting": {
+      "path": "content/core/audio/vocab/w_hsk1_ting.mp3",
+      "hash": "76cce9b34b"
+    },
+    "w_hsk1_tongxue": {
+      "path": "content/core/audio/vocab/w_hsk1_tongxue.mp3",
+      "hash": "7b414c16ae"
+    },
+    "w_hsk1_tushuguan": {
+      "path": "content/core/audio/vocab/w_hsk1_tushuguan.mp3",
+      "hash": "96b592f89f"
+    },
+    "w_hsk1_waimian": {
+      "path": "content/core/audio/vocab/w_hsk1_waimian.mp3",
+      "hash": "1ab7647333"
+    },
+    "w_hsk1_wan": {
+      "path": "content/core/audio/vocab/w_hsk1_wan.mp3",
+      "hash": "e9566693db"
+    },
+    "w_hsk1_wanan": {
+      "path": "content/core/audio/vocab/w_hsk1_wanan.mp3",
+      "hash": "d7f6334a56"
+    },
+    "w_hsk1_wanshang": {
+      "path": "content/core/audio/vocab/w_hsk1_wanshang.mp3",
+      "hash": "6bd8b142e6"
+    },
+    "w_hsk1_wei_hello": {
+      "path": "content/core/audio/vocab/w_hsk1_wei_hello.mp3",
+      "hash": "eb34c99d4a"
+    },
+    "w_hsk1_wen": {
+      "path": "content/core/audio/vocab/w_hsk1_wen.mp3",
+      "hash": "43d00e49dd"
+    },
+    "w_hsk1_wo": {
+      "path": "content/core/audio/vocab/w_hsk1_wo.mp3",
+      "hash": "71d84508b9"
+    },
+    "w_hsk1_women": {
+      "path": "content/core/audio/vocab/w_hsk1_women.mp3",
+      "hash": "46eb3db0bd"
+    },
+    "w_hsk1_wu": {
+      "path": "content/core/audio/vocab/w_hsk1_wu.mp3",
+      "hash": "8eb2e7bc69"
+    },
+    "w_hsk1_xi": {
+      "path": "content/core/audio/vocab/w_hsk1_xi.mp3",
+      "hash": "6d2c83bb86"
+    },
+    "w_hsk1_xia": {
+      "path": "content/core/audio/vocab/w_hsk1_xia.mp3",
+      "hash": "de0854e294"
+    },
+    "w_hsk1_xiaban": {
+      "path": "content/core/audio/vocab/w_hsk1_xiaban.mp3",
+      "hash": "4407aa91ed"
+    },
+    "w_hsk1_xiabian": {
+      "path": "content/core/audio/vocab/w_hsk1_xiabian.mp3",
+      "hash": "8c4fa9925c"
+    },
+    "w_hsk1_xiake": {
+      "path": "content/core/audio/vocab/w_hsk1_xiake.mp3",
+      "hash": "ccc6b0ca73"
+    },
+    "w_hsk1_xiang": {
+      "path": "content/core/audio/vocab/w_hsk1_xiang.mp3",
+      "hash": "fc1ca1a73f"
+    },
+    "w_hsk1_xiansheng": {
+      "path": "content/core/audio/vocab/w_hsk1_xiansheng.mp3",
+      "hash": "8c8c3b8fc7"
+    },
+    "w_hsk1_xianzai": {
+      "path": "content/core/audio/vocab/w_hsk1_xianzai.mp3",
+      "hash": "9243e3c7f9"
+    },
+    "w_hsk1_xiao": {
+      "path": "content/core/audio/vocab/w_hsk1_xiao.mp3",
+      "hash": "73adc6108e"
+    },
+    "w_hsk1_xiaojie": {
+      "path": "content/core/audio/vocab/w_hsk1_xiaojie.mp3",
+      "hash": "b26888b586"
+    },
+    "w_hsk1_xiaoshi": {
+      "path": "content/core/audio/vocab/w_hsk1_xiaoshi.mp3",
+      "hash": "f4dd8266f9"
+    },
+    "w_hsk1_xiawu": {
+      "path": "content/core/audio/vocab/w_hsk1_xiawu.mp3",
+      "hash": "47c72cea16"
+    },
+    "w_hsk1_xiayu": {
+      "path": "content/core/audio/vocab/w_hsk1_xiayu.mp3",
+      "hash": "16f4bfa081"
+    },
+    "w_hsk1_xie": {
+      "path": "content/core/audio/vocab/w_hsk1_xie.mp3",
+      "hash": "2b7adb0a26"
+    },
+    "w_hsk1_xie_some": {
+      "path": "content/core/audio/vocab/w_hsk1_xie_some.mp3",
+      "hash": "e4e61c42c8"
+    },
+    "w_hsk1_xie_wr": {
+      "path": "content/core/audio/vocab/w_hsk1_xie_wr.mp3",
+      "hash": "f81732dd1e"
+    },
+    "w_hsk1_xigua": {
+      "path": "content/core/audio/vocab/w_hsk1_xigua.mp3",
+      "hash": "9c5dc06e32"
+    },
+    "w_hsk1_xihuan": {
+      "path": "content/core/audio/vocab/w_hsk1_xihuan.mp3",
+      "hash": "b40b745d2f"
+    },
+    "w_hsk1_xin": {
+      "path": "content/core/audio/vocab/w_hsk1_xin.mp3",
+      "hash": "31d38b0196"
+    },
+    "w_hsk1_xingqi": {
+      "path": "content/core/audio/vocab/w_hsk1_xingqi.mp3",
+      "hash": "ed0ca8ad06"
+    },
+    "w_hsk1_xishoujian": {
+      "path": "content/core/audio/vocab/w_hsk1_xishoujian.mp3",
+      "hash": "a2238da466"
+    },
+    "w_hsk1_xiu": {
+      "path": "content/core/audio/vocab/w_hsk1_xiu.mp3",
+      "hash": "2612ceac6a"
+    },
+    "w_hsk1_xiuxi": {
+      "path": "content/core/audio/vocab/w_hsk1_xiuxi.mp3",
+      "hash": "30944699e2"
+    },
+    "w_hsk1_xiwang": {
+      "path": "content/core/audio/vocab/w_hsk1_xiwang.mp3",
+      "hash": "f78b20d692"
+    },
+    "w_hsk1_xue": {
+      "path": "content/core/audio/vocab/w_hsk1_xue.mp3",
+      "hash": "ac178870af"
+    },
+    "w_hsk1_xuesheng": {
+      "path": "content/core/audio/vocab/w_hsk1_xuesheng.mp3",
+      "hash": "05786edbf6"
+    },
+    "w_hsk1_xuexi": {
+      "path": "content/core/audio/vocab/w_hsk1_xuexi.mp3",
+      "hash": "51050bfc01"
+    },
+    "w_hsk1_xuexiao": {
+      "path": "content/core/audio/vocab/w_hsk1_xuexiao.mp3",
+      "hash": "41cb75d012"
+    },
+    "w_hsk1_ye": {
+      "path": "content/core/audio/vocab/w_hsk1_ye.mp3",
+      "hash": "44ff553bea"
+    },
+    "w_hsk1_yeye": {
+      "path": "content/core/audio/vocab/w_hsk1_yeye.mp3",
+      "hash": "047e80c14b"
+    },
+    "w_hsk1_yi": {
+      "path": "content/core/audio/vocab/w_hsk1_yi.mp3",
+      "hash": "39c1047934"
+    },
+    "w_hsk1_yidian": {
+      "path": "content/core/audio/vocab/w_hsk1_yidian.mp3",
+      "hash": "ce5a2f9a8d"
+    },
+    "w_hsk1_yifu": {
+      "path": "content/core/audio/vocab/w_hsk1_yifu.mp3",
+      "hash": "59cc058e48"
+    },
+    "w_hsk1_yijing": {
+      "path": "content/core/audio/vocab/w_hsk1_yijing.mp3",
+      "hash": "8555a28372"
+    },
+    "w_hsk1_yinhang": {
+      "path": "content/core/audio/vocab/w_hsk1_yinhang.mp3",
+      "hash": "7f3687bd9b"
+    },
+    "w_hsk1_yinwei": {
+      "path": "content/core/audio/vocab/w_hsk1_yinwei.mp3",
+      "hash": "581041fd80"
+    },
+    "w_hsk1_yiqi": {
+      "path": "content/core/audio/vocab/w_hsk1_yiqi.mp3",
+      "hash": "303d1629c8"
+    },
+    "w_hsk1_yisheng": {
+      "path": "content/core/audio/vocab/w_hsk1_yisheng.mp3",
+      "hash": "17b3012d43"
+    },
+    "w_hsk1_yiyuan": {
+      "path": "content/core/audio/vocab/w_hsk1_yiyuan.mp3",
+      "hash": "189c4b7981"
+    },
+    "w_hsk1_yizi": {
+      "path": "content/core/audio/vocab/w_hsk1_yizi.mp3",
+      "hash": "a5eaac4994"
+    },
+    "w_hsk1_you": {
+      "path": "content/core/audio/vocab/w_hsk1_you.mp3",
+      "hash": "2484fab10e"
+    },
+    "w_hsk1_youbian": {
+      "path": "content/core/audio/vocab/w_hsk1_youbian.mp3",
+      "hash": "619997119b"
+    },
+    "w_hsk1_youyong": {
+      "path": "content/core/audio/vocab/w_hsk1_youyong.mp3",
+      "hash": "09113e4d29"
+    },
+    "w_hsk1_yu": {
+      "path": "content/core/audio/vocab/w_hsk1_yu.mp3",
+      "hash": "e248b271fc"
+    },
+    "w_hsk1_yuan": {
+      "path": "content/core/audio/vocab/w_hsk1_yuan.mp3",
+      "hash": "9a581c8114"
+    },
+    "w_hsk1_yue": {
+      "path": "content/core/audio/vocab/w_hsk1_yue.mp3",
+      "hash": "a47613d6e9"
+    },
+    "w_hsk1_yun": {
+      "path": "content/core/audio/vocab/w_hsk1_yun.mp3",
+      "hash": "02b53b01b2"
+    },
+    "w_hsk1_yundong": {
+      "path": "content/core/audio/vocab/w_hsk1_yundong.mp3",
+      "hash": "79d8fe53fa"
+    },
+    "w_hsk1_zai": {
+      "path": "content/core/audio/vocab/w_hsk1_zai.mp3",
+      "hash": "277e07c5f3"
+    },
+    "w_hsk1_zaijian": {
+      "path": "content/core/audio/vocab/w_hsk1_zaijian.mp3",
+      "hash": "db2c64d819"
+    },
+    "w_hsk1_zaoan": {
+      "path": "content/core/audio/vocab/w_hsk1_zaoan.mp3",
+      "hash": "4a60340d52"
+    },
+    "w_hsk1_zaoshang": {
+      "path": "content/core/audio/vocab/w_hsk1_zaoshang.mp3",
+      "hash": "a147604492"
+    },
+    "w_hsk1_zenme": {
+      "path": "content/core/audio/vocab/w_hsk1_zenme.mp3",
+      "hash": "32c11b9f32"
+    },
+    "w_hsk1_zenmeyang": {
+      "path": "content/core/audio/vocab/w_hsk1_zenmeyang.mp3",
+      "hash": "8a0676dfc9"
+    },
+    "w_hsk1_zhao": {
+      "path": "content/core/audio/vocab/w_hsk1_zhao.mp3",
+      "hash": "5a64f55c29"
+    },
+    "w_hsk1_zhe": {
+      "path": "content/core/audio/vocab/w_hsk1_zhe.mp3",
+      "hash": "c1d48b4fcd"
+    },
+    "w_hsk1_zheli": {
+      "path": "content/core/audio/vocab/w_hsk1_zheli.mp3",
+      "hash": "26a8d85277"
+    },
+    "w_hsk1_zhen": {
+      "path": "content/core/audio/vocab/w_hsk1_zhen.mp3",
+      "hash": "8f661d0668"
+    },
+    "w_hsk1_zhengzai": {
+      "path": "content/core/audio/vocab/w_hsk1_zhengzai.mp3",
+      "hash": "fdab2874a8"
+    },
+    "w_hsk1_zhidao": {
+      "path": "content/core/audio/vocab/w_hsk1_zhidao.mp3",
+      "hash": "0b852f63ac"
+    },
+    "w_hsk1_zhongguo": {
+      "path": "content/core/audio/vocab/w_hsk1_zhongguo.mp3",
+      "hash": "0d72643a2a"
+    },
+    "w_hsk1_zhongjian": {
+      "path": "content/core/audio/vocab/w_hsk1_zhongjian.mp3",
+      "hash": "97b2e1170d"
+    },
+    "w_hsk1_zhongwu": {
+      "path": "content/core/audio/vocab/w_hsk1_zhongwu.mp3",
+      "hash": "3690aa32e0"
+    },
+    "w_hsk1_zhu": {
+      "path": "content/core/audio/vocab/w_hsk1_zhu.mp3",
+      "hash": "d3e46e860e"
+    },
+    "w_hsk1_zhunbei": {
+      "path": "content/core/audio/vocab/w_hsk1_zhunbei.mp3",
+      "hash": "aac59c5110"
+    },
+    "w_hsk1_zhuozi": {
+      "path": "content/core/audio/vocab/w_hsk1_zhuozi.mp3",
+      "hash": "684fdee413"
+    },
+    "w_hsk1_zi_char": {
+      "path": "content/core/audio/vocab/w_hsk1_zi_char.mp3",
+      "hash": "6699910bd5"
+    },
+    "w_hsk1_ziji": {
+      "path": "content/core/audio/vocab/w_hsk1_ziji.mp3",
+      "hash": "f24e316c37"
+    },
+    "w_hsk1_zou": {
+      "path": "content/core/audio/vocab/w_hsk1_zou.mp3",
+      "hash": "67d7a6d827"
+    },
+    "w_hsk1_zui": {
+      "path": "content/core/audio/vocab/w_hsk1_zui.mp3",
+      "hash": "c450260873"
+    },
+    "w_hsk1_zuo_do": {
+      "path": "content/core/audio/vocab/w_hsk1_zuo_do.mp3",
+      "hash": "2a4c24c695"
+    },
+    "w_hsk1_zuo_sit": {
+      "path": "content/core/audio/vocab/w_hsk1_zuo_sit.mp3",
+      "hash": "2474d4f9a0"
+    },
+    "w_hsk1_zuobian": {
+      "path": "content/core/audio/vocab/w_hsk1_zuobian.mp3",
+      "hash": "d4740f4dde"
+    },
+    "w_hsk1_zuotian": {
+      "path": "content/core/audio/vocab/w_hsk1_zuotian.mp3",
+      "hash": "9c97df8519"
+    },
+    "npc_w2_ngokhong_1": {
+      "path": "content/world2/audio/vocab/npc_w2_ngokhong_1.mp3",
+      "hash": "ff8829d8d0"
+    },
+    "npc_w2_ngokhong_2": {
+      "path": "content/world2/audio/vocab/npc_w2_ngokhong_2.mp3",
+      "hash": "88699f1b9c"
+    },
+    "studio_pet_w2_haita_enc": {
+      "path": "content/world2/audio/vocab/studio_pet_w2_haita_enc.mp3",
+      "hash": "b6a4f9cee7"
+    },
+    "studio_pet_w2_haita_vi": {
+      "path": "content/world2/audio/vocab/studio_pet_w2_haita_vi.mp3",
+      "hash": "d8b1e0433c"
+    },
+    "studio_pet_w2_haita_zh": {
+      "path": "content/world2/audio/vocab/studio_pet_w2_haita_zh.mp3",
+      "hash": "734115f51d"
+    },
+    "studio_pet_w2_ngoctho_enc": {
+      "path": "content/world2/audio/vocab/studio_pet_w2_ngoctho_enc.mp3",
+      "hash": "f749e627cd"
+    },
+    "studio_pet_w2_ngoctho_vi": {
+      "path": "content/world2/audio/vocab/studio_pet_w2_ngoctho_vi.mp3",
+      "hash": "201be442ce"
+    },
+    "studio_pet_w2_ngoctho_zh": {
+      "path": "content/world2/audio/vocab/studio_pet_w2_ngoctho_zh.mp3",
+      "hash": "eb8ff48b57"
+    },
+    "studio_pet_w2_phongkhuyen_enc": {
+      "path": "content/world2/audio/vocab/studio_pet_w2_phongkhuyen_enc.mp3",
+      "hash": "79e0a65b2b"
+    },
+    "studio_pet_w2_phongkhuyen_vi": {
+      "path": "content/world2/audio/vocab/studio_pet_w2_phongkhuyen_vi.mp3",
+      "hash": "1d635eb2df"
+    },
+    "studio_pet_w2_phongkhuyen_zh": {
+      "path": "content/world2/audio/vocab/studio_pet_w2_phongkhuyen_zh.mp3",
+      "hash": "1e11816f07"
+    },
+    "studio_pet_w2_tieukinhmay_enc": {
+      "path": "content/world2/audio/vocab/studio_pet_w2_tieukinhmay_enc.mp3",
+      "hash": "914578327f"
+    },
+    "studio_pet_w2_tieukinhmay_vi": {
+      "path": "content/world2/audio/vocab/studio_pet_w2_tieukinhmay_vi.mp3",
+      "hash": "48b3fc2530"
+    },
+    "studio_pet_w2_tieukinhmay_zh": {
+      "path": "content/world2/audio/vocab/studio_pet_w2_tieukinhmay_zh.mp3",
+      "hash": "746376adcf"
+    },
+    "studio_pet_w2_tranchaumieu_enc": {
+      "path": "content/world2/audio/vocab/studio_pet_w2_tranchaumieu_enc.mp3",
+      "hash": "0baa88d032"
+    },
+    "studio_pet_w2_tranchaumieu_vi": {
+      "path": "content/world2/audio/vocab/studio_pet_w2_tranchaumieu_vi.mp3",
+      "hash": "6032f6614e"
+    },
+    "studio_pet_w2_tranchaumieu_zh": {
+      "path": "content/world2/audio/vocab/studio_pet_w2_tranchaumieu_zh.mp3",
+      "hash": "242109b54d"
+    },
+    "studio_w2_bachmoc_vi": {
+      "path": "content/world2/audio/vocab/studio_w2_bachmoc_vi.mp3",
+      "hash": "74a17e6bd6"
+    },
+    "studio_w2_bachmoc_zh": {
+      "path": "content/world2/audio/vocab/studio_w2_bachmoc_zh.mp3",
+      "hash": "fe66e7fe5e"
+    },
+    "studio_w2_hoanuong_vi": {
+      "path": "content/world2/audio/vocab/studio_w2_hoanuong_vi.mp3",
+      "hash": "410d35cff8"
+    },
+    "studio_w2_hoanuong_zh": {
+      "path": "content/world2/audio/vocab/studio_w2_hoanuong_zh.mp3",
+      "hash": "cf3dba288d"
+    },
+    "studio_w2_hoavu_vi": {
+      "path": "content/world2/audio/vocab/studio_w2_hoavu_vi.mp3",
+      "hash": "cde7342575"
+    },
+    "studio_w2_hoavu_zh": {
+      "path": "content/world2/audio/vocab/studio_w2_hoavu_zh.mp3",
+      "hash": "423139a34b"
+    },
+    "studio_w2_nabee_vi": {
+      "path": "content/world2/audio/vocab/studio_w2_nabee_vi.mp3",
+      "hash": "ae0ac983f6"
+    },
+    "studio_w2_nabee_zh": {
+      "path": "content/world2/audio/vocab/studio_w2_nabee_zh.mp3",
+      "hash": "6f5e8eb615"
+    },
+    "studio_w2_nguyetly_vi": {
+      "path": "content/world2/audio/vocab/studio_w2_nguyetly_vi.mp3",
+      "hash": "fd4ebe2750"
+    },
+    "studio_w2_nguyetly_zh": {
+      "path": "content/world2/audio/vocab/studio_w2_nguyetly_zh.mp3",
+      "hash": "dfc2e13527"
+    },
+    "studio_w2_onmy_vi": {
+      "path": "content/world2/audio/vocab/studio_w2_onmy_vi.mp3",
+      "hash": "21304359ff"
+    },
+    "studio_w2_onmy_zh": {
+      "path": "content/world2/audio/vocab/studio_w2_onmy_zh.mp3",
+      "hash": "da27ac6ab1"
+    },
+    "studio_w2_prologue_intro": {
+      "path": "content/world2/audio/vocab/studio_w2_prologue_intro.mp3",
+      "hash": "47bc26978e"
+    },
+    "studio_w2_prologue_select": {
+      "path": "content/world2/audio/vocab/studio_w2_prologue_select.mp3",
+      "hash": "1d1897aa90"
+    },
+    "studio_w2_thienkhao_vi": {
+      "path": "content/world2/audio/vocab/studio_w2_thienkhao_vi.mp3",
+      "hash": "346c39465c"
+    },
+    "studio_w2_thienkhao_zh": {
+      "path": "content/world2/audio/vocab/studio_w2_thienkhao_zh.mp3",
+      "hash": "4222e75b4c"
+    },
+    "studio_w2_thietvan_vi": {
+      "path": "content/world2/audio/vocab/studio_w2_thietvan_vi.mp3",
+      "hash": "316c0742fa"
+    },
+    "studio_w2_thietvan_zh": {
+      "path": "content/world2/audio/vocab/studio_w2_thietvan_zh.mp3",
+      "hash": "43a156dd3d"
+    },
+    "studio_w2_thuky_vi": {
+      "path": "content/world2/audio/vocab/studio_w2_thuky_vi.mp3",
+      "hash": "2fdaffb219"
+    },
+    "studio_w2_thuky_zh": {
+      "path": "content/world2/audio/vocab/studio_w2_thuky_zh.mp3",
+      "hash": "f302fadf55"
+    },
+    "studio_w2_tieumien_vi": {
+      "path": "content/world2/audio/vocab/studio_w2_tieumien_vi.mp3",
+      "hash": "4f4a28f1ac"
+    },
+    "studio_w2_tieumien_zh": {
+      "path": "content/world2/audio/vocab/studio_w2_tieumien_zh.mp3",
+      "hash": "eb431b5981"
+    },
+    "studio_w2_tranhuong_vi": {
+      "path": "content/world2/audio/vocab/studio_w2_tranhuong_vi.mp3",
+      "hash": "8eab764b35"
+    },
+    "studio_w2_tranhuong_zh": {
+      "path": "content/world2/audio/vocab/studio_w2_tranhuong_zh.mp3",
+      "hash": "4740c722a1"
+    },
+    "studio_w2_vokhoi_vi": {
+      "path": "content/world2/audio/vocab/studio_w2_vokhoi_vi.mp3",
+      "hash": "e464804276"
+    },
+    "studio_w2_vokhoi_zh": {
+      "path": "content/world2/audio/vocab/studio_w2_vokhoi_zh.mp3",
+      "hash": "d820bd94f7"
+    },
+    "studio_w2_welcome_vankieu": {
+      "path": "content/world2/audio/vocab/studio_w2_welcome_vankieu.mp3",
+      "hash": "028f0dd0a9"
+    },
+    "w2_anquan": {
+      "path": "content/world2/audio/vocab/w2_anquan.mp3",
+      "hash": "3c493cc0dc"
+    },
+    "w2_at_01": {
+      "path": "content/world2/audio/vocab/w2_at_01.mp3",
+      "hash": "fad8346a77"
+    },
+    "w2_at_02": {
+      "path": "content/world2/audio/vocab/w2_at_02.mp3",
+      "hash": "0c6cf8e3b0"
+    },
+    "w2_at_03": {
+      "path": "content/world2/audio/vocab/w2_at_03.mp3",
+      "hash": "1ea63b3280"
+    },
+    "w2_at_04": {
+      "path": "content/world2/audio/vocab/w2_at_04.mp3",
+      "hash": "77c3756db0"
+    },
+    "w2_at_05": {
+      "path": "content/world2/audio/vocab/w2_at_05.mp3",
+      "hash": "8e44e96175"
+    },
+    "w2_at_06": {
+      "path": "content/world2/audio/vocab/w2_at_06.mp3",
+      "hash": "b51b3a8ac1"
+    },
+    "w2_at_07": {
+      "path": "content/world2/audio/vocab/w2_at_07.mp3",
+      "hash": "e404ce2110"
+    },
+    "w2_at_08": {
+      "path": "content/world2/audio/vocab/w2_at_08.mp3",
+      "hash": "734766f008"
+    },
+    "w2_at_09": {
+      "path": "content/world2/audio/vocab/w2_at_09.mp3",
+      "hash": "82475028c2"
+    },
+    "w2_at_10": {
+      "path": "content/world2/audio/vocab/w2_at_10.mp3",
+      "hash": "acf7eb530c"
+    },
+    "w2_at_11": {
+      "path": "content/world2/audio/vocab/w2_at_11.mp3",
+      "hash": "94057c7daf"
+    },
+    "w2_at_12": {
+      "path": "content/world2/audio/vocab/w2_at_12.mp3",
+      "hash": "910d641fa1"
+    },
+    "w2_at_13": {
+      "path": "content/world2/audio/vocab/w2_at_13.mp3",
+      "hash": "60d6457f6b"
+    },
+    "w2_at_14": {
+      "path": "content/world2/audio/vocab/w2_at_14.mp3",
+      "hash": "e27ed2cca5"
+    },
+    "w2_at_15": {
+      "path": "content/world2/audio/vocab/w2_at_15.mp3",
+      "hash": "9dca48f899"
+    },
+    "w2_at_16": {
+      "path": "content/world2/audio/vocab/w2_at_16.mp3",
+      "hash": "b17b734ff5"
+    },
+    "w2_at_17": {
+      "path": "content/world2/audio/vocab/w2_at_17.mp3",
+      "hash": "74e869a92b"
+    },
+    "w2_at_18": {
+      "path": "content/world2/audio/vocab/w2_at_18.mp3",
+      "hash": "a635fcc743"
+    },
+    "w2_at_19": {
+      "path": "content/world2/audio/vocab/w2_at_19.mp3",
+      "hash": "f4b3947a93"
+    },
+    "w2_at_20": {
+      "path": "content/world2/audio/vocab/w2_at_20.mp3",
+      "hash": "3a53ebad24"
+    },
+    "w2_at_21": {
+      "path": "content/world2/audio/vocab/w2_at_21.mp3",
+      "hash": "e126028dc9"
+    },
+    "w2_at_22": {
+      "path": "content/world2/audio/vocab/w2_at_22.mp3",
+      "hash": "0a44eb9725"
+    },
+    "w2_at_23": {
+      "path": "content/world2/audio/vocab/w2_at_23.mp3",
+      "hash": "09be528693"
+    },
+    "w2_at_24": {
+      "path": "content/world2/audio/vocab/w2_at_24.mp3",
+      "hash": "1469062353"
+    },
+    "w2_at_25": {
+      "path": "content/world2/audio/vocab/w2_at_25.mp3",
+      "hash": "ad6d43f94b"
+    },
+    "w2_at_26": {
+      "path": "content/world2/audio/vocab/w2_at_26.mp3",
+      "hash": "42c3480372"
+    },
+    "w2_at_27": {
+      "path": "content/world2/audio/vocab/w2_at_27.mp3",
+      "hash": "3869f84c98"
+    },
+    "w2_at_28": {
+      "path": "content/world2/audio/vocab/w2_at_28.mp3",
+      "hash": "98d277e86c"
+    },
+    "w2_at_29": {
+      "path": "content/world2/audio/vocab/w2_at_29.mp3",
+      "hash": "aecdb8acd6"
+    },
+    "w2_at_30": {
+      "path": "content/world2/audio/vocab/w2_at_30.mp3",
+      "hash": "9464e569c3"
+    },
+    "w2_at_31": {
+      "path": "content/world2/audio/vocab/w2_at_31.mp3",
+      "hash": "55e197bd22"
+    },
+    "w2_at_32": {
+      "path": "content/world2/audio/vocab/w2_at_32.mp3",
+      "hash": "c1ce604e62"
+    },
+    "w2_at_33": {
+      "path": "content/world2/audio/vocab/w2_at_33.mp3",
+      "hash": "ac20a59ebc"
+    },
+    "w2_at_34": {
+      "path": "content/world2/audio/vocab/w2_at_34.mp3",
+      "hash": "b27fecae7f"
+    },
+    "w2_at_35": {
+      "path": "content/world2/audio/vocab/w2_at_35.mp3",
+      "hash": "e147e243c3"
+    },
+    "w2_at_36": {
+      "path": "content/world2/audio/vocab/w2_at_36.mp3",
+      "hash": "20e18b225f"
+    },
+    "w2_at_37": {
+      "path": "content/world2/audio/vocab/w2_at_37.mp3",
+      "hash": "459a65acce"
+    },
+    "w2_at_38": {
+      "path": "content/world2/audio/vocab/w2_at_38.mp3",
+      "hash": "1e30413555"
+    },
+    "w2_at_39": {
+      "path": "content/world2/audio/vocab/w2_at_39.mp3",
+      "hash": "c44234bbc6"
+    },
+    "w2_at_40": {
+      "path": "content/world2/audio/vocab/w2_at_40.mp3",
+      "hash": "3e8eb819ca"
+    },
+    "w2_chidao": {
+      "path": "content/world2/audio/vocab/w2_chidao.mp3",
+      "hash": "e259fe9ef3"
+    },
+    "w2_chufa": {
+      "path": "content/world2/audio/vocab/w2_chufa.mp3",
+      "hash": "52755b27aa"
+    },
+    "w2_chukou": {
+      "path": "content/world2/audio/vocab/w2_chukou.mp3",
+      "hash": "546a9c2d75"
+    },
+    "w2_cv_01": {
+      "path": "content/world2/audio/vocab/w2_cv_01.mp3",
+      "hash": "c45996d890"
+    },
+    "w2_cv_02": {
+      "path": "content/world2/audio/vocab/w2_cv_02.mp3",
+      "hash": "f29ca9447b"
+    },
+    "w2_cv_03": {
+      "path": "content/world2/audio/vocab/w2_cv_03.mp3",
+      "hash": "232cb993f5"
+    },
+    "w2_cv_04": {
+      "path": "content/world2/audio/vocab/w2_cv_04.mp3",
+      "hash": "93068a4817"
+    },
+    "w2_cv_05": {
+      "path": "content/world2/audio/vocab/w2_cv_05.mp3",
+      "hash": "9423b4991a"
+    },
+    "w2_cv_06": {
+      "path": "content/world2/audio/vocab/w2_cv_06.mp3",
+      "hash": "a68e5eaa5b"
+    },
+    "w2_cv_07": {
+      "path": "content/world2/audio/vocab/w2_cv_07.mp3",
+      "hash": "aac5b9b178"
+    },
+    "w2_cv_08": {
+      "path": "content/world2/audio/vocab/w2_cv_08.mp3",
+      "hash": "59430f29d8"
+    },
+    "w2_cv_09": {
+      "path": "content/world2/audio/vocab/w2_cv_09.mp3",
+      "hash": "19c45066c9"
+    },
+    "w2_cv_10": {
+      "path": "content/world2/audio/vocab/w2_cv_10.mp3",
+      "hash": "b708a8d6c5"
+    },
+    "w2_cv_11": {
+      "path": "content/world2/audio/vocab/w2_cv_11.mp3",
+      "hash": "13b6fd8c2a"
+    },
+    "w2_cv_12": {
+      "path": "content/world2/audio/vocab/w2_cv_12.mp3",
+      "hash": "c28aaa7da1"
+    },
+    "w2_cv_13": {
+      "path": "content/world2/audio/vocab/w2_cv_13.mp3",
+      "hash": "15fb7afb00"
+    },
+    "w2_cv_14": {
+      "path": "content/world2/audio/vocab/w2_cv_14.mp3",
+      "hash": "711f162ee7"
+    },
+    "w2_cv_15": {
+      "path": "content/world2/audio/vocab/w2_cv_15.mp3",
+      "hash": "7a9bb80bfd"
+    },
+    "w2_cv_16": {
+      "path": "content/world2/audio/vocab/w2_cv_16.mp3",
+      "hash": "c9ae724091"
+    },
+    "w2_cv_17": {
+      "path": "content/world2/audio/vocab/w2_cv_17.mp3",
+      "hash": "9f2e0837f4"
+    },
+    "w2_cv_18": {
+      "path": "content/world2/audio/vocab/w2_cv_18.mp3",
+      "hash": "87fb2f4606"
+    },
+    "w2_cv_19": {
+      "path": "content/world2/audio/vocab/w2_cv_19.mp3",
+      "hash": "2f7825f81c"
+    },
+    "w2_cv_20": {
+      "path": "content/world2/audio/vocab/w2_cv_20.mp3",
+      "hash": "e3a0c52024"
+    },
+    "w2_cv_21": {
+      "path": "content/world2/audio/vocab/w2_cv_21.mp3",
+      "hash": "3df7c7d056"
+    },
+    "w2_cv_22": {
+      "path": "content/world2/audio/vocab/w2_cv_22.mp3",
+      "hash": "95d1396b82"
+    },
+    "w2_cv_23": {
+      "path": "content/world2/audio/vocab/w2_cv_23.mp3",
+      "hash": "0a4a281123"
+    },
+    "w2_cv_24": {
+      "path": "content/world2/audio/vocab/w2_cv_24.mp3",
+      "hash": "9bd93b555a"
+    },
+    "w2_cv_25": {
+      "path": "content/world2/audio/vocab/w2_cv_25.mp3",
+      "hash": "0a95ebf5c8"
+    },
+    "w2_cv_26": {
+      "path": "content/world2/audio/vocab/w2_cv_26.mp3",
+      "hash": "8029d230d7"
+    },
+    "w2_cv_27": {
+      "path": "content/world2/audio/vocab/w2_cv_27.mp3",
+      "hash": "a8f86c99a9"
+    },
+    "w2_cv_28": {
+      "path": "content/world2/audio/vocab/w2_cv_28.mp3",
+      "hash": "9757c9d929"
+    },
+    "w2_cv_29": {
+      "path": "content/world2/audio/vocab/w2_cv_29.mp3",
+      "hash": "d0327da629"
+    },
+    "w2_cv_30": {
+      "path": "content/world2/audio/vocab/w2_cv_30.mp3",
+      "hash": "e9c9d59540"
+    },
+    "w2_cv_31": {
+      "path": "content/world2/audio/vocab/w2_cv_31.mp3",
+      "hash": "f3cc01da4e"
+    },
+    "w2_cv_32": {
+      "path": "content/world2/audio/vocab/w2_cv_32.mp3",
+      "hash": "b5ac422dae"
+    },
+    "w2_cv_33": {
+      "path": "content/world2/audio/vocab/w2_cv_33.mp3",
+      "hash": "2539b5239f"
+    },
+    "w2_cv_34": {
+      "path": "content/world2/audio/vocab/w2_cv_34.mp3",
+      "hash": "94c1fafeb7"
+    },
+    "w2_cv_35": {
+      "path": "content/world2/audio/vocab/w2_cv_35.mp3",
+      "hash": "d642184b3d"
+    },
+    "w2_cv_36": {
+      "path": "content/world2/audio/vocab/w2_cv_36.mp3",
+      "hash": "b528d36af9"
+    },
+    "w2_cv_37": {
+      "path": "content/world2/audio/vocab/w2_cv_37.mp3",
+      "hash": "655d0dff75"
+    },
+    "w2_cv_38": {
+      "path": "content/world2/audio/vocab/w2_cv_38.mp3",
+      "hash": "6659ca1d37"
+    },
+    "w2_cv_39": {
+      "path": "content/world2/audio/vocab/w2_cv_39.mp3",
+      "hash": "bffc06dfde"
+    },
+    "w2_cv_40": {
+      "path": "content/world2/audio/vocab/w2_cv_40.mp3",
+      "hash": "908db37973"
+    },
+    "w2_dengyixia": {
+      "path": "content/world2/audio/vocab/w2_dengyixia.mp3",
+      "hash": "fbeb00175b"
+    },
+    "w2_ditiezhan": {
+      "path": "content/world2/audio/vocab/w2_ditiezhan.mp3",
+      "hash": "afd4bedee3"
+    },
+    "w2_dk_01": {
+      "path": "content/world2/audio/vocab/w2_dk_01.mp3",
+      "hash": "e9748b6e38"
+    },
+    "w2_dk_02": {
+      "path": "content/world2/audio/vocab/w2_dk_02.mp3",
+      "hash": "1a6214c0e6"
+    },
+    "w2_dk_03": {
+      "path": "content/world2/audio/vocab/w2_dk_03.mp3",
+      "hash": "6c60b53071"
+    },
+    "w2_dk_04": {
+      "path": "content/world2/audio/vocab/w2_dk_04.mp3",
+      "hash": "352adfe779"
+    },
+    "w2_dk_05": {
+      "path": "content/world2/audio/vocab/w2_dk_05.mp3",
+      "hash": "448ecbc8a2"
+    },
+    "w2_dk_06": {
+      "path": "content/world2/audio/vocab/w2_dk_06.mp3",
+      "hash": "250be1675c"
+    },
+    "w2_dk_07": {
+      "path": "content/world2/audio/vocab/w2_dk_07.mp3",
+      "hash": "30f1933c10"
+    },
+    "w2_dk_08": {
+      "path": "content/world2/audio/vocab/w2_dk_08.mp3",
+      "hash": "d5da5907c4"
+    },
+    "w2_dk_09": {
+      "path": "content/world2/audio/vocab/w2_dk_09.mp3",
+      "hash": "2f529ca14f"
+    },
+    "w2_dk_10": {
+      "path": "content/world2/audio/vocab/w2_dk_10.mp3",
+      "hash": "cf831f426c"
+    },
+    "w2_dk_11": {
+      "path": "content/world2/audio/vocab/w2_dk_11.mp3",
+      "hash": "e8db01e9e1"
+    },
+    "w2_dk_12": {
+      "path": "content/world2/audio/vocab/w2_dk_12.mp3",
+      "hash": "9944b04f34"
+    },
+    "w2_dk_13": {
+      "path": "content/world2/audio/vocab/w2_dk_13.mp3",
+      "hash": "caf859ddbe"
+    },
+    "w2_dk_14": {
+      "path": "content/world2/audio/vocab/w2_dk_14.mp3",
+      "hash": "a7669228c2"
+    },
+    "w2_dk_15": {
+      "path": "content/world2/audio/vocab/w2_dk_15.mp3",
+      "hash": "07a60461e8"
+    },
+    "w2_dk_16": {
+      "path": "content/world2/audio/vocab/w2_dk_16.mp3",
+      "hash": "9fc5c02c08"
+    },
+    "w2_dk_17": {
+      "path": "content/world2/audio/vocab/w2_dk_17.mp3",
+      "hash": "3f00225b64"
+    },
+    "w2_dk_18": {
+      "path": "content/world2/audio/vocab/w2_dk_18.mp3",
+      "hash": "1119269b00"
+    },
+    "w2_dk_19": {
+      "path": "content/world2/audio/vocab/w2_dk_19.mp3",
+      "hash": "cd88c194bf"
+    },
+    "w2_dk_20": {
+      "path": "content/world2/audio/vocab/w2_dk_20.mp3",
+      "hash": "868376a807"
+    },
+    "w2_dk_21": {
+      "path": "content/world2/audio/vocab/w2_dk_21.mp3",
+      "hash": "84205e7183"
+    },
+    "w2_dk_22": {
+      "path": "content/world2/audio/vocab/w2_dk_22.mp3",
+      "hash": "e2410dc0d6"
+    },
+    "w2_dk_23": {
+      "path": "content/world2/audio/vocab/w2_dk_23.mp3",
+      "hash": "14402ef086"
+    },
+    "w2_dk_24": {
+      "path": "content/world2/audio/vocab/w2_dk_24.mp3",
+      "hash": "2f73786f3f"
+    },
+    "w2_dk_25": {
+      "path": "content/world2/audio/vocab/w2_dk_25.mp3",
+      "hash": "b08ab90af8"
+    },
+    "w2_dk_26": {
+      "path": "content/world2/audio/vocab/w2_dk_26.mp3",
+      "hash": "f7b4ef1fd9"
+    },
+    "w2_dk_27": {
+      "path": "content/world2/audio/vocab/w2_dk_27.mp3",
+      "hash": "1f1529135a"
+    },
+    "w2_dk_28": {
+      "path": "content/world2/audio/vocab/w2_dk_28.mp3",
+      "hash": "eebb2da47b"
+    },
+    "w2_dk_29": {
+      "path": "content/world2/audio/vocab/w2_dk_29.mp3",
+      "hash": "40372f3fe3"
+    },
+    "w2_dk_30": {
+      "path": "content/world2/audio/vocab/w2_dk_30.mp3",
+      "hash": "721067c916"
+    },
+    "w2_dk_31": {
+      "path": "content/world2/audio/vocab/w2_dk_31.mp3",
+      "hash": "2ca2dfe1d8"
+    },
+    "w2_dk_32": {
+      "path": "content/world2/audio/vocab/w2_dk_32.mp3",
+      "hash": "00ad4ea226"
+    },
+    "w2_dk_33": {
+      "path": "content/world2/audio/vocab/w2_dk_33.mp3",
+      "hash": "8b08a9a667"
+    },
+    "w2_dk_34": {
+      "path": "content/world2/audio/vocab/w2_dk_34.mp3",
+      "hash": "273595bb6f"
+    },
+    "w2_dk_35": {
+      "path": "content/world2/audio/vocab/w2_dk_35.mp3",
+      "hash": "6516a72184"
+    },
+    "w2_dk_36": {
+      "path": "content/world2/audio/vocab/w2_dk_36.mp3",
+      "hash": "75702128ff"
+    },
+    "w2_dk_37": {
+      "path": "content/world2/audio/vocab/w2_dk_37.mp3",
+      "hash": "62d4152954"
+    },
+    "w2_dk_38": {
+      "path": "content/world2/audio/vocab/w2_dk_38.mp3",
+      "hash": "0a6c6d3629"
+    },
+    "w2_dk_39": {
+      "path": "content/world2/audio/vocab/w2_dk_39.mp3",
+      "hash": "cd9033235c"
+    },
+    "w2_dk_40": {
+      "path": "content/world2/audio/vocab/w2_dk_40.mp3",
+      "hash": "28925ee118"
+    },
+    "w2_dl_01": {
+      "path": "content/world2/audio/vocab/w2_dl_01.mp3",
+      "hash": "980ac65fe7"
+    },
+    "w2_dl_02": {
+      "path": "content/world2/audio/vocab/w2_dl_02.mp3",
+      "hash": "bff3156db0"
+    },
+    "w2_dl_03": {
+      "path": "content/world2/audio/vocab/w2_dl_03.mp3",
+      "hash": "733eaad9c1"
+    },
+    "w2_dl_04": {
+      "path": "content/world2/audio/vocab/w2_dl_04.mp3",
+      "hash": "22243614c2"
+    },
+    "w2_dl_05": {
+      "path": "content/world2/audio/vocab/w2_dl_05.mp3",
+      "hash": "aeee1dcc82"
+    },
+    "w2_dl_06": {
+      "path": "content/world2/audio/vocab/w2_dl_06.mp3",
+      "hash": "d392790843"
+    },
+    "w2_dl_07": {
+      "path": "content/world2/audio/vocab/w2_dl_07.mp3",
+      "hash": "1558f1bdd8"
+    },
+    "w2_dl_08": {
+      "path": "content/world2/audio/vocab/w2_dl_08.mp3",
+      "hash": "672e3e718d"
+    },
+    "w2_dl_09": {
+      "path": "content/world2/audio/vocab/w2_dl_09.mp3",
+      "hash": "6d72a12d97"
+    },
+    "w2_dl_10": {
+      "path": "content/world2/audio/vocab/w2_dl_10.mp3",
+      "hash": "8799434906"
+    },
+    "w2_dl_11": {
+      "path": "content/world2/audio/vocab/w2_dl_11.mp3",
+      "hash": "4e7f3dc0f7"
+    },
+    "w2_dl_12": {
+      "path": "content/world2/audio/vocab/w2_dl_12.mp3",
+      "hash": "30a8c7c11a"
+    },
+    "w2_dl_13": {
+      "path": "content/world2/audio/vocab/w2_dl_13.mp3",
+      "hash": "61e23004be"
+    },
+    "w2_dl_14": {
+      "path": "content/world2/audio/vocab/w2_dl_14.mp3",
+      "hash": "361f83dbd4"
+    },
+    "w2_dl_15": {
+      "path": "content/world2/audio/vocab/w2_dl_15.mp3",
+      "hash": "28ab7feedc"
+    },
+    "w2_dl_16": {
+      "path": "content/world2/audio/vocab/w2_dl_16.mp3",
+      "hash": "9b5aaf6a10"
+    },
+    "w2_dl_17": {
+      "path": "content/world2/audio/vocab/w2_dl_17.mp3",
+      "hash": "586c6a142e"
+    },
+    "w2_dl_18": {
+      "path": "content/world2/audio/vocab/w2_dl_18.mp3",
+      "hash": "4bcafdb678"
+    },
+    "w2_dl_19": {
+      "path": "content/world2/audio/vocab/w2_dl_19.mp3",
+      "hash": "33d35936ea"
+    },
+    "w2_dl_20": {
+      "path": "content/world2/audio/vocab/w2_dl_20.mp3",
+      "hash": "2867da8953"
+    },
+    "w2_dl_21": {
+      "path": "content/world2/audio/vocab/w2_dl_21.mp3",
+      "hash": "3470f110a6"
+    },
+    "w2_dl_22": {
+      "path": "content/world2/audio/vocab/w2_dl_22.mp3",
+      "hash": "8daec6f4b6"
+    },
+    "w2_dl_23": {
+      "path": "content/world2/audio/vocab/w2_dl_23.mp3",
+      "hash": "9d1f5f89ed"
+    },
+    "w2_dl_24": {
+      "path": "content/world2/audio/vocab/w2_dl_24.mp3",
+      "hash": "7a913b68ff"
+    },
+    "w2_dl_25": {
+      "path": "content/world2/audio/vocab/w2_dl_25.mp3",
+      "hash": "bc64ee8434"
+    },
+    "w2_dl_26": {
+      "path": "content/world2/audio/vocab/w2_dl_26.mp3",
+      "hash": "c264e51a98"
+    },
+    "w2_dl_27": {
+      "path": "content/world2/audio/vocab/w2_dl_27.mp3",
+      "hash": "028ce65c68"
+    },
+    "w2_dl_28": {
+      "path": "content/world2/audio/vocab/w2_dl_28.mp3",
+      "hash": "6d9745e31a"
+    },
+    "w2_dl_29": {
+      "path": "content/world2/audio/vocab/w2_dl_29.mp3",
+      "hash": "dbb925bc38"
+    },
+    "w2_dl_30": {
+      "path": "content/world2/audio/vocab/w2_dl_30.mp3",
+      "hash": "b0b64bf685"
+    },
+    "w2_dl_31": {
+      "path": "content/world2/audio/vocab/w2_dl_31.mp3",
+      "hash": "dec0969d68"
+    },
+    "w2_dl_32": {
+      "path": "content/world2/audio/vocab/w2_dl_32.mp3",
+      "hash": "355ea74410"
+    },
+    "w2_dl_33": {
+      "path": "content/world2/audio/vocab/w2_dl_33.mp3",
+      "hash": "ed568be322"
+    },
+    "w2_dl_34": {
+      "path": "content/world2/audio/vocab/w2_dl_34.mp3",
+      "hash": "4b59ddcf14"
+    },
+    "w2_dl_35": {
+      "path": "content/world2/audio/vocab/w2_dl_35.mp3",
+      "hash": "4aec66e0a1"
+    },
+    "w2_dl_36": {
+      "path": "content/world2/audio/vocab/w2_dl_36.mp3",
+      "hash": "8fb37f8b08"
+    },
+    "w2_dl_37": {
+      "path": "content/world2/audio/vocab/w2_dl_37.mp3",
+      "hash": "4af6a30d11"
+    },
+    "w2_dl_38": {
+      "path": "content/world2/audio/vocab/w2_dl_38.mp3",
+      "hash": "01b1f7a53f"
+    },
+    "w2_dl_39": {
+      "path": "content/world2/audio/vocab/w2_dl_39.mp3",
+      "hash": "0d93276c5d"
+    },
+    "w2_dl_40": {
+      "path": "content/world2/audio/vocab/w2_dl_40.mp3",
+      "hash": "7ec0632f3f"
+    },
+    "w2_fangbian": {
+      "path": "content/world2/audio/vocab/w2_fangbian.mp3",
+      "hash": "8b203aa1d8"
+    },
+    "w2_feijichang": {
+      "path": "content/world2/audio/vocab/w2_feijichang.mp3",
+      "hash": "eda08fd535"
+    },
+    "w2_gaotie": {
+      "path": "content/world2/audio/vocab/w2_gaotie.mp3",
+      "hash": "99e553a43c"
+    },
+    "w2_gonggongqiche": {
+      "path": "content/world2/audio/vocab/w2_gonggongqiche.mp3",
+      "hash": "2e330d5877"
+    },
+    "w2_gr_cong_dao": {
+      "path": "content/world2/audio/vocab/w2_gr_cong_dao.mp3",
+      "hash": "9aefe0fe40"
+    },
+    "w2_gr_guo_malu": {
+      "path": "content/world2/audio/vocab/w2_gr_guo_malu.mp3",
+      "hash": "d83492b711"
+    },
+    "w2_gr_kai_che": {
+      "path": "content/world2/audio/vocab/w2_gr_kai_che.mp3",
+      "hash": "4d65d51d35"
+    },
+    "w2_gr_li": {
+      "path": "content/world2/audio/vocab/w2_gr_li.mp3",
+      "hash": "0ee66a6cb5"
+    },
+    "w2_gr_qi_che": {
+      "path": "content/world2/audio/vocab/w2_gr_qi_che.mp3",
+      "hash": "adf0e9eaf1"
+    },
+    "w2_gr_wang": {
+      "path": "content/world2/audio/vocab/w2_gr_wang.mp3",
+      "hash": "c7afac63be"
+    },
+    "w2_gr_yuan_jin": {
+      "path": "content/world2/audio/vocab/w2_gr_yuan_jin.mp3",
+      "hash": "af488b41df"
+    },
+    "w2_gr_zuo_che": {
+      "path": "content/world2/audio/vocab/w2_gr_zuo_che.mp3",
+      "hash": "2d3f06095a"
+    },
+    "w2_guomalu": {
+      "path": "content/world2/audio/vocab/w2_guomalu.mp3",
+      "hash": "707d21ac7d"
+    },
+    "w2_honglvdeng": {
+      "path": "content/world2/audio/vocab/w2_honglvdeng.mp3",
+      "hash": "77b0a77202"
+    },
+    "w2_huanche": {
+      "path": "content/world2/audio/vocab/w2_huanche.mp3",
+      "hash": "0b12f329cb"
+    },
+    "w2_huochezhan": {
+      "path": "content/world2/audio/vocab/w2_huochezhan.mp3",
+      "hash": "95f6dc436b"
+    },
+    "w2_jieyun": {
+      "path": "content/world2/audio/vocab/w2_jieyun.mp3",
+      "hash": "1f2b31eaeb"
+    },
+    "w2_kaiche": {
+      "path": "content/world2/audio/vocab/w2_kaiche.mp3",
+      "hash": "29165c3466"
+    },
+    "w2_lh_01": {
+      "path": "content/world2/audio/vocab/w2_lh_01.mp3",
+      "hash": "02fa928bb4"
+    },
+    "w2_lh_02": {
+      "path": "content/world2/audio/vocab/w2_lh_02.mp3",
+      "hash": "8eb4c85648"
+    },
+    "w2_lh_03": {
+      "path": "content/world2/audio/vocab/w2_lh_03.mp3",
+      "hash": "b5057da139"
+    },
+    "w2_lh_04": {
+      "path": "content/world2/audio/vocab/w2_lh_04.mp3",
+      "hash": "b8894b1d0d"
+    },
+    "w2_lh_05": {
+      "path": "content/world2/audio/vocab/w2_lh_05.mp3",
+      "hash": "68e8130a90"
+    },
+    "w2_lh_06": {
+      "path": "content/world2/audio/vocab/w2_lh_06.mp3",
+      "hash": "998ce7a357"
+    },
+    "w2_lh_07": {
+      "path": "content/world2/audio/vocab/w2_lh_07.mp3",
+      "hash": "b23b5d45b1"
+    },
+    "w2_lh_08": {
+      "path": "content/world2/audio/vocab/w2_lh_08.mp3",
+      "hash": "fd8f01ea75"
+    },
+    "w2_lh_09": {
+      "path": "content/world2/audio/vocab/w2_lh_09.mp3",
+      "hash": "035d1a4e25"
+    },
+    "w2_lh_10": {
+      "path": "content/world2/audio/vocab/w2_lh_10.mp3",
+      "hash": "971018844d"
+    },
+    "w2_lh_11": {
+      "path": "content/world2/audio/vocab/w2_lh_11.mp3",
+      "hash": "bb355b80b2"
+    },
+    "w2_lh_12": {
+      "path": "content/world2/audio/vocab/w2_lh_12.mp3",
+      "hash": "c7770829a7"
+    },
+    "w2_lh_13": {
+      "path": "content/world2/audio/vocab/w2_lh_13.mp3",
+      "hash": "8476b37f91"
+    },
+    "w2_lh_14": {
+      "path": "content/world2/audio/vocab/w2_lh_14.mp3",
+      "hash": "d56a03023e"
+    },
+    "w2_lh_15": {
+      "path": "content/world2/audio/vocab/w2_lh_15.mp3",
+      "hash": "b9b53760d8"
+    },
+    "w2_lh_16": {
+      "path": "content/world2/audio/vocab/w2_lh_16.mp3",
+      "hash": "0ce11ca951"
+    },
+    "w2_lh_17": {
+      "path": "content/world2/audio/vocab/w2_lh_17.mp3",
+      "hash": "66615f5b86"
+    },
+    "w2_lh_18": {
+      "path": "content/world2/audio/vocab/w2_lh_18.mp3",
+      "hash": "ba686d19ba"
+    },
+    "w2_lh_19": {
+      "path": "content/world2/audio/vocab/w2_lh_19.mp3",
+      "hash": "39e8d962a3"
+    },
+    "w2_lh_20": {
+      "path": "content/world2/audio/vocab/w2_lh_20.mp3",
+      "hash": "bc02aeecdf"
+    },
+    "w2_lh_21": {
+      "path": "content/world2/audio/vocab/w2_lh_21.mp3",
+      "hash": "fb943936ed"
+    },
+    "w2_lh_22": {
+      "path": "content/world2/audio/vocab/w2_lh_22.mp3",
+      "hash": "fd8d14f219"
+    },
+    "w2_lh_23": {
+      "path": "content/world2/audio/vocab/w2_lh_23.mp3",
+      "hash": "bcd415bc30"
+    },
+    "w2_lh_24": {
+      "path": "content/world2/audio/vocab/w2_lh_24.mp3",
+      "hash": "ddc5131510"
+    },
+    "w2_lh_25": {
+      "path": "content/world2/audio/vocab/w2_lh_25.mp3",
+      "hash": "5358b30758"
+    },
+    "w2_lh_26": {
+      "path": "content/world2/audio/vocab/w2_lh_26.mp3",
+      "hash": "271dcfa7dd"
+    },
+    "w2_lh_27": {
+      "path": "content/world2/audio/vocab/w2_lh_27.mp3",
+      "hash": "951e72dacd"
+    },
+    "w2_lh_28": {
+      "path": "content/world2/audio/vocab/w2_lh_28.mp3",
+      "hash": "e414933ba0"
+    },
+    "w2_lh_29": {
+      "path": "content/world2/audio/vocab/w2_lh_29.mp3",
+      "hash": "5d93866ade"
+    },
+    "w2_lh_30": {
+      "path": "content/world2/audio/vocab/w2_lh_30.mp3",
+      "hash": "1548040387"
+    },
+    "w2_lh_31": {
+      "path": "content/world2/audio/vocab/w2_lh_31.mp3",
+      "hash": "eae5acf3f8"
+    },
+    "w2_lh_32": {
+      "path": "content/world2/audio/vocab/w2_lh_32.mp3",
+      "hash": "1922595d30"
+    },
+    "w2_lh_33": {
+      "path": "content/world2/audio/vocab/w2_lh_33.mp3",
+      "hash": "66f108e4f7"
+    },
+    "w2_lh_34": {
+      "path": "content/world2/audio/vocab/w2_lh_34.mp3",
+      "hash": "bd8579e8b1"
+    },
+    "w2_lh_35": {
+      "path": "content/world2/audio/vocab/w2_lh_35.mp3",
+      "hash": "ee82b2dded"
+    },
+    "w2_lh_36": {
+      "path": "content/world2/audio/vocab/w2_lh_36.mp3",
+      "hash": "018ffc6d92"
+    },
+    "w2_lh_37": {
+      "path": "content/world2/audio/vocab/w2_lh_37.mp3",
+      "hash": "b73eef5444"
+    },
+    "w2_lh_38": {
+      "path": "content/world2/audio/vocab/w2_lh_38.mp3",
+      "hash": "d6508aad95"
+    },
+    "w2_lh_39": {
+      "path": "content/world2/audio/vocab/w2_lh_39.mp3",
+      "hash": "477ab55a6a"
+    },
+    "w2_lh_40": {
+      "path": "content/world2/audio/vocab/w2_lh_40.mp3",
+      "hash": "b047186e44"
+    },
+    "w2_lvxing": {
+      "path": "content/world2/audio/vocab/w2_lvxing.mp3",
+      "hash": "282807d14b"
+    },
+    "w2_maipiao": {
+      "path": "content/world2/audio/vocab/w2_maipiao.mp3",
+      "hash": "bd00d18b4f"
+    },
+    "w2_milu": {
+      "path": "content/world2/audio/vocab/w2_milu.mp3",
+      "hash": "5e3c8946f2"
+    },
+    "w2_ms_chicun": {
+      "path": "content/world2/audio/vocab/w2_ms_chicun.mp3",
+      "hash": "5d50ce7d06"
+    },
+    "w2_ms_dabazhe": {
+      "path": "content/world2/audio/vocab/w2_ms_dabazhe.mp3",
+      "hash": "83787092b3"
+    },
+    "w2_ms_daizi": {
+      "path": "content/world2/audio/vocab/w2_ms_daizi.mp3",
+      "hash": "28227a34ae"
+    },
+    "w2_ms_dayidian": {
+      "path": "content/world2/audio/vocab/w2_ms_dayidian.mp3",
+      "hash": "42bebd35a3"
+    },
+    "w2_ms_dazhe": {
+      "path": "content/world2/audio/vocab/w2_ms_dazhe.mp3",
+      "hash": "a86c23325a"
+    },
+    "w2_ms_fuwuyuan": {
+      "path": "content/world2/audio/vocab/w2_ms_fuwuyuan.mp3",
+      "hash": "0ba950434a"
+    },
+    "w2_ms_gangganghao": {
+      "path": "content/world2/audio/vocab/w2_ms_gangganghao.mp3",
+      "hash": "3f309e01be"
+    },
+    "w2_ms_gr_bi": {
+      "path": "content/world2/audio/vocab/w2_ms_gr_bi.mp3",
+      "hash": "09b26d7070"
+    },
+    "w2_ms_gr_gen_yiyang": {
+      "path": "content/world2/audio/vocab/w2_ms_gr_gen_yiyang.mp3",
+      "hash": "66eed3d22c"
+    },
+    "w2_ms_gr_haishi": {
+      "path": "content/world2/audio/vocab/w2_ms_gr_haishi.mp3",
+      "hash": "900ac8a41a"
+    },
+    "w2_ms_gr_jian": {
+      "path": "content/world2/audio/vocab/w2_ms_gr_jian.mp3",
+      "hash": "3356b5dd35"
+    },
+    "w2_ms_gr_shuang": {
+      "path": "content/world2/audio/vocab/w2_ms_gr_shuang.mp3",
+      "hash": "d76e45c81a"
+    },
+    "w2_ms_gr_tai_le": {
+      "path": "content/world2/audio/vocab/w2_ms_gr_tai_le.mp3",
+      "hash": "9921db2dfa"
+    },
+    "w2_ms_gr_tiao": {
+      "path": "content/world2/audio/vocab/w2_ms_gr_tiao.mp3",
+      "hash": "b500f5b935"
+    },
+    "w2_ms_gr_yidian": {
+      "path": "content/world2/audio/vocab/w2_ms_gr_yidian.mp3",
+      "hash": "0064b1b380"
+    },
+    "w2_ms_heshi": {
+      "path": "content/world2/audio/vocab/w2_ms_heshi.mp3",
+      "hash": "a3d0d01306"
+    },
+    "w2_ms_huanhuo": {
+      "path": "content/world2/audio/vocab/w2_ms_huanhuo.mp3",
+      "hash": "2f958008d1"
+    },
+    "w2_ms_jiage": {
+      "path": "content/world2/audio/vocab/w2_ms_jiage.mp3",
+      "hash": "1687780c4a"
+    },
+    "w2_ms_jiezhang": {
+      "path": "content/world2/audio/vocab/w2_ms_jiezhang.mp3",
+      "hash": "f9fbdb12fa"
+    },
+    "w2_ms_kuzi": {
+      "path": "content/world2/audio/vocab/w2_ms_kuzi.mp3",
+      "hash": "49ceb8a7ce"
+    },
+    "w2_ms_liwu": {
+      "path": "content/world2/audio/vocab/w2_ms_liwu.mp3",
+      "hash": "9fb64e2ae8"
+    },
+    "w2_ms_maiyisongyi": {
+      "path": "content/world2/audio/vocab/w2_ms_maiyisongyi.mp3",
+      "hash": "573290b72c"
+    },
+    "w2_ms_maoyi": {
+      "path": "content/world2/audio/vocab/w2_ms_maoyi.mp3",
+      "hash": "1cc5e89e37"
+    },
+    "w2_ms_pianyidian": {
+      "path": "content/world2/audio/vocab/w2_ms_pianyidian.mp3",
+      "hash": "b8bed0b15c"
+    },
+    "w2_ms_qianbao": {
+      "path": "content/world2/audio/vocab/w2_ms_qianbao.mp3",
+      "hash": "20bb86cf76"
+    },
+    "w2_ms_qunzi": {
+      "path": "content/world2/audio/vocab/w2_ms_qunzi.mp3",
+      "hash": "30ea6bed90"
+    },
+    "w2_ms_shichuan": {
+      "path": "content/world2/audio/vocab/w2_ms_shichuan.mp3",
+      "hash": "95335dbb28"
+    },
+    "w2_ms_shiyijian": {
+      "path": "content/world2/audio/vocab/w2_ms_shiyijian.mp3",
+      "hash": "22f6812a73"
+    },
+    "w2_ms_shouju": {
+      "path": "content/world2/audio/vocab/w2_ms_shouju.mp3",
+      "hash": "1b52245afd"
+    },
+    "w2_ms_shuaka": {
+      "path": "content/world2/audio/vocab/w2_ms_shuaka.mp3",
+      "hash": "138c164226"
+    },
+    "w2_ms_taiguile": {
+      "path": "content/world2/audio/vocab/w2_ms_taiguile.mp3",
+      "hash": "3240e9adda"
+    },
+    "w2_ms_tejia": {
+      "path": "content/world2/audio/vocab/w2_ms_tejia.mp3",
+      "hash": "ede7ca35ca"
+    },
+    "w2_ms_tuihuo": {
+      "path": "content/world2/audio/vocab/w2_ms_tuihuo.mp3",
+      "hash": "33142b98e5"
+    },
+    "w2_ms_waitao": {
+      "path": "content/world2/audio/vocab/w2_ms_waitao.mp3",
+      "hash": "d5f634fbb2"
+    },
+    "w2_ms_xianjin": {
+      "path": "content/world2/audio/vocab/w2_ms_xianjin.mp3",
+      "hash": "df3e23fe9b"
+    },
+    "w2_ms_xiezi": {
+      "path": "content/world2/audio/vocab/w2_ms_xiezi.mp3",
+      "hash": "437a483cc9"
+    },
+    "w2_ms_xinyongka": {
+      "path": "content/world2/audio/vocab/w2_ms_xinyongka.mp3",
+      "hash": "54db2dc29b"
+    },
+    "w2_ms_yangzi": {
+      "path": "content/world2/audio/vocab/w2_ms_yangzi.mp3",
+      "hash": "c8c351b56a"
+    },
+    "w2_ms_yanse": {
+      "path": "content/world2/audio/vocab/w2_ms_yanse.mp3",
+      "hash": "1dfdf00ebc"
+    },
+    "w2_ms_zhaolingqian": {
+      "path": "content/world2/audio/vocab/w2_ms_zhaolingqian.mp3",
+      "hash": "0e157534e9"
+    },
+    "w2_qiche": {
+      "path": "content/world2/audio/vocab/w2_qiche.mp3",
+      "hash": "04c3b3c7ab"
+    },
+    "w2_qingchu": {
+      "path": "content/world2/audio/vocab/w2_qingchu.mp3",
+      "hash": "0f0af535f1"
+    },
+    "w2_rukou": {
+      "path": "content/world2/audio/vocab/w2_rukou.mp3",
+      "hash": "7643650c60"
+    },
+    "w2_shangche": {
+      "path": "content/world2/audio/vocab/w2_shangche.mp3",
+      "hash": "faea517c69"
+    },
+    "w2_sk_01": {
+      "path": "content/world2/audio/vocab/w2_sk_01.mp3",
+      "hash": "a3ccbf3065"
+    },
+    "w2_sk_02": {
+      "path": "content/world2/audio/vocab/w2_sk_02.mp3",
+      "hash": "ba108c1a89"
+    },
+    "w2_sk_03": {
+      "path": "content/world2/audio/vocab/w2_sk_03.mp3",
+      "hash": "cd15c8c7f9"
+    },
+    "w2_sk_04": {
+      "path": "content/world2/audio/vocab/w2_sk_04.mp3",
+      "hash": "ad7652ada3"
+    },
+    "w2_sk_05": {
+      "path": "content/world2/audio/vocab/w2_sk_05.mp3",
+      "hash": "aff7e655d1"
+    },
+    "w2_sk_06": {
+      "path": "content/world2/audio/vocab/w2_sk_06.mp3",
+      "hash": "500ded420e"
+    },
+    "w2_sk_07": {
+      "path": "content/world2/audio/vocab/w2_sk_07.mp3",
+      "hash": "6890ca0577"
+    },
+    "w2_sk_08": {
+      "path": "content/world2/audio/vocab/w2_sk_08.mp3",
+      "hash": "17b3db7230"
+    },
+    "w2_sk_09": {
+      "path": "content/world2/audio/vocab/w2_sk_09.mp3",
+      "hash": "24f5f4eda7"
+    },
+    "w2_sk_10": {
+      "path": "content/world2/audio/vocab/w2_sk_10.mp3",
+      "hash": "f8a2e7bd46"
+    },
+    "w2_sk_11": {
+      "path": "content/world2/audio/vocab/w2_sk_11.mp3",
+      "hash": "7405f1fe10"
+    },
+    "w2_sk_12": {
+      "path": "content/world2/audio/vocab/w2_sk_12.mp3",
+      "hash": "dae4617f1b"
+    },
+    "w2_sk_13": {
+      "path": "content/world2/audio/vocab/w2_sk_13.mp3",
+      "hash": "d7561e48f5"
+    },
+    "w2_sk_14": {
+      "path": "content/world2/audio/vocab/w2_sk_14.mp3",
+      "hash": "4c8e7df4d2"
+    },
+    "w2_sk_15": {
+      "path": "content/world2/audio/vocab/w2_sk_15.mp3",
+      "hash": "00b07614c7"
+    },
+    "w2_sk_16": {
+      "path": "content/world2/audio/vocab/w2_sk_16.mp3",
+      "hash": "c5f4c9d035"
+    },
+    "w2_sk_17": {
+      "path": "content/world2/audio/vocab/w2_sk_17.mp3",
+      "hash": "5ddc46c1e4"
+    },
+    "w2_sk_18": {
+      "path": "content/world2/audio/vocab/w2_sk_18.mp3",
+      "hash": "f6f2f2e5a5"
+    },
+    "w2_sk_19": {
+      "path": "content/world2/audio/vocab/w2_sk_19.mp3",
+      "hash": "22d42a9a78"
+    },
+    "w2_sk_20": {
+      "path": "content/world2/audio/vocab/w2_sk_20.mp3",
+      "hash": "f1a83a60c9"
+    },
+    "w2_sk_21": {
+      "path": "content/world2/audio/vocab/w2_sk_21.mp3",
+      "hash": "41157f1c9c"
+    },
+    "w2_sk_22": {
+      "path": "content/world2/audio/vocab/w2_sk_22.mp3",
+      "hash": "fd3a8f7b9d"
+    },
+    "w2_sk_23": {
+      "path": "content/world2/audio/vocab/w2_sk_23.mp3",
+      "hash": "16ba5a2352"
+    },
+    "w2_sk_24": {
+      "path": "content/world2/audio/vocab/w2_sk_24.mp3",
+      "hash": "17fa4325d2"
+    },
+    "w2_sk_25": {
+      "path": "content/world2/audio/vocab/w2_sk_25.mp3",
+      "hash": "996d48c402"
+    },
+    "w2_sk_26": {
+      "path": "content/world2/audio/vocab/w2_sk_26.mp3",
+      "hash": "9aa202115a"
+    },
+    "w2_sk_27": {
+      "path": "content/world2/audio/vocab/w2_sk_27.mp3",
+      "hash": "a806a64905"
+    },
+    "w2_sk_28": {
+      "path": "content/world2/audio/vocab/w2_sk_28.mp3",
+      "hash": "723bd0bc4b"
+    },
+    "w2_sk_29": {
+      "path": "content/world2/audio/vocab/w2_sk_29.mp3",
+      "hash": "2c99b4dd6f"
+    },
+    "w2_sk_30": {
+      "path": "content/world2/audio/vocab/w2_sk_30.mp3",
+      "hash": "e9adc15ac0"
+    },
+    "w2_sk_31": {
+      "path": "content/world2/audio/vocab/w2_sk_31.mp3",
+      "hash": "3239d7b800"
+    },
+    "w2_sk_32": {
+      "path": "content/world2/audio/vocab/w2_sk_32.mp3",
+      "hash": "2dcc477092"
+    },
+    "w2_sk_33": {
+      "path": "content/world2/audio/vocab/w2_sk_33.mp3",
+      "hash": "4058f1bdd1"
+    },
+    "w2_sk_34": {
+      "path": "content/world2/audio/vocab/w2_sk_34.mp3",
+      "hash": "852bdf0e1e"
+    },
+    "w2_sk_35": {
+      "path": "content/world2/audio/vocab/w2_sk_35.mp3",
+      "hash": "e7089495a4"
+    },
+    "w2_sk_36": {
+      "path": "content/world2/audio/vocab/w2_sk_36.mp3",
+      "hash": "a82e2fa761"
+    },
+    "w2_sk_37": {
+      "path": "content/world2/audio/vocab/w2_sk_37.mp3",
+      "hash": "df7afa24da"
+    },
+    "w2_sk_38": {
+      "path": "content/world2/audio/vocab/w2_sk_38.mp3",
+      "hash": "65c13a0d78"
+    },
+    "w2_sk_39": {
+      "path": "content/world2/audio/vocab/w2_sk_39.mp3",
+      "hash": "0c853946bc"
+    },
+    "w2_sk_40": {
+      "path": "content/world2/audio/vocab/w2_sk_40.mp3",
+      "hash": "0b5cc73706"
+    },
+    "w2_st_01": {
+      "path": "content/world2/audio/vocab/w2_st_01.mp3",
+      "hash": "1787b0498e"
+    },
+    "w2_st_02": {
+      "path": "content/world2/audio/vocab/w2_st_02.mp3",
+      "hash": "9b2523b9e2"
+    },
+    "w2_st_03": {
+      "path": "content/world2/audio/vocab/w2_st_03.mp3",
+      "hash": "787012cdd4"
+    },
+    "w2_st_04": {
+      "path": "content/world2/audio/vocab/w2_st_04.mp3",
+      "hash": "09255b8b99"
+    },
+    "w2_st_05": {
+      "path": "content/world2/audio/vocab/w2_st_05.mp3",
+      "hash": "2a1e5bb63a"
+    },
+    "w2_st_06": {
+      "path": "content/world2/audio/vocab/w2_st_06.mp3",
+      "hash": "647d6a9fff"
+    },
+    "w2_st_07": {
+      "path": "content/world2/audio/vocab/w2_st_07.mp3",
+      "hash": "2c6be1081d"
+    },
+    "w2_st_08": {
+      "path": "content/world2/audio/vocab/w2_st_08.mp3",
+      "hash": "63a46638bf"
+    },
+    "w2_st_09": {
+      "path": "content/world2/audio/vocab/w2_st_09.mp3",
+      "hash": "9ef35355d6"
+    },
+    "w2_st_10": {
+      "path": "content/world2/audio/vocab/w2_st_10.mp3",
+      "hash": "109dcbdc4a"
+    },
+    "w2_st_11": {
+      "path": "content/world2/audio/vocab/w2_st_11.mp3",
+      "hash": "f8013277fb"
+    },
+    "w2_st_12": {
+      "path": "content/world2/audio/vocab/w2_st_12.mp3",
+      "hash": "d5ca237c54"
+    },
+    "w2_st_13": {
+      "path": "content/world2/audio/vocab/w2_st_13.mp3",
+      "hash": "9b6734dd78"
+    },
+    "w2_st_14": {
+      "path": "content/world2/audio/vocab/w2_st_14.mp3",
+      "hash": "ecafd18561"
+    },
+    "w2_st_15": {
+      "path": "content/world2/audio/vocab/w2_st_15.mp3",
+      "hash": "962bcfbc77"
+    },
+    "w2_st_16": {
+      "path": "content/world2/audio/vocab/w2_st_16.mp3",
+      "hash": "894f954085"
+    },
+    "w2_st_17": {
+      "path": "content/world2/audio/vocab/w2_st_17.mp3",
+      "hash": "2d862bd053"
+    },
+    "w2_st_18": {
+      "path": "content/world2/audio/vocab/w2_st_18.mp3",
+      "hash": "9cba1b5b7c"
+    },
+    "w2_st_19": {
+      "path": "content/world2/audio/vocab/w2_st_19.mp3",
+      "hash": "f894243640"
+    },
+    "w2_st_20": {
+      "path": "content/world2/audio/vocab/w2_st_20.mp3",
+      "hash": "6d3e69b900"
+    },
+    "w2_st_21": {
+      "path": "content/world2/audio/vocab/w2_st_21.mp3",
+      "hash": "0cbdbe9d8f"
+    },
+    "w2_st_22": {
+      "path": "content/world2/audio/vocab/w2_st_22.mp3",
+      "hash": "9b9088eeb0"
+    },
+    "w2_st_23": {
+      "path": "content/world2/audio/vocab/w2_st_23.mp3",
+      "hash": "8f02d08c48"
+    },
+    "w2_st_24": {
+      "path": "content/world2/audio/vocab/w2_st_24.mp3",
+      "hash": "05784fabe4"
+    },
+    "w2_st_25": {
+      "path": "content/world2/audio/vocab/w2_st_25.mp3",
+      "hash": "8544537af9"
+    },
+    "w2_st_26": {
+      "path": "content/world2/audio/vocab/w2_st_26.mp3",
+      "hash": "08e3eede0c"
+    },
+    "w2_st_27": {
+      "path": "content/world2/audio/vocab/w2_st_27.mp3",
+      "hash": "57a3032e5d"
+    },
+    "w2_st_28": {
+      "path": "content/world2/audio/vocab/w2_st_28.mp3",
+      "hash": "0523619ac4"
+    },
+    "w2_st_29": {
+      "path": "content/world2/audio/vocab/w2_st_29.mp3",
+      "hash": "baa8adf602"
+    },
+    "w2_st_30": {
+      "path": "content/world2/audio/vocab/w2_st_30.mp3",
+      "hash": "04972ee977"
+    },
+    "w2_st_31": {
+      "path": "content/world2/audio/vocab/w2_st_31.mp3",
+      "hash": "1fe4c410f9"
+    },
+    "w2_st_32": {
+      "path": "content/world2/audio/vocab/w2_st_32.mp3",
+      "hash": "7307fbebd3"
+    },
+    "w2_st_33": {
+      "path": "content/world2/audio/vocab/w2_st_33.mp3",
+      "hash": "6467d1c6ea"
+    },
+    "w2_st_34": {
+      "path": "content/world2/audio/vocab/w2_st_34.mp3",
+      "hash": "bd981fb62c"
+    },
+    "w2_st_35": {
+      "path": "content/world2/audio/vocab/w2_st_35.mp3",
+      "hash": "7cd3a2624c"
+    },
+    "w2_st_36": {
+      "path": "content/world2/audio/vocab/w2_st_36.mp3",
+      "hash": "0701465fd9"
+    },
+    "w2_st_37": {
+      "path": "content/world2/audio/vocab/w2_st_37.mp3",
+      "hash": "90e3513139"
+    },
+    "w2_st_38": {
+      "path": "content/world2/audio/vocab/w2_st_38.mp3",
+      "hash": "295413f0bd"
+    },
+    "w2_st_39": {
+      "path": "content/world2/audio/vocab/w2_st_39.mp3",
+      "hash": "0716d50a39"
+    },
+    "w2_st_40": {
+      "path": "content/world2/audio/vocab/w2_st_40.mp3",
+      "hash": "0e2a2a5ecc"
+    },
+    "w2_tt_01": {
+      "path": "content/world2/audio/vocab/w2_tt_01.mp3",
+      "hash": "ab51c19393"
+    },
+    "w2_tt_02": {
+      "path": "content/world2/audio/vocab/w2_tt_02.mp3",
+      "hash": "b86060798f"
+    },
+    "w2_tt_03": {
+      "path": "content/world2/audio/vocab/w2_tt_03.mp3",
+      "hash": "090f40a1c3"
+    },
+    "w2_tt_04": {
+      "path": "content/world2/audio/vocab/w2_tt_04.mp3",
+      "hash": "9e461b3ff1"
+    },
+    "w2_tt_05": {
+      "path": "content/world2/audio/vocab/w2_tt_05.mp3",
+      "hash": "619b3ddddf"
+    },
+    "w2_tt_06": {
+      "path": "content/world2/audio/vocab/w2_tt_06.mp3",
+      "hash": "2daff1f685"
+    },
+    "w2_tt_07": {
+      "path": "content/world2/audio/vocab/w2_tt_07.mp3",
+      "hash": "3157dafa97"
+    },
+    "w2_tt_08": {
+      "path": "content/world2/audio/vocab/w2_tt_08.mp3",
+      "hash": "1213c0775d"
+    },
+    "w2_tt_09": {
+      "path": "content/world2/audio/vocab/w2_tt_09.mp3",
+      "hash": "dab275f540"
+    },
+    "w2_tt_10": {
+      "path": "content/world2/audio/vocab/w2_tt_10.mp3",
+      "hash": "86cf3087d0"
+    },
+    "w2_tt_11": {
+      "path": "content/world2/audio/vocab/w2_tt_11.mp3",
+      "hash": "dd8321918e"
+    },
+    "w2_tt_12": {
+      "path": "content/world2/audio/vocab/w2_tt_12.mp3",
+      "hash": "b4b985988a"
+    },
+    "w2_tt_13": {
+      "path": "content/world2/audio/vocab/w2_tt_13.mp3",
+      "hash": "e05293e71d"
+    },
+    "w2_tt_14": {
+      "path": "content/world2/audio/vocab/w2_tt_14.mp3",
+      "hash": "7e371a786f"
+    },
+    "w2_tt_15": {
+      "path": "content/world2/audio/vocab/w2_tt_15.mp3",
+      "hash": "9d4654d707"
+    },
+    "w2_tt_16": {
+      "path": "content/world2/audio/vocab/w2_tt_16.mp3",
+      "hash": "4a7023d0e5"
+    },
+    "w2_tt_17": {
+      "path": "content/world2/audio/vocab/w2_tt_17.mp3",
+      "hash": "579b7cc7df"
+    },
+    "w2_tt_18": {
+      "path": "content/world2/audio/vocab/w2_tt_18.mp3",
+      "hash": "16514536dd"
+    },
+    "w2_tt_19": {
+      "path": "content/world2/audio/vocab/w2_tt_19.mp3",
+      "hash": "1921022012"
+    },
+    "w2_tt_20": {
+      "path": "content/world2/audio/vocab/w2_tt_20.mp3",
+      "hash": "2a81fc6679"
+    },
+    "w2_tt_21": {
+      "path": "content/world2/audio/vocab/w2_tt_21.mp3",
+      "hash": "1e70f7dc55"
+    },
+    "w2_tt_22": {
+      "path": "content/world2/audio/vocab/w2_tt_22.mp3",
+      "hash": "af362c1dcc"
+    },
+    "w2_tt_23": {
+      "path": "content/world2/audio/vocab/w2_tt_23.mp3",
+      "hash": "219e0fe7d3"
+    },
+    "w2_tt_24": {
+      "path": "content/world2/audio/vocab/w2_tt_24.mp3",
+      "hash": "6eb0e59ae1"
+    },
+    "w2_tt_25": {
+      "path": "content/world2/audio/vocab/w2_tt_25.mp3",
+      "hash": "ff0071a69b"
+    },
+    "w2_tt_26": {
+      "path": "content/world2/audio/vocab/w2_tt_26.mp3",
+      "hash": "cfae389359"
+    },
+    "w2_tt_27": {
+      "path": "content/world2/audio/vocab/w2_tt_27.mp3",
+      "hash": "c12df2abc2"
+    },
+    "w2_tt_28": {
+      "path": "content/world2/audio/vocab/w2_tt_28.mp3",
+      "hash": "ea8991b558"
+    },
+    "w2_tt_29": {
+      "path": "content/world2/audio/vocab/w2_tt_29.mp3",
+      "hash": "0854ff286e"
+    },
+    "w2_tt_30": {
+      "path": "content/world2/audio/vocab/w2_tt_30.mp3",
+      "hash": "ea49117ea4"
+    },
+    "w2_tt_31": {
+      "path": "content/world2/audio/vocab/w2_tt_31.mp3",
+      "hash": "072fd0c0ae"
+    },
+    "w2_tt_32": {
+      "path": "content/world2/audio/vocab/w2_tt_32.mp3",
+      "hash": "b8035320fc"
+    },
+    "w2_tt_33": {
+      "path": "content/world2/audio/vocab/w2_tt_33.mp3",
+      "hash": "f00258d045"
+    },
+    "w2_tt_34": {
+      "path": "content/world2/audio/vocab/w2_tt_34.mp3",
+      "hash": "dafbd6d104"
+    },
+    "w2_tt_35": {
+      "path": "content/world2/audio/vocab/w2_tt_35.mp3",
+      "hash": "ce422cdf51"
+    },
+    "w2_tt_36": {
+      "path": "content/world2/audio/vocab/w2_tt_36.mp3",
+      "hash": "bed51cc624"
+    },
+    "w2_tt_37": {
+      "path": "content/world2/audio/vocab/w2_tt_37.mp3",
+      "hash": "81c211c82d"
+    },
+    "w2_tt_38": {
+      "path": "content/world2/audio/vocab/w2_tt_38.mp3",
+      "hash": "17dab1114e"
+    },
+    "w2_tt_39": {
+      "path": "content/world2/audio/vocab/w2_tt_39.mp3",
+      "hash": "6754fd19de"
+    },
+    "w2_tt_40": {
+      "path": "content/world2/audio/vocab/w2_tt_40.mp3",
+      "hash": "49490e89f8"
+    },
+    "w2_wangqianzou": {
+      "path": "content/world2/audio/vocab/w2_wangqianzou.mp3",
+      "hash": "9d2775b241"
+    },
+    "w2_wangyouzhuan": {
+      "path": "content/world2/audio/vocab/w2_wangyouzhuan.mp3",
+      "hash": "7f10befd0d"
+    },
+    "w2_wangzuozhuan": {
+      "path": "content/world2/audio/vocab/w2_wangzuozhuan.mp3",
+      "hash": "a9e669dbd4"
+    },
+    "w2_wenlu": {
+      "path": "content/world2/audio/vocab/w2_wenlu.mp3",
+      "hash": "d52be656ad"
+    },
+    "w2_wk_ok_1": {
+      "path": "content/world2/audio/vocab/w2_wk_ok_1.mp3",
+      "hash": "b271e0971e"
+    },
+    "w2_wk_ok_2": {
+      "path": "content/world2/audio/vocab/w2_wk_ok_2.mp3",
+      "hash": "486760ad6b"
+    },
+    "w2_wk_ok_3": {
+      "path": "content/world2/audio/vocab/w2_wk_ok_3.mp3",
+      "hash": "aa19311d99"
+    },
+    "w2_wk_ok_4": {
+      "path": "content/world2/audio/vocab/w2_wk_ok_4.mp3",
+      "hash": "64f458a788"
+    },
+    "w2_wk_open": {
+      "path": "content/world2/audio/vocab/w2_wk_open.mp3",
+      "hash": "f78c84a2b1"
+    },
+    "w2_wk_ouch_1": {
+      "path": "content/world2/audio/vocab/w2_wk_ouch_1.mp3",
+      "hash": "9438ba9482"
+    },
+    "w2_wk_ouch_2": {
+      "path": "content/world2/audio/vocab/w2_wk_ouch_2.mp3",
+      "hash": "d4afb91ae8"
+    },
+    "w2_wk_ouch_3": {
+      "path": "content/world2/audio/vocab/w2_wk_ouch_3.mp3",
+      "hash": "688cc622be"
+    },
+    "w2_wk_win": {
+      "path": "content/world2/audio/vocab/w2_wk_win.mp3",
+      "hash": "9415d09017"
+    },
+    "w2_wk_wrong_1": {
+      "path": "content/world2/audio/vocab/w2_wk_wrong_1.mp3",
+      "hash": "c09d4a7767"
+    },
+    "w2_wk_wrong_2": {
+      "path": "content/world2/audio/vocab/w2_wk_wrong_2.mp3",
+      "hash": "25738a41d2"
+    },
+    "w2_wk_wrong_3": {
+      "path": "content/world2/audio/vocab/w2_wk_wrong_3.mp3",
+      "hash": "87060112b5"
+    },
+    "w2_wk_wrong_4": {
+      "path": "content/world2/audio/vocab/w2_wk_wrong_4.mp3",
+      "hash": "885f4200dd"
+    },
+    "w2_xiache": {
+      "path": "content/world2/audio/vocab/w2_xiache.mp3",
+      "hash": "f27f00d743"
+    },
+    "w2_yuetai": {
+      "path": "content/world2/audio/vocab/w2_yuetai.mp3",
+      "hash": "4dcfd229f4"
+    },
+    "w2_zhunshi": {
+      "path": "content/world2/audio/vocab/w2_zhunshi.mp3",
+      "hash": "ba697b85b4"
+    },
+    "w2_zoulu": {
+      "path": "content/world2/audio/vocab/w2_zoulu.mp3",
+      "hash": "a8b2f8b5ae"
+    },
+    "w2_zuoche": {
+      "path": "content/world2/audio/vocab/w2_zuoche.mp3",
+      "hash": "8ec4e2e11a"
+    }
+  },
+  "songs": {
+    "bgm_macvien": {
+      "path": "content/core/audio/songs/bgm_macvien.mp3",
+      "hash": "02ea3ec79b"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "w2_phongkhuyen",
+  "name": "Phong Khuyển Đưa Thư",
+  "hanziName": "風信柴犬",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w2_congviec",
+    "w2_dulich"
+  ],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w2_phongkhuyen_vi",
+      "lang": "vi-VN",
+      "text": "Gâu gâu! Phong Khuyển Đưa Thư đã buộc chặt băng đô đỏ rồi nè! Sẵn sàng chạy hết tốc lực giao từng cuộn từ vựng cho chủ nhân!"
+    },
+    {
+      "id": "studio_pet_w2_phongkhuyen_zh",
+      "lang": "zh-TW",
+      "text": "風信柴犬出發囉！不管風雨多大，我都會陪你把生詞都背完！",
+      "pinyin": "Fēngxìn cháiquǎn chūfā luō! Bùguǎn fēngyǔ duō dà, wǒ dōu huì péi nǐ bǎ shēngcí dōu bèi wán!"
+    },
+    {
+      "id": "studio_pet_w2_phongkhuyen_enc",
+      "lang": "vi-VN",
+      "text": "Gâu! Đỉnh quá chủ nhân ơi! Tốc độ học thế này là sắp thắp sáng thêm ngọn Hải Đăng nữa rồi đó!"
+    }
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Bưu Kiện Mây Trắng",
+      "hanziName": "雲朵包裹",
+      "rank": "Mùa 2 · Khởi Đầu",
+      "sprite": "content/world2/assets/sprites/w2_phongkhuyen/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Shiba Băng Đô Đỏ",
+      "hanziName": "紅帶柴柴",
+      "rank": "Mùa 2 · Nhập Môn",
+      "sprite": "content/world2/assets/sprites/w2_phongkhuyen/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 150,
+      "minSeen": 15,
+      "minBox4": 0
+    },
+    {
+      "lv": 3,
+      "name": "Shiba Bưu Tá",
+      "hanziName": "飛翼郵差柴",
+      "rank": "Mùa 2 · Phiêu Lưu",
+      "sprite": "content/world2/assets/sprites/w2_phongkhuyen/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 500,
+      "minSeen": 60,
+      "minBox4": 0
+    },
+    {
+      "lv": 4,
+      "name": "Thanh Phong Linh Khuyển",
+      "hanziName": "青風靈犬",
+      "rank": "HSK 2 · TOCFL A2",
+      "sprite": "content/world2/assets/sprites/w2_phongkhuyen/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 1300,
+      "minSeen": 140,
+      "minBox4": 0
+    },
+    {
+      "lv": 5,
+      "name": "Lôi Vân Thần Khuyển",
+      "hanziName": "雷雲神犬",
+      "rank": "Vân Hải Tinh Thông",
+      "sprite": "content/world2/assets/sprites/w2_phongkhuyen/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 2400,
+      "minSeen": 230,
+      "minBox4": 0
+    },
+    {
+      "lv": 6,
+      "name": "Thiên Tốc Phong Thần",
+      "hanziName": "天速風神",
+      "rank": "Thần Thú Vân Hải",
+      "sprite": "content/world2/assets/sprites/w2_phongkhuyen/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 3800,
+      "minSeen": 320,
+      "minBox4": 0
+    }
+  ],
+  "skins": []
+}

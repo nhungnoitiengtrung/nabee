@@ -1,0 +1,118 @@
+{
+  "quests": [
+    {
+      "id": "w2_q_first_10",
+      "title": "Chuyến Tàu Đầu Tiên",
+      "description": "Học vững 10 từ vựng Giao thông HSK 2 / A2 tại Ga Tàu Mây Vân Kiều.",
+      "giverNpcId": "w2_nabee_travel",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w2_vankieu",
+          "count": 10
+        }
+      ],
+      "rewardExp": 120,
+      "rewardCosmeticId": "w2_title_vanhai_tanbinh"
+    },
+    {
+      "id": "w2_q_vankieu_lh1",
+      "title": "Thắp Sáng Hải Đăng Vân Kiều #1",
+      "description": "Học vững 28/40 từ Giao thông tại Ga Vân Kiều để xua tan Sương Mù và thắp sáng Hải Đăng #1.",
+      "giverNpcId": "w2_thietvan",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w2_lh_1"
+        }
+      ],
+      "rewardExp": 300,
+      "rewardCosmeticId": "w2_aura_vanmay"
+    },
+    {
+      "id": "w2_q_camtu_15",
+      "title": "Cao Thủ Săn Sale Cẩm Tú",
+      "description": "Học vững 15 từ Mua sắm & Mặc cả tại Phố Thương Hội Cẩm Tú.",
+      "giverNpcId": "w2_hoanuong",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w2_camtu",
+          "count": 15
+        }
+      ],
+      "rewardExp": 180,
+      "rewardCosmeticId": "w2_title_camtu_thuonggia"
+    },
+    {
+      "id": "w2_q_camtu_lh2",
+      "title": "Thắp Sáng Hải Đăng Cẩm Tú #2",
+      "description": "Đưa 28/40 từ Phố Cẩm Tú đạt từ 3 sao trở lên để thắp sáng Hải Đăng #2.",
+      "giverNpcId": "w2_hoanuong",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w2_lh_2"
+        }
+      ],
+      "rewardExp": 350,
+      "rewardCosmeticId": "w2_aura_camtu_denlong"
+    },
+    {
+      "id": "w2_q_tramay_15",
+      "title": "Nửa Đường Ít Đá",
+      "description": "Học vững 15 từ Ẩm thực & Trà sữa Đài Loan tại Quán Trà Mây Chín Tầng.",
+      "giverNpcId": "w2_tranhuong",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w2_tramay",
+          "count": 15
+        }
+      ],
+      "rewardExp": 200,
+      "rewardCosmeticId": "w2_title_tramay_thucung"
+    },
+    {
+      "id": "w2_q_tramay_lh3",
+      "title": "Thắp Sáng Hải Đăng Trà Mây #3",
+      "description": "Đưa 28/40 từ Quán Trà Mây đạt từ 3 sao trở lên để thắp sáng Hải Đăng #3 và đánh thức Ngọc Thỏ Suối Nóng.",
+      "giverNpcId": "w2_tranhuong",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w2_lh_3"
+        }
+      ],
+      "rewardExp": 380
+    },
+    {
+      "id": "w2_q_suoinong_15",
+      "title": "Học 15 từ Thời Tiết & Suối Khoáng",
+      "description": "Thuộc 15 mục từ tại Làng Suối Khoáng Vân Sơn (Box ≥ 2).",
+      "giverNpcId": "w2_onmy",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w2_suoinong",
+          "count": 15
+        }
+      ],
+      "rewardExp": 120,
+      "rewardCosmeticId": "w2_title_suoinong_thoitiet"
+    },
+    {
+      "id": "w2_q_suoinong_lh4",
+      "title": "Thắp Sáng Hải Đăng #4 Vân Sơn",
+      "description": "Hoàn thành thử thách của Quản Gia Ôn Mỹ & mở khoá chương truyện Làng Suối Khoáng.",
+      "giverNpcId": "w2_onmy",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w2_lh_4"
+        }
+      ],
+      "rewardExp": 160
+    }
+  ]
+}

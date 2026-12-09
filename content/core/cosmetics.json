@@ -1,0 +1,230 @@
+{
+  "cosmetics": [
+    {
+      "id": "aura_jade_ink",
+      "name": "Hào Quang Mực Ngọc",
+      "slot": "aura",
+      "badge": "💚",
+      "cssClass": "aura-jade-ink",
+      "description": "Vầng sáng ngọc bích tỏa quanh Linh Thú của bạn khi đi dạo trên bản đồ."
+    },
+    {
+      "id": "aura_peach_blossom",
+      "name": "Hào Quang Hoa Đào",
+      "slot": "aura",
+      "badge": "🌸",
+      "cssClass": "aura-peach-blossom",
+      "description": "Ánh hồng hoa đào Mặc Viên do Đào Hoa Tiên Tử ban tặng."
+    },
+    {
+      "id": "aura_cloud_gold",
+      "name": "Hào Quang Vân Kim",
+      "slot": "aura",
+      "badge": "✨",
+      "cssClass": "aura-cloud-gold",
+      "description": "Kim quang rực rỡ dành cho linh thú đặt chân lên Vân Đỉnh."
+    },
+    {
+      "id": "aura_tra_sua",
+      "name": "Hào Quang Trà Sữa",
+      "slot": "aura",
+      "badge": "🧋",
+      "cssClass": "aura-tra-sua",
+      "description": "Hương trà sữa trân châu ngọt ngào do A Trân tặng ngày Thứ 2."
+    },
+    {
+      "id": "aura_banh_bao",
+      "name": "Hào Quang Bánh Bao Vàng",
+      "slot": "aura",
+      "badge": "🥟",
+      "cssClass": "aura-banh-bao",
+      "description": "Ánh vàng ấm áp từ gian bếp của Tô Đông Pha ngày Thứ 3."
+    },
+    {
+      "id": "aura_den_long",
+      "name": "Hào Quang Đèn Lồng Đêm",
+      "slot": "aura",
+      "badge": "🏮",
+      "cssClass": "aura-den-long",
+      "description": "Ánh cam rực rỡ từ Chợ Đêm Cửu Phần của Nguyệt Ánh ngày Thứ 4."
+    },
+    {
+      "id": "aura_co_giap",
+      "name": "Hào Quang Cơ Giáp Lam",
+      "slot": "aura",
+      "badge": "⚙️",
+      "cssClass": "aura-co-giap",
+      "description": "Tia điện lam tinh xảo do Lỗ Ban chế tác ngày Thứ 5."
+    },
+    {
+      "id": "aura_truc_lam",
+      "name": "Hào Quang Trúc Lâm Thanh",
+      "slot": "aura",
+      "badge": "🎋",
+      "cssClass": "aura-truc-lam",
+      "description": "Sắc xanh thanh tịnh từ rừng trúc của Kê Khang ngày Thứ 6."
+    },
+    {
+      "id": "aura_tinh_van",
+      "name": "Hào Quang Tinh Vân Tuần",
+      "slot": "aura",
+      "badge": "🌌",
+      "cssClass": "aura-tinh-van",
+      "description": "Quầng sáng tinh vân tím xanh dành cho người bền bỉ suốt tuần."
+    },
+    {
+      "id": "title_ink_scholar",
+      "name": "Danh Hiệu: Thư Sinh Mặc Viên",
+      "slot": "title",
+      "badge": "🖋️",
+      "titleText": "🖋️ Thư Sinh Mặc Viên",
+      "description": "Hiển thị danh hiệu thư sinh bên cạnh tên Linh Thú của bạn."
+    },
+    {
+      "id": "title_cloud_poet",
+      "name": "Danh Hiệu: Tri Âm Vân Đỉnh",
+      "slot": "title",
+      "badge": "🎶",
+      "titleText": "🎶 Tri Âm Vân Đỉnh",
+      "description": "Danh hiệu đặc biệt từ Thi Tiên Lý Bạch và Cầm Thánh Bá Nha."
+    },
+    {
+      "id": "title_thi_si_du_hiep",
+      "name": "Danh Hiệu: Thi Sĩ Du Hiệp",
+      "slot": "title",
+      "badge": "🍶",
+      "titleText": "🍶 Thi Sĩ Du Hiệp",
+      "description": "Quà cuối tuần của Thi Tiên Lý Bạch vào Thứ 7."
+    },
+    {
+      "id": "title_trang_nguyen",
+      "name": "Danh Hiệu: Trạng Nguyên Cống Viện",
+      "slot": "title",
+      "badge": "🏛️",
+      "titleText": "🏛️ Trạng Nguyên Cống Viện",
+      "description": "Danh hiệu cao quý do Chủ Khảo Đại Nhân ban tặng ngày Chủ Nhật."
+    },
+    {
+      "id": "title_hoc_ba_tuan",
+      "name": "Danh Hiệu: Học Bá Siêu Chăm",
+      "slot": "title",
+      "badge": "🔥",
+      "titleText": "🔥 Học Bá Siêu Chăm",
+      "description": "Phần thưởng nhiệm vụ tuần cho học viên hoàn thành 35 câu đúng."
+    },
+    {
+      "id": "title_chien_than_ma_vuc",
+      "name": "Danh Hiệu: Chiến Thần Khảo Hạch",
+      "slot": "title",
+      "badge": "⚔️",
+      "titleText": "⚔️ Chiến Thần Khảo Hạch",
+      "description": "Phần thưởng nhiệm vụ tuần khi vượt qua kỳ thi Khảo Hạch."
+    },
+    {
+      "id": "limit_hsk1_01",
+      "name": "Bút Mặc Huyền Ảnh",
+      "slot": "aura",
+      "badge": "🌟",
+      "cssClass": "aura-limit-violet",
+      "limitedTier": "hsk1_a1",
+      "description": "Vật phẩm giới hạn HSK 1/A1 (1/10) • Hào quang mực tím bí ẩn từ Ẩn Sĩ Mặc Ảnh."
+    },
+    {
+      "id": "limit_hsk1_02",
+      "name": "Lồng Đèn U Minh",
+      "slot": "aura",
+      "badge": "🌟",
+      "cssClass": "aura-limit-indigo",
+      "limitedTier": "hsk1_a1",
+      "description": "Vật phẩm giới hạn HSK 1/A1 (2/10) • Ánh đèn lam tím của bậc ẩn sĩ du hành."
+    },
+    {
+      "id": "limit_hsk1_03",
+      "name": "Nguyệt Quang Cổ Ấn",
+      "slot": "aura",
+      "badge": "🌟",
+      "cssClass": "aura-limit-silver",
+      "limitedTier": "hsk1_a1",
+      "description": "Vật phẩm giới hạn HSK 1/A1 (3/10) • Ánh trăng bạc cổ điển tỏa quanh linh thú."
+    },
+    {
+      "id": "limit_hsk1_04",
+      "name": "Huyết Hỏa Long Châu",
+      "slot": "aura",
+      "badge": "🌟",
+      "cssClass": "aura-limit-crimson",
+      "limitedTier": "hsk1_a1",
+      "description": "Vật phẩm giới hạn HSK 1/A1 (4/10) • Vầng hỏa diệm đỏ rực từ Ma Vực."
+    },
+    {
+      "id": "limit_hsk1_05",
+      "name": "Bích Ngọc Thiên Bút",
+      "slot": "aura",
+      "badge": "🌟",
+      "cssClass": "aura-limit-emerald",
+      "limitedTier": "hsk1_a1",
+      "description": "Vật phẩm giới hạn HSK 1/A1 (5/10) • Hào quang lục bảo hiếm có của học viện."
+    },
+    {
+      "id": "limit_hsk1_06",
+      "name": "Danh Hiệu: Mật Sứ Mặc Ảnh",
+      "slot": "title",
+      "badge": "🌟",
+      "titleText": "🌟 Mật Sứ Mặc Ảnh",
+      "limitedTier": "hsk1_a1",
+      "description": "Vật phẩm giới hạn HSK 1/A1 (6/10) • Danh hiệu hiếm từ thử thách ẩn."
+    },
+    {
+      "id": "limit_hsk1_07",
+      "name": "Danh Hiệu: Kỳ Tài Sơ Cấp",
+      "slot": "title",
+      "badge": "🌟",
+      "titleText": "🌟 Kỳ Tài Sơ Cấp",
+      "limitedTier": "hsk1_a1",
+      "description": "Vật phẩm giới hạn HSK 1/A1 (7/10) • Dành cho cao thủ vượt thử thách 10 giây."
+    },
+    {
+      "id": "limit_hsk1_08",
+      "name": "Danh Hiệu: Độc Cô Cầu Chữ",
+      "slot": "title",
+      "badge": "🌟",
+      "titleText": "🌟 Độc Cô Cầu Chữ",
+      "limitedTier": "hsk1_a1",
+      "description": "Vật phẩm giới hạn HSK 1/A1 (8/10) • Danh hiệu hài hước siêu hiếm của ẩn sĩ."
+    },
+    {
+      "id": "limit_hsk1_09",
+      "name": "Danh Hiệu: Tàng Kinh Các Chủ",
+      "slot": "title",
+      "badge": "🌟",
+      "titleText": "🌟 Tàng Kinh Các Chủ",
+      "limitedTier": "hsk1_a1",
+      "description": "Vật phẩm giới hạn HSK 1/A1 (9/10) • Người nắm giữ bí kíp chữ Hán cổ."
+    },
+    {
+      "id": "limit_hsk1_10",
+      "name": "Danh Hiệu: Truyền Nhân Ẩn Sĩ",
+      "slot": "title",
+      "badge": "🌟",
+      "titleText": "🌟 Truyền Nhân Ẩn Sĩ",
+      "limitedTier": "hsk1_a1",
+      "description": "Vật phẩm giới hạn HSK 1/A1 (10/10) • Bảo vật tối thượng của Ẩn Sĩ Mặc Ảnh."
+    },
+    {
+      "id": "title_vuot_the_gioi_1",
+      "name": "Danh Hiệu: Sứ Giả Vượt Thế Giới I",
+      "slot": "title",
+      "badge": "👑",
+      "titleText": "👑 Sứ Giả Phá Giới I",
+      "description": "Phần thưởng danh giá khi vượt qua Đại Khảo 35 câu HSK 1 / TOCFL A1!"
+    },
+    {
+      "id": "aura_pha_gioi_kim",
+      "name": "Hào Quang Phá Giới Kim Long",
+      "slot": "aura",
+      "badge": "🌍",
+      "cssClass": "aura-pha-gioi-kim",
+      "description": "Kim quang Phá Giới rực rỡ dành cho học viên chinh phục hoàn toàn Thế Giới I (HSK 1 / A1)."
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Nabee — Học Viện Ngũ Linh Thú</title>
+  <link rel="icon" type="image/png" href="./assets/nabee-logo-192.png" />
+  <link rel="apple-touch-icon" href="./assets/nabee-logo-192.png" />
+  <link rel="stylesheet" href="./css/base.css?v=260" />
+  <link rel="stylesheet" href="./css/quiz.css?v=260" />
+  <link rel="stylesheet" href="./css/world.css?v=260" />
+  <link rel="stylesheet" href="./css/npc.css?v=266" />
+  <link rel="stylesheet" href="./css/quests.css?v=260" />
+  <link rel="stylesheet" href="./css/boss.css?v=260" />
+  <link rel="stylesheet" href="./css/ghost.css?v=260" />
+  <link rel="stylesheet" href="./css/prologue.css?v=260" />
+  <link rel="stylesheet" href="./css/world-map.css?v=289" />
+  <link rel="stylesheet" href="./css/mobile.css?v=260" />
+  <link rel="stylesheet" href="./css/fullscreen.css?v=289" />
+</head>
+<body>
+  <main class="app-shell">
+    <div id="envBanner" class="env-banner hidden">
+      <span id="envBannerText"></span>
+      <button id="btnCloseEnv" type="button" aria-label="Đóng">✕</button>
+    </div>
+
+    <!-- Full-Bleed 2D World Stage -->
+    <section class="world-card" aria-label="Bản đồ 2D Nabee">
+      <div id="worldStage" class="world-stage"></div>
+    </section>
+
+    <!-- Floating Dark-Glass Top HUD -->
+    <header class="hud-top">
+      <div class="hud-brand-card">
+        <div class="hud-brand-row">
+          <div class="hud-brand-icon"><img src="./assets/nabee-logo.webp" alt="Nabee &amp; Dofyn" class="hud-logo-img" /></div>
+          <div class="hud-brand-text">
+            <div id="worldMapTitle" class="world-title">Mặc Viên Cổ Tự</div>
+            <div id="worldMapSubtitle" class="world-subtitle">Nhung nói tiếng Trung • @Nhungnoitiengtrung</div>
+          </div>
+        </div>
+        <div class="hud-evo-wrap">
+          <div class="evo-meta">
+            <span id="evoStageLabel">🐾 Lv.1 · Linh Thú Bản Mệnh</span>
+            <span id="evoNextLabel" class="evo-sub">0 / 40 EXP</span>
+          </div>
+          <div class="evo-track">
+            <div id="evoFill" class="evo-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hud-right">
+        <div class="hud-right-bar">
+          <button id="btnPlayerAvatar" type="button" class="hud-avatar-btn" title="Đổi Avatar cá nhân"><img id="hudPlayerAvatarImg" src="content/core/assets/sprites/maclong/lv1.webp" alt="Avatar" /></button>
+          <span id="expPill" class="pill jade">✨ 0 EXP</span>
+          <span id="streakPill" class="pill amber">🔥 0 ngày</span>
+          <span id="duePill" class="pill">⭐ Ôn: 0</span>
+          <button id="btnWorldMap" type="button" class="hud-pill-btn" title="Bản đồ thế giới">🗺️ <span class="hud-btn-lbl">Bản đồ</span></button>
+          <button id="btnSupportAuthor" type="button" class="hud-pill-btn hud-support-btn" title="Ủng hộ Cô Nhung &amp; Theo dõi @nhungnoitiengtrung">🧋 <span class="hud-btn-lbl">Ủng hộ</span></button>
+          <button id="btnBgm" type="button" class="hud-pill-btn active" aria-pressed="true" title="Bật/Tắt nhạc nền cổ phong">🎵</button>
+          <button id="btnRotateView" type="button" class="hud-pill-btn" aria-pressed="false" title="Xoay ngang toàn cảnh 16:9">🔄</button>
+          <button id="btnHudSettings" type="button" class="hud-pill-btn" aria-expanded="false" title="Cài đặt hiển thị &amp; âm thanh">⚙️</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Floating Settings Popover -->
+    <aside id="hudSettingsPopover" class="hud-settings-popover hidden" aria-label="Tùy chọn học">
+      <div class="hud-settings-title">
+        <span>⚙️ Tùy chọn hiển thị &amp; giọng đọc</span>
+      </div>
+      <nav class="controls-bar controls-utility" aria-label="Tùy chọn học">
+        <button id="btnScript" type="button" class="ctrl-btn">Phồn thể</button>
+        <button id="btnZhuyin" type="button" class="ctrl-btn">注音</button>
+        <button id="btnSlow" type="button" class="ctrl-btn">1.0x</button>
+        <button id="btnMute" type="button" class="ctrl-btn" title="Bật/Tắt tiếng">🔊</button>
+        <button id="btnOpenGuide" type="button" class="ctrl-btn" title="Xem lại hướng dẫn tân thủ của cô Nhung">❓ Hướng dẫn</button>
+        <button id="btnResetGame" type="button" class="ctrl-btn reset-btn" title="Xóa tiến độ trên máy để chơi lại từ đầu">🔄 Chơi lại từ đầu</button>
+      </nav>
+      <div class="hud-vol-row">
+        <label for="bgmVolume" class="hud-vol-label">🎵 Nhạc nền</label>
+        <input id="bgmVolume" type="range" min="0" max="100" value="2" class="hud-vol-slider" aria-label="Âm lượng nhạc nền" />
+        <span id="bgmVolumeVal" class="hud-vol-val">2%</span>
+      </div>
+      <div id="resetConfirmBox" class="reset-confirm-box hidden">
+        <div>⚠️ Xóa toàn bộ tiến độ (cả trên máy &amp; đám mây) để chơi lại từ đầu?</div>
+        <div class="reset-confirm-actions">
+          <button id="btnResetCancel" type="button" class="ctrl-btn">Hủy</button>
+          <button id="btnResetConfirm" type="button" class="ctrl-btn reset-danger">Xác nhận chơi lại</button>
+        </div>
+      </div>
+      <div class="hud-settings-meta">
+        <div id="playerIdLabel" class="brand-sub">ID: đang tải...</div>
+        <div>
+          <strong>Nhung nói tiếng Trung</strong> (@Nhungnoitiengtrung) •
+          <a href="./verify.html">Chứng nhận</a> •
+          <a href="./privacy.html">Quyền riêng tư</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Floating Starter Guide -->
+    <div id="starterGuideBar" class="starter-guide hidden"></div>
+    <div id="worldTip" class="world-tip">Chạm nền đất đi dạo • Chạm Linh thú để nghe giọng nói • Chạm viên chữ để học • Chạm NPC trò chuyện</div>
+
+    <!-- Floating Bottom Dock & Action CTAs -->
+    <div class="hud-bottom">
+      <nav class="controls-dock" aria-label="Điều hướng chính">
+        <button id="btnCharacter" type="button" class="ctrl-btn char-btn">🐾 Linh thú</button>
+        <button id="btnStoryBook" type="button" class="ctrl-btn">📜 Cốt truyện</button>
+        <button id="btnQuests" type="button" class="ctrl-btn">🎯 Nhiệm vụ</button>
+        <button id="btnBossArena" type="button" class="ctrl-btn">⚔️ Đấu Boss</button>
+        <button id="btnAccount" type="button" class="ctrl-btn">☁️ Tài khoản</button>
+      </nav>
+
+      <div class="hud-fab-group">
+        <button id="btnChestShop" type="button" class="hud-chest-btn" title="Mở Rương Linh Khí &amp; Tiệm Ăn">🎁</button>
+        <button id="btnPetSpeak" type="button" class="hud-pet-voice-btn" title="Nghe giọng Linh thú">🔊 Linh thú</button>
+        <button id="btnQuickStudy" type="button" class="quick-study-btn">⚡ Học ngay</button>
+      </div>
+    </div>
+
+    <footer class="footer-credit">
+      <button id="btnFooterBrand" type="button" class="footer-brand-btn" title="Xem kênh TikTok / Facebook / YouTube &amp; Ủng hộ tác giả">
+        Phát triển bởi <strong>Nhung nói tiếng Trung</strong> • <u>@nhungnoitiengtrung</u> 🧋
+      </button>
+    </footer>
+  </main>
+
+  <div id="quizModal" class="modal-backdrop hidden">
+    <div class="quiz-modal-card">
+      <div class="quiz-modal-head">
+        <span class="brand-title" style="font-size:15px;">📖 Luyện Chữ Hán</span>
+        <button id="btnCloseQuiz" type="button" class="quiz-close-btn">✕ Bản đồ</button>
+      </div>
+
+      <div id="quizView">
+        <div id="quizComboStrip" class="quiz-combo-strip"></div>
+        <div class="turn-meta">
+          <span id="modePill" class="pill jade">✨ Từ mới</span>
+          <span id="digestionPill" class="brand-sub">Đang nạp...</span>
+        </div>
+
+        <div class="prompt-box">
+          <div id="promptLabel" class="prompt-label">Đang tải...</div>
+          <div id="promptText" class="prompt-text">…</div>
+          <div id="promptPinyin" class="prompt-sub"></div>
+          <div id="promptZhuyin" class="prompt-zhuyin hidden"></div>
+          <button id="btnSpeak" type="button" class="speak-btn">🔊 Nghe phát âm</button>
+          <div id="audioNote" class="audio-note"></div>
+        </div>
+
+        <div id="optionsGrid" class="options-grid"></div>
+        <div id="feedbackBox" class="feedback-box hidden"></div>
+        <button id="btnNext" type="button" class="next-btn hidden">Từ tiếp theo →</button>
+      </div>
+
+      <div id="restView" class="rest-box hidden">
+        <div class="rest-emoji">🐉💤</div>
+        <h2 id="restTitle" class="rest-title"></h2>
+        <p id="restDesc" class="rest-desc"></p>
+        <button id="btnRefreshTurn" type="button" class="next-btn">Kiểm tra lại lượt ôn</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="npcModal" class="modal-backdrop hidden">
+    <div class="npc-modal-card">
+      <div class="npc-head">
+        <img id="npcPortrait" class="npc-portrait" src="" alt="NPC" />
+        <div class="npc-title-group">
+          <div id="npcModalName" class="npc-modal-name"></div>
+          <div id="npcModalHanzi" class="npc-modal-hanzi"></div>
+          <div id="npcModalRole" class="npc-modal-role"></div>
+        </div>
+        <button id="btnCloseNpc" type="button" class="quiz-close-btn">✕</button>
+      </div>
+
+      <div id="npcActionSlot" class="hidden"></div>
+      <div id="npcStorySlot" class="hidden"></div>
+      <div id="npcGreeting" class="npc-dialogue-box"></div>
+      <div id="npcTipBox" class="npc-tip-box hidden"></div>
+
+      <div id="npcSongBox" class="npc-song-box hidden">
+        <div id="npcSongTitle" class="npc-song-title"></div>
+        <div id="npcSongLyrics" class="npc-song-lyrics"></div>
+        <div>
+          <button id="btnPlaySong" type="button" class="ctrl-btn active">🎵 Nghe nhạc</button>
+        </div>
+        <div id="npcSongNote" class="npc-song-note hidden"></div>
+      </div>
+
+      <div class="modal-actions">
+        <button id="btnNpcChallenge" type="button" class="quest-claim-btn hidden">⚔️ Khiêu chiến</button>
+        <button id="btnNextTip" type="button" class="ctrl-btn">💡 Mẹo khác</button>
+        <button type="button" class="ctrl-btn active" onclick="document.getElementById('btnCloseNpc').click()">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="storyModal" class="modal-backdrop hidden">
+    <div class="npc-modal-card">
+      <div class="quiz-modal-head">
+        <span class="brand-title" style="font-size:15px;">📜 Sổ Cốt Truyện Thế Giới Nabee</span>
+        <button id="btnCloseStory" type="button" class="quiz-close-btn">✕ Đóng</button>
+      </div>
+      <div id="storyList" class="story-list"></div>
+    </div>
+  </div>
+
+  <div id="questsModal" class="modal-backdrop hidden">
+    <div class="npc-modal-card">
+      <div class="quiz-modal-head">
+        <span class="brand-title" style="font-size:15px;">🎯 Nhiệm Vụ &amp; Ngoại Trang</span>
+        <button id="btnCloseQuests" type="button" class="quiz-close-btn">✕ Đóng</button>
+      </div>
+      <div class="modal-tabs">
+        <button id="tabQuestsBtn" type="button" class="modal-tab-btn active">🎯 Nhiệm vụ</button>
+        <button id="tabCosmeticsBtn" type="button" class="modal-tab-btn">✨ Tủ ngoại trang</button>
+      </div>
+      <div id="questsStatusMsg" class="npc-tip-box hidden"></div>
+      <div id="questList" class="quest-list"></div>
+      <div id="cosmeticList" class="cosmetic-list hidden"></div>
+    </div>
+  </div>
+
+  <div id="bossModal" class="modal-backdrop hidden">
+    <div class="quiz-modal-card">
+      <div class="quiz-modal-head">
+        <span class="brand-title" style="font-size:15px;">⚔️ Đấu Trường Khảo Hạch HSK / TOCFL</span>
+        <button id="btnCloseBoss" type="button" class="quiz-close-btn">✕ Đóng</button>
+      </div>
+
+      <div id="bossListView">
+        <div id="bossList" class="boss-list"></div>
+      </div>
+
+      <div id="bossBattleView" class="hidden">
+        <div class="boss-battle-hud">
+          <div class="boss-hud-flex">
+            <div id="bossAvatarWrap" class="boss-avatar-wrap"><img id="bossBattleAvatar" class="boss-battle-avatar hidden" src="" alt="Boss" /></div>
+            <div class="boss-hud-main">
+              <div class="boss-hud-row">
+                <span id="bossHudTitle">⚔️ Khảo Hạch</span>
+                <span id="bossHudHearts">❤️❤️❤️</span>
+              </div>
+              <div class="boss-hp-track"><div id="bossHpFill" class="boss-hp-fill"></div></div>
+              <div id="bossHudStep" style="font-size:11px;color:#7f1d1d;font-weight:700;"></div>
+            </div>
+          </div>
+          <div id="bossTauntBubble" class="boss-taunt-bubble hidden"></div>
+        </div>
+        <div class="prompt-box">
+          <div id="bossPromptLabel" class="prompt-label"></div>
+          <div id="bossPromptText" class="prompt-text"></div>
+          <div id="bossPromptPinyin" class="prompt-sub"></div>
+          <button id="btnBossAudio" type="button" class="ctrl-btn hidden" style="margin:8px auto 0;">🔊 Nghe phát âm</button>
+        </div>
+        <div id="bossOptionsGrid" class="options-grid"></div>
+        <div id="bossFeedback" class="feedback-box hidden"></div>
+        <button id="btnBossNext" type="button" class="next-btn hidden">Câu tiếp theo →</button>
+      </div>
+
+      <div id="bossResultView" class="hidden">
+        <div class="boss-result-box">
+          <h3 id="bossResultTitle" style="margin:0;color:#0f766e;"></h3>
+          <p id="bossResultDesc" style="margin:0;font-size:13px;color:#334155;"></p>
+          <div id="bossVictoryEmblem" class="victory-emblem hidden">
+            <div id="bossVictoryCrest" class="victory-crest">🏆</div>
+            <div id="bossVictorySeal" class="victory-seal-tag">御賜金榜 • ĐỖ ĐẠT</div>
+          </div>
+          <button id="btnBossBackList" type="button" class="ctrl-btn">← Quay lại danh sách ải Boss</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="authModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <h3 style="margin:0 0 8px;">☁️ Tài khoản &amp; Đồng bộ đám mây</h3>
+      <p id="authGateNote" class="auth-gate-note hidden"></p>
+      <p id="authStatus" style="font-size:13px;color:#334155;margin:0 0 8px;"></p>
+      <form id="localAuthForm" class="local-auth-form hidden">
+        <input id="localAuthName" type="text" placeholder="Tên học viên (VD: Minh Anh)" autocomplete="name" required />
+        <input id="localAuthEmail" type="email" placeholder="Email của bạn (VD: ban@gmail.com)" autocomplete="email" required />
+        <button id="btnLocalSignIn" type="submit" class="ctrl-btn active">✨ Đăng nhập &amp; Mở khóa ngay</button>
+      </form>
+      <p id="authIosNote" class="hidden" style="font-size:12px;color:#92400e;background:#fef3c7;padding:8px 10px;border-radius:10px;margin:0 0 10px;">
+        Mẹo chống mất bài: Trình duyệt bên trong TikTok/Facebook/Zalo hoặc chế độ Ẩn danh có thể xóa dữ liệu khi đóng app. Hãy mở bằng Safari/Chrome, đăng nhập Gmail, hoặc bấm Sao chép mã khôi phục để giữ bài vĩnh viễn!
+      </p>
+      <div class="modal-actions">
+        <button id="btnGoogleSignIn" type="button" class="ctrl-btn active">🔐 Đăng nhập Google (Gmail)</button>
+        <button id="btnGuestSignIn" type="button" class="ctrl-btn" style="background:#fef3c7;border-color:#f59e0b;color:#92400e;font-weight:800;">⚡ Chơi ngay dạng Khách (Không cần Gmail)</button>
+        <button id="btnSyncNow" type="button" class="ctrl-btn active hidden">🔄 Đồng bộ ngay</button>
+        <button id="btnPullCloud" type="button" class="ctrl-btn hidden" style="background:#e0f2fe;border-color:#0284c7;color:#0369a1;font-weight:700;">⬇️ Lấy lại nhân vật từ mây</button>
+        <button id="btnSignOut" type="button" class="ctrl-btn hidden">🚪 Đăng xuất</button>
+        <button id="btnDeleteCloud" type="button" class="ctrl-btn hidden" style="color:#dc2626;border-color:#fca5a5;">🗑️ Xóa dữ liệu đám mây</button>
+        <button id="btnCloseAuth" type="button" class="ctrl-btn">Đóng</button>
+      </div>
+      <div class="backup-tools-box" style="margin-top:10px;padding-top:10px;border-top:1px dashed #cbd5e1;display:flex;flex-direction:column;gap:7px;">
+        <div style="font-size:11.5px;color:#475569;font-weight:700;">💾 Bảo vệ tiến độ (nếu mở trong TikTok/Zalo/Safari):</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button id="btnCopyBackup" type="button" class="ctrl-btn">📋 Sao chép mã khôi phục</button>
+          <button id="btnToggleRestore" type="button" class="ctrl-btn">📥 Nhập mã khôi phục</button>
+        </div>
+        <div id="backupRestoreBox" class="hidden" style="display:flex;flex-direction:column;gap:6px;">
+          <textarea id="backupRestoreInput" rows="2" placeholder="Dán mã NABEE1.... vào đây" style="width:100%;padding:7px;border-radius:8px;border:1px solid #cbd5e1;font-size:12px;font-family:monospace;"></textarea>
+          <button id="btnApplyRestore" type="button" class="ctrl-btn active">✨ Khôi phục ngay</button>
+        </div>
+        <div id="backupStatusMsg" class="hidden" style="font-size:11.5px;color:#0f766e;font-weight:700;"></div>
+      </div>
+      <p style="font-size:11px;color:#64748b;margin:10px 0 0;">
+        Xem chi tiết tại <a href="./privacy.html" style="color:#0f766e;font-weight:700;">Chính sách quyền riêng tư</a>.
+      </p>
+    </div>
+  </div>
+
+  <div id="worldMapModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Bản Đồ Thế Giới"></div>
+
+  <div id="prologueModal" class="prologue-backdrop hidden" role="dialog" aria-modal="true" aria-label="Thiên Địa Giao Giới"></div>
+
+  <div id="onboardingModal" class="modal-backdrop hidden"></div>
+
+  <div id="chestModal" class="modal-backdrop hidden"></div>
+  <div id="supporterModal" class="modal-backdrop hidden"></div>
+
+  <div id="speedMatchModal" class="modal-backdrop hidden"></div>
+
+  <script type="module" src="./js/main.js?v=289"></script>
+</body>
+</html>

@@ -1,0 +1,586 @@
+{
+  "fileId": "hsk1_p02",
+  "topic": "w1_thuvien",
+  "examTag": "HSK1",
+  "items": [
+    {
+      "id": "w_hsk1_laoshi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "老師",
+      "simp": "老师",
+      "pinyin": "lǎoshī",
+      "zhuyin": "ㄌㄠˇ ㄕ",
+      "meaning": "Giáo viên / Thầy cô",
+      "hint": "Lão (老 - kính trọng) + Sư (師 - thầy)",
+      "example": {
+        "trad": "老師好",
+        "simp": "老师好",
+        "pinyin": "lǎoshī hǎo",
+        "meaning": "Em chào thầy/cô"
+      }
+    },
+    {
+      "id": "w_hsk1_xuesheng",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "學生",
+      "simp": "学生",
+      "pinyin": "xuéshēng",
+      "zhuyin": "ㄒㄩㄝˊ ㄕㄥ",
+      "meaning": "Học sinh / Sinh viên",
+      "hint": "Học (學) + Sinh (生)",
+      "example": {
+        "trad": "我是大學生",
+        "simp": "我是大学生",
+        "pinyin": "wǒ shì dàxuéshēng",
+        "meaning": "Tôi là sinh viên đại học"
+      },
+      "pinyinSimp": "xuésheng"
+    },
+    {
+      "id": "w_hsk1_tongxue",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "同學",
+      "simp": "同学",
+      "pinyin": "tóngxué",
+      "zhuyin": "ㄊㄨㄥˊ ㄒㄩㄝˊ",
+      "meaning": "Bạn cùng lớp",
+      "hint": "Đồng (同 - cùng) + Học (學)",
+      "example": {
+        "trad": "他是我同學",
+        "simp": "他是我同学",
+        "pinyin": "tā shì wǒ tóngxué",
+        "meaning": "Cậu ấy là bạn cùng lớp tôi"
+      }
+    },
+    {
+      "id": "w_hsk1_xuexiao",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "學校",
+      "simp": "学校",
+      "pinyin": "xuéxiào",
+      "zhuyin": "ㄒㄩㄝˊ ㄒㄧㄠˋ",
+      "meaning": "Trường học",
+      "hint": "Học (學) + Hiệu (校)",
+      "example": {
+        "trad": "我去學校",
+        "simp": "我去学校",
+        "pinyin": "wǒ qù xuéxiào",
+        "meaning": "Tôi đi học"
+      }
+    },
+    {
+      "id": "w_hsk1_xuexi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "學習",
+      "simp": "学习",
+      "pinyin": "xuéxí",
+      "zhuyin": "ㄒㄩㄝˊ ㄒㄧˊ",
+      "meaning": "Học tập",
+      "hint": "Học (學) kết hợp ôn luyện (習)",
+      "example": {
+        "trad": "我每天都在學習漢字",
+        "simp": "我每天都在学习汉字",
+        "pinyin": "wǒ měitiān dōu zài xuéxí Hànzì",
+        "meaning": "Mỗi ngày tôi đều học chữ Hán"
+      }
+    },
+    {
+      "id": "w_hsk1_shangke",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "上課",
+      "simp": "上课",
+      "pinyin": "shàngkè",
+      "zhuyin": "ㄕㄤˋ ㄎㄜˋ",
+      "meaning": "Vào học / Lên lớp",
+      "example": {
+        "trad": "快要上課了，快進去",
+        "simp": "快要上课了，快进去",
+        "pinyin": "kuàiyào shàngkè le, kuài jìnqù",
+        "meaning": "Sắp vào học rồi, mau vào lớp thôi"
+      }
+    },
+    {
+      "id": "w_hsk1_xiake",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "下課",
+      "simp": "下课",
+      "pinyin": "xiàkè",
+      "zhuyin": "ㄒㄧㄚˋ ㄎㄜˋ",
+      "meaning": "Tan học",
+      "example": {
+        "trad": "下課後我們去喝茶",
+        "simp": "下课后我们去喝茶",
+        "pinyin": "xiàkè hòu wǒmen qù hē chá",
+        "meaning": "Tan học chúng ta đi uống trà nhé"
+      }
+    },
+    {
+      "id": "w_hsk1_jiaoshi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "教室",
+      "simp": "教室",
+      "pinyin": "jiàoshì",
+      "zhuyin": "ㄐㄧㄠˋ ㄕˋ",
+      "meaning": "Phòng học / Lớp học",
+      "example": {
+        "trad": "學生都在教室裡",
+        "simp": "学生都在教室里",
+        "pinyin": "xuéshēng dōu zài jiàoshì lǐ",
+        "meaning": "Học sinh đều ở trong lớp học"
+      }
+    },
+    {
+      "id": "w_hsk1_tushuguan",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "圖書館",
+      "simp": "图书馆",
+      "pinyin": "túshūguǎn",
+      "zhuyin": "ㄊㄨˊ ㄕㄨ ㄍㄨㄢˇ",
+      "meaning": "Thư viện",
+      "example": {
+        "trad": "我去圖書館看書",
+        "simp": "我去图书馆看书",
+        "pinyin": "wǒ qù túshūguǎn kànshū",
+        "meaning": "Tôi đi thư viện đọc sách"
+      }
+    },
+    {
+      "id": "w_hsk1_shu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "書",
+      "simp": "书",
+      "pinyin": "shū",
+      "zhuyin": "ㄕㄨ",
+      "meaning": "Sách",
+      "hint": "Cây bút lông (聿) viết lời nói (曰) thành sách",
+      "example": {
+        "trad": "看書",
+        "simp": "看书",
+        "pinyin": "kàn shū",
+        "meaning": "Đọc sách"
+      }
+    },
+    {
+      "id": "w_hsk1_zi_char",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "字",
+      "simp": "字",
+      "pinyin": "zì",
+      "zhuyin": "ㄗˋ",
+      "meaning": "Chữ / Chữ viết",
+      "hint": "Đứa trẻ (子) học viết dưới mái nhà (宀)",
+      "example": {
+        "trad": "你的字寫得很漂亮",
+        "simp": "你的字写得很漂亮",
+        "pinyin": "nǐ de zì xiě de hěn piàoliàng",
+        "meaning": "Chữ bạn viết rất đẹp"
+      }
+    },
+    {
+      "id": "w_hsk1_hanyu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "漢語",
+      "simp": "汉语",
+      "pinyin": "Hànyǔ",
+      "zhuyin": "ㄏㄢˋ ㄩˇ",
+      "meaning": "Tiếng Hán / Tiếng Trung",
+      "hint": "Hán (漢) + Ngữ (語)",
+      "example": {
+        "trad": "我學習漢語",
+        "simp": "我学习汉语",
+        "pinyin": "wǒ xuéxí Hànyǔ",
+        "meaning": "Tôi học tiếng Trung"
+      }
+    },
+    {
+      "id": "w_hsk1_du",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "讀",
+      "simp": "读",
+      "pinyin": "dú",
+      "zhuyin": "ㄉㄨˊ",
+      "meaning": "Đọc to / Học",
+      "hint": "Bộ Ngôn (言/讠) chỉ đọc phát thành tiếng",
+      "example": {
+        "trad": "讀課文",
+        "simp": "读课文",
+        "pinyin": "dú kèwén",
+        "meaning": "Đọc bài khóa"
+      }
+    },
+    {
+      "id": "w_hsk1_xie_wr",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "寫",
+      "simp": "写",
+      "pinyin": "xiě",
+      "zhuyin": "ㄒㄧㄝˇ",
+      "meaning": "Viết",
+      "hint": "Đặt bút viết chữ lên giấy",
+      "example": {
+        "trad": "寫漢字",
+        "simp": "写汉字",
+        "pinyin": "xiě Hànzì",
+        "meaning": "Viết chữ Hán"
+      }
+    },
+    {
+      "id": "w_hsk1_wen",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "問",
+      "simp": "问",
+      "pinyin": "wèn",
+      "zhuyin": "ㄨㄣˋ",
+      "meaning": "Hỏi",
+      "example": {
+        "trad": "有問題可以問老師",
+        "simp": "有问题可以问老师",
+        "pinyin": "yǒu wèntí kěyǐ wèn lǎoshī",
+        "meaning": "Có thắc mắc có thể hỏi thầy cô"
+      }
+    },
+    {
+      "id": "w_hsk1_huida",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "回答",
+      "simp": "回答",
+      "pinyin": "huídá",
+      "zhuyin": "ㄏㄨㄟˊ ㄉㄚˊ",
+      "meaning": "Trả lời",
+      "example": {
+        "trad": "請回答這個問題",
+        "simp": "请回答这个问题",
+        "pinyin": "qǐng huídá zhège wèntí",
+        "meaning": "Xin hãy trả lời câu hỏi này"
+      }
+    },
+    {
+      "id": "w_hsk1_zhidao",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "知道",
+      "simp": "知道",
+      "pinyin": "zhīdào",
+      "zhuyin": "ㄓ ㄉㄠˋ",
+      "meaning": "Biết",
+      "pinyinSimp": "zhīdao",
+      "example": {
+        "trad": "我知道這家好喝的茶店",
+        "simp": "我知道这家好喝的茶店",
+        "pinyin": "wǒ zhīdào zhè jiā hǎohē de chádiàn",
+        "meaning": "Tôi biết quán trà ngon này"
+      }
+    },
+    {
+      "id": "w_hsk1_renshi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "認識",
+      "simp": "认识",
+      "pinyin": "rènshì",
+      "zhuyin": "ㄖㄣˋ ㄕˋ",
+      "meaning": "Quen biết",
+      "hint": "Nhận (認) + Thức (識) đều có bộ Ngôn",
+      "example": {
+        "trad": "很高興認識你",
+        "simp": "很高兴认识你",
+        "pinyin": "hěn gāoxìng rènshì nǐ",
+        "meaning": "Rất vui được quen bạn"
+      },
+      "pinyinSimp": "rènshi"
+    },
+    {
+      "id": "w_hsk1_zhunbei",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "準備",
+      "simp": "准备",
+      "pinyin": "zhǔnbèi",
+      "zhuyin": "ㄓㄨㄣˇ ㄅㄟˋ",
+      "meaning": "Chuẩn bị",
+      "example": {
+        "trad": "你準備好考試了嗎？",
+        "simp": "你准备好考试了吗？",
+        "pinyin": "nǐ zhǔnbèi hǎo kǎoshì le ma?",
+        "meaning": "Bạn đã chuẩn bị sẵn sàng cho kỳ thi chưa?"
+      }
+    },
+    {
+      "id": "w_hsk1_kaishi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "開始",
+      "simp": "开始",
+      "pinyin": "kāishǐ",
+      "zhuyin": "ㄎㄞ ㄕˇ",
+      "meaning": "Bắt đầu",
+      "example": {
+        "trad": "現在開始上中文課",
+        "simp": "现在开始上中文课",
+        "pinyin": "xiànzài kāishǐ shàng Zhōngwén kè",
+        "meaning": "Bây giờ bắt đầu vào tiết tiếng Trung"
+      }
+    },
+    {
+      "id": "w_hsk1_jieshu",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "結束",
+      "simp": "结束",
+      "pinyin": "jiéshù",
+      "zhuyin": "ㄐㄧㄝˊ ㄕㄨˋ",
+      "meaning": "Kết thúc",
+      "example": {
+        "trad": "電影九點結束",
+        "simp": "电影九点结束",
+        "pinyin": "diànyǐng jiǔ diǎn jiéshù",
+        "meaning": "Bộ phim kết thúc lúc chín giờ"
+      }
+    },
+    {
+      "id": "w_hsk1_shuo",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "說",
+      "simp": "说",
+      "pinyin": "shuō",
+      "zhuyin": "ㄕㄨㄛ",
+      "meaning": "Nói",
+      "hint": "Bộ Ngôn (言/讠) đứng bên trái chỉ lời nói",
+      "example": {
+        "trad": "說中文",
+        "simp": "说中文",
+        "pinyin": "shuō Zhōngwén",
+        "meaning": "Nói tiếng Trung"
+      }
+    },
+    {
+      "id": "w_hsk1_shuohua",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "說話",
+      "simp": "说话",
+      "pinyin": "shuōhuà",
+      "zhuyin": "ㄕㄨㄛ ㄏㄨㄚˋ",
+      "meaning": "Nói chuyện",
+      "hint": "Nói (說) lời nói (話)",
+      "example": {
+        "trad": "上課時請不要說話",
+        "simp": "上课时请不要说话",
+        "pinyin": "shàngkè shí qǐng búyào shuōhuà",
+        "meaning": "Trong giờ học xin đừng nói chuyện"
+      }
+    },
+    {
+      "id": "w_hsk1_ting",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "聽",
+      "simp": "听",
+      "pinyin": "tīng",
+      "zhuyin": "ㄊㄧㄥ",
+      "meaning": "Nghe",
+      "hint": "Phồn thể gồm Tai (耳), Mắt và Tim (心): lắng nghe bằng cả tâm trí",
+      "example": {
+        "trad": "聽音樂",
+        "simp": "听音乐",
+        "pinyin": "tīng yīnyuè",
+        "meaning": "Nghe nhạc"
+      }
+    },
+    {
+      "id": "w_hsk1_kan",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "看",
+      "simp": "看",
+      "pinyin": "kàn",
+      "zhuyin": "ㄎㄢˋ",
+      "meaning": "Nhìn / Xem / Đọc",
+      "hint": "Bàn tay (手) che trên mắt (目) nhìn xa",
+      "example": {
+        "trad": "看書",
+        "simp": "看书",
+        "pinyin": "kàn shū",
+        "meaning": "Đọc sách"
+      }
+    },
+    {
+      "id": "w_hsk1_kanjian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "看見",
+      "simp": "看见",
+      "pinyin": "kànjiàn",
+      "zhuyin": "ㄎㄢˋ ㄐㄧㄢˋ",
+      "meaning": "Nhìn thấy",
+      "hint": "Nhìn (看) và thấy kết quả (見)",
+      "example": {
+        "trad": "我看見老師了",
+        "simp": "我看见老师了",
+        "pinyin": "wǒ kànjiàn lǎoshī le",
+        "meaning": "Tôi nhìn thấy thầy cô rồi"
+      }
+    },
+    {
+      "id": "w_hsk1_hui_can",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "會",
+      "simp": "会",
+      "pinyin": "huì",
+      "zhuyin": "ㄏㄨㄟˋ",
+      "meaning": "Biết (kỹ năng) / Sẽ",
+      "hint": "Chỉ kỹ năng học được (biết nói, biết lái)",
+      "example": {
+        "trad": "我會說中文",
+        "simp": "我会说中文",
+        "pinyin": "wǒ huì shuō Zhōngwén",
+        "meaning": "Tôi biết nói tiếng Trung"
+      }
+    },
+    {
+      "id": "w_hsk1_neng",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "能",
+      "simp": "能",
+      "pinyin": "néng",
+      "zhuyin": "ㄋㄥˊ",
+      "meaning": "Có thể (khả năng)",
+      "hint": "Chỉ năng lực hoặc sự cho phép",
+      "example": {
+        "trad": "我能進來嗎？",
+        "simp": "我能进来吗？",
+        "pinyin": "wǒ néng jìnlái ma?",
+        "meaning": "Tôi có thể vào không?"
+      }
+    },
+    {
+      "id": "w_hsk1_ben",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "本",
+      "simp": "本",
+      "pinyin": "běn",
+      "zhuyin": "ㄅㄣˇ",
+      "meaning": "Quyển / Cuốn (sách)",
+      "example": {
+        "trad": "這本書很有意思",
+        "simp": "这本书很有意思",
+        "pinyin": "zhè běn shū hěn yǒuyìsi",
+        "meaning": "Quyển sách này rất thú vị"
+      }
+    },
+    {
+      "id": "w_hsk1_zhongguo",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "中國",
+      "simp": "中国",
+      "pinyin": "Zhōngguó",
+      "zhuyin": "ㄓㄨㄥ ㄍㄨㄛˊ",
+      "meaning": "Trung Quốc",
+      "hint": "Trung (中) + Quốc (國)",
+      "example": {
+        "trad": "我喜歡中國菜",
+        "simp": "我喜欢中国菜",
+        "pinyin": "wǒ xǐhuān Zhōngguó cài",
+        "meaning": "Tôi thích món ăn Trung Quốc"
+      }
+    },
+    {
+      "id": "w_hsk1_beijing",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "北京",
+      "simp": "北京",
+      "pinyin": "Běijīng",
+      "zhuyin": "ㄅㄟˇ ㄐㄧㄥ",
+      "meaning": "Bắc Kinh",
+      "hint": "Bắc (北) + Kinh đô (京)",
+      "example": {
+        "trad": "我想去北京",
+        "simp": "我想去北京",
+        "pinyin": "wǒ xiǎng qù Běijīng",
+        "meaning": "Tôi muốn đi Bắc Kinh"
+      }
+    }
+  ]
+}

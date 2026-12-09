@@ -1,0 +1,57 @@
+{
+  "packId": "world2",
+  "world": 2,
+  "name": "Nabee Thế Giới II — Quần Đảo Vân Hải",
+  "title": "☁️ Bản Đồ Quần Đảo Vân Hải",
+  "version": "2.0.0-alpha",
+  "creator": "Nhung nói tiếng Trung",
+  "handle": "@Nhungnoitiengtrung",
+  "topics": [
+    "w2_giaothong",
+    "w2_muasam",
+    "w2_amthuc"
+  ],
+  "itemFiles": [
+    "items/w2_giaothong.json",
+    "items/w2_muasam.json",
+    "items/w2_amthuc.json",
+    "items/w2_thoitiet.json",
+    "items/w2_suckhoe.json",
+    "items/w2_thethao.json",
+    "items/w2_lehoi.json",
+    "items/w2_congviec.json",
+    "items/w2_dulich.json",
+    "items/w2_daikhao.json"
+  ],
+  "pets": [
+    "w2_tranchaumieu",
+    "w2_tieukinhmay",
+    "w2_ngoctho",
+    "w2_phongkhuyen",
+    "w2_haita"
+  ],
+  "unlock": [
+    {
+      "type": "has_flag",
+      "flag": "world1_cleared"
+    }
+  ],
+  "card": {
+    "name": "☁️ Quần Đảo Vân Hải (Thế Giới II)",
+    "subtitle": "HSK 2 / TOCFL A2 • Ga Tàu Mây Vân Kiều & 5 Linh Thú Mới",
+    "bg": "content/world2/assets/maps/w2_vankieu.webp",
+    "lockedText": "Đậu Đại Khảo Vượt Thế Giới I (35 câu, ≥ 70%) tại Cô Nhung (Nabee) để mở Cánh Cổng Phá Giới!"
+  },
+  "rules": {
+    "itemPrefix": "w2_",
+    "phoneticPolicy": "fade",
+    "allowedQuestionTypes": [
+      "meaning_choice",
+      "hanzi_from_meaning",
+      "grammar_fill",
+      "listen_pick_hanzi"
+    ],
+    "petExpMode": "since_entry",
+    "hintCostCoins": 10
+  }
+}

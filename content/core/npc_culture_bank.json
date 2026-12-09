@@ -1,0 +1,1926 @@
+{
+  "questions": [
+    {
+      "id": "tw_01",
+      "theme": "taiwan_life",
+      "region": "Đài Loan",
+      "question": "Ở Đài Loan, muốn gọi ly trà sữa 'nửa đường, ít đá' bằng tiếng Trung thì nói câu nào?",
+      "options": [
+        "半糖少冰 (bàn táng shǎo bīng)",
+        "全糖去冰 (quán táng qù bīng)",
+        "無糖多冰 (wú táng duō bīng)",
+        "微糖正常冰 (wēi táng zhèngcháng bīng)"
+      ],
+      "answer": "半糖少冰 (bàn táng shǎo bīng)",
+      "explain": "半糖 là nửa đường (50%), 少冰 là ít đá — câu thần chú số 1 khi gọi trà sữa ở Đài Loan!"
+    },
+    {
+      "id": "tw_02",
+      "theme": "taiwan_life",
+      "region": "Đài Loan",
+      "question": "Khi đi tàu điện ngầm MRT ở Đài Bắc (Đài Loan), hành khách TUYỆT ĐỐI không được làm điều gì sau khi qua cổng soát vé?",
+      "options": [
+        "Ăn uống hoặc nhai kẹo cao su",
+        "Đeo tai nghe nghe nhạc",
+        "Đọc sách hoặc xem điện thoại",
+        "Nói chuyện nhỏ tiếng với bạn bè"
+      ],
+      "answer": "Ăn uống hoặc nhai kẹo cao su",
+      "explain": "MRT Đài Loan cấm ăn uống và nhai kẹo cao su hoàn toàn (kể cả nước lọc), vi phạm có thể bị phạt tới 7.500 TWD!"
+    },
+    {
+      "id": "tw_03",
+      "theme": "taiwan_life",
+      "region": "Đài Loan",
+      "question": "Ở Đài Loan, khi nghe nhạc cổ điển 'Thư gửi Elise' (Für Elise) vang lên trên phố, người dân sẽ vội vàng làm gì?",
+      "options": [
+        "Mang rác ra xe rác để đổ",
+        "Chạy đi mua kem dạo",
+        "Ra cổng đón xe đưa thư",
+        "Mở cửa đón đội múa lân"
+      ],
+      "answer": "Mang rác ra xe rác để đổ",
+      "explain": "Xe rác màu vàng ở Đài Loan phát nhạc 'Für Elise' hoặc 'Lời cầu nguyện của thiếu nữ' để báo hiệu người dân mang rác phân loại ra đổ!"
+    },
+    {
+      "id": "tw_04",
+      "theme": "taiwan_life",
+      "region": "Đài Loan",
+      "question": "Tấm thẻ đa năng màu sắc phổ biến nhất ở Đài Loan dùng để đi MRT, xe buýt và thanh toán ở 7-Eleven gọi là gì?",
+      "options": [
+        "EasyCard (悠遊卡 - Du Du Tạp)",
+        "Suica Card",
+        "Octopus Card",
+        "T-Money"
+      ],
+      "answer": "EasyCard (悠遊卡 - Du Du Tạp)",
+      "explain": "悠遊卡 (Yōuyóukǎ - EasyCard) cực kỳ tiện lợi, có đủ phiên bản móc khóa hình Pokéball, Hello Kitty, ly trà sữa..."
+    },
+    {
+      "id": "tw_05",
+      "theme": "taiwan_life",
+      "region": "Đài Loan",
+      "question": "Trên hóa đơn mua hàng (統一發票) tại các cửa hàng ở Đài Loan có một điều cực kỳ thú vị là gì?",
+      "options": [
+        "Có mã số dự thưởng xổ số mỗi 2 tháng",
+        "Dùng để đổi lấy vé tàu miễn phí",
+        "Có mã giảm giá 50% cho lần sau",
+        "Dùng làm thẻ vào cửa chợ đêm"
+      ],
+      "answer": "Có mã số dự thưởng xổ số mỗi 2 tháng",
+      "explain": "Hóa đơn Đài Loan (統一發票) tự động là vé số! Giải đặc biệt lên tới 10 triệu Đài tệ, nên ai cũng giữ kỹ hóa đơn."
+    },
+    {
+      "id": "tw_06",
+      "theme": "taiwan_life",
+      "region": "Đài Loan",
+      "question": "Chợ đêm nổi tiếng bậc nhất tại Đài Bắc với món gà rán khổng lồ và đậu hũ thối là chợ đêm nào?",
+      "options": [
+        "Chợ đêm Sĩ Lâm (士林夜市)",
+        "Chợ đêm Phố Cổ Thập Phần",
+        "Chợ đêm A Lý Sơn",
+        "Chợ đêm Nhật Nguyệt Đàm"
+      ],
+      "answer": "Chợ đêm Sĩ Lâm (士林夜市)",
+      "explain": "士林夜市 (Shìlín Yèshì) là chợ đêm lớn và nổi tiếng hàng đầu Đài Bắc, thiên đường ẩm thực đường phố!"
+    },
+    {
+      "id": "tw_07",
+      "theme": "taiwan_life",
+      "region": "Đài Loan",
+      "question": "Ở Đài Loan, người dân thường gọi 'xe máy / xe tay ga' bằng từ nào trong đời sống hàng ngày?",
+      "options": [
+        "機車 (jīchē)",
+        "摩托車 (mótuōchē)",
+        "腳踏車 (jiǎotàchē)",
+        "火車 (huǒchē)"
+      ],
+      "answer": "機車 (jīchē)",
+      "explain": "Người Đài Loan gọi xe máy là 機車 (jīchē), khác với Đại lục hay dùng 摩托車 (mótuōchē)!"
+    },
+    {
+      "id": "tw_08",
+      "theme": "taiwan_life",
+      "region": "Đài Loan",
+      "question": "Khi đi thang cuốn ở ga MRT Đài Bắc, quy tắc lịch sự quen thuộc của người dân địa phương là gì?",
+      "options": [
+        "Đứng sát bên phải, nhường bên trái cho người đi vội",
+        "Đứng sát bên trái, nhường bên phải",
+        "Đứng dàn hàng ngang để giữ thăng bằng",
+        "Chỉ được bước đi, không được đứng yên"
+      ],
+      "answer": "Đứng sát bên phải, nhường bên trái cho người đi vội",
+      "explain": "Người Đài Loan có thói quen đứng gọn bên phải trên thang cuốn để bên trái thông thoáng cho người cần di chuyển nhanh."
+    },
+    {
+      "id": "tw_09",
+      "theme": "taiwan_life",
+      "region": "Đài Loan",
+      "question": "Trong tiếng Trung Đài Loan, từ '不會 (bú huì)' khi đáp lại lời cảm ơn '謝謝' có nghĩa là gì?",
+      "options": [
+        "Không có gì đâu!",
+        "Tôi không biết làm đâu",
+        "Bạn đừng làm nữa",
+        "Không được phép đâu"
+      ],
+      "answer": "Không có gì đâu!",
+      "explain": "Ở Đài Loan, thay vì nói 不客氣, người bản xứ cực kỳ hay đáp lại 謝謝 bằng một câu nhẹ nhàng: 不會 (Không có gì)!"
+    },
+    {
+      "id": "tw_10",
+      "theme": "taiwan_life",
+      "region": "Đài Loan",
+      "question": "Ở Đài Loan, tòa nhà chọc trời biểu tượng từng giữ kỷ lục cao nhất thế giới tại Đài Bắc tên là gì?",
+      "options": [
+        "Taipei 101 (台北101)",
+        "Taipei 88",
+        "Formosa Tower",
+        "Kaohsiung 101"
+      ],
+      "answer": "Taipei 101 (台北101)",
+      "explain": "Taipei 101 có thiết kế mô phỏng đốt cây trúc vươn cao, với 101 tầng nổi và màn bắn pháo hoa giao thừa lừng danh."
+    },
+    {
+      "id": "tw_11",
+      "theme": "taiwan_life",
+      "region": "Đài Loan",
+      "question": "Người Đài Loan dùng hệ thống ký hiệu nào để dạy trẻ em đánh vần chữ Hán Phồn thể thay cho Pinyin?",
+      "options": [
+        "Chú âm (注音符號 - Bopomofo)",
+        "Hiragana",
+        "Hangul",
+        "Romaji"
+      ],
+      "answer": "Chú âm (注音符號 - Bopomofo)",
+      "explain": "注音符號 (ㄅㄆㄇㄈ...) là bảng phiên âm riêng của Đài Loan — bạn cũng có thể bật chế độ 注音 ngay trong game Nabee!"
+    },
+    {
+      "id": "tw_12",
+      "theme": "taiwan_life",
+      "region": "Đài Loan",
+      "question": "Khi thanh toán ở cửa hàng tiện lợi Đài Loan (7-Eleven / FamilyMart), nhân viên hỏi '要袋子嗎 (Yào dàizi ma)?' nghĩa là gì?",
+      "options": [
+        "Bạn có cần túi đựng không?",
+        "Bạn có muốn in hóa đơn không?",
+        "Bạn có muốn hâm nóng không?",
+        "Bạn trả bằng thẻ hay tiền mặt?"
+      ],
+      "answer": "Bạn có cần túi đựng không?",
+      "explain": "Đài Loan khuyến khích bảo vệ môi trường nên túi nilon tính phí 1–2 TWD, nhân viên luôn hỏi 要袋子嗎 (có cần túi không)."
+    },
+    {
+      "id": "fd_01",
+      "theme": "china_food",
+      "region": "Trung – Đài",
+      "question": "Trên bàn ăn Trung Quốc và Đài Loan, hành động nào bị coi là CỰC KỲ KIÊNG KỴ vì giống thắp hương cúng người đã khuất?",
+      "options": [
+        "Cắm thẳng đôi đũa dựng đứng vào bát cơm",
+        "Đặt đũa nằm ngang trên miệng bát",
+        "Dùng thìa múc canh",
+        "Gắp thức ăn cho người lớn tuổi"
+      ],
+      "answer": "Cắm thẳng đôi đũa dựng đứng vào bát cơm",
+      "explain": "Cắm đũa thẳng đứng vào bát cơm giống hệt nén nhang trên bát hương, là điều đại kỵ trong văn hóa Á Đông!"
+    },
+    {
+      "id": "fd_02",
+      "theme": "china_food",
+      "region": "Trung Quốc",
+      "question": "Món thịt kho mềm rục nổi tiếng 'Đông Pha Nhục' (東坡肉) gắn liền với vị đại thi hào nào đời Tống?",
+      "options": [
+        "Tô Đông Pha (Tô Thức)",
+        "Lý Bạch",
+        "Đỗ Phủ",
+        "Bạch Cư Dị"
+      ],
+      "answer": "Tô Đông Pha (Tô Thức)",
+      "explain": "Tô Đông Pha không chỉ giỏi thơ văn mà còn là 'thánh ẩm thực' sáng tạo ra món thịt kho Đông Pha trứ danh ở Hàng Châu!"
+    },
+    {
+      "id": "fd_03",
+      "theme": "china_food",
+      "region": "Trung – Đài",
+      "question": "Trong ngày sinh nhật, người Trung Quốc và Đài Loan thường ăn món gì để cầu chúc 'trường thọ'?",
+      "options": [
+        "Mì trường thọ (長壽麵)",
+        "Bánh chưng nếp",
+        "Cơm chiên dương châu",
+        "Sủi cảo chiên giòn"
+      ],
+      "answer": "Mì trường thọ (長壽麵)",
+      "explain": "Sợi mì càng dài càng tượng trưng cho tuổi thọ dài lâu — khi ăn thường cố gắng không cắn đứt sợi mì!"
+    },
+    {
+      "id": "fd_04",
+      "theme": "china_food",
+      "region": "Trung Quốc",
+      "question": "Khi người khác rót trà cho bạn ở Quảng Đông / Đài Loan, hành động gõ nhẹ hai ngón tay xuống mặt bàn có ý nghĩa gì?",
+      "options": [
+        "Bày tỏ lời cảm ơn (Khấu thủ lễ)",
+        "Báo hiệu trà quá nóng",
+        "Ra hiệu rót thêm nữa",
+        "Gọi nhân viên tính tiền"
+      ],
+      "answer": "Bày tỏ lời cảm ơn (Khấu thủ lễ)",
+      "explain": "Tục gõ ngón tay cảm ơn bắt nguồn từ truyền thuyết vua Càn Long vi hành rót trà cho cận thần — hai ngón tay gập xuống tượng trưng cho hành lễ!"
+    },
+    {
+      "id": "fd_05",
+      "theme": "china_food",
+      "region": "Đài Loan",
+      "question": "Món ăn đường phố trứ danh của Đài Loan có mùi cực nồng nhưng ăn vào giòn rụm, béo bùi tên là gì?",
+      "options": [
+        "Đậu hũ thối (臭豆腐 - chòu dòufu)",
+        "Bánh bao kim sa",
+        "Mì bò cay",
+        "Chè khoai dẻo"
+      ],
+      "answer": "Đậu hũ thối (臭豆腐 - chòu dòufu)",
+      "explain": "臭豆腐 (chòu dòufu) chiên giòn ăn kèm cải thảo muối chua là biểu tượng không thể thiếu của chợ đêm Đài Loan!"
+    },
+    {
+      "id": "fd_06",
+      "theme": "china_food",
+      "region": "Đài Loan",
+      "question": "Thức uống 'Trà sữa trân châu' (珍珠奶茶) nổi tiếng toàn thế giới ra đời từ nơi nào vào thập niên 1980?",
+      "options": [
+        "Đài Loan (Đài Trung & Đài Nam)",
+        "Bắc Kinh",
+        "Thượng Hải",
+        "Hồng Kông"
+      ],
+      "answer": "Đài Loan (Đài Trung & Đài Nam)",
+      "explain": "Đài Loan chính là quê hương của trà sữa trân châu (珍珠奶茶), nay đã trở thành thức uống quốc dân khắp châu Á!"
+    },
+    {
+      "id": "fd_07",
+      "theme": "china_food",
+      "region": "Trung Quốc",
+      "question": "Ẩm thực vùng nào của Trung Quốc nổi tiếng nhất với vị 'Mala' (麻辣 - tê cay từ hoa tiêu và ớt)?",
+      "options": [
+        "Tứ Xuyên (四川)",
+        "Quảng Đông (廣東)",
+        "Giang Tô (江蘇)",
+        "Phúc Kiến (福建)"
+      ],
+      "answer": "Tứ Xuyên (四川)",
+      "explain": "Ẩm thực Tứ Xuyên nổi tiếng với lẩu cay Tứ Xuyên và đậu phụ Ma Bà (麻婆豆腐) tê đầu lưỡi!"
+    },
+    {
+      "id": "fd_08",
+      "theme": "china_food",
+      "region": "Trung – Đài",
+      "question": "Trong bữa cơm đêm Giao thừa, người Hoa luôn có một món 'cá' (魚 - yú) và thường để dư lại một ít vì sao?",
+      "options": [
+        "Vì '魚' (cá) đồng âm với '餘' (dư dả) — Niên niên hữu dư",
+        "Vì cá tượng trưng cho trời mưa thuận gió hòa",
+        "Vì cá giúp xua đuổi ma quỷ",
+        "Vì phong tục chỉ ăn nửa con cá"
+      ],
+      "answer": "Vì '魚' (cá) đồng âm với '餘' (dư dả) — Niên niên hữu dư",
+      "explain": "年年有餘 (niánnián yǒuyú - năm nào cũng dư dả) là lời chúc Tết kinh điển nhờ chơi chữ đồng âm giữa 魚 và 餘!"
+    },
+    {
+      "id": "fd_09",
+      "theme": "china_food",
+      "region": "Trung Quốc",
+      "question": "Món 'Tiểu Long Bao' (小籠包) trứ danh có đặc điểm gì khiến người ăn phải cẩn thận kẻo bỏng lưỡi?",
+      "options": [
+        "Bên trong lớp vỏ mỏng chứa nước súp nóng hổi",
+        "Nhân bên trong rất nhiều ớt hiểm",
+        "Được đốt lửa trên vỏ bánh khi dọn ra",
+        "Phải ăn kèm nước sôi"
+      ],
+      "answer": "Bên trong lớp vỏ mỏng chứa nước súp nóng hổi",
+      "explain": "Cách ăn Tiểu Long Bao chuẩn bài: đặt lên thìa, cắn nhẹ lỗ nhỏ húp nước súp trước, rồi mới chấm giấm gừng ăn trọn chiếc!"
+    },
+    {
+      "id": "fd_10",
+      "theme": "china_food",
+      "region": "Đài Loan",
+      "question": "Món đặc sản quà biếu nổi tiếng nhất của Đài Loan với lớp vỏ bơ thơm mềm và nhân dứa ngọt dịu là gì?",
+      "options": [
+        "Bánh dứa (鳳梨酥 - Fènglísū)",
+        "Bánh trung thu thập cẩm",
+        "Kẹo hồ lô",
+        "Bánh gạo nếp đậu đỏ"
+      ],
+      "answer": "Bánh dứa (鳳梨酥 - Fènglísū)",
+      "explain": "Trong tiếng Đài Loan, 'dứa' (鳳梨) đọc gần giống 'vượng lai' (旺來 - may mắn tài lộc kéo đến), nên bánh dứa cực kỳ được ưa chuộng!"
+    },
+    {
+      "id": "fd_11",
+      "theme": "china_food",
+      "region": "Trung Quốc",
+      "question": "Khi đi ăn lẩu hoặc tiệc bàn tròn ở Trung Quốc, chiếc mâm kính xoay giữa bàn thường được xoay theo chiều nào cho lịch sự?",
+      "options": [
+        "Chiều kim đồng hồ, tránh xoay khi người khác đang gắp",
+        "Xoay thật nhanh ngược chiều kim đồng hồ",
+        "Ai muốn ăn món nào thì đứng dậy với tay",
+        "Chỉ nhân viên phục vụ mới được xoay"
+      ],
+      "answer": "Chiều kim đồng hồ, tránh xoay khi người khác đang gắp",
+      "explain": "Luôn quan sát xem có ai đang gắp đồ ăn không trước khi xoay mâm kính — đó là phép lịch sự tinh tế trên bàn tiệc Hoa!"
+    },
+    {
+      "id": "fd_12",
+      "theme": "china_food",
+      "region": "Trung Quốc",
+      "question": "Món 'Vịt quay Bắc Kinh' (北京烤鴨) truyền thống thường được ăn theo cách nào?",
+      "options": [
+        "Cuốn bánh tráng mỏng với hành lá, dưa leo và sốt tương ngọt",
+        "Chan nước dùng phở nóng ăn cùng bún",
+        "Xào chung với mì trứng",
+        "Nhúng vào nồi lẩu cay"
+      ],
+      "answer": "Cuốn bánh tráng mỏng với hành lá, dưa leo và sốt tương ngọt",
+      "explain": "Da vịt quay giòn tan cuốn cùng bánh tráng mỏng, hành hoa và sốt Điềm Diện Tương (甜麵醬) là tinh hoa ẩm thực Bắc Kinh!"
+    },
+    {
+      "id": "fc_01",
+      "theme": "festivals_customs",
+      "region": "Trung – Đài",
+      "question": "Tại sao nhiều tòa nhà ở Trung Quốc và Đài Loan thường bỏ qua tầng 4 (hoặc thay bằng 3A)?",
+      "options": [
+        "Vì số 4 (四 - sì) đọc gần giống chữ 'Tử' (死 - sǐ, chết)",
+        "Vì số 4 khó viết bằng chữ Hán",
+        "Vì tầng 4 luôn dùng làm kho chứa đồ",
+        "Vì quy định xây dựng quốc tế"
+      ],
+      "answer": "Vì số 4 (四 - sì) đọc gần giống chữ 'Tử' (死 - sǐ, chết)",
+      "explain": "Số 4 (sì) gần âm với 死 (sǐ), ngược lại số 8 (bā - gần âm 發 'phát tài') và số 6 (liù - 'thuận lợi') lại cực kỳ được săn đón!"
+    },
+    {
+      "id": "fc_02",
+      "theme": "festivals_customs",
+      "region": "Trung – Đài",
+      "question": "Trong văn hóa Trung – Đài, tại sao người ta kiêng tặng 'đồng hồ treo tường' (送鐘) làm quà sinh nhật?",
+      "options": [
+        "Vì '送鐘' (tặng đồng hồ) đồng âm với '送終' (tiễn đưa người mất)",
+        "Vì đồng hồ quá đắt tiền",
+        "Vì sợ người nhận bị muộn giờ",
+        "Vì đồng hồ mang lại tiếng ồn"
+      ],
+      "answer": "Vì '送鐘' (tặng đồng hồ) đồng âm với '送終' (tiễn đưa người mất)",
+      "explain": "Chơi chữ đồng âm cực kỳ quan trọng trong văn hóa tặng quà Trung – Đài: cũng kiêng tặng ô (傘 - sǎn, đồng âm với 'tán' chia ly)!"
+    },
+    {
+      "id": "fc_03",
+      "theme": "festivals_customs",
+      "region": "Trung – Đài",
+      "question": "Vào dịp Tết Nguyên Đán, tại sao nhiều gia đình người Hoa cố tình dán chữ 'Phúc' (福) LỘN NGƯỢC trước cửa?",
+      "options": [
+        "Vì '福倒了' (Phúc ngược) đồng âm với '福到了' (Phúc đã đến)",
+        "Vì dán nhầm từ thời xưa rồi thành thói quen",
+        "Để người đi từ trên tầng nhìn xuống đọc cho rõ",
+        "Để gió không thổi bay tờ giấy"
+      ],
+      "answer": "Vì '福倒了' (Phúc ngược) đồng âm với '福到了' (Phúc đã đến)",
+      "explain": "Chữ 倒 (dào - ngược) đồng âm hoàn toàn với 到 (dào - đến), mang ý nghĩa cầu chúc Phúc lành gõ cửa cả năm!"
+    },
+    {
+      "id": "fc_04",
+      "theme": "festivals_customs",
+      "region": "Trung – Đài",
+      "question": "Con số nào được xem là biểu tượng của 'phát tài, phát lộc' và thường được trả giá rất cao khi mua biển số xe, sim điện thoại?",
+      "options": [
+        "Số 8 (八 - bā)",
+        "Số 4 (四 - sì)",
+        "Số 7 (七 - qī)",
+        "Số 3 (三 - sān)"
+      ],
+      "answer": "Số 8 (八 - bā)",
+      "explain": "Số 8 (八) phát âm gần giống chữ 發 (fā - phát đạt). Thế vận hội Bắc Kinh 2008 thậm chí khai mạc lúc 8 giờ 8 phút ngày 8/8/2008!"
+    },
+    {
+      "id": "fc_05",
+      "theme": "festivals_customs",
+      "region": "Trung – Đài",
+      "question": "Tết Đoan Ngọ (mùng 5 tháng 5 âm lịch) ở Trung Quốc và Đài Loan gắn liền với 2 hoạt động truyền thống nổi tiếng nào?",
+      "options": [
+        "Đua thuyền rồng và ăn bánh ú (粽子)",
+        "Thả đèn trời và ăn bánh trôi",
+        "Ngắm trăng và ăn bánh trung thu",
+        "Đốt pháo hoa và ăn sủi cảo"
+      ],
+      "answer": "Đua thuyền rồng và ăn bánh ú (粽子)",
+      "explain": "Tết Đoan Ngọ (端午節) tưởng nhớ nhà thơ Khuất Nguyên, với các giải đua thuyền rồng (賽龍舟) cực kỳ sôi động!"
+    },
+    {
+      "id": "fc_06",
+      "theme": "festivals_customs",
+      "region": "Đài Loan",
+      "question": "Vào dịp Tết Trung Thu, ngoài ăn bánh trung thu và bưởi, người Đài Loan có một hoạt động độc đáo cực kỳ phổ biến là gì?",
+      "options": [
+        "Tổ chức tiệc nướng BBQ ngoài trời cùng gia đình",
+        "Đi trượt tuyết trên núi",
+        "Thi thả diều ban đêm",
+        "Tặng hoa đào cho nhau"
+      ],
+      "answer": "Tổ chức tiệc nướng BBQ ngoài trời cùng gia đình",
+      "explain": "Nướng thịt BBQ (烤肉) vào dịp Trung Thu là 'đặc sản văn hóa' có một không hai của Đài Loan, bắt nguồn từ một quảng cáo nước sốt thập niên 1980!"
+    },
+    {
+      "id": "fc_07",
+      "theme": "festivals_customs",
+      "region": "Trung – Đài",
+      "question": "Vào ngày Tết Nguyên Tiêu (Rằm tháng Giêng), món ăn truyền thống hình tròn tượng trưng cho sự đoàn viên là gì?",
+      "options": [
+        "Bánh trôi nước (湯圓 / 元宵)",
+        "Bánh bao xá xíu",
+        "Bánh xếp chiên",
+        "Mì lạnh"
+      ],
+      "answer": "Bánh trôi nước (湯圓 / 元宵)",
+      "explain": "湯圓 (tāngyuán) đọc gần giống 團圓 (tuányuán - đoàn viên), vừa ăn bánh trôi nóng vừa đi ngắm lễ hội đèn lồng!"
+    },
+    {
+      "id": "fc_08",
+      "theme": "festivals_customs",
+      "region": "Đài Loan",
+      "question": "Lễ hội thả hàng nghìn chiếc đèn trời (天燈) viết điều ước lên bầu trời đêm nổi tiếng nhất Đài Loan diễn ra ở đâu?",
+      "options": [
+        "Bình Khê / Thập Phần (平溪 / 十分)",
+        "Cao Hùng",
+        "Đài Nam",
+        "Hoa Liên"
+      ],
+      "answer": "Bình Khê / Thập Phần (平溪 / 十分)",
+      "explain": "Phố cổ Thập Phần (十分老街) nổi tiếng với đường ray tàu hỏa xuyên phố và tục thả đèn trời Thiên Đăng cầu bình an!"
+    },
+    {
+      "id": "fc_09",
+      "theme": "festivals_customs",
+      "region": "Trung – Đài",
+      "question": "Trong ngày lễ tình nhân mạng của giới trẻ Trung – Đài, ngày 20 tháng 5 (5/20) được chọn vì sao?",
+      "options": [
+        "Vì '520' (wǔ èr líng) đọc gần giống '我愛你' (wǒ ài nǐ - Anh yêu em)",
+        "Vì ngày 20/5 là sinh nhật Nguyệt Lão",
+        "Vì mùa hoa đào nở rộ nhất",
+        "Vì ngày đó được nghỉ lễ quốc gia"
+      ],
+      "answer": "Vì '520' (wǔ èr líng) đọc gần giống '我愛你' (wǒ ài nǐ - Anh yêu em)",
+      "explain": "520 = 我愛你! Giới trẻ Trung – Đài còn hay gửi lì xì điện tử đúng 520 tệ hoặc 1314 tệ (一世一生 - trọn đời trọn kiếp)!"
+    },
+    {
+      "id": "fc_10",
+      "theme": "festivals_customs",
+      "region": "Trung – Đài",
+      "question": "Khi đi đám cưới ở Trung Quốc hoặc Đài Loan, tiền mừng (lì xì đỏ - 紅包) thường nên là số chẵn hay số lẻ?",
+      "options": [
+        "Số chẵn (trừ số 4), vì 'chuyện tốt có đôi'",
+        "Số lẻ cho độc đáo",
+        "Bao nhiêu cũng được, nhất định phải có số 4",
+        "Dùng phong bì màu trắng"
+      ],
+      "answer": "Số chẵn (trừ số 4), vì 'chuyện tốt có đôi'",
+      "explain": "好事成雙 (Hǎoshì chéngshuāng - Chuyện tốt phải có đôi)! Tiền mừng cưới thường là 600, 800, 1200, 2000, 3600... và tuyệt đối dùng phong bì ĐỎ!"
+    },
+    {
+      "id": "fc_11",
+      "theme": "festivals_customs",
+      "region": "Trung Quốc",
+      "question": "Ở Trung Quốc hiện đại, hai ứng dụng thanh toán bằng mã QR phổ biến đến mức đi mua rau ngoài chợ cũng quét mã là gì?",
+      "options": [
+        "WeChat Pay (微信支付) và Alipay (支付寶)",
+        "PayPal và Venmo",
+        "Apple Pay và GrabPay",
+        "Line Pay và ZaloPay"
+      ],
+      "answer": "WeChat Pay (微信支付) và Alipay (支付寶)",
+      "explain": "Trung Quốc gần như là xã hội không tiền mặt — chỉ cần điện thoại cài WeChat Pay hoặc Alipay là đi khắp nơi từ tàu điện đến quán vỉa hè!"
+    },
+    {
+      "id": "fc_12",
+      "theme": "festivals_customs",
+      "region": "Trung – Đài",
+      "question": "Trên mạng xã hội Trung – Đài, khi người khác khen bạn chơi game hoặc học siêu đỉnh bằng '666', họ có ý gì?",
+      "options": [
+        "Quá đỉnh, mượt mà, pro quá trời!",
+        "Chúc ngủ ngon",
+        "Bó tay, chịu thua luôn",
+        "Đợi tôi 6 phút nhé"
+      ],
+      "answer": "Quá đỉnh, mượt mà, pro quá trời!",
+      "explain": "Số 6 (六 - liù) đồng âm với chữ 溜 (liù - điêu luyện, trơn tru), nên '666' nghĩa là cực kỳ xuất sắc!"
+    },
+    {
+      "id": "ha_01",
+      "theme": "history_arts",
+      "region": "Trung Quốc",
+      "question": "'Văn Phòng Tứ Bảo' (文房四寶) — bốn báu vật trong phòng học của thư sinh cổ đại — gồm những gì?",
+      "options": [
+        "Bút lông, Mực, Giấy, Nghiên mực",
+        "Đàn cầm, Cờ vây, Thư pháp, Hội họa",
+        "Trà, Rượu, Thơ, Kiếm",
+        "Gỗ, Đá, Đồng, Ngọc"
+      ],
+      "answer": "Bút lông, Mực, Giấy, Nghiên mực",
+      "explain": "Bút (筆), Mực (墨), Giấy (紙), Nghiên (硯) là Văn Phòng Tứ Bảo — cũng là nguồn cảm hứng cho Mặc Viên và Linh Thú Mặc Long!"
+    },
+    {
+      "id": "ha_02",
+      "theme": "history_arts",
+      "region": "Trung Quốc",
+      "question": "Câu thơ nổi tiếng 'Sàng tiền minh nguyệt quang, Nghi thị địa thượng sương' (Tĩnh Dạ Tư) là tác phẩm của nhà thơ nào?",
+      "options": [
+        "Thi Tiên Lý Bạch (李白)",
+        "Đỗ Phủ",
+        "Vương Duy",
+        "Tô Đông Pha"
+      ],
+      "answer": "Thi Tiên Lý Bạch (李白)",
+      "explain": "Tĩnh Dạ Tư (靜夜思) của Lý Bạch là bài thơ Đường 20 chữ nổi tiếng nhất, hầu như trẻ em Trung – Đài nào cũng thuộc lòng!"
+    },
+    {
+      "id": "ha_03",
+      "theme": "history_arts",
+      "region": "Trung Quốc",
+      "question": "Điển tích 'Cao Sơn Lưu Thủy' (高山流水) ca ngợi tình bạn tri âm tuyệt đẹp giữa hai nhân vật nào?",
+      "options": [
+        "Bá Nha và Chung Tử Kỳ",
+        "Lưu Bị và Gia Cát Lượng",
+        "Lý Bạch và Đỗ Phủ",
+        "Lỗ Ban và Mặc Tử"
+      ],
+      "answer": "Bá Nha và Chung Tử Kỳ",
+      "explain": "Bá Nha gảy cổ cầm, chỉ có Chung Tử Kỳ nghe ra chí hướng núi cao sông rộng — từ đó ra đời khái niệm 'Tri Âm' (知音)!"
+    },
+    {
+      "id": "ha_04",
+      "theme": "history_arts",
+      "region": "Trung Quốc",
+      "question": "Ai được tôn vinh là 'Ông tổ nghề mộc và kiến trúc' của Trung Hoa cổ đại, nổi tiếng với vô số phát minh cơ quan?",
+      "options": [
+        "Lỗ Ban (魯班)",
+        "Khổng Tử",
+        "Tôn Tử",
+        "Hoa Đà"
+      ],
+      "answer": "Lỗ Ban (魯班)",
+      "explain": "Đại sư Lỗ Ban sống thời Xuân Thu, gắn liền với thước Lỗ Ban, cưa gỗ và các kết cấu mộng gỗ không cần đinh!"
+    },
+    {
+      "id": "ha_05",
+      "theme": "history_arts",
+      "region": "Trung Quốc",
+      "question": "'Tứ Đại Phát Minh' vĩ đại của Trung Quốc cổ đại gồm: Làm giấy, In ấn, La bàn và thứ tư là gì?",
+      "options": [
+        "Thuốc súng (火藥)",
+        "Tơ lụa",
+        "Gốm sứ",
+        "Trà đạo"
+      ],
+      "answer": "Thuốc súng (火藥)",
+      "explain": "Bốn phát minh vĩ đại: Giấy (造紙術), In ấn (印刷術), La bàn (指南針), và Thuốc súng (火藥) đã thay đổi lịch sử nhân loại!"
+    },
+    {
+      "id": "ha_06",
+      "theme": "history_arts",
+      "region": "Trung Quốc",
+      "question": "Trong chế độ khoa cử xưa tại Cống Viện, người đỗ ĐỨNG ĐẦU kỳ thi Đình trước mặt hoàng đế được phong danh hiệu gì?",
+      "options": [
+        "Trạng Nguyên (狀元)",
+        "Bảng Nhãn (榜眼)",
+        "Thám Hoa (探花)",
+        "Tú Tài (秀才)"
+      ],
+      "answer": "Trạng Nguyên (狀元)",
+      "explain": "Ba vị trí cao nhất kỳ thi Đình là Trạng Nguyên (nhất), Bảng Nhãn (nhì), Thám Hoa (ba) — gọi chung là Tam Khôi!"
+    },
+    {
+      "id": "ha_07",
+      "theme": "history_arts",
+      "region": "Trung – Đài",
+      "question": "Chữ '明' (míng - sáng sủa) là chữ hội ý được ghép từ hai bộ thủ nào?",
+      "options": [
+        "日 (Mặt trời) + 月 (Mặt trăng)",
+        "火 (Lửa) + 水 (Nước)",
+        "山 (Núi) + 木 (Cây)",
+        "人 (Người) + 口 (Miệng)"
+      ],
+      "answer": "日 (Mặt trời) + 月 (Mặt trăng)",
+      "explain": "Mặt trời (日) và Mặt trăng (月) cùng tỏa sáng thì cực kỳ rực rỡ → chữ 明 (sáng, ngày mai 明天)!"
+    },
+    {
+      "id": "ha_08",
+      "theme": "history_arts",
+      "region": "Trung – Đài",
+      "question": "Chữ '好' (hǎo - tốt, đẹp) được ghép từ bộ '女' (phụ nữ) và bộ '子' (con cái), phản ánh quan niệm xưa nào?",
+      "options": [
+        "Gia đình có mẹ và con quây quần là điều tốt đẹp nhất",
+        "Người đi đường gặp bạn cũ",
+        "Cây cối đơm hoa kết trái",
+        "Mặt trời mọc sau rặng núi"
+      ],
+      "answer": "Gia đình có mẹ và con quây quần là điều tốt đẹp nhất",
+      "explain": "Học chữ Hán qua chiết tự bộ thủ như 女 + 子 = 好 giúp bạn nhớ mặt chữ cực nhanh và sâu!"
+    },
+    {
+      "id": "ha_09",
+      "theme": "history_arts",
+      "region": "Trung Quốc",
+      "question": "Thành ngữ '拔苗助長' (Bạt miêu trợ trưởng — nhổ mạ lên cho mau lớn) khuyên chúng ta bài học gì khi học tiếng Trung?",
+      "options": [
+        "Đừng nóng vội đốt cháy giai đoạn, học đều mỗi ngày mới bền",
+        "Phải học thuộc 500 từ trong 1 đêm",
+        "Chỉ cần nghe nhạc không cần học chữ",
+        "Nên bỏ qua phần phát âm Pinyin"
+      ],
+      "answer": "Đừng nóng vội đốt cháy giai đoạn, học đều mỗi ngày mới bền",
+      "explain": "Kéo mạ lên cao chỉ làm mạ héo chết — học ngoại ngữ cũng vậy, ôn SRS đều đặn từng bước mới vững chắc!"
+    },
+    {
+      "id": "ha_10",
+      "theme": "history_arts",
+      "region": "Trung Quốc",
+      "question": "Kinh Kịch (京劇) truyền thống của Trung Quốc có loại hình nghệ thuật hóa trang khuôn mặt cực kỳ đặc trưng gọi là gì?",
+      "options": [
+        "Mặt nạ / Họa diện Kinh Kịch (臉譜 - Liǎnpǔ)",
+        "Múa rối nước",
+        "Vẽ tranh thủy mặc",
+        "Khắc ấn triện"
+      ],
+      "answer": "Mặt nạ / Họa diện Kinh Kịch (臉譜 - Liǎnpǔ)",
+      "explain": "Mỗi màu mặt trong 臉譜 mang tính cách riêng: Đỏ là trung nghĩa (Quan Công), Đen là chính trực (Bao Công), Trắng là gian hùng!"
+    },
+    {
+      "id": "ha_11",
+      "theme": "history_arts",
+      "region": "Trung – Đài",
+      "question": "Trong 'Cầm Kỳ Thi Họa' (4 thú vui tao nhã của văn nhân xưa), chữ 'Cầm' (琴) chỉ loại nhạc cụ nào?",
+      "options": [
+        "Cổ cầm 7 dây (古琴)",
+        "Đàn piano",
+        "Sáo trúc",
+        "Trống chiến"
+      ],
+      "answer": "Cổ cầm 7 dây (古琴)",
+      "explain": "Cổ cầm (古琴) có lịch sử hơn 3.000 năm, được UNESCO công nhận là Di sản văn hóa phi vật thể của nhân loại!"
+    },
+    {
+      "id": "ha_12",
+      "theme": "history_arts",
+      "region": "Trung – Đài",
+      "question": "Chữ Hán 'Phồn thể' (繁體字) hiện nay vẫn được sử dụng chính thức hàng ngày ở đâu?",
+      "options": [
+        "Đài Loan, Hồng Kông và Ma Cao",
+        "Chỉ dùng ở Bắc Kinh",
+        "Chỉ dùng ở Thượng Hải",
+        "Không còn nơi nào sử dụng"
+      ],
+      "answer": "Đài Loan, Hồng Kông và Ma Cao",
+      "explain": "Đài Loan, Hồng Kông và Ma Cao dùng Phồn thể (giữ nguyên nét cổ điển giàu ý nghĩa), còn Đại lục dùng Giản thể!"
+    },
+    {
+      "theme": "taiwan_transit",
+      "region": "Đài Loan",
+      "question": "Trên tàu điện ngầm MRT Đài Bắc (捷運) và bên trong khu vực soát vé có quy định nghiêm ngặt nào?",
+      "options": [
+        "Tuyệt đối không ăn uống (kể cả uống nước lọc hay nhai kẹo cao su)",
+        "Bắt buộc phải mua vé giấy",
+        "Không được mang điện thoại",
+        "Phải tháo giày trước khi lên tàu"
+      ],
+      "answer": "Tuyệt đối không ăn uống (kể cả uống nước lọc hay nhai kẹo cao su)",
+      "explain": "Vượt qua vạch vàng trong ga MRT Đài Bắc là cấm ăn uống hoàn toàn, mức phạt có thể từ 1.500 đến 7.500 Đài tệ!"
+    },
+    {
+      "theme": "taiwan_transit",
+      "region": "Đài Loan",
+      "question": "Chiếc thẻ quyền năng \"悠遊卡\" (EasyCard) ở Đài Loan dùng để làm gì?",
+      "options": [
+        "Quẹt đi MRT, xe buýt, YouBike và thanh toán tại cửa hàng tiện lợi",
+        "Chỉ dùng để đi tàu cao tốc HSR",
+        "Chỉ dùng làm thẻ thư viện",
+        "Chỉ dùng để rút tiền ATM"
+      ],
+      "answer": "Quẹt đi MRT, xe buýt, YouBike và thanh toán tại cửa hàng tiện lợi",
+      "explain": "Thẻ EasyCard (悠遊卡) nạp tiền ở 7-Eleven hoặc ga MRT, quẹt đi gần như mọi phương tiện công cộng và mua sắm rất tiện!"
+    },
+    {
+      "theme": "taiwan_transit",
+      "region": "Đài Loan",
+      "question": "Khi đi xe buýt (公車) tại Đài Bắc và Tân Bắc, hành khách cần lưu ý điều gì?",
+      "options": [
+        "Vẫy tay báo tài xế dừng, quẹt thẻ cả lúc lên lẫn lúc xuống và bấm chuông trước khi xuống",
+        "Chỉ cần đứng yên xe sẽ tự dừng mọi trạm",
+        "Không bao giờ cần quẹt thẻ khi xuống xe",
+        "Chỉ nhận tiền xu, không nhận thẻ"
+      ],
+      "answer": "Vẫy tay báo tài xế dừng, quẹt thẻ cả lúc lên lẫn lúc xuống và bấm chuông trước khi xuống",
+      "explain": "Ở Đài Loan phải giơ tay vẫy đón xe buýt, quẹt EasyCard đủ 2 lượt lên–xuống (上下車刷卡) để được tính đúng giá và hưởng ưu đãi chuyển tuyến!"
+    },
+    {
+      "theme": "taiwan_transit",
+      "region": "Đài Loan",
+      "question": "Tàu cao tốc Đài Loan (高鐵 — HSR) đi từ Đài Bắc đến Cao Hùng mất khoảng bao lâu?",
+      "options": [
+        "Khoảng 1,5 tiếng (90–100 phút)",
+        "Khoảng 6 tiếng",
+        "Khoảng 12 tiếng",
+        "Chỉ mất 15 phút"
+      ],
+      "answer": "Khoảng 1,5 tiếng (90–100 phút)",
+      "explain": "Tàu cao tốc HSR chạy dọc bờ Tây Đài Loan với tốc độ tối đa 300 km/h, giúp đi từ Bắc chí Nam chỉ khoảng 1,5 giờ!"
+    },
+    {
+      "theme": "taiwan_transit",
+      "region": "Đài Loan",
+      "question": "Trên tàu cao tốc Đài Loan (高鐵), \"自由座\" (ghế tự do, không đánh số) thường nằm ở các toa nào?",
+      "options": [
+        "Các toa cuối tàu (thường là toa 10 đến toa 12)",
+        "Toa số 1 hạng thương gia",
+        "Ngồi bất kỳ ghế nào trên cả tàu",
+        "Chỉ có ghế đứng, không có ghế ngồi"
+      ],
+      "answer": "Các toa cuối tàu (thường là toa 10 đến toa 12)",
+      "explain": "Vé 自由座 rẻ hơn vé đặt chỗ một chút và linh hoạt giờ lên tàu — bạn chỉ cần lên đúng toa 10–12 (hoặc theo bảng điện tử sân ga) và chọn ghế trống."
+    },
+    {
+      "theme": "taiwan_transit",
+      "region": "Đài Loan",
+      "question": "Món ăn đặc sản nổi tiếng gắn liền với tàu hỏa truyền thống Đài Loan (台鐵 — TRA) là gì?",
+      "options": [
+        "Cơm hộp đường sắt (台鐵便當 — cơm sườn cốt lết)",
+        "Phở bò",
+        "Bánh pizza",
+        "Lẩu cay Tứ Xuyên"
+      ],
+      "answer": "Cơm hộp đường sắt (台鐵便當 — cơm sườn cốt lết)",
+      "explain": "台鐵便當 (cơm hộp sườn kho + trứng kho + rau cải) ngon, rẻ (~60–100 TWD) là trải nghiệm ai đi tàu hỏa Đài Loan cũng nên thử!"
+    },
+    {
+      "theme": "taiwan_transit",
+      "region": "Đài Loan",
+      "question": "Trên MRT và xe buýt Đài Loan, hàng ghế màu xanh đậm có chữ \"博愛座\" là ghế dành cho ai?",
+      "options": [
+        "Ghế ưu tiên cho người già, phụ nữ mang thai, trẻ nhỏ và người cần hỗ trợ",
+        "Ghế VIP phải mua vé riêng",
+        "Ghế chỉ dành cho cặp đôi",
+        "Ghế dành cho nhân viên soát vé"
+      ],
+      "answer": "Ghế ưu tiên cho người già, phụ nữ mang thai, trẻ nhỏ và người cần hỗ trợ",
+      "explain": "博愛座 (Ghế Bác Ái / ghế ưu tiên) thể hiện văn hóa nhường ghế lịch sự rất đặc trưng tại Đài Loan."
+    },
+    {
+      "theme": "taiwan_transit",
+      "region": "Đài Loan",
+      "question": "Khi đi thang cuốn (手扶梯) trong ga MRT Đài Bắc, thói quen lịch sự phổ biến là gì?",
+      "options": [
+        "Đứng gọn sang bên phải để nhường lối bên trái cho người đang vội",
+        "Đứng dàn hàng ngang giữa thang",
+        "Ngồi hẳn xuống bậc thang",
+        "Chạy ngược chiều thang cuốn"
+      ],
+      "answer": "Đứng gọn sang bên phải để nhường lối bên trái cho người đang vội",
+      "explain": "Dù ga MRT khuyến khích đứng vững hai bên vì an toàn, thói quen đứng bên phải nhường bên trái vẫn cực kỳ phổ biến ở Đài Bắc!"
+    },
+    {
+      "theme": "taiwan_transit",
+      "region": "Đài Loan",
+      "question": "Hệ thống xe đạp công cộng màu vàng–trắng đặt ngay trước các ga MRT Đài Loan tên là gì?",
+      "options": [
+        "YouBike (微笑單車)",
+        "GrabBike",
+        "SkyBike",
+        "GoMoto"
+      ],
+      "answer": "YouBike (微笑單車)",
+      "explain": "YouBike (微笑單車) cho thuê cực rẻ bằng chính thẻ EasyCard, thậm chí tại Đài Bắc còn miễn phí 30 phút đầu!"
+    },
+    {
+      "theme": "taiwan_transit",
+      "region": "Đài Loan",
+      "question": "Ở Đài Loan, \"捷運\" (jiéyùn) là tên gọi của phương tiện giao thông nào?",
+      "options": [
+        "Tàu điện ngầm / tàu điện đô thị (MRT)",
+        "Xe tải chở hàng",
+        "Máy bay trực thăng",
+        "Tàu thủy cao tốc"
+      ],
+      "answer": "Tàu điện ngầm / tàu điện đô thị (MRT)",
+      "explain": "Trong khi Trung Quốc đại lục gọi là 地鐵 (dìtiě), người Đài Loan gọi tàu điện đô thị là 捷運 (MRT)!"
+    },
+    {
+      "id": "cul_fd_01",
+      "theme": "taiwan_food",
+      "region": "Đài Loan",
+      "question": "Khi gọi trà sữa ở Đài Loan, câu '半糖少冰' (bàntáng shǎobīng) có nghĩa là gì?",
+      "options": [
+        "Nửa đường, ít đá",
+        "Không đường, không đá",
+        "Nhiều đường, nhiều đá",
+        "Trà nóng không trân châu"
+      ],
+      "answer": "Nửa đường, ít đá",
+      "explain": "Hệ thống độ ngọt đá ở Đài Loan rất chi tiết: 半糖 (50% đường) + 少冰 (ít đá)."
+    },
+    {
+      "id": "cul_fd_02",
+      "theme": "taiwan_food",
+      "region": "Đài Loan",
+      "question": "Nhân viên quán ăn Đài Loan hỏi '內用還是外帶？', bạn muốn ngồi ăn tại quán thì trả lời thế nào?",
+      "options": [
+        "內用 (Nèiyòng)",
+        "外帶 (Wàidài)",
+        "打包 (Dǎbāo)",
+        "買單 (Mǎidān)"
+      ],
+      "answer": "內用 (Nèiyòng)",
+      "explain": "內用 là ăn tại quán; 外帶 là mua mang đi."
+    },
+    {
+      "id": "cul_fd_03",
+      "theme": "taiwan_food",
+      "region": "Đài Loan",
+      "question": "Nếu bạn không ăn được rau mùi (ngò) khi ăn mì Đài Loan, bạn nói câu nào?",
+      "options": [
+        "不要香菜 (Búyào xiāngcài)",
+        "多加香菜 (Duō jiā xiāngcài)",
+        "微辣就好 (Wéilà jiù hǎo)",
+        "我要加蛋 (Wǒ yào jiādàn)"
+      ],
+      "answer": "不要香菜 (Búyào xiāngcài)",
+      "explain": "香菜 (xiāngcài) là rau mùi/ngò — món mì bún Đài Loan hay rắc rất nhiều!"
+    },
+    {
+      "id": "cul_fd_04",
+      "theme": "taiwan_food",
+      "region": "Đài Loan",
+      "question": "Món mì nổi tiếng nhất được xem là biểu tượng ẩm thực Đài Bắc (có hẳn lễ hội hàng năm) là gì?",
+      "options": [
+        "牛肉麵 (Mì bò hầm)",
+        "北京烤鴨 (Vịt quay Bắc Kinh)",
+        "麻婆豆腐 (Đậu hũ Tứ Xuyên)",
+        "肉夾膜 (Bánh mì kẹp Thiểm Tây)"
+      ],
+      "answer": "牛肉麵 (Mì bò hầm)",
+      "explain": "牛肉麵 (niúròumiàn) Đài Bắc có nước dùng đậm đà và thịt bắp bò hầm mềm."
+    },
+    {
+      "id": "cul_fd_05",
+      "theme": "taiwan_food",
+      "region": "Đài Loan",
+      "question": "Khi muốn ăn cay nhẹ vừa phải ở Đài Loan, bạn dặn chủ quán thế nào?",
+      "options": [
+        "微辣就好 (Wéilà jiù hǎo)",
+        "大辣謝謝 (Dàlà xièxie)",
+        "一點都不甜 (Yìdiǎn dōu bù tián)",
+        "我要冰塊 (Wǒ yào bīngkuài)"
+      ],
+      "answer": "微辣就好 (Wéilà jiù hǎo)",
+      "explain": "微辣 (wéilà) là cay nhẹ; 小辣 (cay ít); 中辣 (cay vừa); 大辣 (siêu cay)."
+    },
+    {
+      "id": "cul_fd_06",
+      "theme": "taiwan_food",
+      "region": "Đài Loan",
+      "question": "Người Đài Loan thường dùng từ nào để xin thêm một cái thìa/muỗng ăn canh?",
+      "options": [
+        "湯匙 (Tāngchí)",
+        "筷子 (Kuàizi)",
+        "菜單 (Càidān)",
+        "帳單 (Zhàngdān)"
+      ],
+      "answer": "湯匙 (Tāngchí)",
+      "explain": "Ở Đài Loan, 湯匙 (tāngchí) là thìa/muỗng, còn 筷子 (kuàizi) là đũa."
+    },
+    {
+      "id": "cul_fd_07",
+      "theme": "taiwan_food",
+      "region": "Đài Loan",
+      "question": "Món bánh hấp vỏ mỏng nổi tiếng thế giới của thương hiệu Din Tai Fung (Đỉnh Thái Phong) Đài Loan là gì?",
+      "options": [
+        "小籠包 (Tiểu long bao)",
+        "蛋餅 (Bánh trứng)",
+        "臭豆腐 (Đậu hũ thối)",
+        "太陽餅 (Bánh mặt trời)"
+      ],
+      "answer": "小籠包 (Tiểu long bao)",
+      "explain": "小籠包 (xiǎolóngbāo) nổi tiếng với 18 nếp gấp và nước súp nóng bên trong."
+    },
+    {
+      "id": "cul_fd_08",
+      "theme": "taiwan_food",
+      "region": "Đài Loan",
+      "question": "Từ '招牌' (zhāopái) trên thực đơn quán ăn có nghĩa là gì?",
+      "options": [
+        "Món đặc trưng / món tủ của quán",
+        "Món đã bán hết",
+        "Món ăn kèm miễn phí",
+        "Món dành riêng cho trẻ em"
+      ],
+      "answer": "Món đặc trưng / món tủ của quán",
+      "explain": "招牌菜 / 招牌飲料 là món làm nên thương hiệu của quán."
+    },
+    {
+      "id": "cul_fd_09",
+      "theme": "taiwan_food",
+      "region": "Đài Loan",
+      "question": "Ăn xong còn dư đồ ăn và muốn nhân viên gói mang về, bạn nói câu nào?",
+      "options": [
+        "麻煩幫我打包 (Máfan bāng wǒ dǎbāo)",
+        "請問幾位 (Qǐngwèn jǐ wèi)",
+        "不要珍珠 (Búyào zhēnzhū)",
+        "這家收服務費嗎"
+      ],
+      "answer": "麻煩幫我打包 (Máfan bāng wǒ dǎbāo)",
+      "explain": "打包 (dǎbāo) là gói đồ ăn còn lại mang về."
+    },
+    {
+      "id": "cul_fd_10",
+      "theme": "taiwan_food",
+      "region": "Đài Loan",
+      "question": "Từ '素食' (sùshí) trên biển hiệu quán ăn Đài Loan dùng để chỉ điều gì?",
+      "options": [
+        "Quán / món ăn chay",
+        "Quán mở thâu đêm",
+        "Món ăn nhanh",
+        "Đồ ăn siêu cay"
+      ],
+      "answer": "Quán / món ăn chay",
+      "explain": "Đài Loan là một trong những nơi thân thiện với người ăn chay (素食) nhất châu Á."
+    },
+    {
+      "id": "cul_tw_w01",
+      "theme": "taiwan_weather",
+      "region": "Đài Loan",
+      "question": "Khu suối nước nóng nổi tiếng nhất ngay trong nội thành Đài Bắc, đi tàu điện ngầm MRT là tới thẳng tên là gì?",
+      "options": [
+        "Bắc Đầu (北投)",
+        "Cao Hùng (高雄)",
+        "Đài Trung (台中)",
+        "Hoa Liên (花蓮)"
+      ],
+      "answer": "Bắc Đầu (北投)",
+      "explain": "Suối khoáng Bắc Đầu (北投溫泉) nổi tiếng từ thời xưa, chỉ cần đi tuyến MRT Đỏ tới ga Xinbeitou là vào thẳng khu suối khoáng."
+    },
+    {
+      "id": "cul_tw_w02",
+      "theme": "taiwan_weather",
+      "region": "Đài Loan",
+      "question": "Mùa bão (颱風季) ở Đài Loan thường tập trung nhiều nhất vào khoảng thời gian nào trong năm?",
+      "options": [
+        "Tháng 7 đến tháng 10",
+        "Tháng 1 đến tháng 3",
+        "Tháng 11 đến tháng 12",
+        "Chỉ có tháng 2"
+      ],
+      "answer": "Tháng 7 đến tháng 10",
+      "explain": "Mùa hè – đầu thu (tháng 7–10) là mùa bão chính tại Đài Loan, thường có thông báo nghỉ làm/nghỉ học gọi là 颱風假 (táifēngjià)."
+    },
+    {
+      "id": "cul_tw_w03",
+      "theme": "taiwan_weather",
+      "region": "Đài Loan",
+      "question": "Khi đi tắm suối khoáng công cộng (大眾池) ở Đài Loan, quy định bắt buộc thường gặp nhất là gì?",
+      "options": [
+        "Tắm tráng sạch trước khi xuống bể",
+        "Mang giày dép vào bể",
+        "Đem đồ ăn vào ngâm cùng",
+        "Không cần tắm tráng"
+      ],
+      "answer": "Tắm tráng sạch trước khi xuống bể",
+      "explain": "Phép lịch sự cơ bản khi 泡溫泉 là luôn tắm tráng sạch sẽ trước khi bước vào bể chung, và buộc gọn tóc dài."
+    },
+    {
+      "id": "cul_tw_w04",
+      "theme": "taiwan_weather",
+      "region": "Đài Loan",
+      "question": "Mùa mưa phùn kéo dài khoảng tháng 5–6 ở Đài Loan được gọi là gì?",
+      "options": [
+        "梅雨季 (Mùa mưa mai)",
+        "雪季 (Mùa tuyết)",
+        "乾燥季 (Mùa khô)",
+        "秋分 (Thu phân)"
+      ],
+      "answer": "梅雨季 (Mùa mưa mai)",
+      "explain": "梅雨季 (méiyǔjì) là mùa mưa đầu hạ nổi tiếng ở Đài Loan và Đông Á, độ ẩm (濕度) rất cao nên ai cũng cần mang ô."
+    },
+    {
+      "id": "cul_tw_w05",
+      "theme": "taiwan_weather",
+      "region": "Đài Loan",
+      "question": "Ở Đài Bắc mùa đông dù nhiệt độ khoảng 12–15°C nhưng vẫn cảm thấy rét buốt hơn dự đoán vì lý do nào?",
+      "options": [
+        "Độ ẩm cao kèm gió ẩm (濕冷)",
+        "Vì lúc nào cũng có tuyết dày",
+        "Vì gió sa mạc",
+        "Vì không có mặt trời cả năm"
+      ],
+      "answer": "Độ ẩm cao kèm gió ẩm (濕冷)",
+      "explain": "Đài Bắc nổi tiếng với kiểu lạnh ẩm (濕冷 shīlěng), nên người Đài rất thích đi 泡溫泉 và ăn 火鍋 vào mùa đông."
+    },
+    {
+      "id": "cul_tw_w06",
+      "theme": "taiwan_weather",
+      "region": "Đài Loan",
+      "question": "Ở Đài Loan, nếu muốn ngắm tuyết rơi (下雪) vào mùa đông thì người dân hay lên ngọn núi nào?",
+      "options": [
+        "Núi Hợp Hoan (合歡山)",
+        "Chợ đêm Sĩ Lâm",
+        "Bãi biển Khẩn Đinh",
+        "Ga Cao Hùng"
+      ],
+      "answer": "Núi Hợp Hoan (合歡山)",
+      "explain": "Núi Hợp Hoan (合歡山) cao hơn 3.000m là điểm săn tuyết mùa đông nổi tiếng nhất Đài Loan."
+    },
+    {
+      "id": "cul_tw_w07",
+      "theme": "taiwan_weather",
+      "region": "Đài Loan",
+      "question": "Thành phố nào ở Đài Loan nổi tiếng thời tiết nắng ấm quanh năm, ít mưa nhất so với Đài Bắc?",
+      "options": [
+        "Đài Trung & Cao Hùng (miền Trung – Nam)",
+        "Cơ Long (基隆)",
+        "Nghi Lan (宜蘭)",
+        "Bắc Đầu (北投)"
+      ],
+      "answer": "Đài Trung & Cao Hùng (miền Trung – Nam)",
+      "explain": "Miền Bắc (Đài Bắc, Cơ Long) mưa nhiều, còn Đài Trung và Cao Hùng nổi tiếng nắng ấm dễ chịu gần như quanh năm."
+    },
+    {
+      "id": "cul_tw_w08",
+      "theme": "taiwan_weather",
+      "region": "Đài Loan",
+      "question": "Mùa hoa anh đào (賞櫻) rực rỡ nhất tại Dương Minh Sơn và A Lý Sơn (Đài Loan) thường rơi vào mùa nào?",
+      "options": [
+        "Mùa xuân (tháng 2 – tháng 4)",
+        "Mùa hè (tháng 7 – tháng 8)",
+        "Mùa thu (tháng 10)",
+        "Giữa mùa đông (tháng 12)"
+      ],
+      "answer": "Mùa xuân (tháng 2 – tháng 4)",
+      "explain": "Từ tháng 2 đến tháng 4 là mùa xuân đẹp nhất ở Đài Loan để ngắm hoa anh đào và tận hưởng không khí mát mẻ."
+    },
+    {
+      "id": "cul_tw_w09",
+      "theme": "taiwan_weather",
+      "region": "Đài Loan",
+      "question": "Cụm từ 早晚溫差大 (zǎowǎn wēnchā dà) trong bản tin thời tiết Đài Loan nhắc người dân điều gì?",
+      "options": [
+        "Sáng tối chênh nhiệt độ lớn, nhớ mặc nhiều lớp áo",
+        "Trời sắp có bão lớn",
+        "Trời nắng suốt 24 giờ",
+        "Sắp có tuyết rơi ở thành phố"
+      ],
+      "answer": "Sáng tối chênh nhiệt độ lớn, nhớ mặc nhiều lớp áo",
+      "explain": "Mùa thu – đông ở Đài Loan trưa nắng ấm nhưng tối lạnh nhanh, nên người bản địa hay mặc kiểu 'củ hành' (洋蔥式穿搭)."
+    },
+    {
+      "id": "cul_tw_w10",
+      "theme": "taiwan_weather",
+      "region": "Đài Loan",
+      "question": "Thành ngữ 四季如春 (sìjì rúchūn) dùng để khen thời tiết của một địa điểm như thế nào?",
+      "options": [
+        "Bốn mùa đều ấm áp, mát mẻ dễ chịu như mùa xuân",
+        "Bốn mùa đều lạnh cóng",
+        "Chỉ có mùa xuân mới mưa",
+        "Mùa nào cũng có bão"
+      ],
+      "answer": "Bốn mùa đều ấm áp, mát mẻ dễ chịu như mùa xuân",
+      "explain": "四季如春 (bốn mùa như xuân) mô tả khí hậu ôn hòa, không quá nóng cũng không quá lạnh."
+    },
+    {
+      "id": "cul_tw_h01",
+      "theme": "taiwan_health",
+      "region": "Đài Loan",
+      "question": "Khi đi khám bệnh tại phòng khám hoặc bệnh viện ở Đài Loan, tấm thẻ quan trọng nhất giúp giảm phần lớn chi phí khám chữa bệnh gọi là gì?",
+      "options": [
+        "健保卡 (Thẻ Bảo hiểm Y tế)",
+        "悠遊卡 (Thẻ EasyCard)",
+        "學生證 (Thẻ sinh viên)",
+        "信用卡 (Thẻ tín dụng)"
+      ],
+      "answer": "健保卡 (Thẻ Bảo hiểm Y tế)",
+      "explain": "健保卡 (Jiànbǎokǎ — Thẻ BHYT toàn dân Đài Loan) rất nổi tiếng thế giới; có thẻ này đi khám phòng khám thường chỉ tốn phí đăng ký khoảng 150–250 TWD."
+    },
+    {
+      "id": "cul_tw_h02",
+      "theme": "taiwan_health",
+      "region": "Đài Loan",
+      "question": "Tại Đài Loan, khi cần gọi xe cấp cứu y tế khẩn cấp (cứu thương / cứu hỏa), bạn bấm số điện thoại nào?",
+      "options": [
+        "119",
+        "110",
+        "115",
+        "911"
+      ],
+      "answer": "119",
+      "explain": "Ở Đài Loan: 119 là gọi cứu thương & cứu hỏa, còn 110 là gọi cảnh sát."
+    },
+    {
+      "id": "cul_tw_h03",
+      "theme": "taiwan_health",
+      "region": "Đài Loan",
+      "question": "Ở Đài Loan, nếu chỉ bị cảm cúm nhẹ, ho hoặc đau họng, người dân thường ưu tiên đi đâu trước thay vì vào thẳng bệnh viện lớn?",
+      "options": [
+        "Phòng khám tư gần nhà (診所)",
+        "Phòng cấp cứu bệnh viện trung ương",
+        "Cửa hàng tiện lợi 7-Eleven",
+        "Trạm tàu điện ngầm"
+      ],
+      "answer": "Phòng khám tư gần nhà (診所)",
+      "explain": "Hệ thống phòng khám chuyên khoa (診所 — như phòng khám Tai Mũi Họng 耳鼻喉科, Nội khoa 內科) ở Đài Loan dày đặc, bác sĩ giỏi, chờ nhanh và phí khám rẻ hơn bệnh viện lớn."
+    },
+    {
+      "id": "cul_tw_h04",
+      "theme": "taiwan_health",
+      "region": "Đài Loan",
+      "question": "Cụm từ tiếng Trung nào dùng phổ biến nhất ở Đài Loan để chỉ 'nhà thuốc / hiệu thuốc'?",
+      "options": [
+        "藥局 (yàojú)",
+        "茶館 (cháguǎn)",
+        "超商 (chāoshāng)",
+        "書局 (shūjú)"
+      ],
+      "answer": "藥局 (yàojú)",
+      "explain": "Ở Đài Loan thường gọi hiệu thuốc là 藥局 (yàojú) hoặc 健保藥局 (nhà thuốc nhận đơn BHYT), khác với Đại Lục hay gọi 藥店."
+    },
+    {
+      "id": "cul_tw_h05",
+      "theme": "taiwan_health",
+      "region": "Đài Loan",
+      "question": "Thuốc kê đơn tại các phòng khám ở Đài Loan thường được đóng gói theo kiểu nào rất tiện lợi cho bệnh nhân?",
+      "options": [
+        "Chia sẵn từng gói nhỏ theo từng cữ uống (sáng/trưa/tối)",
+        "Đổ chung tất cả vào một hộp lớn",
+        "Bán từng hộp nguyên không tách lẻ",
+        "Chỉ bán dạng nước chai 1 lít"
+      ],
+      "answer": "Chia sẵn từng gói nhỏ theo từng cữ uống (sáng/trưa/tối)",
+      "explain": "Phòng khám và 藥局 Đài Loan thường đóng máy sẵn từng túi nhỏ theo từng cữ (ví dụ 3 ngày = 9 gói), trên túi thuốc ghi rõ tên thuốc, công dụng và tác dụng phụ."
+    },
+    {
+      "id": "cul_tw_h06",
+      "theme": "taiwan_health",
+      "region": "Đài Loan",
+      "question": "Nếu du học sinh mới sang Đài Loan và chưa đủ 6 tháng để có thẻ 健保卡, khi đi khám bệnh cần mang giấy tờ gì để đăng ký khám?",
+      "options": [
+        "Hộ chiếu (護照) hoặc Thẻ cư trú (居留證)",
+        "Vé máy bay khứ hồi",
+        "Thẻ thư viện",
+        "Hóa đơn siêu thị"
+      ],
+      "answer": "Hộ chiếu (護照) hoặc Thẻ cư trú (居留證)",
+      "explain": "Khi chưa có 健保卡, bạn vẫn đi khám bình thường bằng cách tự chi trả (自費) và xuất trình 護照 hoặc 居留證 để 掛號."
+    },
+    {
+      "id": "cul_tw_h07",
+      "theme": "taiwan_health",
+      "region": "Đài Loan",
+      "question": "Khi vào khám ở phòng khám Đông y (中醫診所) tại Đài Loan, thuốc Đông y thường được cấp ở dạng nào tiện lợi nhất?",
+      "options": [
+        "Thuốc bột Đông y khoa học (科學中藥) pha nước ấm uống",
+        "Tự đi hái lá ngoài núi",
+        "Chỉ có thuốc tiêm",
+        "Bắt buộc tự sắc 5 tiếng mỗi ngày"
+      ],
+      "answer": "Thuốc bột Đông y khoa học (科學中藥) pha nước ấm uống",
+      "explain": "Đài Loan cực kỳ phổ biến 科學中藥 (bột thuốc Đông y chiết xuất chuẩn hóa, chia sẵn từng gói nhỏ) và được BHYT 健保 chi trả giống Tây y!"
+    },
+    {
+      "id": "cul_tw_h08",
+      "theme": "taiwan_health",
+      "region": "Đài Loan",
+      "question": "Trong văn hóa sinh hoạt Đài Loan, khi bị cảm hoặc ho nhẹ mà vẫn phải ra ngoài đi tàu MRT, phép lịch sự tối thiểu là gì?",
+      "options": [
+        "Đeo khẩu trang (戴口罩)",
+        "Nói chuyện thật to để át tiếng ho",
+        "Ngồi sát người khác cho ấm",
+        "Không cần làm gì cả"
+      ],
+      "answer": "Đeo khẩu trang (戴口罩)",
+      "explain": "Người Đài Loan có ý thức đeo 口罩 (khẩu trang) rất cao mỗi khi bị cảm, ho hoặc vào bệnh viện để tránh lây cho người xung quanh."
+    },
+    {
+      "id": "cul_tw_h09",
+      "theme": "taiwan_health",
+      "region": "Đài Loan",
+      "question": "Trên túi thuốc ở Đài Loan có ghi '三餐飯後' (sāncān fànhòu) nghĩa là uống thuốc vào lúc nào?",
+      "options": [
+        "Sau 3 bữa ăn (sáng, trưa, tối)",
+        "Trước khi đi ngủ",
+        "Lúc bụng đói trước khi ăn",
+        "Mỗi tuần uống 3 lần"
+      ],
+      "answer": "Sau 3 bữa ăn (sáng, trưa, tối)",
+      "explain": "三餐飯後 = sau 3 bữa ăn; còn 睡前 là trước khi ngủ, 飯前 là trước bữa ăn."
+    },
+    {
+      "id": "cul_tw_h10",
+      "theme": "taiwan_health",
+      "region": "Đài Loan",
+      "question": "Nếu muốn đi khám răng hoặc cạo vôi răng định kỳ ở Đài Loan bằng thẻ 健保卡, bạn tìm biển hiệu nào?",
+      "options": [
+        "牙醫診所 (Phòng khám Nha khoa)",
+        "眼科診所 (Phòng khám Mắt)",
+        "皮膚科 (Da liễu)",
+        "骨科 (Chấn thương chỉnh hình)"
+      ],
+      "answer": "牙醫診所 (Phòng khám Nha khoa)",
+      "explain": "Thẻ 健保卡 Đài Loan hỗ trợ cạo vôi răng (洗牙) định kỳ 6 tháng/lần tại 牙醫診所 với chi phí cực rẻ!"
+    },
+    {
+      "id": "cul_tw_s01",
+      "theme": "taiwan_sports",
+      "region": "Đài Loan",
+      "question": "Môn thể thao nào được xem là 'quốc cầu' (國球) — môn thể thao quốc dân được yêu thích nhất tại Đài Loan?",
+      "options": [
+        "Bóng chày (棒球)",
+        "Khúc côn cầu trên băng",
+        "Bóng bầu dục Mỹ",
+        "Đua ngựa"
+      ],
+      "answer": "Bóng chày (棒球)",
+      "explain": "棒球 (Bóng chày) là niềm tự hào lớn của thể thao Đài Loan với giải chuyên nghiệp CPBL cực kỳ sôi động."
+    },
+    {
+      "id": "cul_tw_s02",
+      "theme": "taiwan_sports",
+      "region": "Đài Loan",
+      "question": "Ngọn núi nổi tiếng ngay gần tòa tháp Taipei 101, nơi người dân và du khách cực thích leo bậc thang ngắm cảnh hoàng hôn & đêm Đài Bắc tên là gì?",
+      "options": [
+        "Núi Voi — 象山 (Xiàngshān)",
+        "Núi Phú Sĩ",
+        "Núi Thái Sơn",
+        "Núi Hoàng Sơn"
+      ],
+      "answer": "Núi Voi — 象山 (Xiàngshān)",
+      "explain": "象山 (Núi Voi) đi tuyến MRT Đỏ tới ga cuối Xiangshan rồi leo khoảng 20–30 phút là có góc chụp Taipei 101 đẹp nhất Đài Bắc!"
+    },
+    {
+      "id": "cul_tw_s03",
+      "theme": "taiwan_sports",
+      "region": "Đài Loan",
+      "question": "Đỉnh núi cao nhất Đài Loan (3.952 m) — ước mơ chinh phục của dân mê leo núi (爬山) ở Đài Loan tên là gì?",
+      "options": [
+        "Ngọc Sơn (玉山)",
+        "Dương Minh Sơn (陽明山)",
+        "A Lý Sơn (阿里山)",
+        "Cửu Phần (九份)"
+      ],
+      "answer": "Ngọc Sơn (玉山)",
+      "explain": "玉山 (Ngọc Sơn, 3.952 m) là đỉnh núi cao nhất Đông Bắc Á và là biểu tượng leo núi của Đài Loan."
+    },
+    {
+      "id": "cul_tw_s04",
+      "theme": "taiwan_sports",
+      "region": "Đài Loan",
+      "question": "Hệ thống trung tâm thể thao công lập giá siêu mềm (có bể bơi, sân cầu lông, phòng gym tính theo giờ khoảng 50 TWD) phủ khắp các quận ở Đài Bắc gọi là gì?",
+      "options": [
+        "運動中心 (Trung tâm Thể thao Quận)",
+        "夜市 (Chợ đêm)",
+        "百貨公司 (Trung tâm thương mại)",
+        "便利商店 (Cửa hàng tiện lợi)"
+      ],
+      "answer": "運動中心 (Trung tâm Thể thao Quận)",
+      "explain": "Mỗi quận ở Đài Bắc đều có 運動中心 (như 大安運動中心, 信義運動中心) mở cửa 6h–22h, tập gym chỉ khoảng 50 TWD/giờ không cần đóng phí hội viên năm!"
+    },
+    {
+      "id": "cul_tw_s05",
+      "theme": "taiwan_sports",
+      "region": "Đài Loan",
+      "question": "Ngoài bóng chày, môn thể thao vợt nào của Đài Loan cực mạnh trên đấu trường Olympic với tượng đài nữ Đới Tư Dĩnh (戴資穎)?",
+      "options": [
+        "Cầu lông (羽毛球)",
+        "Đấu kiếm",
+        "Bóng nước",
+        "Trượt tuyết"
+      ],
+      "answer": "Cầu lông (羽毛球)",
+      "explain": "羽毛球 (Cầu lông) cực kỳ phổ biến ở Đài Loan — từ sân công viên tới nhà thi đấu, đặc biệt sau những chiến tích Olympic của Đới Tư Dĩnh và cặp đôi Lý Dương – Vương Tề Lân."
+    },
+    {
+      "id": "cul_tw_s06",
+      "theme": "taiwan_sports",
+      "region": "Đài Loan",
+      "question": "Trải nghiệm đạp xe (騎腳踏車) nổi tiếng bậc nhất của dân thể thao Đài Loan có tên gọi '環島' (huándǎo) nghĩa là gì?",
+      "options": [
+        "Đạp xe đi trọn một vòng quanh đảo Đài Loan",
+        "Đạp xe trong phòng gym 10 phút",
+        "Đua xe máy trong hầm",
+        "Đi phà ra đảo nhỏ"
+      ],
+      "answer": "Đạp xe đi trọn một vòng quanh đảo Đài Loan",
+      "explain": "環島 (vòng quanh đảo, dài ~900–1.000 km) là thử thách thanh xuân nổi tiếng ở Đài Loan với tuyến đường xe đạp chuyên dụng cực đẹp."
+    },
+    {
+      "id": "cul_tw_s07",
+      "theme": "taiwan_sports",
+      "region": "Đài Loan",
+      "question": "Sân vận động mái vòm trong nhà hiện đại nổi tiếng ở Đài Bắc (khánh thành 2023) chuyên tổ chức giải bóng chày lớn và concert tên là gì?",
+      "options": [
+        "台北大巨蛋 (Taipei Dome)",
+        "台北車站 (Ga Đài Bắc)",
+        "故宮博物院 (Bảo tàng Cố Cung)",
+        "中正紀念堂 (Đài Tưởng Niệm)"
+      ],
+      "answer": "台北大巨蛋 (Taipei Dome)",
+      "explain": "台北大巨蛋 (Taipei Dome) có sức chứa ~40.000 chỗ ngồi, là sân bóng chày trong nhà lớn nhất Đài Loan."
+    },
+    {
+      "id": "cul_tw_s08",
+      "theme": "taiwan_sports",
+      "region": "Đài Loan",
+      "question": "Vào sáng sớm ở các công viên Đài Loan, bạn sẽ thường xuyên thấy các cô chú tập môn dưỡng sinh truyền thống nào rất đều đặn?",
+      "options": [
+        "Thái Cực Quyền (太極拳) & khiêu vũ công viên",
+        "Đấm bốc hạng nặng",
+        "Lướt ván sóng",
+        "Leo vách đá băng"
+      ],
+      "answer": "Thái Cực Quyền (太極拳) & khiêu vũ công viên",
+      "explain": "Sáng sớm 6–7 giờ ở công viên Đài Loan cực kỳ nhộn nhịp với các nhóm tập 太極拳, khí công và thể dục nhịp điệu."
+    },
+    {
+      "id": "cul_tw_s09",
+      "theme": "taiwan_sports",
+      "region": "Đài Loan",
+      "question": "Khi đi xem trận đấu bóng chày hoặc cổ vũ đồng đội ở Đài Loan, khẩu hiệu cổ vũ quen thuộc nhất vang lên khắp khán đài là gì?",
+      "options": [
+        "加油！(Jiāyóu! — Cố lên!)",
+        "再見！(Tạm biệt!)",
+        "請問！(Xin hỏi!)",
+        "不用謝！(Không có gì!)"
+      ],
+      "answer": "加油！(Jiāyóu! — Cố lên!)",
+      "explain": "Văn hóa cổ vũ 台式應援 (cổ vũ kiểu Đài Loan) nổi tiếng thế giới với tiếng hô 加油! sôi động, trống kèn và vũ đạo cổ động cực cháy."
+    },
+    {
+      "id": "cul_tw_s10",
+      "theme": "taiwan_sports",
+      "region": "Đài Loan",
+      "question": "Trong tiếng Trung Đài Loan, người ta thường gọi 'xe đạp' là gì khi rủ nhau đi đạp xe công viên ven sông (河濱公園)?",
+      "options": [
+        "腳踏車 (jiǎotàchē)",
+        "火車 (tàu hỏa)",
+        "計程車 (taxi)",
+        "公車 (xe buýt)"
+      ],
+      "answer": "腳踏車 (jiǎotàchē)",
+      "explain": "Ở Đài Loan hay nói 腳踏車 (hoặc 單車), còn Đại Lục hay dùng 自行車; hệ thống xe đạp công cộng YouBike phủ khắp các thành phố Đài Loan."
+    },
+    {
+      "id": "cul_tw_f01",
+      "theme": "taiwan_festivals",
+      "region": "Đài Loan",
+      "question": "Tại Đài Loan, ngoài ăn bánh trung thu và ngắm trăng, hoạt động đặc trưng nhất mà hầu như nhà nào cũng làm vào dịp Trung Thu (中秋節) là gì?",
+      "options": [
+        "Nướng thịt BBQ (烤肉)",
+        "Trượt băng",
+        "Đua thuyền rồng",
+        "Thả diều tuyết"
+      ],
+      "answer": "Nướng thịt BBQ (烤肉)",
+      "explain": "Trung Thu ở Đài Loan nổi tiếng với văn hóa 烤肉 (nướng thịt ngoài trời) cùng gia đình & bạn bè — thậm chí được gọi vui là 'Tết Nướng Thịt'!"
+    },
+    {
+      "id": "cul_tw_f02",
+      "theme": "taiwan_festivals",
+      "region": "Đài Loan",
+      "question": "Địa danh nổi tiếng nhất ở Tân Bắc (Đài Loan) để viết điều ước và thả đèn trời (放天燈) dịp Tết Nguyên Tiêu là đâu?",
+      "options": [
+        "Bình Khê / Phố cổ Thập Phần (平溪 / 十分)",
+        "Cao Hùng",
+        "Đài Nam",
+        "Hoa Liên"
+      ],
+      "answer": "Bình Khê / Phố cổ Thập Phần (平溪 / 十分)",
+      "explain": "Lễ hội Đèn trời Bình Khê (平溪天燈節) và phố cổ Thập Phần (十分老街) là biểu tượng nổi tiếng thế giới của Tết Nguyên Tiêu Đài Loan."
+    },
+    {
+      "id": "cul_tw_f03",
+      "theme": "taiwan_festivals",
+      "region": "Đài Loan",
+      "question": "Khi gói tiền lì xì (紅包) dịp Tết hoặc mừng cưới ở Đài Loan, quy tắc số tiền cực kỳ quan trọng là gì?",
+      "options": [
+        "Dùng số chẵn (600, 1200, 2000, 3600...) và kiêng số 4",
+        "Chỉ bỏ đúng 400 TWD",
+        "Bỏ tiền lẻ bất kỳ",
+        "Chỉ tặng tiền xu"
+      ],
+      "answer": "Dùng số chẵn (600, 1200, 2000, 3600...) và kiêng số 4",
+      "explain": "Người Đài Loan coi số chẵn là 'hảo sự thành song' (好事成雙), chuộng số 6 (lộc) và 8 (phát), và tuyệt đối kiêng số 4 (đồng âm với 'tử')."
+    },
+    {
+      "id": "cul_tw_f04",
+      "theme": "taiwan_festivals",
+      "region": "Đài Loan",
+      "question": "Tòa nhà biểu tượng nào ở Đài Bắc nổi tiếng toàn cầu với màn bắn pháo hoa đêm Giao thừa Dương lịch (跨年煙火) kéo dài nhiều phút?",
+      "options": [
+        "Taipei 101 (台北101)",
+        "Ga Đài Bắc",
+        "Bảo tàng Cố Cung",
+        "Chợ đêm Sĩ Lâm"
+      ],
+      "answer": "Taipei 101 (台北101)",
+      "explain": "Màn pháo hoa 跨年煙火 phun ra từ thân tháp Taipei 101 mỗi đêm 31/12 là một trong những sự kiện đếm ngược nổi tiếng nhất châu Á."
+    },
+    {
+      "id": "cul_tw_f05",
+      "theme": "taiwan_festivals",
+      "region": "Đài Loan",
+      "question": "Vào dịp Tết Đoan Ngọ (端午節 — mùng 5/5 âm lịch) ở Đài Loan, món ăn truyền thống không thể thiếu là gì?",
+      "options": [
+        "Bánh ú lá tre (粽子 — zòngzi)",
+        "Bánh trung thu",
+        "Mì trường thọ",
+        "Bánh bao xá xíu"
+      ],
+      "answer": "Bánh ú lá tre (粽子 — zòngzi)",
+      "explain": "Tết Đoan Ngọ ở Đài Loan nổi tiếng với đua thuyền rồng (划龍舟) và cuộc tranh luận vui giữa bánh ú miền Bắc (北部粽) và miền Nam (南部粽)!"
+    },
+    {
+      "id": "cul_tw_f06",
+      "theme": "taiwan_festivals",
+      "region": "Đài Loan",
+      "question": "Trong các món quà kiêng kỵ khi tặng bạn bè người Đài Loan, tại sao người ta thường tránh tặng đồng hồ treo tường (送鐘)?",
+      "options": [
+        "Vì '送鐘' đồng âm với '送終' (đưa tiễn người mất)",
+        "Vì đồng hồ quá đắt",
+        "Vì đồng hồ không chạy ở Đài Loan",
+        "Vì đồng hồ quá nặng"
+      ],
+      "answer": "Vì '送鐘' đồng âm với '送終' (đưa tiễn người mất)",
+      "explain": "Trong văn hóa Hoa ngữ, 送鐘 (sòng zhōng — tặng đồng hồ) phát âm giống hệt 送終 nên rất kiêng tặng người lớn tuổi hay bạn bè."
+    },
+    {
+      "id": "cul_tw_f07",
+      "theme": "taiwan_festivals",
+      "region": "Đài Loan",
+      "question": "Loại trái cây nào luôn xuất hiện trên mâm cỗ Trung Thu Đài Loan, thậm chí trẻ em hay đội vỏ lên đầu làm mũ cực dễ thương?",
+      "options": [
+        "Bưởi (柚子 — yòuzi)",
+        "Dưa hấu",
+        "Sầu riêng",
+        "Táo đỏ"
+      ],
+      "answer": "Bưởi (柚子 — yòuzi)",
+      "explain": "柚子 (yòuzi — bưởi) đồng âm với 佑子 (phù hộ con cháu), lại đúng mùa thu hoạch dịp Trung Thu nên nhà nào ở Đài Loan cũng ăn bưởi và đội mũ vỏ bưởi!"
+    },
+    {
+      "id": "cul_tw_f08",
+      "theme": "taiwan_festivals",
+      "region": "Đài Loan",
+      "question": "Trong dịp Tết Nguyên Tiêu (元宵節), ngoài ngắm đèn lồng (賞燈), trò chơi trí tuệ truyền thống nào rất được yêu thích ở Đài Loan?",
+      "options": [
+        "Đoán câu đố trên đèn lồng (猜燈謎)",
+        "Đánh cờ vua",
+        "Chơi bowling",
+        "Bắn cung"
+      ],
+      "answer": "Đoán câu đố trên đèn lồng (猜燈謎)",
+      "explain": "猜燈謎 (cāi dēngmí — đoán câu đố treo trên đèn lồng) là trò chơi chữ siêu vui trong mọi lễ hội đèn lồng Đài Loan."
+    },
+    {
+      "id": "cul_tw_f09",
+      "theme": "taiwan_festivals",
+      "region": "Đài Loan",
+      "question": "Ở Đài Loan, khi hẹn bạn bè đi chơi hoặc ăn tối và muốn nhắn tin 'Lâu quá không gặp!', câu tiếng Trung tự nhiên nhất là gì?",
+      "options": [
+        "好久不見！(Hǎojiǔ bújiàn!)",
+        "對不起！(Xin lỗi!)",
+        "沒關係！(Không sao!)",
+        "請排隊！(Xin xếp hàng!)"
+      ],
+      "answer": "好久不見！(Hǎojiǔ bújiàn!)",
+      "explain": "好久不見! là câu chào thân mật kinh điển khi gặp lại bạn bè lâu ngày."
+    },
+    {
+      "id": "cul_tw_f10",
+      "theme": "taiwan_festivals",
+      "region": "Đài Loan",
+      "question": "Đêm 30 Tết (除夕) ở Đài Loan, bữa cơm đoàn viên quan trọng nhất cả năm cùng gia đình gọi là gì?",
+      "options": [
+        "年夜飯 / 圍爐 (Cơm tất niên quây quần)",
+        "下午茶 (Trà chiều)",
+        "早午餐 (Bữa sáng muộn)",
+        "宵夜 (Ăn khuya)"
+      ],
+      "answer": "年夜飯 / 圍爐 (Cơm tất niên quây quần)",
+      "explain": "Đêm 除夕, cả nhà quây quần ăn 年夜飯 (hoặc 圍爐 — quây quanh nồi lẩu ấm cúng) và thức đón giao thừa gọi là 守歲."
+    },
+    {
+      "id": "cul_tw_sw01",
+      "theme": "taiwan_study_work",
+      "region": "Đài Loan",
+      "question": "Ở đại học Đài Loan, điểm qua môn (及格) thông thường đối với bậc cử nhân là từ bao nhiêu điểm trở lên (thang 100)?",
+      "options": [
+        "60 điểm",
+        "50 điểm",
+        "75 điểm",
+        "80 điểm"
+      ],
+      "answer": "60 điểm",
+      "explain": "Tại Đài Loan, sinh viên đại học (大學部) cần từ 60 điểm trở lên để qua môn (及格), còn bậc cao học (研究所) thường yêu cầu từ 70 điểm."
+    },
+    {
+      "id": "cul_tw_sw02",
+      "theme": "taiwan_study_work",
+      "region": "Đài Loan",
+      "question": "Trong văn hóa công sở Đài Loan, từ 打卡 (dǎkǎ) khi bắt đầu và kết thúc ngày làm việc có nghĩa là gì?",
+      "options": [
+        "Chấm công (quẹt thẻ / bấm vân tay)",
+        "Pha cà phê sáng",
+        "Gửi báo cáo cuối năm",
+        "Xin nghỉ phép"
+      ],
+      "answer": "Chấm công (quẹt thẻ / bấm vân tay)",
+      "explain": "上班打卡 / 下班打卡 là chấm công vào ca và tan ca — đồng thời giới trẻ Đài Loan cũng dùng 打卡 để chỉ việc check-in chụp ảnh ở quán đẹp!"
+    },
+    {
+      "id": "cul_tw_sw03",
+      "theme": "taiwan_study_work",
+      "region": "Đài Loan",
+      "question": "Tại các trường đại học Đài Loan, sinh viên thường gọi đàn anh / đàn chị khóa trên một cách thân mật là gì?",
+      "options": [
+        "學長 / 學姊 (Xuézhǎng / Xuéjiě)",
+        "老闆 / 經理",
+        "師父 / 徒弟",
+        "同學長"
+      ],
+      "answer": "學長 / 學姊 (Xuézhǎng / Xuéjiě)",
+      "explain": "學長 (đàn anh) và 學姊 (đàn chị) cực kỳ phổ biến trong đời sống đại học Đài Loan, còn khóa dưới gọi là 學弟 / 學妹."
+    },
+    {
+      "id": "cul_tw_sw04",
+      "theme": "taiwan_study_work",
+      "region": "Đài Loan",
+      "question": "Kỳ thi chứng chỉ năng lực tiếng Trung Phồn thể chính thức của Đài Loan (tương đương HSK) có tên gọi là gì?",
+      "options": [
+        "TOCFL (華語文能力測驗)",
+        "JLPT",
+        "TOPIK",
+        "IELTS"
+      ],
+      "answer": "TOCFL (華語文能力測驗)",
+      "explain": "TOCFL (Test of Chinese as a Foreign Language — 華語文能力測驗) là chứng chỉ tiếng Hoa chính thức dùng để xin học bổng & đi làm tại Đài Loan."
+    },
+    {
+      "id": "cul_tw_sw05",
+      "theme": "taiwan_study_work",
+      "region": "Đài Loan",
+      "question": "Vào tháng 6 — mùa tốt nghiệp (畢業季) ở Đài Loan, loài hoa nào nở rực khắp sân trường và gắn liền với lễ ra trường?",
+      "options": [
+        "Hoa phượng (鳳凰花)",
+        "Hoa anh đào",
+        "Hoa mai trắng",
+        "Hoa sen"
+      ],
+      "answer": "Hoa phượng (鳳凰花)",
+      "explain": "Giống Việt Nam, tháng 6 ở Đài Loan là mùa hoa phượng nở đỏ rực — 鳳凰花開 (hoa phượng nở) chính là biểu tượng của mùa tốt nghiệp!"
+    },
+    {
+      "id": "cul_tw_sw06",
+      "theme": "taiwan_study_work",
+      "region": "Đài Loan",
+      "question": "Ở Đài Loan, các trung tâm luyện thi hoặc học thêm ngoài giờ mọc san sát trên phố (như phố Nam Dương ở Đài Bắc) gọi là gì?",
+      "options": [
+        "補習班 (Bǔxíbān)",
+        "圖書館",
+        "辦公室",
+        "運動中心"
+      ],
+      "answer": "補習班 (Bǔxíbān)",
+      "explain": "補習班 là lớp học thêm / trung tâm luyện thi rất đặc trưng của văn hóa học tập Đài Loan — nổi tiếng nhất là 'con phố luyện thi' 南陽街 ở Đài Bắc."
+    },
+    {
+      "id": "cul_tw_sw07",
+      "theme": "taiwan_study_work",
+      "region": "Đài Loan",
+      "question": "Khi đi làm công sở tại Đài Loan, hoạt động gắn kết đồng nghiệp rất quen thuộc vào khoảng 3 giờ chiều thường là gì?",
+      "options": [
+        "Đặt chung trà sữa & bánh ăn xế (訂下午茶)",
+        "Ngủ trưa 3 tiếng",
+        "Đi leo núi",
+        "Thi chạy bộ"
+      ],
+      "answer": "Đặt chung trà sữa & bánh ăn xế (訂下午茶)",
+      "explain": "Văn hóa 揪團訂下午茶 (rủ cả văn phòng đặt chung trà sữa, gà rán, bánh ngọt buổi chiều) là nét đáng yêu cực phổ biến tại công sở Đài Loan!"
+    },
+    {
+      "id": "cul_tw_sw08",
+      "theme": "taiwan_study_work",
+      "region": "Đài Loan",
+      "question": "Ở Đài Loan, nền tảng tìm việc làm và nộp CV (履歷) phổ biến nhất mà hầu hết sinh viên mới ra trường đều dùng là gì?",
+      "options": [
+        "104 人力銀行",
+        "Shopee",
+        "LINE Pay",
+        "YouBike"
+      ],
+      "answer": "104 人力銀行",
+      "explain": "104 人力銀行 là trang tuyển dụng lớn nhất Đài Loan, nơi ứng viên tạo 履歷 (CV), tìm việc 實習 (thực tập) và nhận thư mời 面試 (phỏng vấn)."
+    },
+    {
+      "id": "cul_tw_sw09",
+      "theme": "taiwan_study_work",
+      "region": "Đài Loan",
+      "question": "Trong thư viện công cộng ở Đài Loan (như Thư viện Bắc Đầu hay Thư viện Quốc gia), bạn cần thẻ gì để mượn sách miễn phí?",
+      "options": [
+        "Thẻ thư viện (借書證) hoặc thẻ EasyCard đã liên kết",
+        "Hộ chiếu giấy bắt buộc",
+        "Thẻ tập gym",
+        "Vé tàu cao tốc HSR"
+      ],
+      "answer": "Thẻ thư viện (借書證) hoặc thẻ EasyCard đã liên kết",
+      "explain": "Nhiều thư viện tại Đài Loan cho phép tích hợp trực tiếp 借書證 vào thẻ EasyCard (悠遊卡) để quẹt mượn/trả sách tự động cực nhanh!"
+    },
+    {
+      "id": "cul_tw_sw10",
+      "theme": "taiwan_study_work",
+      "region": "Đài Loan",
+      "question": "Khi giao tiếp với đồng nghiệp hoặc đối tác mới gặp ở Đài Loan, phép lịch sự chuẩn mực khi trao danh thiếp (名片) là gì?",
+      "options": [
+        "Trao và nhận bằng cả hai tay, hướng chữ về phía người nhận",
+        "Đưa bằng một tay trái",
+        "Đặt lên bàn rồi đẩy sang",
+        "Gấp đôi lại trước khi đưa"
+      ],
+      "answer": "Trao và nhận bằng cả hai tay, hướng chữ về phía người nhận",
+      "explain": "Trao nhận 名片 bằng hai tay, đọc kỹ chức danh rồi mới cất gọn là phép lịch sự cơ bản rất được coi trọng trong văn hóa công sở Đài Loan."
+    },
+    {
+      "id": "cul_tw_tr01",
+      "theme": "taiwan_travel",
+      "region": "Đài Loan",
+      "question": "Nhắc đến A Lý Sơn (阿里山), trải nghiệm ngắm cảnh nổi tiếng bậc nhất mà du khách phải dậy từ 4 giờ sáng đi tàu lửa nhỏ để đón xem là gì?",
+      "options": [
+        "Ngắm bình minh trên biển mây (日出與雲海)",
+        "Lặn ngắm san hô",
+        "Trượt tuyết",
+        "Đi thuyền gondola"
+      ],
+      "answer": "Ngắm bình minh trên biển mây (日出與雲海)",
+      "explain": "阿里山五奇 (5 kỳ quan A Lý Sơn) nổi tiếng nhất là 日出 (bình minh), 雲海 (biển mây), 森林小火車 (tàu lửa rừng), 晚霞 (ráng chiều) và 神木 (cây cổ thụ)."
+    },
+    {
+      "id": "cul_tw_tr02",
+      "theme": "taiwan_travel",
+      "region": "Đài Loan",
+      "question": "Phố cổ nào nằm trên sườn núi ở Tân Bắc nổi tiếng với những dãy đèn lồng đỏ treo dọc bậc thang, từng truyền cảm hứng cho nhiều tác phẩm hoạt hình?",
+      "options": [
+        "Phố cổ Cửu Phần (九份老街)",
+        "Phố cổ Hội An",
+        "Khẩn Đinh",
+        "Hoa Liên"
+      ],
+      "answer": "Phố cổ Cửu Phần (九份老街)",
+      "explain": "九份老街 (Cửu Phần) nổi tiếng với các quán trà nhìn ra biển, dãy đèn lồng đỏ lung linh về đêm và món chè khoai môn 芋圓 trứ danh."
+    },
+    {
+      "id": "cul_tw_tr03",
+      "theme": "taiwan_travel",
+      "region": "Đài Loan",
+      "question": "Ở Đài Bắc, tuyến cáp treo nào có khoang đáy kính trong suốt ('水晶車廂') đưa du khách lên núi ngắm cảnh và thưởng trà ô long?",
+      "options": [
+        "Cáp treo Miêu Không (貓空纜車)",
+        "Cáp treo Bà Nà",
+        "Cáp treo A Lý Sơn",
+        "Cáp treo Khẩn Đinh"
+      ],
+      "answer": "Cáp treo Miêu Không (貓空纜車)",
+      "explain": "貓空纜車 (Maokong Gondola) xuất phát ngay cạnh Sở thú Đài Bắc, có thể quẹt thẻ EasyCard trực tiếp và cực nổi tiếng với khoang kính trong suốt!"
+    },
+    {
+      "id": "cul_tw_tr04",
+      "theme": "taiwan_travel",
+      "region": "Đài Loan",
+      "question": "Hồ nước ngọt tự nhiên lớn nhất Đài Loan nằm ở Nam Đầu, nổi tiếng với tuyến đường đạp xe ven hồ đẹp hàng đầu thế giới là hồ nào?",
+      "options": [
+        "Hồ Nhật Nguyệt (日月潭)",
+        "Hồ Tây",
+        "Hồ Liên Trì",
+        "Hồ Trúc Tử"
+      ],
+      "answer": "Hồ Nhật Nguyệt (日月潭)",
+      "explain": "日月潭 (Sun Moon Lake) có phía đông tròn như mặt trời (日), phía tây cong như trăng lưỡi liềm (月), là điểm du lịch biểu tượng của miền Trung Đài Loan."
+    },
+    {
+      "id": "cul_tw_tr05",
+      "theme": "taiwan_travel",
+      "region": "Đài Loan",
+      "question": "Trong văn hóa du lịch của giới trẻ Đài Loan, từ 環島 (huándǎo) thường chỉ hành trình gì?",
+      "options": [
+        "Du lịch một vòng quanh đảo Đài Loan (bằng xe đạp, xe máy hoặc tàu hỏa)",
+        "Đi thăm một hòn đảo nhỏ trong 1 giờ",
+        "Bay vòng quanh thế giới",
+        "Đi dạo quanh công viên"
+      ],
+      "answer": "Du lịch một vòng quanh đảo Đài Loan (bằng xe đạp, xe máy hoặc tàu hỏa)",
+      "explain": "環島 (vòng quanh đảo, khoảng 900–1.000 km) là 'nghi thức trưởng thành' được rất nhiều sinh viên & bạn trẻ Đài Loan mơ ước thực hiện ít nhất một lần!"
+    },
+    {
+      "id": "cul_tw_tr06",
+      "theme": "taiwan_travel",
+      "region": "Đài Loan",
+      "question": "Hai cổ vật nổi tiếng nhất được mệnh danh là 'báu vật quốc gia' tại Bảo tàng Cố Cung Đài Bắc (台北故宮博物館) là gì?",
+      "options": [
+        "Bắp cải ngọc bích (翠玉白菜) & Thịt kho đá (肉形石)",
+        "Tượng đồng hồ & Bình hoa hồng",
+        "Tranh sơn dầu & Đàn piano cổ",
+        "Vương miện vàng & Kiếm bạc"
+      ],
+      "answer": "Bắp cải ngọc bích (翠玉白菜) & Thịt kho đá (肉形石)",
+      "explain": "翠玉白菜 (ngọc bích điêu khắc hình cải thảo có châu chấu đậu) và 肉形石 (đá tự nhiên giống hệt miếng thịt kho Đông Pha) là hai bảo vật hút khách nhất Cố Cung!"
+    },
+    {
+      "id": "cul_tw_tr07",
+      "theme": "taiwan_travel",
+      "region": "Đài Loan",
+      "question": "Vùng biển nhiệt đới nằm ở cực Nam Đài Loan nổi tiếng với bãi cát trắng, lướt sóng và chợ đêm ven biển là nơi nào?",
+      "options": [
+        "Khẩn Đinh (墾丁)",
+        "Bắc Đầu",
+        "Cơ Long",
+        "Đạm Thủy"
+      ],
+      "answer": "Khẩn Đinh (墾丁)",
+      "explain": "墾丁 (Kenting) thuộc huyện Bình Đông ở cực Nam Đài Loan, khí hậu nắng ấm quanh năm, cực nổi tiếng cho các chuyến du lịch biển mùa hè!"
+    },
+    {
+      "id": "cul_tw_tr08",
+      "theme": "taiwan_travel",
+      "region": "Đài Loan",
+      "question": "Ở Đài Bắc, chiếc vòng quay khổng lồ (摩天輪) nổi tiếng thường xuất hiện trong phim thần tượng Đài Loan nằm tại khu nào?",
+      "options": [
+        "Miramar Entertainment Park (美麗華摩天輪)",
+        "Ga chính Đài Bắc",
+        "Chợ đêm Nhiêu Hà",
+        "Núi Voi"
+      ],
+      "answer": "Miramar Entertainment Park (美麗華摩天輪)",
+      "explain": "美麗華摩天輪 cao 70m với ánh đèn neon đổi màu về đêm là biểu tượng lãng mạn quen thuộc của các bộ phim thanh xuân Đài Loan!"
+    },
+    {
+      "id": "cul_tw_tr09",
+      "theme": "taiwan_travel",
+      "region": "Đài Loan",
+      "question": "Nhà thi đấu nổi tiếng bậc nhất ở Đài Bắc nơi hầu hết các ca sĩ hàng đầu châu Á đều tổ chức concert (演唱會) gọi là gì?",
+      "options": [
+        "Đài Bắc Tiểu Cự Đản (台北小巨蛋 / Taipei Arena)",
+        "Đài Bắc 101",
+        "Cố Cung",
+        "Phủ Tổng Thống"
+      ],
+      "answer": "Đài Bắc Tiểu Cự Đản (台北小巨蛋 / Taipei Arena)",
+      "explain": "攻蛋 (chinh phục Tiểu Cự Đản) thậm chí đã trở thành từ lóng trong giới giải trí Đài Loan chỉ việc ca sĩ tổ chức thành công concert tại 台北小巨蛋!"
+    },
+    {
+      "id": "cul_tw_tr10",
+      "theme": "taiwan_travel",
+      "region": "Đài Loan",
+      "question": "Khi đi du lịch tự túc (自由行) ở Đài Loan, loại hình lưu trú 民宿 (mínsù) được du khách cực kỳ ưa chuộng là gì?",
+      "options": [
+        "Homestay thiết kế ấm cúng, thường do gia chủ địa phương tự vận hành",
+        "Khách sạn 5 sao chuỗi quốc tế",
+        "Lều cắm trại ngoài sân bay",
+        "Phòng chờ nhà ga"
+      ],
+      "answer": "Homestay thiết kế ấm cúng, thường do gia chủ địa phương tự vận hành",
+      "explain": "民宿 tại Hoa Liên, Nghi Lan, Cửu Phần hay Khẩn Đinh nổi tiếng với kiến trúc độc đáo, bữa sáng nhà làm và chủ nhà cực kỳ hiếu khách!"
+    },
+    {
+      "id": "cul_tw_et01",
+      "theme": "taiwan_etiquette",
+      "region": "Đài Loan",
+      "question": "Câu cửa miệng siêu lịch sự mà người Đài Loan dùng mỗi khi muốn hỏi đường, nhờ giúp đỡ hoặc xin đi qua là gì?",
+      "options": [
+        "不好意思 (Bù hǎoyìsi — Ngại quá / Cho hỏi)",
+        "快一點",
+        "隨便啦",
+        "沒辦法"
+      ],
+      "answer": "不好意思 (Bù hǎoyìsi — Ngại quá / Cho hỏi)",
+      "explain": "不好意思 là 'từ khóa phép thuật' đa năng nhất ở Đài Loan — dùng để mở lời nhờ vả, xin lỗi nhẹ, gọi nhân viên hay cảm ơn khi người khác nhường đường!"
+    },
+    {
+      "id": "cul_tw_et02",
+      "theme": "taiwan_etiquette",
+      "region": "Đài Loan",
+      "question": "Trên tàu điện MRT và xe buýt Đài Loan, hàng ghế màu xanh đậm có chữ 博愛座 (Bó'àizuò) dành để ưu tiên cho ai?",
+      "options": [
+        "Người già, phụ nữ mang thai, người khuyết tật và người có nhu cầu",
+        "Chỉ dành cho khách du lịch VIP",
+        "Chỉ dành cho học sinh mặc đồng phục",
+        "Dành cho người mang hành lý lớn"
+      ],
+      "answer": "Người già, phụ nữ mang thai, người khuyết tật và người có nhu cầu",
+      "explain": "博愛座 (ghế ưu tiên) là nét văn hóa nhường nhịn rất đáng quý tại Đài Loan — mọi người thường tự giác để trống hoặc đứng dậy nhường ngay khi thấy người cần."
+    },
+    {
+      "id": "cul_tw_et03",
+      "theme": "taiwan_etiquette",
+      "region": "Đài Loan",
+      "question": "Một nét văn hóa môi trường cực kỳ độc đáo ở Đài Loan là mỗi tối xe thu gom rác chạy qua khu dân cư sẽ phát bản nhạc cổ điển nào để người dân mang rác ra đổ?",
+      "options": [
+        "Für Elise (Beethoven) & A Maiden's Prayer",
+        "Happy Birthday",
+        "Jingle Bells",
+        "Quốc ca"
+      ],
+      "answer": "Für Elise (Beethoven) & A Maiden's Prayer",
+      "explain": "Nghe tiếng nhạc cổ điển 'Thiếu nữ cầu nguyện' (少女的祈禱) hay 'Gửi Elise' vang lên là người dân Đài Loan biết ngay xe rác tới để mang rác đã phân loại ra đổ!"
+    },
+    {
+      "id": "cul_tw_et04",
+      "theme": "taiwan_etiquette",
+      "region": "Đài Loan",
+      "question": "Trong văn hóa tặng quà Trung – Đài, món đồ nào thường bị KIÊNG KỴ tặng cho người lớn tuổi vì phát âm gần giống từ 'đưa tang' (送終)?",
+      "options": [
+        "Đồng hồ treo tường (送鐘)",
+        "Trà ô long",
+        "Bánh dứa (鳳梨酥)",
+        "Trái cây tươi"
+      ],
+      "answer": "Đồng hồ treo tường (送鐘)",
+      "explain": "送鐘 (tặng đồng hồ — sòng zhōng) đồng âm với 送終 (đưa tang), nên khi tặng quà sinh nhật hoặc tân gia ở Đài Loan cần tránh tặng đồng hồ!"
+    },
+    {
+      "id": "cul_tw_et05",
+      "theme": "taiwan_etiquette",
+      "region": "Đài Loan",
+      "question": "Tại Đài Loan, câu 辛苦了 (Xīnkǔ le) thường được dùng trong tình huống nào để thể hiện sự trân trọng và lịch sự?",
+      "options": [
+        "Cảm ơn đồng nghiệp, tài xế hoặc nhân viên đã vất vả làm việc",
+        "Chúc mừng sinh nhật",
+        "Hỏi giá món hàng",
+        "Chào hỏi lần đầu"
+      ],
+      "answer": "Cảm ơn đồng nghiệp, tài xế hoặc nhân viên đã vất vả làm việc",
+      "explain": "辛苦了 (Vất vả cho bạn rồi!) là câu nói cực kỳ ấm áp ở Đài Loan — nói khi tan ca, nhận hàng từ shipper hay cảm ơn người vừa hỗ trợ mình."
+    },
+    {
+      "id": "cul_tw_et06",
+      "theme": "taiwan_etiquette",
+      "region": "Đài Loan",
+      "question": "Khi đi đền chùa ở Đài Loan (như Chùa Long Sơn — 龍山寺), quy tắc đi vào và đi ra theo truyền thống là gì?",
+      "options": [
+        "Vào cổng Rồng (bên phải từ trong nhìn ra) và ra cổng Hổ (入龍門、出虎口)",
+        "Đi cổng giữa lớn nhất",
+        "Nhảy qua bậc cửa",
+        "Chỉ đi vào từ phía sau"
+      ],
+      "answer": "Vào cổng Rồng (bên phải từ trong nhìn ra) và ra cổng Hổ (入龍門、出虎口)",
+      "explain": "入龍門、出虎口 (vào cửa Rồng, ra miệng Hổ — tức nhìn từ ngoài vào thì đi cổng bên phải, ra cổng bên trái) mang ý nghĩa cầu bình an & hóa giải vận xui!"
+    },
+    {
+      "id": "cul_tw_et07",
+      "theme": "taiwan_etiquette",
+      "region": "Đài Loan",
+      "question": "Tại sao bánh dứa (鳳梨酥) lại là món quà biếu Tết & khai trương được yêu thích bậc nhất ở Đài Loan?",
+      "options": [
+        "Vì tiếng Đài '鳳梨' (ông-lâi) đồng âm với '旺來' (vượng khí tới)",
+        "Vì bánh dứa có vị cay nhất",
+        "Vì chỉ bán vào mùa đông",
+        "Vì làm từ gạo nếp"
+      ],
+      "answer": "Vì tiếng Đài '鳳梨' (ông-lâi) đồng âm với '旺來' (vượng khí tới)",
+      "explain": "Trong tiếng Mân Nam (Đài ngữ), 鳳梨 đọc là ông-lâi, giống hệt 旺來 (may mắn, phát tài kéo tới) — nhưng nhớ tránh tặng bánh dứa cho bác sĩ hay lính cứu hỏa (kẻo 'đông khách' quá)!"
+    },
+    {
+      "id": "cul_tw_et08",
+      "theme": "taiwan_etiquette",
+      "region": "Đài Loan",
+      "question": "Khi ăn cơm chung bàn tròn ở Trung – Đài, hành động nào với đôi đũa (筷子) bị coi là điều cấm kỵ tuyệt đối?",
+      "options": [
+        "Cắm thẳng đôi đũa đứng giữa bát cơm",
+        "Đặt đũa gọn lên gác đũa",
+        "Dùng đũa chung (公筷) gắp thức ăn",
+        "Gắp thức ăn cho người lớn tuổi"
+      ],
+      "answer": "Cắm thẳng đôi đũa đứng giữa bát cơm",
+      "explain": "Cắm thẳng đũa vào bát cơm giống hệt cắm nén hương trên bát nhang cúng người đã khuất, nên luôn đặt đũa nằm ngang trên gác đũa hoặc mép bát nhé!"
+    },
+    {
+      "id": "cul_tw_et09",
+      "theme": "taiwan_etiquette",
+      "region": "Đài Loan",
+      "question": "Khi đi thang cuốn ở ga MRT Đài Bắc, văn hóa đứng xếp hàng quen thuộc của người dân địa phương là gì?",
+      "options": [
+        "Đứng gọn sang bên phải để nhường lối bên trái cho người đang vội",
+        "Đứng dàn hàng ngang giữa thang",
+        "Ngồi xuống bậc thang",
+        "Chạy ngược chiều thang"
+      ],
+      "answer": "Đứng gọn sang bên phải để nhường lối bên trái cho người đang vội",
+      "explain": "Dù MRT Đài Bắc khuyến khích đứng cả hai bên cho an toàn, người dân vẫn rất quen nếp đứng gọn bên phải để giữ lối đi thông thoáng cho hành khách vội bắt chuyến!"
+    },
+    {
+      "id": "cul_tw_et10",
+      "theme": "taiwan_etiquette",
+      "region": "Đài Loan",
+      "question": "Khi nâng ly chúc rượu (乾杯) với người lớn tuổi hoặc cấp trên ở Trung – Đài, chi tiết tinh tế thể hiện sự tôn trọng là gì?",
+      "options": [
+        "Hạ miệng ly của mình thấp hơn miệng ly của người lớn tuổi khi chạm ly",
+        "Nâng ly cao hơn hẳn đầu người kia",
+        "Chỉ cụng bằng một ngón tay",
+        "Uống hết trước khi mời"
+      ],
+      "answer": "Hạ miệng ly của mình thấp hơn miệng ly của người lớn tuổi khi chạm ly",
+      "explain": "Hạ thấp miệng ly khi cụng với trưởng bối hoặc sếp là cử chỉ cực kỳ tinh tế thể hiện sự khiêm nhường và tôn trọng trong văn hóa bàn tiệc Á Đông!"
+    }
+  ]
+}

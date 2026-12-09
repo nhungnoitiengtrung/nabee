@@ -1,0 +1,761 @@
+{
+  "fileId": "hsk1_p05",
+  "topic": "w1_hoadang",
+  "examTag": "HSK1",
+  "items": [
+    {
+      "id": "w_hsk1_yi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "一",
+      "simp": "一",
+      "pinyin": "yī",
+      "zhuyin": "ㄧ",
+      "meaning": "Số 1",
+      "hint": "Một nét ngang đơn giản nhất",
+      "example": {
+        "trad": "一個人",
+        "simp": "一个人",
+        "pinyin": "yī gè rén",
+        "meaning": "Một người"
+      }
+    },
+    {
+      "id": "w_hsk1_er",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "二",
+      "simp": "二",
+      "pinyin": "èr",
+      "zhuyin": "ㄦˋ",
+      "meaning": "Số 2",
+      "hint": "Hai nét ngang song song",
+      "example": {
+        "trad": "二月",
+        "simp": "二月",
+        "pinyin": "èryuè",
+        "meaning": "Tháng Hai"
+      }
+    },
+    {
+      "id": "w_hsk1_san",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "三",
+      "simp": "三",
+      "pinyin": "sān",
+      "zhuyin": "ㄙㄢ",
+      "meaning": "Số 3",
+      "hint": "Ba nét ngang tượng trưng số ba",
+      "example": {
+        "trad": "三天",
+        "simp": "三天",
+        "pinyin": "sān tiān",
+        "meaning": "Ba ngày"
+      }
+    },
+    {
+      "id": "w_hsk1_si",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "四",
+      "simp": "四",
+      "pinyin": "sì",
+      "zhuyin": "ㄙˋ",
+      "meaning": "Số 4",
+      "hint": "Khung vuông bao hai nét bên trong",
+      "example": {
+        "trad": "四點",
+        "simp": "四点",
+        "pinyin": "sì diǎn",
+        "meaning": "4 giờ"
+      }
+    },
+    {
+      "id": "w_hsk1_wu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "五",
+      "simp": "五",
+      "pinyin": "wǔ",
+      "zhuyin": "ㄨˇ",
+      "meaning": "Số 5",
+      "hint": "Chữ số 5 trong tiếng Trung",
+      "example": {
+        "trad": "五塊錢",
+        "simp": "五块钱",
+        "pinyin": "wǔ kuài qián",
+        "meaning": "5 tệ"
+      }
+    },
+    {
+      "id": "w_hsk1_liu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "六",
+      "simp": "六",
+      "pinyin": "liù",
+      "zhuyin": "ㄌㄧㄡˋ",
+      "meaning": "Số 6",
+      "hint": "Dáng như chiếc mũ và hai chân",
+      "example": {
+        "trad": "六月",
+        "simp": "六月",
+        "pinyin": "liùyuè",
+        "meaning": "Tháng Sáu"
+      }
+    },
+    {
+      "id": "w_hsk1_qi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "七",
+      "simp": "七",
+      "pinyin": "qī",
+      "zhuyin": "ㄑㄧ",
+      "meaning": "Số 7",
+      "hint": "Một nét ngang cắt nét sổ cong",
+      "example": {
+        "trad": "七天",
+        "simp": "七天",
+        "pinyin": "qī tiān",
+        "meaning": "Bảy ngày"
+      }
+    },
+    {
+      "id": "w_hsk1_ba",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "八",
+      "simp": "八",
+      "pinyin": "bā",
+      "zhuyin": "ㄅㄚ",
+      "meaning": "Số 8",
+      "hint": "Hai nét phẩy mác mở ra (phát tài)",
+      "example": {
+        "trad": "八點",
+        "simp": "八点",
+        "pinyin": "bā diǎn",
+        "meaning": "8 giờ"
+      }
+    },
+    {
+      "id": "w_hsk1_jiu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "九",
+      "simp": "九",
+      "pinyin": "jiǔ",
+      "zhuyin": "ㄐㄧㄡˇ",
+      "meaning": "Số 9",
+      "hint": "Con số lớn nhất có 1 chữ số",
+      "example": {
+        "trad": "九月",
+        "simp": "九月",
+        "pinyin": "jiǔyuè",
+        "meaning": "Tháng Chín"
+      }
+    },
+    {
+      "id": "w_hsk1_shi_num",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "十",
+      "simp": "十",
+      "pinyin": "shí",
+      "zhuyin": "ㄕˊ",
+      "meaning": "Số 10",
+      "hint": "Hình dấu cộng (+) tròn chục",
+      "example": {
+        "trad": "十個人",
+        "simp": "十个人",
+        "pinyin": "shí gè rén",
+        "meaning": "Mười người"
+      }
+    },
+    {
+      "id": "w_hsk1_liang",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "兩",
+      "simp": "两",
+      "pinyin": "liǎng",
+      "zhuyin": "ㄌㄧㄤˇ",
+      "meaning": "Hai (đi với lượng từ)",
+      "example": {
+        "trad": "我要買兩杯茶",
+        "simp": "我要买两杯茶",
+        "pinyin": "wǒ yào mǎi liǎng bēi chá",
+        "meaning": "Tôi muốn mua hai ly trà"
+      }
+    },
+    {
+      "id": "w_hsk1_ban",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "半",
+      "simp": "半",
+      "pinyin": "bàn",
+      "zhuyin": "ㄅㄢˋ",
+      "meaning": "Một nửa / Rưỡi",
+      "example": {
+        "trad": "現在是八點半",
+        "simp": "现在是八点半",
+        "pinyin": "xiànzài shì bā diǎn bàn",
+        "meaning": "Bây giờ là tám giờ rưỡi"
+      }
+    },
+    {
+      "id": "w_hsk1_bai",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "百",
+      "simp": "百",
+      "pinyin": "bǎi",
+      "zhuyin": "ㄅㄞˇ",
+      "meaning": "Trăm",
+      "example": {
+        "trad": "這件衣服兩百塊",
+        "simp": "这件衣服两百块",
+        "pinyin": "zhè jiàn yīfú liǎng bǎi kuài",
+        "meaning": "Chiếc áo này hai trăm đồng"
+      }
+    },
+    {
+      "id": "w_hsk1_qian_thousand",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "千",
+      "simp": "千",
+      "pinyin": "qiān",
+      "zhuyin": "ㄑㄧㄢ",
+      "meaning": "Nghìn",
+      "example": {
+        "trad": "這裡有一千個人",
+        "simp": "这里有一千个人",
+        "pinyin": "zhèlǐ yǒu yìqiān ge rén",
+        "meaning": "Ở đây có một nghìn người"
+      }
+    },
+    {
+      "id": "w_hsk1_di",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "第",
+      "simp": "第",
+      "pinyin": "dì",
+      "zhuyin": "ㄉㄧˋ",
+      "meaning": "Thứ (số thứ tự)",
+      "example": {
+        "trad": "這是我第一次來",
+        "simp": "这是我第一次来",
+        "pinyin": "zhè shì wǒ dì yī cì lái",
+        "meaning": "Đây là lần đầu tiên tôi đến"
+      }
+    },
+    {
+      "id": "w_hsk1_ji",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "幾",
+      "simp": "几",
+      "pinyin": "jǐ",
+      "zhuyin": "ㄐㄧˇ",
+      "meaning": "Mấy / Bao nhiêu (<10)",
+      "hint": "Hỏi số lượng nhỏ dưới 10",
+      "example": {
+        "trad": "你幾歲？",
+        "simp": "你几岁？",
+        "pinyin": "nǐ jǐ suì?",
+        "meaning": "Bạn mấy tuổi?"
+      }
+    },
+    {
+      "id": "w_hsk1_duoshao",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "多少",
+      "simp": "多少",
+      "pinyin": "duōshao",
+      "zhuyin": "ㄉㄨㄛ ㄕㄠˇ",
+      "meaning": "Bao nhiêu",
+      "hint": "Ghép Nhiều (多) + Ít (少) = bao nhiêu",
+      "example": {
+        "trad": "這個多少錢？",
+        "simp": "这个多少钱？",
+        "pinyin": "zhège duōshao qián?",
+        "meaning": "Cái này bao nhiêu tiền?"
+      }
+    },
+    {
+      "id": "w_hsk1_jintian",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "今天",
+      "simp": "今天",
+      "pinyin": "jīntiān",
+      "zhuyin": "ㄐㄧㄣ ㄊㄧㄢ",
+      "meaning": "Hôm nay",
+      "hint": "Kim (今 - nay) + Thiên (天 - ngày)",
+      "example": {
+        "trad": "今天天氣很好",
+        "simp": "今天天气很好",
+        "pinyin": "jīntiān tiānqì hěn hǎo",
+        "meaning": "Hôm nay thời tiết rất đẹp"
+      }
+    },
+    {
+      "id": "w_hsk1_mingtian",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "明天",
+      "simp": "明天",
+      "pinyin": "míngtiān",
+      "zhuyin": "ㄇㄧㄥˊ ㄊㄧㄢ",
+      "meaning": "Ngày mai",
+      "hint": "Minh (明 - sáng mai) + Thiên (天)",
+      "example": {
+        "trad": "明天見",
+        "simp": "明天见",
+        "pinyin": "míngtiān jiàn",
+        "meaning": "Hẹn gặp ngày mai"
+      }
+    },
+    {
+      "id": "w_hsk1_zuotian",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "昨天",
+      "simp": "昨天",
+      "pinyin": "zuótiān",
+      "zhuyin": "ㄗㄨㄛˊ ㄊㄧㄢ",
+      "meaning": "Hôm qua",
+      "hint": "Bộ Nhật (日) chỉ ngày đã qua",
+      "example": {
+        "trad": "昨天下雨了",
+        "simp": "昨天下雨了",
+        "pinyin": "zuótiān xiàyǔ le",
+        "meaning": "Hôm qua trời mưa rồi"
+      }
+    },
+    {
+      "id": "w_hsk1_jinnian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "今年",
+      "simp": "今年",
+      "pinyin": "jīnnián",
+      "zhuyin": "ㄐㄧㄣ ㄋㄧㄢˊ",
+      "meaning": "Năm nay",
+      "example": {
+        "trad": "今年我要學中文",
+        "simp": "今年我要学中文",
+        "pinyin": "jīnnián wǒ yào xué Zhōngwén",
+        "meaning": "Năm nay tôi muốn học tiếng Trung"
+      }
+    },
+    {
+      "id": "w_hsk1_qunian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "去年",
+      "simp": "去年",
+      "pinyin": "qùnián",
+      "zhuyin": "ㄑㄩˋ ㄋㄧㄢˊ",
+      "meaning": "Năm ngoái",
+      "example": {
+        "trad": "我去年去過台灣",
+        "simp": "我去年去过台湾",
+        "pinyin": "wǒ qùnián qùguò Táiwān",
+        "meaning": "Năm ngoái tôi đã từng đi Đài Loan"
+      }
+    },
+    {
+      "id": "w_hsk1_mingnian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "明年",
+      "simp": "明年",
+      "pinyin": "míngnián",
+      "zhuyin": "ㄇㄧㄥˊ ㄋㄧㄢˊ",
+      "meaning": "Năm sau",
+      "example": {
+        "trad": "明年夏天去旅遊",
+        "simp": "明年夏天去旅游",
+        "pinyin": "míngnián xiàtiān qù lǚyóu",
+        "meaning": "Mùa hè năm sau đi du lịch"
+      }
+    },
+    {
+      "id": "w_hsk1_nian",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "年",
+      "simp": "年",
+      "pinyin": "nián",
+      "zhuyin": "ㄋㄧㄢˊ",
+      "meaning": "Năm",
+      "hint": "Đơn vị tính năm dương/âm lịch",
+      "example": {
+        "trad": "今年",
+        "simp": "今年",
+        "pinyin": "jīnnián",
+        "meaning": "Năm nay"
+      }
+    },
+    {
+      "id": "w_hsk1_hao_date",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "號",
+      "simp": "号",
+      "pinyin": "hào",
+      "zhuyin": "ㄏㄠˋ",
+      "meaning": "Ngày (trong tháng) / Số",
+      "example": {
+        "trad": "今天是五月十號",
+        "simp": "今天是五月十号",
+        "pinyin": "jīntiān shì wǔyuè shí hào",
+        "meaning": "Hôm nay là ngày 10 tháng 5"
+      }
+    },
+    {
+      "id": "w_hsk1_xingqi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "星期",
+      "simp": "星期",
+      "pinyin": "xīngqí",
+      "zhuyin": "ㄒㄧㄥ ㄑㄧˊ",
+      "meaning": "Tuần / Thứ",
+      "hint": "Tinh (星) + Kỳ (期): tuần lễ",
+      "example": {
+        "trad": "星期一",
+        "simp": "星期一",
+        "pinyin": "xīngqíyī",
+        "meaning": "Thứ Hai"
+      },
+      "pinyinSimp": "xīngqī"
+    },
+    {
+      "id": "w_hsk1_zaoshang",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "早上",
+      "simp": "早上",
+      "pinyin": "zǎoshàng",
+      "zhuyin": "ㄗㄠˇ ㄕㄤˋ",
+      "meaning": "Buổi sáng sớm",
+      "pinyinSimp": "zǎoshang",
+      "example": {
+        "trad": "我早上七點起床",
+        "simp": "我早上七点起床",
+        "pinyin": "wǒ zǎoshàng qī diǎn qǐchuáng",
+        "meaning": "Tôi thức dậy lúc bảy giờ sáng"
+      }
+    },
+    {
+      "id": "w_hsk1_shangwu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "上午",
+      "simp": "上午",
+      "pinyin": "shàngwǔ",
+      "zhuyin": "ㄕㄤˋ ㄨˇ",
+      "meaning": "Buổi sáng",
+      "hint": "Trước giờ Ngọ (trưa)",
+      "example": {
+        "trad": "上午九點",
+        "simp": "上午九点",
+        "pinyin": "shàngwǔ jiǔ diǎn",
+        "meaning": "9 giờ sáng"
+      }
+    },
+    {
+      "id": "w_hsk1_zhongwu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "中午",
+      "simp": "中午",
+      "pinyin": "zhōngwǔ",
+      "zhuyin": "ㄓㄨㄥ ㄨˇ",
+      "meaning": "Buổi trưa",
+      "hint": "Chính giữa giờ Ngọ (午)",
+      "example": {
+        "trad": "中午吃飯",
+        "simp": "中午吃饭",
+        "pinyin": "zhōngwǔ chīfàn",
+        "meaning": "Buổi trưa ăn cơm"
+      }
+    },
+    {
+      "id": "w_hsk1_xiawu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "下午",
+      "simp": "下午",
+      "pinyin": "xiàwǔ",
+      "zhuyin": "ㄒㄧㄚˋ ㄨˇ",
+      "meaning": "Buổi chiều",
+      "hint": "Sau giờ Ngọ (午)",
+      "example": {
+        "trad": "下午喝茶",
+        "simp": "下午喝茶",
+        "pinyin": "xiàwǔ hē chá",
+        "meaning": "Buổi chiều uống trà"
+      }
+    },
+    {
+      "id": "w_hsk1_wanshang",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "晚上",
+      "simp": "晚上",
+      "pinyin": "wǎnshàng",
+      "zhuyin": "ㄨㄢˇ ㄕㄤˋ",
+      "meaning": "Buổi tối",
+      "pinyinSimp": "wǎnshang",
+      "example": {
+        "trad": "晚上我們去看電影",
+        "simp": "晚上我们去看电影",
+        "pinyin": "wǎnshàng wǒmen qù kàn diànyǐng",
+        "meaning": "Buổi tối chúng tôi đi xem phim"
+      }
+    },
+    {
+      "id": "w_hsk1_xianzai",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "現在",
+      "simp": "现在",
+      "pinyin": "xiànzài",
+      "zhuyin": "ㄒㄧㄢˋ ㄗㄞˋ",
+      "meaning": "Bây giờ / Hiện tại",
+      "hint": "Hiện (現) + Tại (在)",
+      "example": {
+        "trad": "現在幾點？",
+        "simp": "现在几点？",
+        "pinyin": "xiànzài jǐ diǎn?",
+        "meaning": "Bây giờ mấy giờ?"
+      }
+    },
+    {
+      "id": "w_hsk1_shihou",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "時候",
+      "simp": "时候",
+      "pinyin": "shíhòu",
+      "zhuyin": "ㄕˊ ㄏㄡˋ",
+      "meaning": "Lúc / Khi",
+      "hint": "Thời (時) + Hậu (候)",
+      "example": {
+        "trad": "什麼時候？",
+        "simp": "什么时候？",
+        "pinyin": "shénme shíhòu?",
+        "meaning": "Khi nào?"
+      },
+      "pinyinSimp": "shíhou"
+    },
+    {
+      "id": "w_hsk1_shijian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "時間",
+      "simp": "时间",
+      "pinyin": "shíjiān",
+      "zhuyin": "ㄕˊ ㄐㄧㄢ",
+      "meaning": "Thời gian",
+      "example": {
+        "trad": "你今天有時間嗎？",
+        "simp": "你今天有时间吗？",
+        "pinyin": "nǐ jīntiān yǒu shíjiān ma?",
+        "meaning": "Hôm nay bạn có thời gian không?"
+      }
+    },
+    {
+      "id": "w_hsk1_xiaoshi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "小時",
+      "simp": "小时",
+      "pinyin": "xiǎoshí",
+      "zhuyin": "ㄒㄧㄠˇ ㄕˊ",
+      "meaning": "Tiếng đồng hồ / Giờ",
+      "example": {
+        "trad": "我每天學習一小時",
+        "simp": "我每天学习一小时",
+        "pinyin": "wǒ měitiān xuéxí yì xiǎoshí",
+        "meaning": "Mỗi ngày tôi học một tiếng"
+      }
+    },
+    {
+      "id": "w_hsk1_fenzhong",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "分鐘",
+      "simp": "分钟",
+      "pinyin": "fēnzhōng",
+      "zhuyin": "ㄈㄣ ㄓㄨㄥ",
+      "meaning": "Phút",
+      "hint": "Phân (分) + Chung (鐘 - đồng hồ)",
+      "example": {
+        "trad": "十分鐘",
+        "simp": "十分钟",
+        "pinyin": "shí fēnzhōng",
+        "meaning": "Mười phút"
+      }
+    },
+    {
+      "id": "w_hsk1_dian_time",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "點",
+      "simp": "点",
+      "pinyin": "diǎn",
+      "zhuyin": "ㄉㄧㄢˇ",
+      "meaning": "Giờ / Chấm / Gọi món",
+      "hint": "Dùng chỉ giờ đồng hồ hoặc gọi món",
+      "example": {
+        "trad": "現在三點",
+        "simp": "现在三点",
+        "pinyin": "xiànzài sān diǎn",
+        "meaning": "Bây giờ là 3 giờ"
+      }
+    },
+    {
+      "id": "w_hsk1_meitian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "每天",
+      "simp": "每天",
+      "pinyin": "měitiān",
+      "zhuyin": "ㄇㄟˇ ㄊㄧㄢ",
+      "meaning": "Mỗi ngày",
+      "example": {
+        "trad": "我每天早上喝咖啡",
+        "simp": "我每天早上喝咖啡",
+        "pinyin": "wǒ měitiān zǎoshàng hē kāfēi",
+        "meaning": "Mỗi sáng tôi đều uống cà phê"
+      }
+    },
+    {
+      "id": "w_hsk1_shengri",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "生日",
+      "simp": "生日",
+      "pinyin": "shēngrì",
+      "zhuyin": "ㄕㄥ ㄖˋ",
+      "meaning": "Sinh nhật",
+      "example": {
+        "trad": "祝你生日快樂！",
+        "simp": "祝你生日快乐！",
+        "pinyin": "zhù nǐ shēngrì kuàilè!",
+        "meaning": "Chúc bạn sinh nhật vui vẻ!"
+      }
+    },
+    {
+      "id": "w_hsk1_zaoan",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "早安",
+      "simp": "早安",
+      "pinyin": "zǎo'ān",
+      "zhuyin": "ㄗㄠˇ ㄢ",
+      "meaning": "Chào buổi sáng",
+      "hint": "Lời chào buổi sáng thân thiện phổ biến ở Đài Loan",
+      "example": {
+        "trad": "老師早安，大家早安！",
+        "simp": "老师早安，大家早安！",
+        "pinyin": "lǎoshī zǎo'ān, dàjiā zǎo'ān!",
+        "meaning": "Chào buổi sáng thầy cô, chào cả nhà!"
+      }
+    },
+    {
+      "id": "w_hsk1_wanan",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "晚安",
+      "simp": "晚安",
+      "pinyin": "wǎn'ān",
+      "zhuyin": "ㄨㄢˇ ㄢ",
+      "meaning": "Chúc ngủ ngon",
+      "hint": "Lời chúc ấm áp trước khi đi ngủ",
+      "example": {
+        "trad": "晚安，祝你做個好夢！",
+        "simp": "晚安，祝你做个好梦！",
+        "pinyin": "wǎn'ān, zhù nǐ zuò ge hǎomèng!",
+        "meaning": "Chúc ngủ ngon, chúc bạn mơ đẹp!"
+      }
+    }
+  ]
+}

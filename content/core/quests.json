@@ -1,0 +1,70 @@
+{
+  "quests": [
+    {
+      "id": "q_first_three_words",
+      "title": "Khởi Bút Mặc Viên",
+      "description": "Học và trả lời đúng ít nhất 3 chữ Hán đầu tiên (đạt Box 2 trở lên).",
+      "giverNpcId": "nabee",
+      "conditions": [
+        { "type": "words_mastered", "count": 3 }
+      ],
+      "rewardExp": 15,
+      "rewardCosmeticId": "title_ink_scholar"
+    },
+    {
+      "id": "q_hatch_lv2",
+      "title": "Khai Mở Trứng Nghiên Mực",
+      "description": "Nuôi Linh Thú của bạn tiến hóa lên Lv.2.",
+      "giverNpcId": "dao_hoa",
+      "conditions": [
+        { "type": "min_stage", "petId": "maclong", "lv": 2 }
+      ],
+      "rewardExp": 25,
+      "rewardCosmeticId": "aura_peach_blossom"
+    },
+    {
+      "id": "q_master_ten_words",
+      "title": "Mười Nét Mực Sâu",
+      "description": "Thuộc vững 10 chữ Hán trong kho Mặc Viên (Box 2 trở lên).",
+      "giverNpcId": "truong_lao",
+      "conditions": [
+        { "type": "words_mastered", "count": 10 }
+      ],
+      "rewardExp": 35,
+      "rewardCosmeticId": "aura_jade_ink"
+    },
+    {
+      "id": "q_visit_vandinh",
+      "title": "Đạp Mây Lên Vân Đỉnh",
+      "description": "Bước qua cổng dịch chuyển ✦ để khám phá Vân Đỉnh Thư Viện.",
+      "giverNpcId": "ly_bach",
+      "conditions": [
+        { "type": "visited_map", "mapId": "vandinh" }
+      ],
+      "rewardExp": 20,
+      "rewardCosmeticId": "title_cloud_poet"
+    },
+    {
+      "id": "q_streak_three_days",
+      "title": "Nhịp Đàn Bền Bỉ",
+      "description": "Duy trì chuỗi học liên tiếp 3 ngày theo giờ Việt Nam.",
+      "giverNpcId": "ba_nha",
+      "conditions": [
+        { "type": "min_streak", "days": 3 }
+      ],
+      "rewardExp": 40
+    },
+    {
+      "id": "q_evolve_lv3",
+      "title": "Bước Tiến Học Viện",
+      "description": "Nuôi Linh Thú của bạn tiến hóa lên Lv.3 và đặt chân tới Vân Đỉnh.",
+      "giverNpcId": "mac_huong",
+      "conditions": [
+        { "type": "min_stage", "petId": "maclong", "lv": 3 },
+        { "type": "visited_map", "mapId": "vandinh" }
+      ],
+      "rewardExp": 50,
+      "rewardCosmeticId": "aura_cloud_gold"
+    }
+  ]
+}

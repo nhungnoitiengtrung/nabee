@@ -1,0 +1,138 @@
+{
+  "bosses": [
+    {
+      "id": "boss_w2_chang1",
+      "name": "Khảo Hạch Trà Mây (Boss Chặng 1–2)",
+      "hanziName": "雲茶品鑑試",
+      "rankLabel": "Boss 1 Thế Giới II • HSK 2 / TOCFL A2",
+      "description": "Trà Sư Bạch Vân mở đại tiệc thử thách 15 câu tổng hợp Giao thông, Mua sắm & Ẩm thực Đài Loan (HSK 2). Đạt ≥ 70% để nhận Huy hiệu & Hào Quang Suối Khoáng!",
+      "mapId": "w2_tramay",
+      "guardianNpcId": "w2_tranhuong",
+      "questionCount": 15,
+      "passPercent": 70,
+      "maxMistakes": 4,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w2_tramay"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w2_tramay",
+          "count": 15
+        }
+      ],
+      "rewardExp": 250,
+      "certificateCode": "W2-C1",
+      "crest": "🧋",
+      "grantsFlags": [
+        "w2_boss_1_cleared"
+      ],
+      "grantsCosmetics": [
+        "w2_aura_suoikhoang"
+      ]
+    },
+    {
+      "id": "boss_w2_chang2",
+      "name": "Lôi Đài Vân Đỉnh (Boss Chặng 3–4)",
+      "hanziName": "雲頂武台試煉",
+      "rankLabel": "Boss 2 Thế Giới II • HSK 2 / TOCFL A2",
+      "description": "Huấn Luyện Viên Võ Khôi mở lôi đài 15 câu tổng hợp Thời tiết, Sức khỏe & Thể thao HSK 2. Đạt ≥ 70% để nhận Huy hiệu & Hào Quang Lôi Đài Vân Đỉnh!",
+      "mapId": "w2_vodai",
+      "guardianNpcId": "w2_vokhoi",
+      "questionCount": 15,
+      "passPercent": 70,
+      "maxMistakes": 4,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w2_vodai"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w2_vodai",
+          "count": 15
+        }
+      ],
+      "rewardExp": 300,
+      "certificateCode": "W2-C2",
+      "crest": "🥋",
+      "grantsFlags": [
+        "w2_boss_2_cleared"
+      ],
+      "grantsCosmetics": [
+        "w2_aura_vondinh"
+      ]
+    },
+    {
+      "id": "boss_w2_chang3",
+      "name": "Khảo Hạch Tinh Tượng (Boss Chặng 4–5)",
+      "hanziName": "星象書院試煉",
+      "rankLabel": "Boss 3 Thế Giới II • HSK 2 / TOCFL A2",
+      "description": "Học Giả Thư Kỳ mở kỳ khảo hạch 15 câu tổng hợp Lễ hội, Học tập & Công việc HSK 2. Đạt ≥ 70% để nhận Huy hiệu & Hào Quang Tinh Tượng Thư Viện!",
+      "mapId": "w2_thuvien",
+      "guardianNpcId": "w2_thuky",
+      "questionCount": 15,
+      "passPercent": 70,
+      "maxMistakes": 4,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w2_thuvien"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w2_thuvien",
+          "count": 15
+        }
+      ],
+      "rewardExp": 350,
+      "certificateCode": "W2-C3",
+      "crest": "📚",
+      "grantsFlags": [
+        "w2_boss_3_cleared"
+      ],
+      "grantsCosmetics": [
+        "w2_aura_tinhtuong"
+      ]
+    },
+    {
+      "id": "boss_w2_daikhao",
+      "name": "Thiên Cung Đại Khảo Vân Hải (Boss Chung Kết Thế Giới II)",
+      "hanziName": "雲海天宮大考",
+      "rankLabel": "Boss Chung Kết Thế Giới II • HSK 2 / TOCFL A2",
+      "description": "Vân Hải Đại Chủ Khảo mở kỳ đại khảo tối cao 25 câu tổng hợp toàn diện 400 mục từ & ngữ pháp HSK 2 / TOCFL A2. Đạt ≥ 70% để vượt Thế Giới II, nhận Chứng Chỉ W2-FINAL, Danh hiệu Trạng Nguyên Vân Hải & Hào Quang Thiên Cung!",
+      "mapId": "w2_daikhao",
+      "guardianNpcId": "w2_thienkhao",
+      "questionCount": 25,
+      "passPercent": 70,
+      "maxMistakes": 7,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w2_daikhao"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w2_daikhao",
+          "count": 15
+        }
+      ],
+      "rewardExp": 600,
+      "certificateCode": "W2-FINAL",
+      "crest": "👑",
+      "grantsFlags": [
+        "w2_boss_4_cleared",
+        "world2_cleared"
+      ],
+      "grantsCosmetics": [
+        "w2_title_trangnguyen_vanhai",
+        "w2_aura_thiencung"
+      ]
+    }
+  ]
+}

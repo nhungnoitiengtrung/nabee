@@ -1,0 +1,363 @@
+{
+  "defaultMapId": "macvien",
+  "maps": {
+    "macvien": {
+      "name": "Mặc Viên Cổ Tự",
+      "subtitle": "Khu tân thủ • Sân trúc cổ kính & Luyện chữ tượng hình",
+      "bg": "content/core/assets/maps/macvien.webp",
+      "fxPreset": "ink_petals",
+      "walkBounds": {
+        "minX": 18,
+        "maxX": 82,
+        "minY": 44,
+        "maxY": 78
+      },
+      "topicWeights": {
+        "maclong": 1.0
+      },
+      "portals": [
+        {
+          "x": 20,
+          "y": 15,
+          "targetMap": "chodem",
+          "label": "← Sang Chợ Đêm"
+        },
+        {
+          "x": 80,
+          "y": 15,
+          "targetMap": "vandinh",
+          "label": "Lên Vân Đỉnh ↑"
+        }
+      ]
+    },
+    "vandinh": {
+      "name": "Vân Đỉnh Thư Viện",
+      "subtitle": "Thư viện trên mây • Chinh phục thành ngữ & chiết tự",
+      "bg": "content/core/assets/maps/vandinh.webp",
+      "fxPreset": "cloud_sparkles",
+      "walkBounds": {
+        "minX": 18,
+        "maxX": 82,
+        "minY": 50,
+        "maxY": 80
+      },
+      "topicWeights": {
+        "w1_thuvien": 1.0
+      },
+      "portals": [
+        {
+          "x": 22,
+          "y": 15,
+          "targetMap": "macvien",
+          "label": "← Về Mặc Viên"
+        },
+        {
+          "x": 80,
+          "y": 15,
+          "targetMap": "truclam",
+          "label": "Tới Trúc Lâm →"
+        }
+      ]
+    },
+    "chodem": {
+      "name": "Chợ Đêm Ẩm Thực",
+      "subtitle": "Phố đèn lồng ấm áp • Từ vựng đời sống & ẩm thực Đài Loan",
+      "bg": "content/core/assets/maps/chodem.webp",
+      "fxPreset": "ink_petals",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 48,
+        "maxY": 80
+      },
+      "topicWeights": {
+        "w1_chodem": 1.0
+      },
+      "portals": [
+        {
+          "x": 22,
+          "y": 15,
+          "targetMap": "macvien",
+          "label": "← Về Mặc Viên"
+        },
+        {
+          "x": 80,
+          "y": 15,
+          "targetMap": "ngocthien",
+          "label": "Lên Ngọc Thiện ↑"
+        }
+      ]
+    },
+    "ngocthien": {
+      "name": "Ngọc Thiện Các",
+      "subtitle": "Lầu ngọc ngự trù • Rèn phản xạ giao tiếp & hội thoại",
+      "bg": "content/core/assets/maps/ngocthien.webp",
+      "fxPreset": "cloud_sparkles",
+      "walkBounds": {
+        "minX": 18,
+        "maxX": 82,
+        "minY": 48,
+        "maxY": 78
+      },
+      "topicWeights": {
+        "w1_ngocthien": 1.0
+      },
+      "portals": [
+        {
+          "x": 22,
+          "y": 15,
+          "targetMap": "chodem",
+          "label": "← Về Chợ Đêm"
+        },
+        {
+          "x": 80,
+          "y": 15,
+          "targetMap": "hoadang",
+          "label": "Phố Hoa Đăng →"
+        }
+      ]
+    },
+    "hoadang": {
+      "name": "Phố Hoa Đăng",
+      "subtitle": "Phố cổ Cửu Phần lung linh • Luyện nghe thanh điệu chuẩn",
+      "bg": "content/core/assets/maps/hoadang.webp",
+      "fxPreset": "cloud_sparkles",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 48,
+        "maxY": 80
+      },
+      "topicWeights": {
+        "w1_hoadang": 1.0
+      },
+      "portals": [
+        {
+          "x": 22,
+          "y": 15,
+          "targetMap": "ngocthien",
+          "label": "← Ngọc Thiện"
+        },
+        {
+          "x": 80,
+          "y": 15,
+          "targetMap": "nguyethoa",
+          "label": "Nguyệt Hoa Đình ↑"
+        }
+      ]
+    },
+    "nguyethoa": {
+      "name": "Nguyệt Hoa Đình",
+      "subtitle": "Đình thưởng nguyệt trên sông • Ôn sâu mặt chữ & Pinyin",
+      "bg": "content/core/assets/maps/nguyethoa.webp",
+      "fxPreset": "cloud_sparkles",
+      "walkBounds": {
+        "minX": 18,
+        "maxX": 82,
+        "minY": 48,
+        "maxY": 78
+      },
+      "topicWeights": {
+        "w1_nguyethoa": 1.0
+      },
+      "portals": [
+        {
+          "x": 22,
+          "y": 15,
+          "targetMap": "hoadang",
+          "label": "← Phố Hoa Đăng"
+        },
+        {
+          "x": 80,
+          "y": 15,
+          "targetMap": "xuongloban",
+          "label": "Xưởng Lỗ Ban →"
+        }
+      ]
+    },
+    "xuongloban": {
+      "name": "Xưởng Lỗ Ban",
+      "subtitle": "Cơ quan cổ học • Khám phá quy luật bộ thủ & cấu trúc câu",
+      "bg": "content/core/assets/maps/xuongloban.webp",
+      "fxPreset": "ink_petals",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 48,
+        "maxY": 80
+      },
+      "topicWeights": {
+        "w1_loban": 1.0
+      },
+      "portals": [
+        {
+          "x": 22,
+          "y": 15,
+          "targetMap": "nguyethoa",
+          "label": "← Nguyệt Hoa"
+        },
+        {
+          "x": 80,
+          "y": 15,
+          "targetMap": "thienco",
+          "label": "Thiên Cơ Điện ↑"
+        }
+      ]
+    },
+    "thienco": {
+      "name": "Thiên Cơ Điện",
+      "subtitle": "Đại điện tinh cầu cơ khí • Thử thách ngữ pháp & đọc hiểu",
+      "bg": "content/core/assets/maps/thienco.webp",
+      "fxPreset": "cloud_sparkles",
+      "walkBounds": {
+        "minX": 18,
+        "maxX": 82,
+        "minY": 48,
+        "maxY": 78
+      },
+      "topicWeights": {
+        "w1_thienco": 1.0
+      },
+      "portals": [
+        {
+          "x": 22,
+          "y": 15,
+          "targetMap": "xuongloban",
+          "label": "← Xưởng Lỗ Ban"
+        },
+        {
+          "x": 80,
+          "y": 15,
+          "targetMap": "truclam",
+          "label": "Tới Trúc Lâm →"
+        }
+      ]
+    },
+    "truclam": {
+      "name": "Trúc Lâm Cầm Viện",
+      "subtitle": "Rừng trúc gió mát • Thưởng trà, nghe nhạc & luyện từ vững",
+      "bg": "content/core/assets/maps/truclam.webp",
+      "fxPreset": "ink_petals",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 48,
+        "maxY": 80
+      },
+      "topicWeights": {
+        "w1_truclam": 1.0
+      },
+      "portals": [
+        {
+          "x": 22,
+          "y": 15,
+          "targetMap": "vandinh",
+          "label": "← Về Vân Đỉnh"
+        },
+        {
+          "x": 80,
+          "y": 15,
+          "targetMap": "bichphuong",
+          "label": "Bích Phượng ↑"
+        }
+      ]
+    },
+    "bichphuong": {
+      "name": "Bích Phượng Tiên Cảnh",
+      "subtitle": "Thánh địa Ngũ Linh Thú • Đỉnh cao chinh phục HSK 3 & TOCFL L2",
+      "bg": "content/core/assets/maps/bichphuong.webp",
+      "fxPreset": "cloud_sparkles",
+      "walkBounds": {
+        "minX": 18,
+        "maxX": 82,
+        "minY": 48,
+        "maxY": 78
+      },
+      "topicWeights": {
+        "w1_bichphuong": 1.0
+      },
+      "portals": [
+        {
+          "x": 22,
+          "y": 15,
+          "targetMap": "truclam",
+          "label": "← Về Trúc Lâm"
+        },
+        {
+          "x": 80,
+          "y": 15,
+          "targetMap": "macvien",
+          "label": "Về Mặc Viên ✦"
+        }
+      ]
+    },
+    "huyetmac": {
+      "name": "🔥 Huyết Mặc Ma Vực",
+      "subtitle": "Bản đồ hung hiểm • Thành ngữ khó (x3 EXP vượt cấp nhanh!)",
+      "bg": "content/core/assets/maps/huyetmac.webp",
+      "fxPreset": "crimson_embers",
+      "walkBounds": {
+        "minX": 24,
+        "maxX": 76,
+        "minY": 44,
+        "maxY": 66
+      },
+      "topicWeights": {
+        "idiom_abyss": 1.0
+      },
+      "portals": [
+        {
+          "x": 22,
+          "y": 15,
+          "targetMap": "macvien",
+          "label": "← Về Mặc Viên"
+        },
+        {
+          "x": 80,
+          "y": 15,
+          "targetMap": "bichphuong",
+          "label": "Bích Phượng ↑"
+        }
+      ]
+    },
+    "congvien": {
+      "name": "🏛️ Cống Viện Khảo Thí",
+      "subtitle": "Trường thi Hoàng Gia • Đỗ khảo thí để mở khóa Đặt Tên Linh Thú!",
+      "bg": "content/core/assets/maps/congvien.webp",
+      "fxPreset": "golden_aura",
+      "walkBounds": {
+        "minX": 22,
+        "maxX": 78,
+        "minY": 46,
+        "maxY": 74
+      },
+      "topicWeights": {
+        "maclong": 1.0,
+        "w1_thuvien": 1.0,
+        "w1_chodem": 1.0,
+        "w1_ngocthien": 1.0,
+        "w1_hoadang": 1.0,
+        "w1_nguyethoa": 1.0,
+        "w1_loban": 1.0,
+        "w1_thienco": 1.0,
+        "w1_truclam": 1.0,
+        "w1_bichphuong": 1.0
+      },
+      "portals": [
+        {
+          "x": 22,
+          "y": 15,
+          "targetMap": "macvien",
+          "label": "← Về Mặc Viên"
+        },
+        {
+          "x": 80,
+          "y": 15,
+          "targetMap": "vandinh",
+          "label": "Lên Vân Đỉnh ↑"
+        }
+      ]
+    }
+  },
+  "title": "🗺️ Bản Đồ Thế Giới Ngũ Linh Thú"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "w2_tranchaumieu",
+  "name": "Trân Châu Miêu",
+  "hanziName": "珍珠貓",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w2_giaothong",
+    "w2_amthuc"
+  ],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w2_tranchaumieu_vi",
+      "lang": "vi-VN",
+      "text": "Meo meo! Chủ nhân ơi, cho Trân Châu Miêu uống trà sữa chữ Hán đi nè! Nửa đường ít đá, mình cùng lên tàu mây chinh phục HSK 2 nha!"
+    },
+    {
+      "id": "studio_pet_w2_tranchaumieu_zh",
+      "lang": "zh-TW",
+      "text": "喵喵！珍珠奶茶，半糖少冰！主人，我們一起搭雲朵火車學中文吧！",
+      "pinyin": "Miāo miāo! Zhēnzhū nǎichá, bàn táng shǎo bīng! Zhǔrén, wǒmen yìqǐ dā yúnduǒ huǒchē xué Zhōngwén ba!"
+    },
+    {
+      "id": "studio_pet_w2_tranchaumieu_enc",
+      "lang": "vi-VN",
+      "text": "Meo! Chủ nhân giỏi quá trời luôn á! Nhặt thêm mấy viên chữ giao thông nữa là Hải Đăng sáng rực rỡ rồi nè!"
+    }
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Ly Trà Mây",
+      "hanziName": "雲茶杯",
+      "rank": "Mùa 2 · Khởi Đầu",
+      "sprite": "content/world2/assets/sprites/w2_tranchaumieu/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Miêu Con Trân Châu",
+      "hanziName": "珍珠小貓",
+      "rank": "Mùa 2 · Nhập Môn",
+      "sprite": "content/world2/assets/sprites/w2_tranchaumieu/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 150,
+      "minSeen": 15,
+      "minBox4": 0
+    },
+    {
+      "lv": 3,
+      "name": "Miêu Pha Trà",
+      "hanziName": "茶坊小貓",
+      "rank": "Mùa 2 · Phiêu Lưu",
+      "sprite": "content/world2/assets/sprites/w2_tranchaumieu/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 500,
+      "minSeen": 60,
+      "minBox4": 0
+    },
+    {
+      "lv": 4,
+      "name": "Linh Miêu Mật Đường",
+      "hanziName": "黑糖靈貓",
+      "rank": "HSK 2 · TOCFL A2",
+      "sprite": "content/world2/assets/sprites/w2_tranchaumieu/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 1300,
+      "minSeen": 140,
+      "minBox4": 0
+    },
+    {
+      "lv": 5,
+      "name": "Vân Trà Tiên Miêu",
+      "hanziName": "雲茶仙貓",
+      "rank": "Vân Hải Tinh Thông",
+      "sprite": "content/world2/assets/sprites/w2_tranchaumieu/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 2400,
+      "minSeen": 230,
+      "minBox4": 0
+    },
+    {
+      "lv": 6,
+      "name": "Trà Đạo Thần Miêu",
+      "hanziName": "茶道神貓",
+      "rank": "Thần Thú Vân Hải",
+      "sprite": "content/world2/assets/sprites/w2_tranchaumieu/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 3800,
+      "minSeen": 320,
+      "minBox4": 0
+    }
+  ],
+  "skins": []
+}

@@ -1,0 +1,382 @@
+{
+  "fileId": "idioms_hard",
+  "topic": "idiom_abyss",
+  "examTag": "HSK5",
+  "items": [
+    {
+      "id": "id_001",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "畫蛇添足",
+      "simp": "画蛇添足",
+      "pinyin": "huà shé tiān zú",
+      "zhuyin": "ㄏㄨㄚˋ ㄕㄜˊ ㄊㄧㄢ ㄗㄨˊ",
+      "meaning": "Vẽ rắn thêm chân (làm thừa thãi hỏng việc)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_002",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "對牛彈琴",
+      "simp": "对牛弹琴",
+      "pinyin": "duì niú tán qín",
+      "zhuyin": "ㄉㄨㄟˋ ㄋㄧㄡˊ ㄊㄢˊ ㄑㄧㄣˊ",
+      "meaning": "Đàn gảy tai trâu (nói với người không hiểu)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_003",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "井底之蛙",
+      "simp": "井底之蛙",
+      "pinyin": "jǐng dǐ zhī wā",
+      "zhuyin": "ㄐㄧㄥˇ ㄉㄧˇ ㄓ ㄨㄚ",
+      "meaning": "Ếch ngồi đáy giếng (tầm nhìn hạn hẹp)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_004",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "守株待兔",
+      "simp": "守株待兔",
+      "pinyin": "shǒu zhū dài tù",
+      "zhuyin": "ㄕㄡˇ ㄓㄨ ㄉㄞˋ ㄊㄨˋ",
+      "meaning": "Ôm cây đợi thỏ (chờ may mắn không chịu cố gắng)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_005",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "掩耳盜鈴",
+      "simp": "掩耳盗铃",
+      "pinyin": "yǎn ěr dào líng",
+      "zhuyin": "ㄧㄢˇ ㄦˇ ㄉㄠˋ ㄌㄧㄥˊ",
+      "meaning": "Bịt tai trộm chuông (tự lừa dối bản thân)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_006",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "狐假虎威",
+      "simp": "狐假虎威",
+      "pinyin": "hú jiǎ hǔ wēi",
+      "zhuyin": "ㄏㄨˊ ㄐㄧㄚˇ ㄏㄨˇ ㄨㄟ",
+      "meaning": "Cáo mượn oai hùm (dựa thế kẻ mạnh)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_007",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "破釜沉舟",
+      "simp": "破釜沉舟",
+      "pinyin": "pò fǔ chén zhōu",
+      "zhuyin": "ㄆㄛˋ ㄈㄨˇ ㄔㄣˊ ㄓㄡ",
+      "meaning": "Đập nồi dìm thuyền (quyết tâm không lùi bước)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_008",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "臥薪嘗膽",
+      "simp": "卧薪尝胆",
+      "pinyin": "wò xīn cháng dǎn",
+      "zhuyin": "ㄨㄛˋ ㄒㄧㄣ ㄔㄤˊ ㄉㄢˇ",
+      "meaning": "Nằm gai nếm mật (chịu khổ nuôi chí lớn)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_009",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "胸有成竹",
+      "simp": "胸有成竹",
+      "pinyin": "xiōng yǒu chéng zhú",
+      "zhuyin": "ㄒㄩㄥ ㄧㄡˇ ㄔㄥˊ ㄓㄨˊ",
+      "meaning": "Trong lòng đã có tính toán chắc chắn",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_010",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "水落石出",
+      "simp": "水落石出",
+      "pinyin": "shuǐ luò shí chū",
+      "zhuyin": "ㄕㄨㄟˇ ㄌㄨㄛˋ ㄕˊ ㄔㄨ",
+      "meaning": "Nước rút đá lộ (sự thật phơi bày rõ ràng)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_011",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "一舉兩得",
+      "simp": "一举两得",
+      "pinyin": "yī jǔ liǎng dé",
+      "zhuyin": "ㄧ ㄐㄩˇ ㄌㄧㄤˇ ㄉㄜˊ",
+      "meaning": "Một công đôi việc (một mũi tên trúng hai đích)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_012",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "半途而廢",
+      "simp": "半途而废",
+      "pinyin": "bàn tú ér fèi",
+      "zhuyin": "ㄅㄢˋ ㄊㄨˊ ㄦˊ ㄈㄟˋ",
+      "meaning": "Bỏ dở giữa chừng (không kiên trì đến cùng)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_013",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "自相矛盾",
+      "simp": "自相矛盾",
+      "pinyin": "zì xiāng máo dùn",
+      "zhuyin": "ㄗˋ ㄒㄧㄤ ㄇㄠˊ ㄉㄨㄣˋ",
+      "meaning": "Tự mâu thuẫn (lời nói hành động trái ngược)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_014",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "刻舟求劍",
+      "simp": "刻舟求剑",
+      "pinyin": "kè zhōu qiú jiàn",
+      "zhuyin": "ㄎㄜˋ ㄓㄡ ㄑㄧㄡˊ ㄐㄧㄢˋ",
+      "meaning": "Khắc thuyền tìm kiếm (cố chấp không linh hoạt)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_015",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "塞翁失馬",
+      "simp": "塞翁失马",
+      "pinyin": "sài wēng shī mǎ",
+      "zhuyin": "ㄙㄞˋ ㄨㄥ ㄕ ㄇㄚˇ",
+      "meaning": "Tái ông mất ngựa (trong họa có phúc)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_016",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "望梅止渴",
+      "simp": "望梅止渴",
+      "pinyin": "wàng méi zhǐ kě",
+      "zhuyin": "ㄨㄤˋ ㄇㄟˊ ㄓˇ ㄎㄜˇ",
+      "meaning": "Ngắm mơ giải khát (tự an ủi bằng tưởng tượng)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_017",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "盲人摸象",
+      "simp": "盲人摸象",
+      "pinyin": "máng rén mō xiàng",
+      "zhuyin": "ㄇㄤˊ ㄖㄣˊ ㄇㄛ ㄒㄧㄤˋ",
+      "meaning": "Thầy bói xem voi (nhìn phiến diện một góc)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_018",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "畫龍點睛",
+      "simp": "画龙点睛",
+      "pinyin": "huà lóng diǎn jīng",
+      "zhuyin": "ㄏㄨㄚˋ ㄌㄨㄥˊ ㄉㄧㄢˇ ㄐㄧㄥ",
+      "meaning": "Vẽ rồng điểm mắt (thêm nét đắt giá nhất)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_019",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "雪中送炭",
+      "simp": "雪中送炭",
+      "pinyin": "xuě zhōng sòng tàn",
+      "zhuyin": "ㄒㄩㄝˇ ㄓㄨㄥ ㄙㄨㄥˋ ㄊㄢˋ",
+      "meaning": "Đưa than giữa tuyết (giúp đỡ đúng lúc khó khăn)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_020",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "飲水思源",
+      "simp": "饮水思源",
+      "pinyin": "yǐn shuǐ sī yuán",
+      "zhuyin": "ㄧㄣˇ ㄕㄨㄟˇ ㄙ ㄩㄢˊ",
+      "meaning": "Uống nước nhớ nguồn (biết ơn cội nguồn)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_021",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "杯弓蛇影",
+      "simp": "杯弓蛇影",
+      "pinyin": "bēi gōng shé yǐng",
+      "zhuyin": "ㄅㄟ ㄍㄨㄥ ㄕㄜˊ ㄧㄥˇ",
+      "meaning": "Thấy bóng cung tưởng rắn (đa nghi tự hù mình)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_022",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "名落孫山",
+      "simp": "名落孙山",
+      "pinyin": "míng luò sūn shān",
+      "zhuyin": "ㄇㄧㄥˊ ㄌㄨㄛˋ ㄙㄨㄣ ㄕㄢ",
+      "meaning": "Thi trượt (tên rơi ngoài bảng vàng)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_023",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "班門弄斧",
+      "simp": "班门弄斧",
+      "pinyin": "bān mén nòng fǔ",
+      "zhuyin": "ㄅㄢ ㄇㄣˊ ㄋㄨㄥˋ ㄈㄨˇ",
+      "meaning": "Múa rìu qua mắt thợ (khoe tài trước bậc thầy)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_024",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "四面楚歌",
+      "simp": "四面楚歌",
+      "pinyin": "sì miàn chǔ gē",
+      "zhuyin": "ㄙˋ ㄇㄧㄢˋ ㄔㄨˇ ㄍㄜ",
+      "meaning": "Tứ bề thọ địch (rơi vào thế bị bao vây cô lập)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    },
+    {
+      "id": "id_025",
+      "type": "idiom",
+      "lv": 5,
+      "levels": {
+        "hsk": 5,
+        "tocfl": "B2"
+      },
+      "trad": "拔苗助長",
+      "simp": "拔苗助长",
+      "pinyin": "bá miáo zhù zhǎng",
+      "zhuyin": "ㄅㄚˊ ㄇㄧㄠˊ ㄓㄨˋ ㄓㄤˇ",
+      "meaning": "Nhổ mạ cho mau lớn (nóng vội làm phản tác dụng)",
+      "hint": "Thành ngữ Huyết Mặc Ma Vực (x3 EXP)"
+    }
+  ]
+}

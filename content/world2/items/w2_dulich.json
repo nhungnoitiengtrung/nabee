@@ -1,0 +1,646 @@
+{
+  "fileId": "w2_dulich",
+  "topic": "w2_dulich",
+  "items": [
+    {
+      "id": "w2_dl_01",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "旅遊",
+      "simp": "旅游",
+      "pinyin": "lǚyóu",
+      "zhuyin": "ㄌㄩˇ ㄧㄡˊ",
+      "meaning": "Du lịch",
+      "example": {
+        "trad": "今年夏天我打算跟好朋友一起去台灣南部旅遊。",
+        "simp": "今年夏天我打算跟好朋友一起去台湾南部旅游。",
+        "pinyin": "Jīnnián xiàtiān wǒ dǎsuàn gēn hǎo péngyou yìqǐ qù Táiwān nánbù lǚyóu.",
+        "meaning": "Mùa hè năm nay mình dự định cùng bạn thân đi du lịch miền Nam Đài Loan."
+      }
+    },
+    {
+      "id": "w2_dl_02",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "景點",
+      "simp": "景点",
+      "pinyin": "jǐngdiǎn",
+      "zhuyin": "ㄐㄧㄥˇ ㄉㄧㄢˇ",
+      "meaning": "Điểm tham quan, danh thắng",
+      "example": {
+        "trad": "九份老街和日月潭都是台灣超熱門的旅遊景點。",
+        "simp": "九份老街和日月潭都是台湾超热门的旅游景点。",
+        "pinyin": "Jiǔfèn Lǎojiē hé Rìyuètán dōu shì Táiwān chāo rèmén de lǚyóu jǐngdiǎn.",
+        "meaning": "Phố cổ Cửu Phần và Hồ Nhật Nguyệt đều là những điểm tham quan siêu hot ở Đài Loan."
+      }
+    },
+    {
+      "id": "w2_dl_03",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "民宿",
+      "simp": "民宿",
+      "pinyin": "mínsù",
+      "zhuyin": "ㄇㄧㄣˊ ㄙㄨˋ",
+      "meaning": "Homestay, nhà nghỉ dân dã",
+      "example": {
+        "trad": "我們這次不是住大飯店，而是訂了一間看得到海的民宿。",
+        "simp": "我们这次不是住大饭店，而是订了一间看得到海的民宿。",
+        "pinyin": "Wǒmen zhè cì bú shì zhù dà fàndiàn, érshì dìng le yì jiān kàn de dào hǎi de mínsù.",
+        "meaning": "Lần này tụi mình không ở khách sạn lớn mà đặt một căn homestay nhìn thấy biển."
+      }
+    },
+    {
+      "id": "w2_dl_04",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "行李",
+      "simp": "行李",
+      "pinyin": "xíngli",
+      "zhuyin": "ㄒㄧㄥˊ ㄌㄧˇ",
+      "meaning": "Hành lý",
+      "example": {
+        "trad": "搭飛機前一定要檢查行李有沒有超重喔。",
+        "simp": "搭飞机前一定要检查行李有没有超重喔。",
+        "pinyin": "Dā fēijī qián yídìng yào jiǎnchá xíngli yǒu méiyǒu chāozhòng o.",
+        "meaning": "Trước khi lên máy bay nhất định phải kiểm tra xem hành lý có bị quá cân không nhé."
+      }
+    },
+    {
+      "id": "w2_dl_05",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "護照",
+      "simp": "护照",
+      "pinyin": "hùzhào",
+      "zhuyin": "ㄏㄨˋ ㄓㄠˋ",
+      "meaning": "Hộ chiếu",
+      "example": {
+        "trad": "出國旅遊的時候，護照和錢包一定要隨身帶好。",
+        "simp": "出国旅游的时候，护照和钱包一定要随身带好。",
+        "pinyin": "Chūguó lǚyóu de shíhou, hùzhào hé qiánbāo yídìng yào suíshēn dàihǎo.",
+        "meaning": "Khi đi du lịch nước ngoài, hộ chiếu và ví tiền nhất định phải mang kỹ bên mình."
+      }
+    },
+    {
+      "id": "w2_dl_06",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "導遊",
+      "simp": "导游",
+      "pinyin": "dǎoyóu",
+      "zhuyin": "ㄉㄠˇ ㄧㄡˊ",
+      "meaning": "Hướng dẫn viên du lịch",
+      "example": {
+        "trad": "花雨導遊不但中文說得很清楚，而且非常幽默。",
+        "simp": "花雨导游不但中文说得很清楚，而且非常幽默。",
+        "pinyin": "Huāyǔ dǎoyóu búdàn Zhōngwén shuō de hěn qīngchu, érqiě fēicháng yōumò.",
+        "meaning": "Hướng dẫn viên Hoa Vũ không những nói tiếng Trung rất rõ ràng mà còn cực kỳ hài hước."
+      }
+    },
+    {
+      "id": "w2_dl_07",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "地圖",
+      "simp": "地图",
+      "pinyin": "dìtú",
+      "zhuyin": "ㄉㄧˋ ㄊㄨˊ",
+      "meaning": "Bản đồ",
+      "example": {
+        "trad": "迷路的時候打開手機地圖，馬上就能找到捷運站。",
+        "simp": "迷路的时候打开手机地图，马上就能找到捷运站。",
+        "pinyin": "Mílù de shíhou dǎkāi shǒujī dìtú, mǎshàng jiù néng zhǎodào Jiéyùnzhàn.",
+        "meaning": "Lúc bị lạc chỉ cần mở bản đồ trên điện thoại là tìm ngay ra ga MRT."
+      }
+    },
+    {
+      "id": "w2_dl_08",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "相機",
+      "simp": "相机",
+      "pinyin": "xiàngjī",
+      "zhuyin": "ㄒㄧㄤˋ ㄐㄧ",
+      "meaning": "Máy ảnh",
+      "example": {
+        "trad": "快把相機拿出來，夕陽照在海面上太美了！",
+        "simp": "快把相机拿出来，夕阳照在海面上太美了！",
+        "pinyin": "Kuài bǎ xiàngjī ná chūlái, xīyáng zhào zài hǎimiàn shàng tài měi le!",
+        "meaning": "Mau lấy máy ảnh ra đi, hoàng hôn chiếu trên mặt biển đẹp quá trời luôn!"
+      }
+    },
+    {
+      "id": "w2_dl_09",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "紀念品",
+      "simp": "纪念品",
+      "pinyin": "jìniànpǐn",
+      "zhuyin": "ㄐㄧˋ ㄋㄧㄢˋ ㄆㄧㄣˇ",
+      "meaning": "Quà lưu niệm",
+      "example": {
+        "trad": "我在老街買了幾個可愛的明信片當紀念品送給同學。",
+        "simp": "我在老街买了几个可爱的明信片当纪念品送给同学。",
+        "pinyin": "Wǒ zài lǎojiē mǎi le jǐ ge kě'ài de míngxìnpiàn dāng jìniànpǐn sòng gěi tóngxué.",
+        "meaning": "Mình mua mấy tấm bưu thiếp dễ thương ở phố cổ làm quà lưu niệm tặng bạn học."
+      }
+    },
+    {
+      "id": "w2_dl_10",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "海邊",
+      "simp": "海边",
+      "pinyin": "hǎibiān",
+      "zhuyin": "ㄏㄞˇ ㄅㄧㄢ",
+      "meaning": "Bờ biển, bãi biển",
+      "example": {
+        "trad": "墾丁的海邊海水清澈，吹著海風讓人非常放鬆。",
+        "simp": "垦丁的海边海水清澈，吹着海风让人非常放松。",
+        "pinyin": "Kěndīng de hǎibiān hǎishuǐ qīngchè, chuīzhe hǎifēng ràng rén fēicháng fàngsōng.",
+        "meaning": "Bờ biển Khẩn Đinh nước trong vắt, hóng gió biển khiến người ta vô cùng thư giãn."
+      }
+    },
+    {
+      "id": "w2_dl_11",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "摩天輪",
+      "simp": "摩天轮",
+      "pinyin": "mótiānlún",
+      "zhuyin": "ㄇㄛˊ ㄊㄧㄢ ㄌㄨㄣˊ",
+      "meaning": "Vòng quay khổng lồ",
+      "example": {
+        "trad": "晚上坐摩天輪可以俯瞰整座城市的璀璨夜景。",
+        "simp": "晚上坐摩天轮可以俯瞰整座城市的璀璨夜景。",
+        "pinyin": "Wǎnshang zuò mótiānlún kěyǐ fǔkàn zhěng zuò chéngshì de cuǐcàn yèjǐng.",
+        "meaning": "Buổi tối đi vòng quay khổng lồ có thể ngắm trọn cảnh đêm rực rỡ của cả thành phố."
+      }
+    },
+    {
+      "id": "w2_dl_12",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "纜車",
+      "simp": "缆车",
+      "pinyin": "lǎnchē",
+      "zhuyin": "ㄌㄢˇ ㄔㄜ",
+      "meaning": "Cáp treo",
+      "example": {
+        "trad": "去台北一定要搭貓空纜車，一邊看山景一邊喝茶。",
+        "simp": "去台北一定要搭猫空缆车，一边看山景一边喝茶。",
+        "pinyin": "Qù Táiběi yídìng yào dā Māokōng lǎnchē, yìbiān kàn shānjǐng yìbiān hēchá.",
+        "meaning": "Đến Đài Bắc nhất định phải đi cáp treo Miêu Không, vừa ngắm cảnh núi vừa uống trà."
+      }
+    },
+    {
+      "id": "w2_dl_13",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "遊樂園",
+      "simp": "游乐园",
+      "pinyin": "yóulèyuán",
+      "zhuyin": "ㄧㄡˊ ㄌㄜˋ ㄩㄢˊ",
+      "meaning": "Công viên giải trí",
+      "example": {
+        "trad": "週末的遊樂園非常熱鬧，小朋友都玩得很開心。",
+        "simp": "周末的游乐园非常热闹，小朋友都玩得很开心。",
+        "pinyin": "Zhōumò de yóulèyuán fēicháng rènào, xiǎopéngyou dōu wán de hěn kāixīn.",
+        "meaning": "Công viên giải trí cuối tuần rất náo nhiệt, các bạn nhỏ đều chơi cực kỳ vui."
+      }
+    },
+    {
+      "id": "w2_dl_14",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "博物館",
+      "simp": "博物馆",
+      "pinyin": "bówùguǎn",
+      "zhuyin": "ㄅㄛˊ ㄨˋ ㄍㄨㄢˇ",
+      "meaning": "Bảo tàng",
+      "example": {
+        "trad": "台北故宮博物館裡收藏了許多珍貴的歷史文物。",
+        "simp": "台北故宫博物馆里收藏了许多珍贵的历史文物。",
+        "pinyin": "Táiběi Gùgōng Bówùguǎn lǐ shōucáng le xǔduō zhēnguì de lìshǐ wénwù.",
+        "meaning": "Bảo tàng Cố Cung Đài Bắc lưu giữ rất nhiều cổ vật lịch sử quý giá."
+      }
+    },
+    {
+      "id": "w2_dl_15",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "夜景",
+      "simp": "夜景",
+      "pinyin": "yèjǐng",
+      "zhuyin": "ㄧㄝˋ ㄐㄧㄥˇ",
+      "meaning": "Cảnh đêm",
+      "example": {
+        "trad": "從象山頂上看台北101的夜景，美得好像一幅畫一樣！",
+        "simp": "从象山顶上看台北101的夜景，美得好像一幅画一样！",
+        "pinyin": "Cóng Xiàngshān dǐngshàng kàn Táiběi yīlíngyī de yèjǐng, měi de hǎoxiàng yì fú huà yíyàng!",
+        "meaning": "Từ đỉnh Núi Voi nhìn cảnh đêm Taipei 101 đẹp cứ như một bức tranh vậy!"
+      }
+    },
+    {
+      "id": "w2_dl_16",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "日出",
+      "simp": "日出",
+      "pinyin": "rìchū",
+      "zhuyin": "ㄖˋ ㄔㄨ",
+      "meaning": "Bình minh, mặt trời mọc",
+      "example": {
+        "trad": "我們凌晨四點就起床搭小火車，就是為了看阿里山日出。",
+        "simp": "我们凌晨四点就起床搭小火车，就是为了看阿里山日出。",
+        "pinyin": "Wǒmen língchén sì diǎn jiù qǐchuáng dā xiǎohuǒchē, jiùshì wèile kàn Ālǐshān rìchū.",
+        "meaning": "Tụi mình 4 giờ sáng đã dậy đi tàu lửa nhỏ, chỉ để ngắm bình minh A Lý Sơn."
+      }
+    },
+    {
+      "id": "w2_dl_17",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "行程",
+      "simp": "行程",
+      "pinyin": "xíngchéng",
+      "zhuyin": "ㄒㄧㄥˊ ㄔㄥˊ",
+      "meaning": "Lịch trình, hành trình",
+      "example": {
+        "trad": "這五天四夜的環島行程排得很充實，一點也不趕。",
+        "simp": "这五天四夜的环岛行程排得很充实，一点也不赶。",
+        "pinyin": "Zhè wǔ tiān sì yè de huándǎo xíngchéng pái de hěn chōngshí, yìdiǎn yě bù gǎn.",
+        "meaning": "Lịch trình vòng quanh đảo 5 ngày 4 đêm này sắp xếp rất trọn vẹn, không hề vội chút nào."
+      }
+    },
+    {
+      "id": "w2_dl_18",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "機票",
+      "simp": "机票",
+      "pinyin": "jīpiào",
+      "zhuyin": "ㄐㄧ ㄆㄧㄠˋ",
+      "meaning": "Vé máy bay",
+      "example": {
+        "trad": "提早三個月預訂機票，通常可以省下不少旅費。",
+        "simp": "提早三个月预订机票，通常可以省下不少旅费。",
+        "pinyin": "Tízǎo sān ge yuè yùdìng jīpiào, tōngcháng kěyǐ shěngxià bùshǎo lǚfèi.",
+        "meaning": "Đặt trước vé máy bay ba tháng thường có thể tiết kiệm được khá nhiều chi phí."
+      }
+    },
+    {
+      "id": "w2_dl_19",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "開心",
+      "simp": "开心",
+      "pinyin": "kāixīn",
+      "zhuyin": "ㄎㄞ ㄒㄧㄣ",
+      "meaning": "Vui vẻ, phấn khởi",
+      "example": {
+        "trad": "能跟大家一起來大夜市吃美食，我真的好開心！",
+        "simp": "能跟大家一起来大夜市吃美食，我真的好开心！",
+        "pinyin": "Néng gēn dàjiā yìqǐ lái dà yèshì chī měishí, wǒ zhēnde hǎo kāixīn!",
+        "meaning": "Được cùng mọi người đến chợ đêm lớn ăn món ngon, mình thật sự rất vui!"
+      }
+    },
+    {
+      "id": "w2_dl_20",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "緊張",
+      "simp": "紧张",
+      "pinyin": "jǐnzhāng",
+      "zhuyin": "ㄐㄧㄣˇ ㄓㄤ",
+      "meaning": "Hồi hộp, căng thẳng",
+      "example": {
+        "trad": "第一次搭透明水晶纜車的時候，我心裡有點緊張。",
+        "simp": "第一次搭透明水晶缆车的时候，我心里有点紧张。",
+        "pinyin": "Dì yī cì dā tòumíng shuǐjīng lǎnchē de shíhou, wǒ xīnlǐ yǒudiǎn jǐnzhāng.",
+        "meaning": "Lần đầu đi cáp treo đáy kính trong suốt, trong lòng mình hơi hồi hộp."
+      }
+    },
+    {
+      "id": "w2_dl_21",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "害怕",
+      "simp": "害怕",
+      "pinyin": "hàipà",
+      "zhuyin": "ㄏㄞˋ ㄆㄚˋ",
+      "meaning": "Sợ hãi",
+      "example": {
+        "trad": "別害怕，雲霄飛車其實很安全，坐一次就上癮了！",
+        "simp": "别害怕，云霄飞车其实很安全，坐一次就上瘾了！",
+        "pinyin": "Bié hàipà, yúnxiāo fēichē qíshí hěn ānquán, zuò yí cì jiù shàngyǐn le!",
+        "meaning": "Đừng sợ, tàu lượn siêu tốc thật ra rất an toàn, đi một lần là ghiền luôn đấy!"
+      }
+    },
+    {
+      "id": "w2_dl_22",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "生氣",
+      "simp": "生气",
+      "pinyin": "shēngqì",
+      "zhuyin": "ㄕㄥ ㄑㄧˋ",
+      "meaning": "Tức giận",
+      "example": {
+        "trad": "雖然突然下起大雨，但我們沒有生氣，反而去喝了熱茶。",
+        "simp": "虽然突然下起大雨，但我们没有生气，反而去喝了热茶。",
+        "pinyin": "Suīrán tūrán xiàqǐ dàyǔ, dàn wǒmen méiyǒu shēngqì, fǎn'ér qù hē le rèchá.",
+        "meaning": "Tuy trời đột nhiên đổ mưa to nhưng tụi mình không bực bội, trái lại đi uống trà nóng."
+      }
+    },
+    {
+      "id": "w2_dl_23",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "環島",
+      "simp": "环岛",
+      "pinyin": "huándǎo",
+      "zhuyin": "ㄏㄨㄢˊ ㄉㄠˇ",
+      "meaning": "Du lịch vòng quanh đảo",
+      "example": {
+        "trad": "騎腳踏車環島是很多台灣年輕人的夢想之一。",
+        "simp": "骑脚踏车环岛是很多台湾年轻人的梦想之一。",
+        "pinyin": "Qí jiǎotàchē huándǎo shì hěnduō Táiwān niánqīngrén de mèngxiǎng zhī yī.",
+        "meaning": "Đạp xe vòng quanh đảo là một trong những ước mơ của rất nhiều bạn trẻ Đài Loan."
+      }
+    },
+    {
+      "id": "w2_dl_24",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "自由行",
+      "simp": "自由行",
+      "pinyin": "zìyóuxíng",
+      "zhuyin": "ㄗˋ ㄧㄡˊ ㄒㄧㄥˊ",
+      "meaning": "Du lịch tự túc",
+      "example": {
+        "trad": "我比較喜歡自由行，因為想停哪裡就能停哪裡。",
+        "simp": "我比较喜欢自由行，因为想停哪里就能停哪里。",
+        "pinyin": "Wǒ bǐjiào xǐhuan zìyóuxíng, yīnwèi xiǎng tíng nǎlǐ jiù néng tíng nǎlǐ.",
+        "meaning": "Mình thích du lịch tự túc hơn, vì muốn dừng ở đâu thì dừng ở đó."
+      }
+    },
+    {
+      "id": "w2_dl_25",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "預訂",
+      "simp": "预订",
+      "pinyin": "yùdìng",
+      "zhuyin": "ㄩˋ ㄉㄧㄥˋ",
+      "meaning": "Đặt trước (phòng, vé, bàn)",
+      "example": {
+        "trad": "連假期間房間很搶手，一定要提前上網預訂。",
+        "simp": "连假期间房间很抢手，一定要提前上网预订。",
+        "pinyin": "Liánjià qījiān fángjiān hěn qiǎngshǒu, yídìng yào tíqián shàngwǎng yùdìng.",
+        "meaning": "Dịp nghỉ lễ dài phòng rất cháy hàng, nhất định phải lên mạng đặt trước."
+      }
+    },
+    {
+      "id": "w2_dl_26",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "打卡",
+      "simp": "打卡",
+      "pinyin": "dǎkǎ",
+      "zhuyin": "ㄉㄚˇ ㄎㄚˇ",
+      "meaning": "Check-in chụp ảnh (hoặc chấm công)",
+      "example": {
+        "trad": "這間彩虹花燈咖啡廳是最近最紅的拍照打卡聖地。",
+        "simp": "这间彩虹花灯咖啡厅是最近最红的拍照打卡圣地。",
+        "pinyin": "Zhè jiān cǎihóng huādēng kāfēitīng shì zuìjìn zuì hóng de pāizhào dǎkǎ shèngdì.",
+        "meaning": "Quán cà phê hoa đăng cầu vồng này là địa điểm check-in chụp ảnh hot nhất gần đây."
+      }
+    },
+    {
+      "id": "w2_dl_27",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "演唱會",
+      "simp": "演唱会",
+      "pinyin": "yǎnchànghuì",
+      "zhuyin": "ㄧㄢˇ ㄔㄤˋ ㄏㄨㄟˋ",
+      "meaning": "Đêm nhạc, concert",
+      "example": {
+        "trad": "我終於搶到偶像在台北小巨蛋的演唱會門票了！",
+        "simp": "我终于抢到偶像在台北小巨蛋的演唱会门票了！",
+        "pinyin": "Wǒ zhōngyú qiǎngdào ǒuxiàng zài Táiběi Xiǎojùdàn de yǎnchànghuì ménpiào le!",
+        "meaning": "Cuối cùng mình cũng săn được vé concert của thần tượng ở Nhà thi đấu Đài Bắc rồi!"
+      }
+    },
+    {
+      "id": "w2_dl_28",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "表演",
+      "simp": "表演",
+      "pinyin": "biǎoyǎn",
+      "zhuyin": "ㄅㄧㄠˇ ㄧㄢˇ",
+      "meaning": "Biểu diễn, tiết mục",
+      "example": {
+        "trad": "街頭藝人的吉他表演非常精彩，吸引了好多觀眾。",
+        "simp": "街头艺人的吉他表演非常精彩，吸引了好多观众。",
+        "pinyin": "Jiētóu yìrén de jítā biǎoyǎn fēicháng jīngcǎi, xīyǐn le hǎoduō guānzhòng.",
+        "meaning": "Màn biểu diễn guitar của nghệ sĩ đường phố cực kỳ xuất sắc, thu hút rất đông khán giả."
+      }
+    },
+    {
+      "id": "w2_dl_29",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "興奮",
+      "simp": "兴奋",
+      "pinyin": "xīngfèn",
+      "zhuyin": "ㄒㄧㄥ ㄈㄣˋ",
+      "meaning": "Hào hứng, phấn khích",
+      "example": {
+        "trad": "想到明天就要出發去環島，我興奮得睡不著覺！",
+        "simp": "想到明天就要出发去环岛，我兴奋得睡不着觉！",
+        "pinyin": "Xiǎngdào míngtiān jiù yào chūfā qù huándǎo, wǒ xīngfèn de shuì bu zháo jiào!",
+        "meaning": "Nghĩ đến mai là khởi hành đi vòng quanh đảo rồi, mình hào hứng đến mức không ngủ được!"
+      }
+    },
+    {
+      "id": "w2_dl_30",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "感動",
+      "simp": "感动",
+      "pinyin": "gǎndòng",
+      "zhuyin": "ㄍㄢˇ ㄉㄨㄥˋ",
+      "meaning": "Cảm động",
+      "example": {
+        "trad": "台灣人熱心幫忙指路的樣子，讓每一位旅客都很感動。",
+        "simp": "台湾人热心帮忙指路的样子，让每一位旅客都很感动。",
+        "pinyin": "Táiwānrén rèxīn bāngmáng zhǐlù de yàngzi, ràng měi yí wèi lǚkè dōu hěn gǎndòng.",
+        "meaning": "Sự nhiệt tình chỉ đường của người Đài Loan khiến bất kỳ du khách nào cũng rất cảm động."
+      }
+    },
+    {
+      "id": "w2_dl_31",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "難過",
+      "simp": "难过",
+      "pinyin": "nánguò",
+      "zhuyin": "ㄋㄢˊ ㄍㄨㄛˋ",
+      "meaning": "Buồn bã",
+      "example": {
+        "trad": "旅程結束要跟新朋友道別時，大家心裡都有點難過。",
+        "simp": "旅程结束要跟新朋友道别时，大家心里都有点难过。",
+        "pinyin": "Lǚchéng jiéshù yào gēn xīn péngyou dàobié shí, dàjiā xīnlǐ dōu yǒudiǎn nánguò.",
+        "meaning": "Khi kết thúc chuyến đi phải tạm biệt bạn mới, trong lòng ai cũng hơi buồn."
+      }
+    },
+    {
+      "id": "w2_dl_32",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "放心",
+      "simp": "放心",
+      "pinyin": "fàngxīn",
+      "zhuyin": "ㄈㄤˋ ㄒㄧㄣ",
+      "meaning": "Yên tâm",
+      "example": {
+        "trad": "一到民宿就傳訊息給爸媽，讓他們放心吧。",
+        "simp": "一到民宿就传讯息给爸妈，让他们放心吧。",
+        "pinyin": "Yí dào mínsù jiù chuán xùnxī gěi bàmā, ràng tāmen fàngxīn ba.",
+        "meaning": "Vừa tới homestay là nhắn tin ngay cho bố mẹ để bố mẹ yên tâm nhé."
+      }
+    },
+    {
+      "id": "w2_dl_33",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "進去",
+      "simp": "进去",
+      "pinyin": "jìnqù",
+      "zhuyin": "ㄐㄧㄣˋ ㄑㄩˋ",
+      "meaning": "Vào trong (Bổ ngữ xu hướng V + 進去)",
+      "example": {
+        "trad": "博物館開門了，我們趕快買票走進去參觀吧！",
+        "simp": "博物馆开门了，我们赶快买票走进去参观吧！",
+        "pinyin": "Bówùguǎn kāimén le, wǒmen gǎnkuài mǎipiào zǒu jìnqù cānguān ba!",
+        "meaning": "Bảo tàng mở cửa rồi, tụi mình mau mua vé đi vào tham quan thôi!"
+      }
+    },
+    {
+      "id": "w2_dl_34",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "出來",
+      "simp": "出来",
+      "pinyin": "chūlái",
+      "zhuyin": "ㄔㄨ ㄌㄞˊ",
+      "meaning": "Ra ngoài / nhận ra (Bổ ngữ V + 出來)",
+      "example": {
+        "trad": "太陽終於從雲海裡出來了，大家開心地拍手叫好！",
+        "simp": "太阳终于从云海里出来了，大家开心地拍手叫好！",
+        "pinyin": "Tàiyáng zhōngyú cóng yúnhǎi lǐ chūlái le, dàjiā kāixīn de pāishǒu jiàohǎo!",
+        "meaning": "Mặt trời cuối cùng cũng ló ra khỏi biển mây rồi, mọi người vui mừng vỗ tay reo hò!"
+      }
+    },
+    {
+      "id": "w2_dl_35",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "而是",
+      "simp": "而是",
+      "pinyin": "érshì",
+      "zhuyin": "ㄦˊ ㄕˋ",
+      "meaning": "Mà là (不是…而是…)",
+      "example": {
+        "trad": "我們這次不是跟團，而是自己規劃自由行。",
+        "simp": "我们这次不是跟团，而是自己规划自由行。",
+        "pinyin": "Wǒmen zhè cì bú shì gēntuán, érshì zìjǐ guīhuà zìyóuxíng.",
+        "meaning": "Lần này tụi mình không đi theo tour mà là tự lên lịch du lịch tự túc."
+      }
+    },
+    {
+      "id": "w2_dl_36",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "連",
+      "simp": "连",
+      "pinyin": "lián",
+      "zhuyin": "ㄌㄧㄢˊ",
+      "meaning": "Ngay cả, đến cả (連…都/也…)",
+      "example": {
+        "trad": "這裡的夜景太美了，連不愛拍照的他都拿出相機打卡！",
+        "simp": "这里的夜景太美了，连不爱拍照的他都拿出相机打卡！",
+        "pinyin": "Zhèlǐ de yèjǐng tài měi le, lián bú ài pāizhào de tā dōu náchū xiàngjī dǎkǎ!",
+        "meaning": "Cảnh đêm ở đây đẹp quá, ngay cả người không thích chụp ảnh như cậu ấy cũng rút máy ra check-in!"
+      }
+    },
+    {
+      "id": "w2_dl_37",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "讓",
+      "simp": "让",
+      "pinyin": "ràng",
+      "zhuyin": "ㄖㄤˋ",
+      "meaning": "Khiến cho, để cho (Câu kiêm ngữ 讓)",
+      "example": {
+        "trad": "這場精彩的表演讓全場觀眾都十分感動。",
+        "simp": "这场精彩的表演让全场观众都十分感动。",
+        "pinyin": "Zhè chǎng jīngcǎi de biǎoyǎn ràng quánchǎng guānzhòng dōu shífēn gǎndòng.",
+        "meaning": "Màn biểu diễn xuất sắc này khiến toàn bộ khán giả đều vô cùng cảm động."
+      }
+    },
+    {
+      "id": "w2_dl_38",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "好像",
+      "simp": "好像",
+      "pinyin": "hǎoxiàng",
+      "zhuyin": "ㄏㄠˇ ㄒㄧㄤˋ",
+      "meaning": "Giống như, dường như (好像…一樣)",
+      "example": {
+        "trad": "晚上的大路花燈閃閃發亮，好像童話世界一樣。",
+        "simp": "晚上的大路花灯闪闪发亮，好像童话世界一样。",
+        "pinyin": "Wǎnshang de dàlù huādēng shǎnshǎn fāliàng, hǎoxiàng tónghuà shìjiè yíyàng.",
+        "meaning": "Đại lộ hoa đăng buổi tối lấp lánh rực rỡ, giống như thế giới cổ tích vậy."
+      }
+    },
+    {
+      "id": "w2_dl_39",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "突然",
+      "simp": "突然",
+      "pinyin": "tūrán",
+      "zhuyin": "ㄊㄨˊ ㄖㄢˊ",
+      "meaning": "Đột nhiên, bất ngờ",
+      "example": {
+        "trad": "我們剛走到海邊，天空就突然出現一道彩虹！",
+        "simp": "我们刚走到海边，天空就突然出现一道彩虹！",
+        "pinyin": "Wǒmen gāng zǒudào hǎibiān, tiānkōng jiù tūrán chūxiàn yí dào cǎihóng!",
+        "meaning": "Tụi mình vừa đi tới bờ biển thì bầu trời đột nhiên xuất hiện một cầu vồng!"
+      }
+    },
+    {
+      "id": "w2_dl_40",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "終於",
+      "simp": "终于",
+      "pinyin": "zhōngyú",
+      "zhuyin": "ㄓㄨㄥ ㄩˊ",
+      "meaning": "Cuối cùng thì",
+      "example": {
+        "trad": "經過九座燈塔的努力，我們終於快到天宮大考了！",
+        "simp": "经过九座灯塔的努力，我们终于快到天宫大考了！",
+        "pinyin": "Jīngguò jiǔ zuò dēngtǎ de nǔlì, wǒmen zhōngyú kuài dào Tiāngōng Dàkǎo le!",
+        "meaning": "Trải qua nỗ lực qua 9 ngọn hải đăng, cuối cùng tụi mình cũng sắp tới Thiên Cung Đại Khảo rồi!"
+      }
+    }
+  ]
+}

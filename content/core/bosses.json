@@ -1,0 +1,100 @@
+{
+  "bosses": [
+    {
+      "id": "boss_macvien_hsk1",
+      "name": "Khảo Hạch Mặc Viên",
+      "hanziName": "墨園初試",
+      "rankLabel": "HSK 1 / TOCFL A1",
+      "description": "Trưởng Lão Nghiên Mực ra đề 8 câu tổng hợp chữ tượng hình. Đạt từ 65% trở lên (tối đa sai 3 câu) để nhận Chứng nhận Mặc Viên!",
+      "mapId": "macvien",
+      "guardianNpcId": "truong_lao",
+      "questionCount": 8,
+      "passPercent": 65,
+      "maxMistakes": 3,
+      "unlockConditions": [
+        {
+          "type": "words_mastered",
+          "count": 5
+        }
+      ],
+      "rewardExp": 60,
+      "certificateCode": "HSK1-MV"
+    },
+    {
+      "id": "boss_vandinh_thi_hoi",
+      "name": "Vân Đỉnh Thi Hội",
+      "hanziName": "雲頂詩會",
+      "rankLabel": "HSK 1+ / TOCFL A1+",
+      "description": "Thi Tiên Lý Bạch mở hội thi 12 câu trên mây. Đạt từ 70% trở lên (tối đa sai 5 câu) để nhận Chứng nhận Vân Đỉnh!",
+      "mapId": "vandinh",
+      "guardianNpcId": "ly_bach",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 5,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "vandinh"
+        },
+        {
+          "type": "min_stage",
+          "petId": "maclong",
+          "lv": 2
+        }
+      ],
+      "rewardExp": 100,
+      "certificateCode": "VD-TH"
+    },
+    {
+      "id": "boss_congvien_ban_danh",
+      "name": "Kỳ Thi Cống Viện · Ban Danh",
+      "hanziName": "貢院賜名試",
+      "rankLabel": "Đặc quyền: Đặt Tên Linh Thú",
+      "description": "Khảo thí tổng hợp 20 câu A1/HSK 1 (điền từ, đọc hội thoại, chọn chữ Hán, Pinyin) — 25 giây/câu thoải mái cho người mới. Đạt ≥ 65% để ĐẶT TÊN RIÊNG cho Linh Thú!",
+      "mapId": "congvien",
+      "guardianNpcId": "chu_khao",
+      "questionCount": 20,
+      "passPercent": 65,
+      "maxMistakes": 7,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "congvien"
+        }
+      ],
+      "rewardExp": 150,
+      "certificateCode": "CV-BD",
+      "timePerQuestionSec": 25
+    },
+    {
+      "id": "boss_vuot_the_gioi_w1",
+      "name": "Đại Khảo Vượt Thế Giới I (HSK 1 / A1)",
+      "hanziName": "破界大考 · 初級",
+      "rankLabel": "Ải Vượt Thế Giới I • Thi Vượt Cấp HSK 1 / TOCFL A1",
+      "description": "Bài thi chuẩn HSK 1 / TOCFL A1 gồm 35 câu rút từ kho 200 câu đồng bộ 100% Thế Giới I (18s/câu, tối đa sai 7 câu). Mở khóa từ mốc 50 từ để người có nền tảng thi vượt cấp sớm sang Thế Giới II (HSK 2 / A2)!",
+      "mapId": "macvien",
+      "guardianNpcId": "nabee",
+      "questionCount": 35,
+      "passPercent": 70,
+      "maxMistakes": 7,
+      "timePerQuestionSec": 18,
+      "unlockConditions": [
+        {
+          "type": "words_mastered",
+          "count": 50
+        }
+      ],
+      "rewardExp": 300,
+      "isWorldAscension": true,
+      "certificateCode": "W1-ASC",
+      "crest": "🌍",
+      "grantsFlags": [
+        "world1_cleared"
+      ],
+      "grantsCosmetics": [
+        "title_vuot_the_gioi_1",
+        "aura_pha_gioi_kim"
+      ]
+    }
+  ]
+}
