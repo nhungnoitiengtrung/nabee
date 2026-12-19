@@ -1,0 +1,1047 @@
+{
+  "fileId": "w5_khoapho",
+  "topic": "w5_khoapho",
+  "examTag": "HSK5",
+  "items": [
+    {
+      "id": "w5_kp_01",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "科普",
+      "simp": "科普",
+      "pinyin": "kēpǔ",
+      "zhuyin": "ㄎㄜ ㄆㄨˇ",
+      "meaning": "khoa học phổ thông, phổ biến kiến thức khoa học",
+      "hint": "Hán-Việt: Khoa Phổ • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khoa Phổ",
+        "register": "中性",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "好的科普文章能把深奧的物理現象講得通俗易懂。",
+        "simp": "好的科普文章能把深奥的物理现象讲得通俗易懂。",
+        "pinyin": "Hǎo de kēpǔ wénzhāng néng bǎ shēn'ào de wùlǐ xiànxiàng jiǎng de tōngsú-yìdǒng.",
+        "meaning": "Bài viết khoa học phổ thông hay có thể giảng hiện tượng vật lý sâu xa thật dễ hiểu."
+      }
+    },
+    {
+      "id": "w5_kp_02",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "樣本",
+      "simp": "样本",
+      "pinyin": "yàngběn",
+      "zhuyin": "ㄧㄤˋ ㄅㄣˇ",
+      "meaning": "mẫu nghiên cứu, tập mẫu khảo sát",
+      "hint": "Hán-Việt: Dạng Bản • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Dạng Bản",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "這項調查的樣本太小，不足以代表全體居民的意見。",
+        "simp": "这项调查的样本太小，不足以代表全体居民的意见。",
+        "pinyin": "Zhè xiàng diàochá de yàngběn tài xiǎo, bùzúyǐ dàibiǎo quántǐ jūmín de yìjiàn.",
+        "meaning": "Cỡ mẫu của cuộc khảo sát này quá nhỏ, không đủ đại diện cho ý kiến toàn bộ cư dân."
+      }
+    },
+    {
+      "id": "w5_kp_03",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "對照組",
+      "simp": "对照组",
+      "pinyin": "duìzhàozǔ",
+      "zhuyin": "ㄉㄨㄟˋ ㄓㄠˋ ㄗㄨˇ",
+      "meaning": "nhóm đối chứng trong thí nghiệm khoa học",
+      "hint": "Hán-Việt: Đối Chiếu Tổ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đối Chiếu Tổ",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "缺少對照組的實驗結果，很難確認新方法是否真的有效。",
+        "simp": "缺少对照组的实验结果，很难确认新方法是否真的有效。",
+        "pinyin": "Quēshǎo duìzhàozǔ de shíyàn jiéguǒ, hěnnán quèrèn xīn fāngfǎ shìfǒu zhēnde yǒuxiào.",
+        "meaning": "Kết quả thí nghiệm thiếu nhóm đối chứng rất khó xác nhận phương pháp mới có thực sự hiệu quả."
+      }
+    },
+    {
+      "id": "w5_kp_04",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "變數",
+      "simp": "变数",
+      "pinyin": "biànshù",
+      "zhuyin": "ㄅㄧㄢˋ ㄕㄨˋ",
+      "meaning": "biến số, yếu tố thay đổi ảnh hưởng kết quả",
+      "hint": "Hán-Việt: Biến Số • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Biến Số",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "設計實驗時，每次只應改變一個變數以利觀察。",
+        "simp": "设计实验时，每次只应改变一个变数以利观察。",
+        "pinyin": "Shèjì shíyàn shí, měicì zhǐ yīng gǎibiàn yīgè biànshù yǐlì guānchá.",
+        "meaning": "Khi thiết kế thí nghiệm, mỗi lần chỉ nên thay đổi một biến số để dễ quan sát."
+      }
+    },
+    {
+      "id": "w5_kp_05",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "誤差",
+      "simp": "误差",
+      "pinyin": "wùchā",
+      "zhuyin": "ㄨˋ ㄔㄚ",
+      "meaning": "sai số đo đạc hoặc ước lượng",
+      "hint": "Hán-Việt: Ngộ Sai • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ngộ Sai",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "任何精密儀器的測量數據都存在一定範圍內的誤差。",
+        "simp": "任何精密仪器的测量数据都存在一定范围内的误差。",
+        "pinyin": "Rènhé jīngmì yíqì de cèliáng shùjù dōu cúnzài yīdìng fànwéi nèi de wùchā.",
+        "meaning": "Số liệu đo của bất kỳ thiết bị tinh vi nào cũng tồn tại sai số trong một phạm vi nhất định."
+      }
+    },
+    {
+      "id": "w5_kp_06",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "偏差",
+      "simp": "偏差",
+      "pinyin": "piānchā",
+      "zhuyin": "ㄆㄧㄢ ㄔㄚ",
+      "meaning": "độ lệch, thiên lệch hệ thống trong mẫu/đánh giá",
+      "hint": "Hán-Việt: Thiên Sai • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thiên Sai",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "只在市中心抽樣會造成嚴重的統計偏差。",
+        "simp": "只在市中心抽样会造成严重的统计偏差。",
+        "pinyin": "Zhǐ zài shìzhōngxīn chōuyàng huì zàochéng yánzhòng de tǒngjì piānchā.",
+        "meaning": "Chỉ lấy mẫu ở trung tâm thành phố sẽ gây ra thiên lệch thống kê nghiêm trọng."
+      }
+    },
+    {
+      "id": "w5_kp_07",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "相關性",
+      "simp": "相关性",
+      "pinyin": "xiāngguānxìng",
+      "zhuyin": "ㄒㄧㄤ ㄍㄨㄢ ㄒㄧㄥˋ",
+      "meaning": "tính tương quan (hai đại lượng biến thiên cùng nhau)",
+      "hint": "Hán-Việt: Tương Quan Tính • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tương Quan Tính",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "兩項數據呈現高度相關性，但並不等於彼此有因果關係。",
+        "simp": "两项数据呈现高度相关性，但并不等于彼此有因果关系。",
+        "pinyin": "Liǎngxiàng shùjù chéngxiàn gāodù xiāngguānxìng, dàn bìng bù děngyú bǐcǐ yǒu yīnguǒ guānxì.",
+        "meaning": "Hai chuỗi số liệu có tương quan cao nhưng không đồng nghĩa có quan hệ nhân quả."
+      }
+    },
+    {
+      "id": "w5_kp_08",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "因果",
+      "simp": "因果",
+      "pinyin": "yīnguǒ",
+      "zhuyin": "ㄧㄣ ㄍㄨㄛˇ",
+      "meaning": "nhân quả (nguyên nhân trực tiếp dẫn đến kết quả)",
+      "hint": "Hán-Việt: Nhân Quả • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Nhân Quả",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "科學研究的核心在於透過實證釐清真正的因果關係。",
+        "simp": "科学研究的核心在于透过实证厘清真正的因果关系。",
+        "pinyin": "Kēxué yánjiū de héxīn zàiyú tòuguò shízhèng líqīng zhēnzhèng de yīnguǒ guānxì.",
+        "meaning": "Cốt lõi của nghiên cứu khoa học là dùng thực chứng làm rõ quan hệ nhân quả đích thực."
+      }
+    },
+    {
+      "id": "w5_kp_09",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "機率",
+      "simp": "机率",
+      "pinyin": "jīlǜ",
+      "zhuyin": "ㄐㄧ ㄌㄩˋ",
+      "meaning": "xác suất xảy ra của một sự kiện",
+      "hint": "Hán-Việt: Cơ Suất • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Cơ Suất",
+        "register": "中性",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "根據氣象模型推估，今晚海上起霧的機率高達八成。",
+        "simp": "根据气象模型推估，今晚海上起雾的机率高达八成。",
+        "pinyin": "Gēnjù qìxiàng móxíng tuīgū, jīnwǎn hǎishàng qǐwù de jīlǜ gāodá bāchéng.",
+        "meaning": "Theo mô hình khí tượng ước tính, xác suất biển nổi sương mù tối nay lên tới 80%."
+      }
+    },
+    {
+      "id": "w5_kp_10",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "統計",
+      "simp": "统计",
+      "pinyin": "tǒngjì",
+      "zhuyin": "ㄊㄨㄥˇ ㄐㄧˋ",
+      "meaning": "thống kê, tổng hợp phân tích số liệu",
+      "hint": "Hán-Việt: Thống Kê • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thống Kê",
+        "register": "中性",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "這份年度統計報告清楚呈現了各地氣候的變化。",
+        "simp": "这份年度统计报告清楚呈现了各地气候的变化。",
+        "pinyin": "Zhè fèn niándù tǒngjì bàogào qīngchu chéngxiàn le gèdì qìhòu de biànhuà.",
+        "meaning": "Báo cáo thống kê thường niên này trình bày rõ nét sự biến đổi khí hậu các vùng."
+      }
+    },
+    {
+      "id": "w5_kp_11",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "圖表",
+      "simp": "图表",
+      "pinyin": "túbiǎo",
+      "zhuyin": "ㄊㄨˊ ㄅㄧㄠˇ",
+      "meaning": "biểu đồ và bảng số liệu",
+      "hint": "Hán-Việt: Đồ Biểu • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đồ Biểu",
+        "register": "中性",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "檢視圖表時，要先留意縱軸刻度是否遭到書蟲動手腳。",
+        "simp": "检视图表时，要先留意纵轴刻度是否遭到书虫动手脚。",
+        "pinyin": "Jiǎnshì túbiǎo shí, yào xiān liúyì zòngzhóu kèdù shìfǒu zāodào shūchóng dòng shǒujiǎo.",
+        "meaning": "Khi xem biểu đồ, hãy chú ý trước xem thang chia trục tung có bị mọt sách chỉnh sửa không."
+      }
+    },
+    {
+      "id": "w5_kp_12",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "曲線",
+      "simp": "曲线",
+      "pinyin": "qūxiàn",
+      "zhuyin": "ㄑㄩ ㄒㄧㄢˋ",
+      "meaning": "đường cong biểu thị xu hướng trên đồ thị",
+      "hint": "Hán-Việt: Khúc Tuyến • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khúc Tuyến",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "從這條溫度曲線可以看出，午後氣溫迅速攀升。",
+        "simp": "从这条温度曲线可以看出，午后气温迅速攀升。",
+        "pinyin": "Cóng zhè tiáo wēndù qūxiàn kěyǐ kànchū, wǔhòu qìwēn xùnsù pānshēng.",
+        "meaning": "Nhìn đường cong nhiệt độ này có thể thấy nhiệt độ buổi chiều tăng vọt nhanh chóng."
+      }
+    },
+    {
+      "id": "w5_kp_13",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "比例",
+      "simp": "比例",
+      "pinyin": "bǐlì",
+      "zhuyin": "ㄅㄧˇ ㄌㄧˋ",
+      "meaning": "tỷ lệ, phần trăm tương quan giữa các thành phần",
+      "hint": "Hán-Việt: Tỷ Lệ • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tỷ Lệ",
+        "register": "中性",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "今年參與科普體驗的青少年比例比去年高出許多。",
+        "simp": "今年参与科普体验的青少年比例比去年高出许多。",
+        "pinyin": "Jīnnián cānyù kēpǔ tǐyàn de qīngshàonián bǐlì bǐ qùnián gāochū xǔduō.",
+        "meaning": "Tỷ lệ thanh thiếu niên tham gia trải nghiệm khoa phổ năm nay cao hơn năm ngoái nhiều."
+      }
+    },
+    {
+      "id": "w5_kp_14",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "平均值",
+      "simp": "平均值",
+      "pinyin": "píngjūnzhí",
+      "zhuyin": "ㄆㄧㄥˊ ㄐㄩㄣ ㄓˊ",
+      "meaning": "giá trị trung bình cộng",
+      "hint": "Hán-Việt: Bình Quân Trị • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bình Quân Trị",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "少數極端高值往往會把整組數據的平均值拉高。",
+        "simp": "少数极端高值往往会把整组数据的平均值拉高。",
+        "pinyin": "Shǎoshù jíduān gāozhí wǎngwǎng huì bǎ zhěngzǔ shùjù de píngjūnzhí lāgāo.",
+        "meaning": "Một vài giá trị cực đại thường kéo giá trị trung bình của cả tập dữ liệu lên cao."
+      }
+    },
+    {
+      "id": "w5_kp_15",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "中位數",
+      "simp": "中位数",
+      "pinyin": "zhōngwèishù",
+      "zhuyin": "ㄓㄨㄥ ㄨㄟˋ ㄕㄨˋ",
+      "meaning": "số trung vị (giá trị nằm giữa khi sắp thứ tự)",
+      "hint": "Hán-Việt: Trung Vị Số • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Trung Vị Số",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "分析薪資分布時，中位數通常比平均值更具參考價值。",
+        "simp": "分析薪资分布时，中位数通常比平均值更具参考价值。",
+        "pinyin": "Fēnxī xīnzī fēnbù shí, zhōngwèishù tōngcháng bǐ píngjūnzhí gèngjù cānkǎo jiàzhí.",
+        "meaning": "Khi phân tích phân bố thu nhập, số trung vị thường đáng tham khảo hơn trung bình cộng."
+      }
+    },
+    {
+      "id": "w5_kp_16",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "峰值",
+      "simp": "峰值",
+      "pinyin": "fēngzhí",
+      "zhuyin": "ㄈㄥ ㄓˊ",
+      "meaning": "giá trị đỉnh, mức cao nhất đạt được",
+      "hint": "Hán-Việt: Phong Trị • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Phong Trị",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "夏季用電量在下午兩點左右達到全天峰值。",
+        "simp": "夏季用电量在下午两点左右达到全天峰值。",
+        "pinyin": "Xiàjì yòngdiànliàng zài xiàwǔ liǎngdiǎn zuǒyòu dádào quántiān fēngzhí.",
+        "meaning": "Lượng điện tiêu thụ mùa hè chạm đỉnh trong ngày vào khoảng hai giờ chiều."
+      }
+    },
+    {
+      "id": "w5_kp_17",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "驟降",
+      "simp": "骤降",
+      "pinyin": "zhòujiàng",
+      "zhuyin": "ㄓㄡˋ ㄐㄧㄤˋ",
+      "meaning": "giảm đột ngột, tụt dốc mạnh",
+      "hint": "Hán-Việt: Sậu Giáng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Sậu Giáng",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "寒流來襲後，高山氣象站測得的氣溫在一夜之間驟降。",
+        "simp": "寒流来袭后，高山气象站测得的气温在一夜之间骤降。",
+        "pinyin": "Hánliú láixí hòu, gāoshān qìxiàngzhàn cèdé de qìwēn zài yīyè zhījiān zhòujiàng.",
+        "meaning": "Sau đợt không khí lạnh, nhiệt độ đo tại trạm núi cao giảm đột ngột chỉ sau một đêm."
+      }
+    },
+    {
+      "id": "w5_kp_18",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "攀升",
+      "simp": "攀升",
+      "pinyin": "pānshēng",
+      "zhuyin": "ㄆㄢ ㄕㄥ",
+      "meaning": "tăng vọt, leo thang liên tục",
+      "hint": "Hán-Việt: Phàn Thăng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Phàn Thăng",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "隨著觀測技術進步，新發現的行星數量節節攀升。",
+        "simp": "随着观测技术进步，新发现的行星数量节节攀升。",
+        "pinyin": "Suízhe guāncè jìshù jìnbù, xīn fāxiàn de xíngxīng shùliàng jiéjié pānshēng.",
+        "meaning": "Nhờ công nghệ quan trắc tiến bộ, số hành tinh mới được phát hiện tăng vọt liên tục."
+      }
+    },
+    {
+      "id": "w5_kp_19",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "波動",
+      "simp": "波动",
+      "pinyin": "bōdòng",
+      "zhuyin": "ㄅㄛ ㄉㄨㄥˋ",
+      "meaning": "dao động lên xuống, biến động",
+      "hint": "Hán-Việt: Ba Động • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ba Động",
+        "register": "中性",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "這段時期的潮汐高度出現了規律性的上下波動。",
+        "simp": "这段时期的潮汐高度出现了规律性的上下波动。",
+        "pinyin": "Zhè duàn shíqī de cháoxī gāodù chūxiàn le guīlǜxìng de shàngxià bōdòng.",
+        "meaning": "Mực nước thủy triều giai đoạn này xuất hiện dao động lên xuống có quy luật."
+      }
+    },
+    {
+      "id": "w5_kp_20",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "趨緩",
+      "simp": "趋缓",
+      "pinyin": "qūhuǎn",
+      "zhuyin": "ㄑㄩ ㄏㄨㄢˇ",
+      "meaning": "chậm lại, dịu bớt đà tăng hoặc giảm",
+      "hint": "Hán-Việt: Xu Hoãn • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Xu Hoãn",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "採取節能措施半年後，碳排放的增長速度明顯趨緩。",
+        "simp": "采取节能措施半年后，碳排放的增长速度明显趋缓。",
+        "pinyin": "Cǎiqǔ jiénéng cuòshī bànnián hòu, tànpáifàng de zēngzhǎng sùdù míngxiǎn qūhuǎn.",
+        "meaning": "Sau nửa năm áp dụng biện pháp tiết kiệm năng lượng, tốc độ tăng phát thải dịu hẳn lại."
+      }
+    },
+    {
+      "id": "w5_kp_21",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "假說",
+      "simp": "假说",
+      "pinyin": "jiǎshuō",
+      "zhuyin": "ㄐㄧㄚˇ ㄕㄨㄛ",
+      "meaning": "giả thuyết khoa học cần được kiểm chứng",
+      "hint": "Hán-Việt: Giả Thuyết • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Giả Thuyết",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "提出大膽假說之後，還必須經過反覆實驗來檢驗。",
+        "simp": "提出大胆假说之后，还必须经过反复实验来检验。",
+        "pinyin": "Tíchū dàdǎn jiǎshuō zhīhòu, hái bìxū jīngguò fǎnfù shíyàn lái jiǎnyàn.",
+        "meaning": "Sau khi đề xuất giả thuyết táo bạo, vẫn phải trải qua thực nghiệm lặp lại để kiểm chứng."
+      }
+    },
+    {
+      "id": "w5_kp_22",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "驗證",
+      "simp": "验证",
+      "pinyin": "yànzhèng",
+      "zhuyin": "ㄧㄢˋ ㄓㄥˋ",
+      "meaning": "kiểm chứng, xác thực bằng thực nghiệm",
+      "hint": "Hán-Việt: Nghiệm Chứng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Nghiệm Chứng",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "科學家透過三次獨立測試，終於成功驗證了這項理論。",
+        "simp": "科学家透过三次独立测试，终于成功验证了这项理论。",
+        "pinyin": "Kēxuéjiā tòuguò sāncì dúlì cèshì, zhōngyú chénggōng yànzhèng le zhè xiàng lǐlùn.",
+        "meaning": "Các nhà khoa học qua ba lần thử nghiệm độc lập cuối cùng đã kiểm chứng thành công lý thuyết này."
+      }
+    },
+    {
+      "id": "w5_kp_23",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "實證",
+      "simp": "实证",
+      "pinyin": "shízhèng",
+      "zhuyin": "ㄕˊ ㄓㄥˋ",
+      "meaning": "thực chứng, chứng minh dựa trên dữ liệu thực tế",
+      "hint": "Hán-Việt: Thực Chứng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thực Chứng",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "沈括在《夢溪筆談》中留下了許多珍貴的實證紀錄。",
+        "simp": "沈括在《梦溪笔谈》中留下了许多珍贵的实证纪录。",
+        "pinyin": "Shěn Kuò zài 《Mèngxī Bǐtán》 zhōng liúxià le xǔduō zhēnguì de shízhèng jìlù.",
+        "meaning": "Thẩm Quát đã lưu lại nhiều ghi chép thực chứng quý giá trong Mộng Khê Bút Đàm."
+      }
+    },
+    {
+      "id": "w5_kp_24",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "觀測",
+      "simp": "观测",
+      "pinyin": "guāncè",
+      "zhuyin": "ㄍㄨㄢ ㄘㄜˋ",
+      "meaning": "quan trắc, quan sát và đo đạc khoa học",
+      "hint": "Hán-Việt: Quan Trắc • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Quan Trắc",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "天文台每天定時觀測星象並記錄天體運行的位置。",
+        "simp": "天文台每天定时观测星象并记录天体运行的位置。",
+        "pinyin": "Tiānwéntái měitiān dìngshí guāncè xīngxiàng bìng jìlù tiāntǐ yùnxíng de wèizhì.",
+        "meaning": "Đài thiên văn mỗi ngày quan trắc tinh tượng đúng giờ và ghi lại vị trí các thiên thể."
+      }
+    },
+    {
+      "id": "w5_kp_25",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "儀器",
+      "simp": "仪器",
+      "pinyin": "yíqì",
+      "zhuyin": "ㄧˊ ㄑㄧˋ",
+      "meaning": "thiết bị, dụng cụ đo đạc khoa học",
+      "hint": "Hán-Việt: Nghi Khí • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Nghi Khí",
+        "register": "中性",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "渾天儀是古代用來測量天體座標的精密天文儀器。",
+        "simp": "浑天仪是古代用来测量天体坐标的精密天文仪器。",
+        "pinyin": "Húntiānyí shì gǔdài yònglái cèliáng tiāntǐ zuòbiāo de jīngmì tiānwén yíqì.",
+        "meaning": "Hỗn thiên nghi là thiết bị thiên văn tinh xảo thời cổ dùng đo tọa độ thiên thể."
+      }
+    },
+    {
+      "id": "w5_kp_26",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "精度",
+      "simp": "精度",
+      "pinyin": "jīngdù",
+      "zhuyin": "ㄐㄧㄥ ㄉㄨˋ",
+      "meaning": "độ chính xác của phép đo hoặc thiết bị",
+      "hint": "Hán-Việt: Tinh Độ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tinh Độ",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "重新校準羅盤刻度後，航向測量的精度大幅提升。",
+        "simp": "重新校准罗盘刻度后，航向测量的精度大幅提升。",
+        "pinyin": "Chóngxīn jiàozhǔn luópán kèdù hòu, hángxiàng cèliáng de jīngdù dàfú tíshēng.",
+        "meaning": "Sau khi hiệu chuẩn lại vạch chia la bàn, độ chính xác đo hướng đi tăng lên vượt bậc."
+      }
+    },
+    {
+      "id": "w5_kp_27",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "指標",
+      "simp": "指标",
+      "pinyin": "zhǐbiāo",
+      "zhuyin": "ㄓˇ ㄅㄧㄠ",
+      "meaning": "chỉ tiêu, chỉ số đánh giá định lượng",
+      "hint": "Hán-Việt: Chỉ Tiêu • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Chỉ Tiêu",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "空氣品質指數是衡量城市環境健康的重要指標。",
+        "simp": "空气品质指数是衡量城市环境健康的重要指标。",
+        "pinyin": "Kōngqì pǐnzhì zhǐshù shì héngliáng chéngshì huánjìng jiànkāng de zhòngyào zhǐbiāo.",
+        "meaning": "Chỉ số chất lượng không khí là chỉ tiêu quan trọng đánh giá sức khỏe môi trường đô thị."
+      }
+    },
+    {
+      "id": "w5_kp_28",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "門檻",
+      "simp": "门槛",
+      "pinyin": "ménkǎn",
+      "zhuyin": "ㄇㄣˊ ㄎㄢˇ",
+      "meaning": "ngưỡng tiêu chuẩn, mức sàn cần vượt qua",
+      "hint": "Hán-Việt: Môn Khảm • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Môn Khảm",
+        "register": "中性",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "這項實驗的誤差必須控制在規定門檻以下才算合格。",
+        "simp": "这项实验的误差必须控制在规定门槛以下才算合格。",
+        "pinyin": "Zhè xiàng shíyàn de wùchā bìxū kòngzhì zài guīdìng ménkǎn yǐxià cái suàn hégé.",
+        "meaning": "Sai số của thí nghiệm này phải giữ dưới ngưỡng quy định mới đạt tiêu chuẩn."
+      }
+    },
+    {
+      "id": "w5_kp_29",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "參數",
+      "simp": "参数",
+      "pinyin": "cānshù",
+      "zhuyin": "ㄘㄢ ㄕㄨˋ",
+      "meaning": "tham số kỹ thuật hoặc mô hình",
+      "hint": "Hán-Việt: Tham Số • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tham Số",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "只要調整模型中的風速參數，預測結果就會隨之改變。",
+        "simp": "只要调整模型中的风速参数，预测结果就会随之改变。",
+        "pinyin": "Zhǐyào tiáozhěng móxíng zhōng de fēngsù cānshù, yùcè jiéguǒ jiù huì suízhī gǎibiàn.",
+        "meaning": "Chỉ cần điều chỉnh tham số tốc độ gió trong mô hình, kết quả dự báo sẽ thay đổi theo."
+      }
+    },
+    {
+      "id": "w5_kp_30",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "模型",
+      "simp": "模型",
+      "pinyin": "móxíng",
+      "zhuyin": "ㄇㄛˊ ㄒㄧㄥˊ",
+      "meaning": "mô hình toán học/khoa học hoặc mô hình thu nhỏ",
+      "hint": "Hán-Việt: Mô Hình • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Mô Hình",
+        "register": "中性",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "學者建立了一套洋流模型，用來模擬船隊的航行路線。",
+        "simp": "学者建立了一套洋流模型，用来模拟船队的航行路线。",
+        "pinyin": "Xuézhě jiànlì le yītào yángliú móxíng, yònglái mónǐ chuánduì de hángxíng lùxiàn.",
+        "meaning": "Các học giả xây dựng mô hình hải lưu dùng để mô phỏng hải trình của đoàn thuyền."
+      }
+    },
+    {
+      "id": "w5_kp_31",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "模擬",
+      "simp": "模拟",
+      "pinyin": "mónǐ",
+      "zhuyin": "ㄇㄛˊ ㄋㄧˇ",
+      "meaning": "mô phỏng tình huống thực tế trên mô hình",
+      "hint": "Hán-Việt: Mô Nghĩ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Mô Nghĩ",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "透過反覆模擬不同天氣條件，我們找出了最安全的航道。",
+        "simp": "透过反复模拟不同天气条件，我们找出了最安全的航道。",
+        "pinyin": "Tòuguò fǎnfù mónǐ bùtóng tiānqì tiáojiàn, wǒmen zhǎochū le zuì ānquán de hángdào.",
+        "meaning": "Nhờ lặp đi lặp lại việc mô phỏng các điều kiện thời tiết, ta tìm ra tuyến biển an toàn nhất."
+      }
+    },
+    {
+      "id": "w5_kp_32",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "量化",
+      "simp": "量化",
+      "pinyin": "liànghuà",
+      "zhuyin": "ㄌㄧㄤˋ ㄏㄨㄚˋ",
+      "meaning": "định lượng hóa, chuyển thành con số đo được",
+      "hint": "Hán-Việt: Lượng Hóa • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Lượng Hóa",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "把主觀感受轉化為可量化的分數，能讓比較更加客觀。",
+        "simp": "把主观感受转化为可量化的分数，能让比较更加客观。",
+        "pinyin": "Bǎ zhǔguān gǎnshòu zhuǎnhuà wéi kě liànghuà de fēnshù, néng ràng bǐjiào gèngjiā kèguān.",
+        "meaning": "Chuyển cảm nhận chủ quan thành điểm số có thể định lượng giúp so sánh khách quan hơn."
+      }
+    },
+    {
+      "id": "w5_kp_33",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "抽樣",
+      "simp": "抽样",
+      "pinyin": "chōuyàng",
+      "zhuyin": "ㄔㄡ ㄧㄤˋ",
+      "meaning": "lấy mẫu ngẫu nhiên để khảo sát",
+      "hint": "Hán-Việt: Trừu Dạng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Trừu Dạng",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "為了避免偏差，研究團隊採用了全島隨機抽樣的方式。",
+        "simp": "为了避免偏差，研究团队采用了全岛随机抽样的方式。",
+        "pinyin": "Wèile bìmiǎn piānchā, yánjiū tuánduì cǎiyòng le quándǎo suíjī chōuyàng de fāngshì.",
+        "meaning": "Để tránh thiên lệch, nhóm nghiên cứu áp dụng phương thức lấy mẫu ngẫu nhiên toàn đảo."
+      }
+    },
+    {
+      "id": "w5_kp_34",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "隨機",
+      "simp": "随机",
+      "pinyin": "suíjī",
+      "zhuyin": "ㄙㄨㄟˊ ㄐㄧ",
+      "meaning": "ngẫu nhiên, không sắp đặt trước",
+      "hint": "Hán-Việt: Tùy Cơ • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tùy Cơ",
+        "register": "中性",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "系統會隨機挑選測試對象，以確保實驗過程公平公正。",
+        "simp": "系统会随机挑选测试对象，以确保实验过程公平公正。",
+        "pinyin": "Xìtǒng huì suíjī tiāoxuǎn cèshì duìxiàng, yǐ quèbǎo shíyàn guòchéng gōngpíng gōngzhèng.",
+        "meaning": "Hệ thống chọn ngẫu nhiên đối tượng thử nghiệm để đảm bảo quá trình công bằng khách quan."
+      }
+    },
+    {
+      "id": "w5_kp_35",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "規律",
+      "simp": "规律",
+      "pinyin": "guīlǜ",
+      "zhuyin": "ㄍㄨㄟ ㄌㄩˋ",
+      "meaning": "quy luật tự nhiên lặp lại ổn định",
+      "hint": "Hán-Việt: Quy Luật • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Quy Luật",
+        "register": "中性",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "經過長年觀察，古人掌握了四季交替與節氣的規律。",
+        "simp": "经过长年观察，古人掌握了四季交替与节气的规律。",
+        "pinyin": "Jīngguò chángnián guānchá, gǔrén zhǎngwò le sìjì jiāotì yǔ jiéqì de guīlǜ.",
+        "meaning": "Qua nhiều năm quan sát, người xưa nắm bắt được quy luật chuyển mùa và tiết khí."
+      }
+    },
+    {
+      "id": "w5_kp_36",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "機制",
+      "simp": "机制",
+      "pinyin": "jīzhì",
+      "zhuyin": "ㄐㄧ ㄓˋ",
+      "meaning": "cơ chế vận hành bên trong của hiện tượng/hệ thống",
+      "hint": "Hán-Việt: Cơ Chế • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Cơ Chế",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "唯有理解背後的運作機制，才不會被表面數字所迷惑。",
+        "simp": "唯有理解背后的运作机制，才不会被表面数字所迷惑。",
+        "pinyin": "Wéiyǒu lǐjiě bèihòu de yùnzuò jīzhì, cái bùhuì bèi biǎomiàn shùzì suǒ míhuò.",
+        "meaning": "Chỉ khi hiểu cơ chế vận hành đằng sau mới không bị những con số bề ngoài đánh lừa."
+      }
+    },
+    {
+      "id": "w5_kp_37",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "原理",
+      "simp": "原理",
+      "pinyin": "yuánlǐ",
+      "zhuyin": "ㄩㄢˊ ㄌㄧˇ",
+      "meaning": "nguyên lý khoa học căn bản",
+      "hint": "Hán-Việt: Nguyên Lý • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Nguyên Lý",
+        "register": "中性",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "這本小冊子用生活例子解釋了光的折射原理。",
+        "simp": "这本小册子用生活例子解释了光的折射原理。",
+        "pinyin": "Zhè běn xiǎocèzi yòng shēnghuó lìzi jiěshì le guāng de zhéshè yuánlǐ.",
+        "meaning": "Cuốn sách nhỏ này dùng ví dụ đời thường giải thích nguyên lý khúc xạ ánh sáng."
+      }
+    },
+    {
+      "id": "w5_kp_38",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "磁場",
+      "simp": "磁场",
+      "pinyin": "cíchǎng",
+      "zhuyin": "ㄘˊ ㄔㄤˇ",
+      "meaning": "từ trường (như từ trường Trái Đất làm quay kim la bàn)",
+      "hint": "Hán-Việt: Từ Trường • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Từ Trường",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "沈括最早記載了指南針受地球磁場影響而產生的磁偏角。",
+        "simp": "沈括最早记载了指南针受地球磁场影响而产生的磁偏角。",
+        "pinyin": "Shěn Kuò zuìzǎo jìzǎi le zhǐnánzhēn shòu dìqiú cíchǎng yǐngxiǎng ér chǎnshēng de cípiānjiǎo.",
+        "meaning": "Thẩm Quát là người đầu tiên ghi chép độ lệch từ của la bàn dưới tác động từ trường Trái Đất."
+      }
+    },
+    {
+      "id": "w5_kp_39",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "折射",
+      "simp": "折射",
+      "pinyin": "zhéshè",
+      "zhuyin": "ㄓㄜˊ ㄕㄜˋ",
+      "meaning": "sự khúc xạ ánh sáng qua lăng kính/nước",
+      "hint": "Hán-Việt: Chiết Xạ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Chiết Xạ",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "陽光穿過水晶稜鏡發生折射，在石板上投出七色彩虹。",
+        "simp": "阳光穿过水晶棱镜发生折射，在石板上投出七色彩虹。",
+        "pinyin": "Yángguāng chuānguò shuǐjīng léngjìng fāshēng zhéshè, zài shíbǎn shàng tóuchū qīsè cǎihóng.",
+        "meaning": "Ánh nắng xuyên qua lăng kính pha lê bị khúc xạ, chiếu cầu vồng bảy sắc lên nền đá."
+      }
+    },
+    {
+      "id": "w5_kp_40",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "週期",
+      "simp": "周期",
+      "pinyin": "zhōuqī",
+      "zhuyin": "ㄓㄡ ㄑㄧ",
+      "meaning": "chu kỳ lặp lại đều đặn theo thời gian",
+      "hint": "Hán-Việt: Chu Kỳ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Chu Kỳ",
+        "register": "書面語",
+        "topic": "w5_khoapho"
+      },
+      "example": {
+        "trad": "月亮的盈虧變化有著穩定且可預測的時間週期。",
+        "simp": "月亮的盈亏变化有着稳定且可预测的时间周期。",
+        "pinyin": "Yuèliàng de yíngkuī biànhuà yǒuzhe wěndìng qiě kě yùcè de shíjiān zhōuqī.",
+        "meaning": "Sự tròn khuyết của mặt trăng tuân theo một chu kỳ thời gian ổn định và dự đoán được."
+      }
+    }
+  ]
+}

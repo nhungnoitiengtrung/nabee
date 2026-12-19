@@ -1,0 +1,261 @@
+{
+  "title": "📚 Bản Đồ Bách Gia Thư Hải",
+  "defaultMapId": "w5_dothu",
+  "maps": {
+    "w5_dothu": {
+      "name": "⚓ Độ Thư Cảng (渡書港)",
+      "subtitle": "Cửa ngõ Bách Gia Thư Hải • Đọc lướt, Đọc tìm & Phân biệt văn phong 書面語 (HSK 5 / C1)",
+      "bg": "content/world5/assets/maps/w5_dothu.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w5_dothu": 1.0
+      },
+      "portals": [
+        {
+          "label": "🏮 Tới Thi Đảo (Map 2)",
+          "x": 88,
+          "y": 86,
+          "targetMap": "w5_thidao"
+        }
+      ],
+      "lighthouse": {
+        "index": 1,
+        "masteryPct": 70,
+        "chapterId": "w5_ch64",
+        "challengeNpcId": "w5_thuyentruong"
+      },
+      "eventTags": [
+        "seabook_harbor"
+      ]
+    },
+    "w5_thidao": {
+      "name": "🏮 Thi Đảo (詩島)",
+      "subtitle": "Thơ Đường & Thi Tiên Lý Bạch • Ý tượng, Vần điệu & Ý ngoài lời (HSK 5 / C1)",
+      "bg": "content/world5/assets/maps/w5_thidao.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w5_thidao": 1.0
+      },
+      "portals": [
+        {
+          "label": "⚓ Về Độ Thư Cảng (Map 1)",
+          "x": 12,
+          "y": 86,
+          "targetMap": "w5_dothu"
+        },
+        {
+          "label": "📜 Tới Sử Đảo (Map 3)",
+          "x": 88,
+          "y": 86,
+          "targetMap": "w5_sudao"
+        }
+      ],
+      "lighthouse": {
+        "index": 2,
+        "masteryPct": 70,
+        "chapterId": "w5_ch65",
+        "challengeNpcId": "w5_lybach"
+      },
+      "eventTags": [
+        "seabook_poetry"
+      ]
+    },
+    "w5_sudao": {
+      "name": "📜 Sử Đảo (史島)",
+      "subtitle": "Thái Sử Công Tư Mã Thiên • Văn tự sự lịch sử & Tách Sự Kiện khỏi Lời Bình (HSK 5 / C1)",
+      "bg": "content/world5/assets/maps/w5_sudao.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w5_sudao": 1.0
+      },
+      "portals": [
+        {
+          "label": "🏮 Về Thi Đảo (Map 2)",
+          "x": 12,
+          "y": 86,
+          "targetMap": "w5_thidao"
+        },
+        {
+          "label": "🏛️ Tới Bách Gia Đảo (Map 4)",
+          "x": 88,
+          "y": 86,
+          "targetMap": "w5_bachgia"
+        }
+      ],
+      "lighthouse": {
+        "index": 3,
+        "masteryPct": 70,
+        "chapterId": "w5_ch66",
+        "challengeNpcId": "w5_tumathien"
+      },
+      "eventTags": [
+        "seabook_history"
+      ]
+    },
+    "w5_bachgia": {
+      "name": "🏛️ Bách Gia Đảo (百家島)",
+      "subtitle": "Triết gia Trang Tử • Giấc Mộng Hồ Điệp, Ẩn Dụ & Lập Luận Cổ (HSK 5 / C1)",
+      "bg": "content/world5/assets/maps/w5_bachgia.webp",
+      "fxPreset": "w2_petals",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w5_bachgia": 1.0
+      },
+      "portals": [
+        {
+          "label": "📜 Về Sử Đảo (Map 3)",
+          "x": 12,
+          "y": 86,
+          "targetMap": "w5_sudao"
+        },
+        {
+          "label": "⚔️ Tới Thành Ngữ Lôi Đài (Map 5)",
+          "x": 88,
+          "y": 86,
+          "targetMap": "w5_loidai"
+        }
+      ],
+      "lighthouse": {
+        "index": 4,
+        "masteryPct": 70,
+        "chapterId": "w5_ch67",
+        "challengeNpcId": "w5_trangtu"
+      },
+      "eventTags": [
+        "seabook_philosophy"
+      ]
+    },
+    "w5_loidai": {
+      "name": "⚔️ Thành Ngữ Lôi Đài (成語擂台)",
+      "subtitle": "Ma Tôn Thành Ngữ Hoàn Lương • 40 Thành Ngữ HSK 5 & Boss 1 Nối Thành Ngữ (chengyu_chain)",
+      "bg": "content/world5/assets/maps/w5_loidai.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w5_loidai": 1.0
+      },
+      "portals": [
+        {
+          "label": "🏛️ Về Bách Gia Đảo (Map 4)",
+          "x": 12,
+          "y": 86,
+          "targetMap": "w5_bachgia"
+        },
+        {
+          "label": "🎭 Tới Hí Khúc Đảo (Map 6)",
+          "x": 88,
+          "y": 86,
+          "targetMap": "w5_hikhuc"
+        }
+      ],
+      "lighthouse": {
+        "index": 5,
+        "masteryPct": 70,
+        "chapterId": "w5_ch68",
+        "challengeNpcId": "w5_maton"
+      },
+      "eventTags": [
+        "seabook_chengyu_arena",
+        "w5_boss1"
+      ]
+    },
+    "w5_hikhuc": {
+      "name": "🎭 Hí Khúc Đảo (戲曲島)",
+      "subtitle": "Ban Chủ Quan Hán Khanh • Vở Kịch Thiếu Một Vai, Thoại Kịch & Ngữ Khí (HSK 5 / C1)",
+      "bg": "content/world5/assets/maps/w5_hikhuc.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w5_hikhuc": 1.0
+      },
+      "portals": [
+        {
+          "label": "⚔️ Về Thành Ngữ Lôi Đài (Map 5)",
+          "x": 12,
+          "y": 86,
+          "targetMap": "w5_loidai"
+        },
+        {
+          "label": "🔬 Tới Khoa Phổ Đảo (Map 7)",
+          "x": 88,
+          "y": 86,
+          "targetMap": "w5_khoapho"
+        }
+      ],
+      "lighthouse": {
+        "index": 6,
+        "masteryPct": 70,
+        "chapterId": "w5_ch69",
+        "challengeNpcId": "w5_banzhu"
+      },
+      "eventTags": [
+        "seabook_opera"
+      ]
+    },
+    "w5_khoapho": {
+      "name": "🔬 Khoa Phổ Đảo (科普島)",
+      "subtitle": "Đại Học Sĩ Thẩm Quát • Con Số Không Biết Nói, Biểu Đồ & Tách Nhân Quả (HSK 5 / C1)",
+      "bg": "content/world5/assets/maps/w5_khoapho.webp",
+      "fxPreset": "w2_petals",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w5_khoapho": 1.0
+      },
+      "portals": [
+        {
+          "label": "🎭 Về Hí Khúc Đảo (Map 6)",
+          "x": 12,
+          "y": 86,
+          "targetMap": "w5_hikhuc"
+        }
+      ],
+      "lighthouse": {
+        "index": 7,
+        "masteryPct": 70,
+        "chapterId": "w5_ch70",
+        "challengeNpcId": "w5_thamquat"
+      },
+      "eventTags": [
+        "seabook_science"
+      ]
+    }
+  }
+}

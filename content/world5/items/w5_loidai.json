@@ -1,0 +1,1047 @@
+{
+  "fileId": "w5_loidai",
+  "topic": "w5_loidai",
+  "examTag": "HSK5",
+  "items": [
+    {
+      "id": "w5_ld_01",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "成語接龍",
+      "simp": "成语接龙",
+      "pinyin": "chéngyǔ jiēlóng",
+      "zhuyin": "ㄔㄥˊ ㄩˇ ㄐㄧㄝ ㄌㄨㄥˊ",
+      "meaning": "trò chơi nối thành ngữ (đầu nối đuôi)",
+      "hint": "Hán-Việt: Thành Ngữ Tiếp Long • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thành Ngữ Tiếp Long",
+        "register": "中性",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "魔尊在擂台上擺開陣勢，邀大家挑戰二十回合的成語接龍。",
+        "simp": "魔尊在擂台上摆开阵势，邀大家挑战二十回合的成语接龙。",
+        "pinyin": "Mózūn zài lèitái shàng bǎikāi zhènshì, yāo dàjiā tiǎozhàn èrshí huíhé de chéngyǔ jiēlóng.",
+        "meaning": "Ma Tôn bày trận trên lôi đài, mời mọi người thách đấu hai mươi lượt nối thành ngữ."
+      }
+    },
+    {
+      "id": "w5_ld_02",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "改邪歸正",
+      "simp": "改邪归正",
+      "pinyin": "gǎixié-guīzhèng",
+      "zhuyin": "ㄍㄞˇ ㄒㄧㄝˊ ㄍㄨㄟ ㄓㄥˋ",
+      "meaning": "cải tà quy chính, hoàn lương làm người tốt",
+      "hint": "Hán-Việt: Cải Tà Quy Chính • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Cải Tà Quy Chính",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "昔日的成語魔尊如今已改邪歸正，成為守護典故的擂台主。",
+        "simp": "昔日的成语魔尊如今已改邪归正，成为守护典故的擂台主。",
+        "pinyin": "Xīrì de Chéngyǔ Mózūn rújīn yǐ gǎixié-guīzhèng, chéngwéi shǒuhù diǎngù de lèitáizhǔ.",
+        "meaning": "Ma Tôn Thành Ngữ thuở nào nay đã hoàn lương, trở thành chủ lôi đài bảo vệ điển cố."
+      }
+    },
+    {
+      "id": "w5_ld_03",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "一舉兩得",
+      "simp": "一举两得",
+      "pinyin": "yījǔ-liǎngdé",
+      "zhuyin": "ㄧ ㄐㄩˇ ㄌㄧㄤˇ ㄉㄜˊ",
+      "meaning": "nhất cử lưỡng tiện, một công đôi việc",
+      "hint": "Hán-Việt: Nhất Cử Lưỡng Đắc • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Nhất Cử Lưỡng Đắc",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "邊玩成語接龍邊記漢越音，真是一舉兩得的好方法。",
+        "simp": "边玩成语接龙边记汉越音，真是一举两得的好方法。",
+        "pinyin": "Biān wán chéngyǔ jiēlóng biān jì Hàn-Yuèyīn, zhēnshì yījǔ-liǎngdé de hǎo fāngfǎ.",
+        "meaning": "Vừa chơi nối thành ngữ vừa nhớ âm Hán-Việt, đúng là một công đôi việc."
+      }
+    },
+    {
+      "id": "w5_ld_04",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "得心應手",
+      "simp": "得心应手",
+      "pinyin": "déxīn-yìngshǒu",
+      "zhuyin": "ㄉㄜˊ ㄒㄧㄣ ㄧㄥˋ ㄕㄡˇ",
+      "meaning": "thuận buồm xuôi gió, làm gì cũng thành thạo trơn tru",
+      "hint": "Hán-Việt: Đắc Tâm Ứng Thủ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đắc Tâm Ứng Thủ",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "熟練掌握四十個成語後，寫作文自然得心應手。",
+        "simp": "熟练掌握四十个成语后，写作文自然得心应手。",
+        "pinyin": "Shúliàn zhǎngwò sìshí gè chéngyǔ hòu, xiě zuòwén zìrán déxīn-yìngshǒu.",
+        "meaning": "Sau khi thành thạo bốn mươi thành ngữ, viết văn tự nhiên trơn tru thuần thục."
+      }
+    },
+    {
+      "id": "w5_ld_05",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "手舞足蹈",
+      "simp": "手舞足蹈",
+      "pinyin": "shǒuwǔ-zúdǎo",
+      "zhuyin": "ㄕㄡˇ ㄨˇ ㄗㄨˊ ㄉㄠˇ",
+      "meaning": "múa tay múa chân, vui mừng khôn xiết",
+      "hint": "Hán-Việt: Thủ Vũ Túc Đạo • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thủ Vũ Túc Đạo",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "打贏第一場接龍賽，鼓童高興得手舞足蹈。",
+        "simp": "打赢第一场接龙赛，鼓童高兴得手舞足蹈。",
+        "pinyin": "Dǎyíng dìyī chǎng jiēlóngsài, gǔtóng gāoxìng de shǒuwǔ-zúdǎo.",
+        "meaning": "Thắng trận nối thành ngữ đầu tiên, Tiểu Trống Đài mừng rỡ múa tay múa chân."
+      }
+    },
+    {
+      "id": "w5_ld_06",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "畫蛇添足",
+      "simp": "画蛇添足",
+      "pinyin": "huàshé-tiānzú",
+      "zhuyin": "ㄏㄨㄚˋ ㄕㄜˊ ㄊㄧㄢ ㄗㄨˊ",
+      "meaning": "vẽ rắn thêm chân, làm thừa thãi phản tác dụng",
+      "hint": "Hán-Việt: Họa Xà Thiêm Túc • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Họa Xà Thiêm Túc",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "文章結尾原本十分精煉，再多加解釋反而畫蛇添足。",
+        "simp": "文章结尾原本十分精炼，再多加解释反而画蛇添足。",
+        "pinyin": "Wénzhāng jiéwěi yuánběn shífēn jīngliàn, zài duōjiā jiěshì fǎn'ér huàshé-tiānzú.",
+        "meaning": "Đoạn kết vốn rất cô đọng, giải thích thêm lại thành vẽ rắn thêm chân."
+      }
+    },
+    {
+      "id": "w5_ld_07",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "足智多謀",
+      "simp": "足智多谋",
+      "pinyin": "zúzhì-duōmóu",
+      "zhuyin": "ㄗㄨˊ ㄓˋ ㄉㄨㄛ ㄇㄡˊ",
+      "meaning": "túc trí đa mưu, thông minh lắm mưu lược",
+      "hint": "Hán-Việt: Túc Trí Đa Mưu • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Túc Trí Đa Mưu",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "面對書蟲設下的陷阱，足智多謀的學者總能巧妙化解。",
+        "simp": "面对书虫设下的陷阱，足智多谋的学者总能巧妙化解。",
+        "pinyin": "Miànduì shūchóng shèxià de xiànjǐng, zúzhì-duōmóu de xuézhě zǒng néng qiǎomiào huàjiě.",
+        "meaning": "Trước cạm bẫy của bầy mọt sách, học giả túc trí đa mưu luôn hóa giải khéo léo."
+      }
+    },
+    {
+      "id": "w5_ld_08",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "謀事在人",
+      "simp": "谋事在人",
+      "pinyin": "móushì-zàirén",
+      "zhuyin": "ㄇㄡˊ ㄕˋ ㄗㄞˋ ㄖㄣˊ",
+      "meaning": "mưu sự tại nhân (làm việc hết sức là ở con người)",
+      "hint": "Hán-Việt: Mưu Sự Tại Nhân • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Mưu Sự Tại Nhân",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "所謂謀事在人，只要全力準備便無愧於心。",
+        "simp": "所谓谋事在人，只要全力准备便无愧于心。",
+        "pinyin": "Suǒwèi móushì-zàirén, zhǐyào quánlì zhǔnbèi biàn wúkuì yú xīn.",
+        "meaning": "Gọi là mưu sự tại nhân, chỉ cần chuẩn bị hết sức thì không có gì phải hối tiếc."
+      }
+    },
+    {
+      "id": "w5_ld_09",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "人山人海",
+      "simp": "人山人海",
+      "pinyin": "rénshān-rénhǎi",
+      "zhuyin": "ㄖㄣˊ ㄕㄢ ㄖㄣˊ ㄏㄞˇ",
+      "meaning": "người đông như nêm, biển người chen chúc",
+      "hint": "Hán-Việt: Nhân Sơn Nhân Hải • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Nhân Sơn Nhân Hải",
+        "register": "中性",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "成語擂台開賽那天，台下圍觀的書生人山人海。",
+        "simp": "成语擂台开赛那天，台下围观的书生人山人海。",
+        "pinyin": "Chéngyǔ lèitái kāisài nàtiān, táixià wéiguān de shūshēng rénshān-rénhǎi.",
+        "meaning": "Hôm Thành Ngữ Lôi Đài khai chiến, sĩ tử đứng xem dưới đài đông như nêm."
+      }
+    },
+    {
+      "id": "w5_ld_10",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "海闊天空",
+      "simp": "海阔天空",
+      "pinyin": "hǎikuò-tiānkōng",
+      "zhuyin": "ㄏㄞˇ ㄎㄨㄛˋ ㄊㄧㄢ ㄎㄨㄥ",
+      "meaning": "biển rộng trời cao, lòng khoáng đạt hoặc nói chuyện phóng khoáng",
+      "hint": "Hán-Việt: Hải Khoát Thiên Không • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hải Khoát Thiên Không",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "退一步海闊天空，切莫為了小事斤斤計較。",
+        "simp": "退一步海阔天空，切莫为了小事斤斤计较。",
+        "pinyin": "Tuì yībù hǎikuò-tiānkōng, qièmò wèile xiǎoshì jīnjīn-jìjiào.",
+        "meaning": "Lùi một bước biển rộng trời cao, chớ nên so đo từng chuyện nhỏ nhặt."
+      }
+    },
+    {
+      "id": "w5_ld_11",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "空前絕後",
+      "simp": "空前绝后",
+      "pinyin": "kōngqián-juéhòu",
+      "zhuyin": "ㄎㄨㄥ ㄑㄧㄢˊ ㄐㄩㄝˊ ㄏㄡˋ",
+      "meaning": "vô tiền khoáng hậu, trước chưa từng có sau khó ai bằng",
+      "hint": "Hán-Việt: Không Tiền Tuyệt Hậu • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Không Tiền Tuyệt Hậu",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "這場橫跨諸子百家的辯論大會堪稱空前絕後。",
+        "simp": "这场横跨诸子百家的辩论大会堪称空前绝后。",
+        "pinyin": "Zhè chǎng héngkuà Zhūzǐ Bǎijiā de biànlùn dàhuì kānchēng kōngqián-juéhòu.",
+        "meaning": "Đại hội tranh biện quy tụ Chư Tử Bách Gia này xứng danh vô tiền khoáng hậu."
+      }
+    },
+    {
+      "id": "w5_ld_12",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "後顧之憂",
+      "simp": "后顾之忧",
+      "pinyin": "hòugù-zhīyōu",
+      "zhuyin": "ㄏㄡˋ ㄍㄨˋ ㄓ ㄧㄡ",
+      "meaning": "nỗi lo phía sau, vướng bận hậu phương",
+      "hint": "Hán-Việt: Hậu Cố Chi Ưu • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hậu Cố Chi Ưu",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "解決了生詞與語法的後顧之憂，應考時更加從容。",
+        "simp": "解决了生词与语法的后顾之忧，应考时更加从容。",
+        "pinyin": "Jiějué le shēngcí yǔ yǔfǎ de hòugù-zhīyōu, yìngkǎo shí gèngjiā cóngróng.",
+        "meaning": "Giải quyết xong nỗi lo từ mới và ngữ pháp, khi đi thi càng thêm ung dung."
+      }
+    },
+    {
+      "id": "w5_ld_13",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "對牛彈琴",
+      "simp": "对牛弹琴",
+      "pinyin": "duìniú-tánqín",
+      "zhuyin": "ㄉㄨㄟˋ ㄋㄧㄡˊ ㄊㄢˊ ㄑㄧㄣˊ",
+      "meaning": "đàn gảy tai trâu, nói chuyện cao siêu với người không hiểu",
+      "hint": "Hán-Việt: Đối Ngưu Đàn Cầm • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đối Ngưu Đàn Cầm",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "跟不講道理的書蟲討論詩韻，簡直是對牛彈琴。",
+        "simp": "跟不讲道理的书虫讨论诗韵，简直是对牛弹琴。",
+        "pinyin": "Gēn bù jiǎng dàolǐ de shūchóng tǎolùn shīyùn, jiǎnzhí shì duìniú-tánqín.",
+        "meaning": "Bàn vần thơ với bầy mọt sách ngang ngược thì chẳng khác nào đàn gảy tai trâu."
+      }
+    },
+    {
+      "id": "w5_ld_14",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "琴棋書畫",
+      "simp": "琴棋书画",
+      "pinyin": "qín-qí-shū-huà",
+      "zhuyin": "ㄑㄧㄣˊ ㄑㄧˊ ㄕㄨ ㄏㄨㄚˋ",
+      "meaning": "cầm kỳ thi họa (bốn nghệ thuật tao nhã của văn nhân)",
+      "hint": "Hán-Việt: Cầm Kỳ Thư Họa • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Cầm Kỳ Thư Họa",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "這位書院大師琴棋書畫樣樣精通，令人敬佩。",
+        "simp": "这位书院大师琴棋书画样样精通，令人敬佩。",
+        "pinyin": "Zhè wèi shūyuàn dàshī qín-qí-shū-huà yàngyàng jīngtōng, lìngrén jìngpèi.",
+        "meaning": "Vị đại sư thư viện này tinh thông cả cầm kỳ thư họa, thật đáng kính phục."
+      }
+    },
+    {
+      "id": "w5_ld_15",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "畫龍點睛",
+      "simp": "画龙点睛",
+      "pinyin": "huàlóng-diǎnjīng",
+      "zhuyin": "ㄏㄨㄚˋ ㄌㄨㄥˊ ㄉㄧㄢˇ ㄐㄧㄥ",
+      "meaning": "vẽ rồng điểm mắt, thêm nét then chốt làm bừng sáng toàn bài",
+      "hint": "Hán-Việt: Họa Long Điểm Tình • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Họa Long Điểm Tình",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "最後引用這句成語，為整篇演講起到了畫龍點睛的作用。",
+        "simp": "最后引用这句成语，为整篇演讲起到了画龙点睛的作用。",
+        "pinyin": "Zuìhòu yǐnyòng zhè jù chéngyǔ, wèi zhěngpiān yǎnjiǎng qǐdào le huàlóng-diǎnjīng de zuòyòng.",
+        "meaning": "Câu thành ngữ trích dẫn cuối cùng đã tạo nét vẽ rồng điểm mắt cho cả bài diễn thuyết."
+      }
+    },
+    {
+      "id": "w5_ld_16",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "井底之蛙",
+      "simp": "井底之蛙",
+      "pinyin": "jǐngdǐ-zhīwā",
+      "zhuyin": "ㄐㄧㄥˇ ㄉㄧˇ ㄓ ㄨㄚ",
+      "meaning": "ếch ngồi đáy giếng, tầm nhìn hạn hẹp",
+      "hint": "Hán-Việt: Tỉnh Đế Chi Oa • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tỉnh Đế Chi Oa",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "多走出小島看看世界，才不會成為見識狹隘的井底之蛙。",
+        "simp": "多走出小岛看看世界，才不会成为见识狭隘的井底之蛙。",
+        "pinyin": "Duō zǒuchū xiǎodǎo kànkan shìjiè, cái bùhuì chéngwéi jiànshí xiá'ài de jǐngdǐ-zhīwā.",
+        "meaning": "Bước ra khỏi đảo nhỏ nhìn ngắm thế giới mới không thành ếch ngồi đáy giếng."
+      }
+    },
+    {
+      "id": "w5_ld_17",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "守株待兔",
+      "simp": "守株待兔",
+      "pinyin": "shǒuzhū-dàitù",
+      "zhuyin": "ㄕㄡˇ ㄓㄨ ㄉㄞˋ ㄊㄨˋ",
+      "meaning": "ôm cây đợi thỏ, thụ động chờ may rủi",
+      "hint": "Hán-Việt: Thủ Chu Đãi Thố • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thủ Chu Đãi Thố",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "學習語言必須主動練習，絕不能抱著守株待兔的僥倖心理。",
+        "simp": "学习语言必须主动练习，绝不能抱着守株待兔的侥幸心理。",
+        "pinyin": "Xuéxí yǔyán bìxū zhǔdòng liànxí, juébù néng bàozhe shǒuzhū-dàitù de jiǎoxìng xīnlǐ.",
+        "meaning": "Học ngoại ngữ phải chủ động rèn luyện, tuyệt đối đừng ôm tâm lý ôm cây đợi thỏ."
+      }
+    },
+    {
+      "id": "w5_ld_18",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "亡羊補牢",
+      "simp": "亡羊补牢",
+      "pinyin": "wángyáng-bǔláo",
+      "zhuyin": "ㄨㄤˊ ㄧㄤˊ ㄅㄨˇ ㄌㄠˊ",
+      "meaning": "mất bò mới lo làm chuồng, sửa sai kịp lúc vẫn chưa muộn",
+      "hint": "Hán-Việt: Vong Dương Bổ Lao • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Vong Dương Bổ Lao",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "答錯幾題不要灰心，立刻複習錯題就是亡羊補牢。",
+        "simp": "答错几题不要灰心，立刻复习错题就是亡羊补牢。",
+        "pinyin": "Dácuò jǐ tí bùyào huīxīn, lìkè fùxí cuòtí jiùshì wángyáng-bǔláo.",
+        "meaning": "Trả lời sai vài câu đừng nản lòng, ôn lại ngay chính là sửa sai kịp lúc."
+      }
+    },
+    {
+      "id": "w5_ld_19",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "刻舟求劍",
+      "simp": "刻舟求剑",
+      "pinyin": "kèzhōu-qiújiàn",
+      "zhuyin": "ㄎㄜˋ ㄓㄡ ㄑㄧㄡˊ ㄐㄧㄢˋ",
+      "meaning": "khắc thuyền tìm kiếm, bảo thủ máy móc không biết biến hóa",
+      "hint": "Hán-Việt: Khắc Chu Cầu Kiếm • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khắc Chu Cầu Kiếm",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "時代已經改變，若仍沿用舊辦法無異於刻舟求劍。",
+        "simp": "时代已经改变，若仍沿用旧办法无异于刻舟求剑。",
+        "pinyin": "Shídài yǐjīng gǎibiàn, ruò réng yányòng jiù bànfǎ wúyìyú kèzhōu-qiújiàn.",
+        "meaning": "Thời đại đã đổi thay, nếu cứ giữ cách cũ thì chẳng khác nào khắc thuyền tìm kiếm."
+      }
+    },
+    {
+      "id": "w5_ld_20",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "掩耳盜鈴",
+      "simp": "掩耳盗铃",
+      "pinyin": "yǎn'ěr-dàolíng",
+      "zhuyin": "ㄧㄢˇ ㄦˇ ㄉㄠˋ ㄌㄧㄥˊ",
+      "meaning": "bịt tai trộm chuông, tự lừa dối chính mình",
+      "hint": "Hán-Việt: Yểm Nhĩ Đạo Linh • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Yểm Nhĩ Đạo Linh",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "明明沒聽懂卻假裝點頭，不過是掩耳盜鈴罷了。",
+        "simp": "明明没听懂却假装点头，不过是掩耳盗铃罢了。",
+        "pinyin": "Míngmíng méi tīngdǒng què jiǎzhuāng diǎntóu, bùguò shì yǎn'ěr-dàolíng bàle.",
+        "meaning": "Rõ ràng chưa hiểu mà cứ giả vờ gật đầu, chẳng qua chỉ là bịt tai trộm chuông."
+      }
+    },
+    {
+      "id": "w5_ld_21",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "狐假虎威",
+      "simp": "狐假虎威",
+      "pinyin": "hújiǎ-hǔwēi",
+      "zhuyin": "ㄏㄨˊ ㄐㄧㄚˇ ㄏㄨˇ ㄨㄟ",
+      "meaning": "cáo mượn oai hùm, dựa thế kẻ mạnh để hù dọa",
+      "hint": "Hán-Việt: Hồ Giả Hổ Uy • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hồ Giả Hổ Uy",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "那隻小書蟲總愛仗著書蟲王的名號狐假虎威。",
+        "simp": "那只小书虫总爱仗着书虫王的名号狐假虎威。",
+        "pinyin": "Nà zhī xiǎo shūchóng zǒng ài zhàngzhe Shūchóngwáng de mínghào hújiǎ-hǔwēi.",
+        "meaning": "Con mọt sách nhỏ kia cứ hay dựa danh Thư Trùng Vương để cáo mượn oai hùm."
+      }
+    },
+    {
+      "id": "w5_ld_22",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "葉公好龍",
+      "simp": "叶公好龙",
+      "pinyin": "Yègōng-hàolóng",
+      "zhuyin": "ㄧㄝˋ ㄍㄨㄥ ㄏㄠˋ ㄌㄨㄥˊ",
+      "meaning": "Diệp Công thích rồng, nói thích trên miệng nhưng gặp thật lại sợ",
+      "hint": "Hán-Việt: Diệp Công Hiếu Long • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Diệp Công Hiếu Long",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "他口口聲聲熱愛挑戰，真要上場卻退縮，真是葉公好龍。",
+        "simp": "他口口声声热爱挑战，真要上场却退缩，真是叶公好龙。",
+        "pinyin": "Tā kǒukǒu-shēngshēng rè'ài tiǎozhàn, zhēn yào shàngchǎng què tuìsuō, zhēnshì Yègōng-hàolóng.",
+        "meaning": "Miệng luôn bảo mê thử thách nhưng lúc lên đài lại chùn bước, đúng là Diệp Công thích rồng."
+      }
+    },
+    {
+      "id": "w5_ld_23",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "塞翁失馬",
+      "simp": "塞翁失马",
+      "pinyin": "Sàiwēng-shīmǎ",
+      "zhuyin": "ㄙㄞˋ ㄨㄥ ㄕ ㄇㄚˇ",
+      "meaning": "Tái Ông mất ngựa, trong họa có phúc khó lường trước",
+      "hint": "Hán-Việt: Tái Ông Thất Mã • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tái Ông Thất Mã",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "一時失利未必是壞事，塞翁失馬，焉知非福？",
+        "simp": "一时失利未必是坏事，塞翁失马，焉知非福？",
+        "pinyin": "Yīshí shīlì wèibì shì huàishì, Sàiwēng-shīmǎ, yānzhī fēifú?",
+        "meaning": "Thua một keo chưa hẳn là chuyện xấu, Tái Ông mất ngựa biết đâu lại là phúc?"
+      }
+    },
+    {
+      "id": "w5_ld_24",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "破釜沉舟",
+      "simp": "破釜沉舟",
+      "pinyin": "pòfǔ-chénzhōu",
+      "zhuyin": "ㄆㄛˋ ㄈㄨˇ ㄔㄣˊ ㄓㄡ",
+      "meaning": "đập nồi dìm thuyền, quyết tâm cao độ không chừa đường lui",
+      "hint": "Hán-Việt: Phá Phủ Trầm Chu • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Phá Phủ Trầm Chu",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "為了通過高級檢定，她下定破釜沉舟的決心苦讀半年。",
+        "simp": "为了通过高级检定，她下定破釜沉舟的决心苦读半年。",
+        "pinyin": "Wèile tōngguò gāojí jiǎndìng, tā xiàdìng pòfǔ-chénzhōu de juéxīn kǔdú bànnián.",
+        "meaning": "Để vượt qua kỳ thi cao cấp, cô hạ quyết tâm đập nồi dìm thuyền khổ luyện nửa năm."
+      }
+    },
+    {
+      "id": "w5_ld_25",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "臥薪嘗膽",
+      "simp": "卧薪尝胆",
+      "pinyin": "wòxīn-chángdǎn",
+      "zhuyin": "ㄨㄛˋ ㄒㄧㄣ ㄔㄤˊ ㄉㄢˇ",
+      "meaning": "nằm gai nếm mật, chịu đựng gian khổ để nuôi chí lớn",
+      "hint": "Hán-Việt: Ngọa Tân Thường Đảm • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ngọa Tân Thường Đảm",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "越王勾踐臥薪嘗膽十餘年，終能雪恥復國。",
+        "simp": "越王勾践卧薪尝胆十余年，终能雪耻复国。",
+        "pinyin": "Yuèwáng Gōujiàn wòxīn-chángdǎn shíyú nián, zhōng néng xuěchǐ fùguó.",
+        "meaning": "Việt Vương Câu Tiễn nằm gai nếm mật hơn mười năm, cuối cùng phục quốc thành công."
+      }
+    },
+    {
+      "id": "w5_ld_26",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "愚公移山",
+      "simp": "愚公移山",
+      "pinyin": "Yúgōng-yíshān",
+      "zhuyin": "ㄩˊ ㄍㄨㄥ ㄧˊ ㄕㄢ",
+      "meaning": "Ngu Công dời núi, kiên trì bền bỉ vượt mọi khó khăn",
+      "hint": "Hán-Việt: Ngu Công Di Sơn • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ngu Công Di Sơn",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "每天積累十個詞彙，憑著愚公移山的精神終會精通中文。",
+        "simp": "每天积累十个词汇，凭着愚公移山的精神终会精通中文。",
+        "pinyin": "Měitiān jīlěi shí gè cíhuì, píngzhe Yúgōng-yíshān de jīngshén zhōng huì jīngtōng Zhōngwén.",
+        "meaning": "Mỗi ngày tích lũy mười từ vựng, với tinh thần Ngu Công dời núi ắt sẽ giỏi tiếng Trung."
+      }
+    },
+    {
+      "id": "w5_ld_27",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "精衛填海",
+      "simp": "精卫填海",
+      "pinyin": "Jīngwèi-tiánhǎi",
+      "zhuyin": "ㄐㄧㄥ ㄨㄟˋ ㄊㄧㄢˊ ㄏㄞˇ",
+      "meaning": "Tinh Vệ lấp biển, ý chí sắt đá không khuất phục",
+      "hint": "Hán-Việt: Tinh Vệ Điền Hải • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tinh Vệ Điền Hải",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "靈獸精衛銜木石築堤，象徵精衛填海的不屈意志。",
+        "simp": "灵兽精卫衔木石筑堤，象征精卫填海的不屈意志。",
+        "pinyin": "Língshòu Jīngwèi xián mùshí zhùdī, xiàngzhēng Jīngwèi-tiánhǎi de bùqū yìzhì.",
+        "meaning": "Linh thú Tinh Vệ ngậm cành đá đắp đê, tượng trưng cho ý chí bất khuất lấp biển."
+      }
+    },
+    {
+      "id": "w5_ld_28",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "自相矛盾",
+      "simp": "自相矛盾",
+      "pinyin": "zìxiāng-máodùn",
+      "zhuyin": "ㄗˋ ㄒㄧㄤ ㄇㄠˊ ㄉㄨㄣˋ",
+      "meaning": "tự mâu thuẫn với chính lời nói của mình",
+      "hint": "Hán-Việt: Tự Tương Mâu Thuẫn • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tự Tương Mâu Thuẫn",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "你前後說法自相矛盾，難怪裁判不予採信。",
+        "simp": "你前后说法自相矛盾，难怪裁判不予采信。",
+        "pinyin": "Nǐ qiánhòu shuōfǎ zìxiāng-máodùn, nánguài cáipàn bùyǔ cǎixìn.",
+        "meaning": "Lời trước lời sau của bạn tự mâu thuẫn, thảo nào trọng tài không công nhận."
+      }
+    },
+    {
+      "id": "w5_ld_29",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "唇亡齒寒",
+      "simp": "唇亡齿寒",
+      "pinyin": "chúnwáng-chǐhán",
+      "zhuyin": "ㄔㄨㄣˊ ㄨㄤˊ ㄔˇ ㄏㄢˊ",
+      "meaning": "môi hở răng lạnh, hai bên gắn bó mật thiết chung vận mệnh",
+      "hint": "Hán-Việt: Thần Vong Xỉ Hàn • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thần Vong Xỉ Hàn",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "書海十島唇亡齒寒，只要一座淪陷，其餘各島都將受威脅。",
+        "simp": "书海十岛唇亡齿寒，只要一座沦陷，其余各岛都将受威胁。",
+        "pinyin": "Shūhǎi shídǎo chúnwáng-chǐhán, zhǐyào yīzuò lúnxiàn, qíyú gèdǎo dōu jiāng shòu wēixié.",
+        "meaning": "Mười đảo Thư Hải môi hở răng lạnh, chỉ cần một đảo thất thủ thì các đảo khác đều nguy."
+      }
+    },
+    {
+      "id": "w5_ld_30",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "雪中送炭",
+      "simp": "雪中送炭",
+      "pinyin": "xuězhōng-sòngtàn",
+      "zhuyin": "ㄒㄩㄝˇ ㄓㄨㄥ ㄙㄨㄥˋ ㄊㄢˋ",
+      "meaning": "gửi than giữa trời tuyết, giúp đỡ đúng lúc khó khăn nhất",
+      "hint": "Hán-Việt: Tuyết Trung Tống Thán • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tuyết Trung Tống Thán",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "在最危急關頭伸出援手，這份雪中送炭的情誼最難忘。",
+        "simp": "在最危急关头伸出援手，这份雪中送炭的情谊最难忘。",
+        "pinyin": "Zài zuì wēijí guāntóu shēnchū yuánshǒu, zhè fèn xuězhōng-sòngtàn de qíngyì zuì nánwàng.",
+        "meaning": "Giang tay giúp đỡ lúc nguy cấp nhất, tấm lòng gửi than giữa tuyết ấy thật khó quên."
+      }
+    },
+    {
+      "id": "w5_ld_31",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "錦上添花",
+      "simp": "锦上添花",
+      "pinyin": "jǐnshàng-tiānhuā",
+      "zhuyin": "ㄐㄧㄣˇ ㄕㄤˋ ㄊㄧㄢ ㄏㄨㄚ",
+      "meaning": "thêu hoa trên gấm, vốn đã tốt nay càng thêm đẹp",
+      "hint": "Hán-Việt: Cẩm Thượng Thiêm Hoa • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Cẩm Thượng Thiêm Hoa",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "流利的口語配上精準的成語，讓表達如錦上添花。",
+        "simp": "流利的口语配上精准的成语，让表达如锦上添花。",
+        "pinyin": "Liúlì de kǒuyǔ pèishàng jīngzhǔn de chéngyǔ, ràng biǎodá rú jǐnshàng-tiānhuā.",
+        "meaning": "Khẩu ngữ trôi chảy kết hợp thành ngữ chuẩn xác khiến diễn đạt như thêu hoa trên gấm."
+      }
+    },
+    {
+      "id": "w5_ld_32",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "水落石出",
+      "simp": "水落石出",
+      "pinyin": "shuǐluò-shíchū",
+      "zhuyin": "ㄕㄨㄟˇ ㄌㄨㄛˋ ㄕˊ ㄔㄨ",
+      "meaning": "nước rút đá lộ, chân tướng sự việc đã hoàn toàn sáng tỏ",
+      "hint": "Hán-Việt: Thủy Lạc Thạch Xuất • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thủy Lạc Thạch Xuất",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "經過仔細查證，書頁失蹤一案終於水落石出。",
+        "simp": "经过仔细查证，书页失踪一案终于水落石出。",
+        "pinyin": "Jīngguò zǐxì cházhèng, shūyè shīzōng yī'àn zhōngyú shuǐluò-shíchū.",
+        "meaning": "Qua kiểm chứng kỹ lưỡng, vụ mất tích trang sách cuối cùng đã sáng tỏ hoàn toàn."
+      }
+    },
+    {
+      "id": "w5_ld_33",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "胸有成竹",
+      "simp": "胸有成竹",
+      "pinyin": "xiōngyǒu-chéngzhú",
+      "zhuyin": "ㄒㄩㄥ ㄧㄡˇ ㄔㄥˊ ㄓㄨˊ",
+      "meaning": "trong lòng đã có sẵn kế hoạch, vô cùng tự tin",
+      "hint": "Hán-Việt: Hung Hữu Thành Trúc • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hung Hữu Thành Trúc",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "上台前她早已反覆演練，顯得胸有成竹。",
+        "simp": "上台前她早已反复演练，显得胸有成竹。",
+        "pinyin": "Shàngtái qián tā zǎoyǐ fǎnfù yǎnliàn, xiǎnde xiōngyǒu-chéngzhú.",
+        "meaning": "Trước khi lên đài cô đã luyện đi luyện lại nhiều lần, tỏ ra vô cùng tự tin."
+      }
+    },
+    {
+      "id": "w5_ld_34",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "名副其實",
+      "simp": "名副其实",
+      "pinyin": "míngfù-qíshí",
+      "zhuyin": "ㄇㄧㄥˊ ㄈㄨˋ ㄑㄧˊ ㄕˊ",
+      "meaning": "danh xứng với thực, đúng như danh tiếng",
+      "hint": "Hán-Việt: Danh Phó Kỳ Thực • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Danh Phó Kỳ Thực",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "能連續接出二十條成語，真是名副其實的擂台冠軍。",
+        "simp": "能连续接出二十条成语，真是名副其实的擂台冠军。",
+        "pinyin": "Néng liánxù jiēchū èrshí tiáo chéngyǔ, zhēnshì míngfù-qíshí de lèitái guànjūn.",
+        "meaning": "Nối liền hai mươi thành ngữ không vấp, đúng là quán quân lôi đài danh xứng với thực."
+      }
+    },
+    {
+      "id": "w5_ld_35",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "循序漸進",
+      "simp": "循序渐进",
+      "pinyin": "xúnxù-jiànjìn",
+      "zhuyin": "ㄒㄩㄣˊ ㄒㄩˋ ㄐㄧㄢˋ ㄐㄧㄣˋ",
+      "meaning": "tuần tự tiệm tiến, học từng bước vững chắc",
+      "hint": "Hán-Việt: Tuần Tự Tiệm Tiến • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tuần Tự Tiệm Tiến",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "從第一世界一路走到第五世界，循序漸進最紮實。",
+        "simp": "从第一世界一路走到第五世界，循序渐进最扎实。",
+        "pinyin": "Cóng dìyī shìjiè yīlù zǒudào dìwǔ shìjiè, xúnxù-jiànjìn zuì zhāshí.",
+        "meaning": "Đi từ Thế Giới I tới Thế Giới V, học tuần tự từng bước là vững chắc nhất."
+      }
+    },
+    {
+      "id": "w5_ld_36",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "持之以恆",
+      "simp": "持之以恒",
+      "pinyin": "chízhī-yǐhéng",
+      "zhuyin": "ㄔˊ ㄓ ㄧˇ ㄏㄥˊ",
+      "meaning": "kiên trì bền bỉ đến cùng",
+      "hint": "Hán-Việt: Trì Chi Dĩ Hằng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Trì Chi Dĩ Hằng",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "任何本領都需要持之以恆地練習才能爐火純青。",
+        "simp": "任何本领都需要持之以恒地练习才能炉火纯青。",
+        "pinyin": "Rènhé běnlǐng dōu xūyào chízhī-yǐhéng de liànxí cáinéng lúhuǒ-chúnqīng.",
+        "meaning": "Bất kỳ kỹ năng nào cũng cần kiên trì bền bỉ luyện tập mới đạt độ thuần thục."
+      }
+    },
+    {
+      "id": "w5_ld_37",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "半途而廢",
+      "simp": "半途而废",
+      "pinyin": "bàntú-érfèi",
+      "zhuyin": "ㄅㄢˋ ㄊㄨˊ ㄦˊ ㄈㄟˋ",
+      "meaning": "bỏ dở giữa chừng",
+      "hint": "Hán-Việt: Bán Đồ Nhi Phế • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bán Đồ Nhi Phế",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "既然已經打到第五座島，千萬別輕易半途而廢。",
+        "simp": "既然已经打到第五座岛，千万别轻易半途而废。",
+        "pinyin": "Jìrán yǐjīng dǎdào dìwǔ zuò dǎo, qiānwàn bié qīngyì bàntú-érfèi.",
+        "meaning": "Đã tiến tới hòn đảo thứ năm rồi, tuyệt đối đừng dễ dàng bỏ dở giữa chừng."
+      }
+    },
+    {
+      "id": "w5_ld_38",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "舉一反三",
+      "simp": "举一反三",
+      "pinyin": "jǔyī-fǎnsān",
+      "zhuyin": "ㄐㄩˇ ㄧ ㄈㄢˇ ㄙㄢ",
+      "meaning": "cử nhất phản tam, suy từ một biết ra ba",
+      "hint": "Hán-Việt: Cử Nhất Phản Tam • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Cử Nhất Phản Tam",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "善用漢越音規律，就能做到舉一反三、觸類旁通。",
+        "simp": "善用汉越音规律，就能做到举一反三、触类旁通。",
+        "pinyin": "Shànyòng Hàn-Yuèyīn guīlǜ, jiù néng zuòdào jǔyī-fǎnsān, chùlèi-pángtōng.",
+        "meaning": "Biết tận dụng quy luật Hán-Việt thì có thể học một biết ba, suy rộng dễ dàng."
+      }
+    },
+    {
+      "id": "w5_ld_39",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "豁然開朗",
+      "simp": "豁然开朗",
+      "pinyin": "huòrán-kāilǎng",
+      "zhuyin": "ㄏㄨㄛˋ ㄖㄢˊ ㄎㄞ ㄌㄤˇ",
+      "meaning": "bỗng nhiên sáng rõ, thông suốt mọi khúc mắc",
+      "hint": "Hán-Việt: Khoát Nhiên Khai Lãng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khoát Nhiên Khai Lãng",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "聽完典故來歷，我對這條成語的用法頓時豁然開朗。",
+        "simp": "听完典故来历，我对这条成语的用法顿时豁然开朗。",
+        "pinyin": "Tīngwán diǎngù láilì, wǒ duì zhè tiáo chéngyǔ de yòngfǎ dùnshí huòrán-kāilǎng.",
+        "meaning": "Nghe xong nguồn gốc điển cố, mình lập tức hiểu thông suốt cách dùng thành ngữ này."
+      }
+    },
+    {
+      "id": "w5_ld_40",
+      "type": "idiom",
+      "lv": 5,
+      "trad": "望文生義",
+      "simp": "望文生义",
+      "pinyin": "wàngwén-shēngyì",
+      "zhuyin": "ㄨㄤˋ ㄨㄣˊ ㄕㄥ ㄧˋ",
+      "meaning": "nhìn mặt chữ đoán bừa nghĩa (dễ hiểu sai thành ngữ)",
+      "hint": "Hán-Việt: Vọng Văn Sinh Nghĩa • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Vọng Văn Sinh Nghĩa",
+        "register": "書面語",
+        "topic": "w5_loidai"
+      },
+      "example": {
+        "trad": "學習成語一定要查明典故，切忌只看字面而望文生義。",
+        "simp": "学习成语一定要查明典故，切忌只看字面而望文生义。",
+        "pinyin": "Xuéxí chéngyǔ yīdìng yào chámíng diǎngù, qièjì zhǐ kàn zìmiàn ér wàngwén-shēngyì.",
+        "meaning": "Học thành ngữ nhất định phải rõ điển cố, tối kỵ chỉ nhìn mặt chữ rồi đoán bừa."
+      }
+    }
+  ]
+}

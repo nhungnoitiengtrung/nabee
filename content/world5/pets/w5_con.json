@@ -1,0 +1,99 @@
+{
+  "id": "w5_con",
+  "name": "Côn",
+  "hanziName": "鯤",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w5_dothu",
+    "w5_bachgia",
+    "w5_tangkinh"
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Tiểu Côn Biển Sách",
+      "hanziName": "書海小鯤",
+      "rank": "Mùa 5 · Khởi Đầu",
+      "sprite": "content/world5/assets/sprites/w5_con/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Dực Lãng Linh Côn",
+      "hanziName": "翼浪靈鯤",
+      "rank": "Mùa 5 · Giương Buồm",
+      "sprite": "content/world5/assets/sprites/w5_con/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 400,
+      "minSeen": 15,
+      "minBox4": 5
+    },
+    {
+      "lv": 3,
+      "name": "Tinh Hải Huyền Côn",
+      "hanziName": "星海玄鯤",
+      "rank": "Mùa 5 · Đọc Rộng",
+      "sprite": "content/world5/assets/sprites/w5_con/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 1100,
+      "minSeen": 45,
+      "minBox4": 18
+    },
+    {
+      "lv": 4,
+      "name": "Vân Tiêu Đại Côn",
+      "hanziName": "雲霄大鯤",
+      "rank": "Mùa 5 · Thông Văn",
+      "sprite": "content/world5/assets/sprites/w5_con/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 2200,
+      "minSeen": 90,
+      "minBox4": 40
+    },
+    {
+      "lv": 5,
+      "name": "Hóa Bằng Thần Côn",
+      "hanziName": "化鵬神鯤",
+      "rank": "Mùa 5 · Bách Gia",
+      "sprite": "content/world5/assets/sprites/w5_con/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "phoenix_aura",
+      "minTotalExp": 3800,
+      "minSeen": 160,
+      "minBox4": 80
+    },
+    {
+      "lv": 6,
+      "name": "Côn Bằng Cửu Vạn Lý",
+      "hanziName": "鯤鵬九萬里",
+      "rank": "Mùa 5 · Thần Thoại",
+      "sprite": "content/world5/assets/sprites/w5_con/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "phoenix_aura",
+      "minTotalExp": 6000,
+      "minSeen": 260,
+      "minBox4": 150
+    }
+  ],
+  "skins": [],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w5_con_vi",
+      "lang": "vi-VN",
+      "text": "Ồ, sóng sách dâng cao rồi kìa! Mình là Côn, chú cá nhỏ mơ ngày hóa thành Côn Bằng sải cánh chín vạn dặm. Cùng mình đọc lướt qua biển điển tích rộng lớn nào chủ nhân ơi!"
+    },
+    {
+      "id": "studio_pet_w5_con_zh",
+      "lang": "zh-TW",
+      "text": "扶搖直上九萬里！快跟我一起在百家書海中乘風破浪吧！",
+      "pinyin": "Fúyáo zhíshàng jiǔwànlǐ! Kuài gēn wǒ yìqǐ zài Bǎijiā Shūhǎi zhōng chéngfēng pòlàng ba!"
+    }
+  ]
+}

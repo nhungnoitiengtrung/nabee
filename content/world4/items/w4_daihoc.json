@@ -1,0 +1,807 @@
+{
+  "fileId": "w4_daihoc",
+  "topic": "w4_daihoc",
+  "examTag": "HSK4",
+  "items": [
+    {
+      "id": "w4_dh_01",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "不僅",
+      "simp": "不仅",
+      "pinyin": "bùjǐn",
+      "zhuyin": "ㄅㄨˋ ㄐㄧㄣˇ",
+      "meaning": "Không chỉ… (mà còn 還…)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "大學城圖書館不僅延長了開放時間，還新增了免費查核服務。",
+        "simp": "大学城图书馆不仅延长了开放时间，还新增了免费查核服务。",
+        "pinyin": "Dàxuéchéng túshūguǎn bùjǐn yánchángle kāifàng shíjiān, hái xīnzēngle miǎnfèi cháhé fúwù.",
+        "meaning": "Thư viện Đại Học Thành không chỉ kéo dài giờ mở cửa mà còn thêm dịch vụ kiểm tra miễn phí."
+      }
+    },
+    {
+      "id": "w4_dh_02",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "學術",
+      "simp": "学术",
+      "pinyin": "xuéshù",
+      "zhuyin": "ㄒㄩㄝˊ ㄕㄨˋ",
+      "meaning": "Học thuật",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "對從事學術研究的人來說，誠實是最重要的原則。",
+        "simp": "对从事学术研究的人来说，诚实是最重要的原则。",
+        "pinyin": "Duì cóngshì xuéshù yánjiū de rén láishuō, chéngshí shì zuì zhòngyào de yuánzé.",
+        "meaning": "Đối với người làm nghiên cứu học thuật mà nói, trung thực là nguyên tắc quan trọng nhất."
+      }
+    },
+    {
+      "id": "w4_dh_03",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "論文",
+      "simp": "论文",
+      "pinyin": "lùnwén",
+      "zhuyin": "ㄌㄨㄣˋ ㄨㄣˊ",
+      "meaning": "Luận văn, bài báo khoa học",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "蘇欣正在圖書館裡認真修改她的碩士畢業論文。",
+        "simp": "苏欣正在图书馆里认真修改她的硕士毕业论文。",
+        "pinyin": "Sū Xīn zhèngzài túshūguǎn lǐ rènzhēn xiūgǎi tā de shuòshì bìyè lùnwén.",
+        "meaning": "Tô Hân đang chăm chú chỉnh sửa luận văn thạc sĩ trong thư viện."
+      }
+    },
+    {
+      "id": "w4_dh_04",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "教授",
+      "simp": "教授",
+      "pinyin": "jiàoshòu",
+      "zhuyin": "ㄐㄧㄠˋ ㄕㄡˋ",
+      "meaning": "Giáo sư",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "林學文教授不僅講課生動，還非常關心學生的研究方向。",
+        "simp": "林学文教授不仅讲课生动，还非常关心学生的研究方向。",
+        "pinyin": "Lín Xuéwén jiàoshòu bùjǐn jiǎngkè shēngdòng, hái fēicháng guānxīn xuéshēng de yánjiū fāngxiàng.",
+        "meaning": "Giáo sư Lâm Học Văn không chỉ giảng bài sinh động mà còn rất quan tâm hướng nghiên cứu của sinh viên."
+      }
+    },
+    {
+      "id": "w4_dh_05",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "研究生",
+      "simp": "研究生",
+      "pinyin": "yánjiūshēng",
+      "zhuyin": "ㄧㄢˊ ㄐㄧㄡ ㄕㄥ",
+      "meaning": "Nghiên cứu sinh, học viên cao học",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這間玻璃自習室常有研究生聚在一起討論課題。",
+        "simp": "这间玻璃自习室常有研究生聚在一起讨论课题。",
+        "pinyin": "Zhè jiān bōlí zìxíshì cháng yǒu yánjiūshēng jù zài yìqǐ tǎolùn kètí.",
+        "meaning": "Phòng tự học kính này thường có nghiên cứu sinh tụ họp thảo luận đề tài."
+      }
+    },
+    {
+      "id": "w4_dh_06",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "碩士",
+      "simp": "硕士",
+      "pinyin": "shuòshì",
+      "zhuyin": "ㄕㄨㄛˋ ㄕˋ",
+      "meaning": "Thạc sĩ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "對許多大學生來說，攻讀碩士能深化專業能力。",
+        "simp": "对许多大学生来说，攻读硕士能深化专业能力。",
+        "pinyin": "Duì xǔduō dàxuéshēng láishuō, gōngdú shuòshì néng shēnhuà zhuānyè nénglì.",
+        "meaning": "Đối với nhiều sinh viên đại học, học thạc sĩ giúp đào sâu năng lực chuyên môn."
+      }
+    },
+    {
+      "id": "w4_dh_07",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "博士",
+      "simp": "博士",
+      "pinyin": "bóshì",
+      "zhuyin": "ㄅㄛˊ ㄕˋ",
+      "meaning": "Tiến sĩ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "完成博士學位需要長期的專注與不斷探索。",
+        "simp": "完成博士学位需要长期的专注与不断探索。",
+        "pinyin": "Wánchéng bóshì xuéwèi xūyào chángqī de zhuānzhù yǔ búduàn tànsuǒ.",
+        "meaning": "Hoàn thành học vị tiến sĩ đòi hỏi sự tập trung lâu dài và không ngừng khám phá."
+      }
+    },
+    {
+      "id": "w4_dh_08",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "學期",
+      "simp": "学期",
+      "pinyin": "xuéqī",
+      "zhuyin": "ㄒㄩㄝˊ ㄑㄧˊ",
+      "meaning": "Học kỳ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "本學期一開始，校園公告欄就貼滿了各種講座海報。",
+        "simp": "本学期一开始，校园公告栏就贴满了各种讲座海报。",
+        "pinyin": "Běn xuéqī yì kāishǐ, xiàoyuán gōnggàolán jiù tiēmǎnle gèzhǒng jiǎngzuò hǎibào.",
+        "meaning": "Ngay đầu học kỳ này, bảng tin khuôn viên đã dán đầy áp phích các buổi diễn thuyết."
+      }
+    },
+    {
+      "id": "w4_dh_09",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "學分",
+      "simp": "学分",
+      "pinyin": "xuéfēn",
+      "zhuyin": "ㄒㄩㄝˊ ㄈㄣ",
+      "meaning": "Tín chỉ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這門跨領域課程不僅有趣，還能拿到三個學分。",
+        "simp": "这门跨领域课程不仅有趣，还能拿到三个学分。",
+        "pinyin": "Zhè mén kuà lǐngyù kèchéng bùjǐn yǒuqù, hái néng nádào sān gè xuéfēn.",
+        "meaning": "Môn học liên ngành này không chỉ thú vị mà còn lấy được ba tín chỉ."
+      }
+    },
+    {
+      "id": "w4_dh_10",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "選修",
+      "simp": "选修",
+      "pinyin": "xuǎnxiū",
+      "zhuyin": "ㄒㄩㄢˇ ㄒㄧㄡ",
+      "meaning": "Tự chọn (môn học)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "我這學期選修了古典文獻導讀，收穫非常大。",
+        "simp": "我这学期选修了古典文献导读，收获非常大。",
+        "pinyin": "Wǒ zhè xuéqī xuǎnxiūle gǔdiǎn wénxiàn dǎodú, shōuhuò fēicháng dà.",
+        "meaning": "Học kỳ này tôi chọn môn tự chọn đọc hiểu thư tịch cổ, thu hoạch rất lớn."
+      }
+    },
+    {
+      "id": "w4_dh_11",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "必修",
+      "simp": "必修",
+      "pinyin": "bìxiū",
+      "zhuyin": "ㄅㄧˋ ㄒㄧㄡ",
+      "meaning": "Bắt buộc (môn học)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "研究方法是所有大三學生的核心必修課。",
+        "simp": "研究方法是所有大三学生的核心必修课。",
+        "pinyin": "Yánjiū fāngfǎ shì suǒyǒu dàsān xuéshēng de héxīn bìxiū kè.",
+        "meaning": "Phương pháp nghiên cứu là môn bắt buộc cốt lõi của mọi sinh viên năm ba."
+      }
+    },
+    {
+      "id": "w4_dh_12",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "課程",
+      "simp": "课程",
+      "pinyin": "kèchéng",
+      "zhuyin": "ㄎㄜˋ ㄔㄥˊ",
+      "meaning": "Khóa học, môn học",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "對新生來說，合理安排每週的課程表非常重要。",
+        "simp": "对新生来说，合理安排每周的课程表非常重要。",
+        "pinyin": "Duì xīnshēng láishuō, hélǐ ānpái měizhōu de kèchéngbiǎo fēicháng zhòngyào.",
+        "meaning": "Đối với tân sinh viên, sắp xếp thời khóa biểu hàng tuần hợp lý rất quan trọng."
+      }
+    },
+    {
+      "id": "w4_dh_13",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "講義",
+      "simp": "讲义",
+      "pinyin": "jiǎngyì",
+      "zhuyin": "ㄐㄧㄤˇ ㄧˋ",
+      "meaning": "Giáo trình, tài liệu bài giảng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "教授在課前就把電子版講義上傳到學習平台了。",
+        "simp": "教授在课前就把电子版讲义上传到学习平台了。",
+        "pinyin": "Jiàoshòu zài kèqián jiù bǎ diànzǐbǎn jiǎngyì shàngchuán dào xuéxí píngtái le.",
+        "meaning": "Giáo sư đã tải tài liệu bài giảng bản điện tử lên hệ thống học tập trước giờ học."
+      }
+    },
+    {
+      "id": "w4_dh_14",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "講座",
+      "simp": "讲座",
+      "pinyin": "jiǎngzuò",
+      "zhuyin": "ㄐㄧㄤˇ ㄗㄨㄛˋ",
+      "meaning": "Buổi tọa đàm, bài giảng chuyên đề",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "週五下午大講堂有一場關於媒體素養的免費講座。",
+        "simp": "周五下午大讲堂有一场关于媒体素养的免费讲座。",
+        "pinyin": "Zhōuwǔ xiàwǔ dàjiǎngtáng yǒu yì chǎng guānyú méitǐ sùyǎng de miǎnfèi jiǎngzuò.",
+        "meaning": "Chiều thứ Sáu ở giảng đường lớn có buổi tọa đàm miễn phí về năng lực truyền thông."
+      }
+    },
+    {
+      "id": "w4_dh_15",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "研討會",
+      "simp": "研讨会",
+      "pinyin": "yántǎohuì",
+      "zhuyin": "ㄧㄢˊ ㄊㄠˇ ㄏㄨㄟˋ",
+      "meaning": "Hội thảo khoa học",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "參加國際研討會能讓我們認識不同領域的學者。",
+        "simp": "参加国际研讨会能让我们认识不同领域的学者。",
+        "pinyin": "Cānjiā guójì yántǎohuì néng ràng wǒmen rènshi bùtóng lǐngyù de xuézhě.",
+        "meaning": "Tham dự hội thảo quốc tế giúp chúng ta quen biết học giả nhiều lĩnh vực khác nhau."
+      }
+    },
+    {
+      "id": "w4_dh_16",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "實驗室",
+      "simp": "实验室",
+      "pinyin": "shíyànshì",
+      "zhuyin": "ㄕˊ ㄧㄢˋ ㄕˋ",
+      "meaning": "Phòng thí nghiệm",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "銀杏樹旁的大樓裡設有多間先進的科研實驗室。",
+        "simp": "银杏树旁的大楼里设有多间先进的科研实验室。",
+        "pinyin": "Yínxìngshù páng de dàlóu lǐ shèyǒu duō jiān xiānjìn de kēyán shíyànshì.",
+        "meaning": "Trong tòa nhà bên hàng ngân hạnh có nhiều phòng thí nghiệm khoa học tiên tiến."
+      }
+    },
+    {
+      "id": "w4_dh_17",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "實驗",
+      "simp": "实验",
+      "pinyin": "shíyàn",
+      "zhuyin": "ㄕˊ ㄧㄢˋ",
+      "meaning": "Thí nghiệm, thực nghiệm",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "只有經過反覆實驗驗證的數據，才能寫進報告裡。",
+        "simp": "只有经过反复实验验证的数据，才能写进报告里。",
+        "pinyin": "Zhǐyǒu jīngguò fǎnfù shíyàn yànzhèng de shùjù, cái néng xiějìn bàogào lǐ.",
+        "meaning": "Chỉ số liệu đã qua thực nghiệm kiểm chứng nhiều lần mới được đưa vào báo cáo."
+      }
+    },
+    {
+      "id": "w4_dh_18",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "文獻",
+      "simp": "文献",
+      "pinyin": "wénxiàn",
+      "zhuyin": "ㄨㄣˊ ㄒㄧㄢˋ",
+      "meaning": "Tài liệu tham khảo, thư tịch",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "紀平館員幫我們在書房裡找到了珍貴的原始文獻。",
+        "simp": "纪平馆员帮我们在书房里找到了珍贵的原始文献。",
+        "pinyin": "Jì Píng guǎnyuán bāng wǒmen zài shūfáng lǐ zhǎodàole zhēnguì de yuánshǐ wénxiàn.",
+        "meaning": "Thủ thư Kỷ Bình giúp chúng tôi tìm thấy tài liệu gốc quý giá trong thư phòng."
+      }
+    },
+    {
+      "id": "w4_dh_19",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "引用",
+      "simp": "引用",
+      "pinyin": "yǐnyòng",
+      "zhuyin": "ㄧㄣˇ ㄩㄥˋ",
+      "meaning": "Trích dẫn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "撰寫論文時，每一處引用都必須標明作者與年份。",
+        "simp": "撰写论文时，每一处引用都必须标明作者与年份。",
+        "pinyin": "Zhuànxiě lùnwén shí, měi yí chù yǐnyòng dōu bìxū biāomíng zuòzhě yǔ niánfèn.",
+        "meaning": "Khi viết luận văn, mỗi chỗ trích dẫn đều phải ghi rõ tác giả và năm xuất bản."
+      }
+    },
+    {
+      "id": "w4_dh_20",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "參考",
+      "simp": "参考",
+      "pinyin": "cānkǎo",
+      "zhuyin": "ㄘㄢ ㄎㄠˇ",
+      "meaning": "Tham khảo",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這份參考書目幫同學們省下了大量查資料的時間。",
+        "simp": "这份参考书目帮同学们省下了大量查资料的时间。",
+        "pinyin": "Zhè fèn cānkǎo shūmù bāng tóngxuémen shěngxiàle dàliàng chá zīliào de shíjiān.",
+        "meaning": "Danh mục tài liệu tham khảo này giúp sinh viên tiết kiệm rất nhiều thời gian tra cứu."
+      }
+    },
+    {
+      "id": "w4_dh_21",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "嚴謹",
+      "simp": "严谨",
+      "pinyin": "yánjǐn",
+      "zhuyin": "ㄧㄢˊ ㄐㄧㄣˇ",
+      "meaning": "Nghiêm cẩn, chặt chẽ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "嚴謹的治學態度能讓我們遠離虛假與浮躁。",
+        "simp": "严谨的治学态度能让我们远离虚假与浮躁。",
+        "pinyin": "Yánjǐn de zhìxué tàidù néng ràng wǒmen yuǎnlí xūjiǎ yǔ fúzào.",
+        "meaning": "Thái độ học thuật nghiêm cẩn giúp ta tránh xa sự giả dối và nông nổi."
+      }
+    },
+    {
+      "id": "w4_dh_22",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "見解",
+      "simp": "见解",
+      "pinyin": "jiànjiě",
+      "zhuyin": "ㄐㄧㄢˋ ㄐㄧㄝˇ",
+      "meaning": "Kiến giải, nhận định sâu sắc",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "她在課堂上提出了非常獨到的見解，贏得全場掌聲。",
+        "simp": "她在课堂上提出了非常独到的见解，赢得全场掌声。",
+        "pinyin": "Tā zài kètáng shàng tíchūle fēicháng dúdào de jiànjiě, yíngdé quánchǎng zhǎngshēng.",
+        "meaning": "Cô ấy đưa ra kiến giải rất độc đáo trên lớp, nhận được tràng pháo tay vang dội."
+      }
+    },
+    {
+      "id": "w4_dh_23",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "原創",
+      "simp": "原创",
+      "pinyin": "yuánchuàng",
+      "zhuyin": "ㄩㄢˊ ㄔㄨㄤˋ",
+      "meaning": "Nguyên bản, tự sáng tạo",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "大學城鼓勵學生保護原創精神，絕不抄襲他人成果。",
+        "simp": "大学城鼓励学生保护原创精神，绝不抄袭他人成果。",
+        "pinyin": "Dàxuéchéng gǔlì xuéshēng bǎohù yuánchuàng jīngshén, juébù chāoxí tārén chéngguǒ.",
+        "meaning": "Đại Học Thành khuyến khích sinh viên giữ tinh thần nguyên bản, tuyệt đối không đạo văn."
+      }
+    },
+    {
+      "id": "w4_dh_24",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "抄襲",
+      "simp": "抄袭",
+      "pinyin": "chāoxí",
+      "zhuyin": "ㄔㄠ ㄒㄧˊ",
+      "meaning": "Đạo văn, sao chép trái phép",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "未經註明就複製別人的文字，在學術界屬於抄襲行為。",
+        "simp": "未经注明就复制别人的文字，在学术界属于抄袭行为。",
+        "pinyin": "Wèijīng zhùmíng jiù fùzhì biérén de wénzì, zài xuéshùjiè shǔyú chāoxí xíngwéi.",
+        "meaning": "Sao chép câu chữ người khác mà không ghi nguồn bị xem là hành vi đạo văn trong học thuật."
+      }
+    },
+    {
+      "id": "w4_dh_25",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "截止",
+      "simp": "截止",
+      "pinyin": "jiézhǐ",
+      "zhuyin": "ㄐㄧㄝˊ ㄓˇ",
+      "meaning": "Hết hạn, chốt sổ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "海外交換計畫的申請截止日期提前了一週，請盡早提交。",
+        "simp": "海外交换计划的申请截止日期提前了一周，请尽早提交。",
+        "pinyin": "Hǎiwài jiāohuàn jìhuà de shēnqǐng jiézhǐ rìqī tíqiánle yì zhōu, qǐng jìnzǎo tíjiāo.",
+        "meaning": "Hạn chót nộp đơn chương trình trao đổi nước ngoài dời sớm một tuần, xin nộp sớm."
+      }
+    },
+    {
+      "id": "w4_dh_26",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "申請",
+      "simp": "申请",
+      "pinyin": "shēnqǐng",
+      "zhuyin": "ㄕㄣ ㄑㄧㄥˇ",
+      "meaning": "Nộp đơn, đăng ký xin",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "準備申請海外交換時，別忘了先向教授請教推薦信。",
+        "simp": "准备申请海外交换时，别忘了先向教授请教推荐信。",
+        "pinyin": "Zhǔnbèi shēnqǐng hǎiwài jiāohuàn shí, bié wàngle xiān xiàng jiàoshòu qǐngjiào tuījiànxìn.",
+        "meaning": "Khi chuẩn bị nộp đơn trao đổi nước ngoài, đừng quên xin thư giới thiệu của giáo sư trước."
+      }
+    },
+    {
+      "id": "w4_dh_27",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "名額",
+      "simp": "名额",
+      "pinyin": "míng'é",
+      "zhuyin": "ㄇㄧㄥˊ ㄜˊ",
+      "meaning": "Chỉ tiêu, suất",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "校方已經證實，今年獎學金的名額與去年完全相同。",
+        "simp": "校方已经证实，今年奖学金的名额与去年完全相同。",
+        "pinyin": "Xiàofāng yǐjīng zhèngshí, jīnnián jiǎngxuéjīn de míng'é yǔ qùnián wánquán xiāngtóng.",
+        "meaning": "Nhà trường đã xác nhận chỉ tiêu học bổng năm nay hoàn toàn giống năm ngoái."
+      }
+    },
+    {
+      "id": "w4_dh_28",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "自習",
+      "simp": "自习",
+      "pinyin": "zìxí",
+      "zhuyin": "ㄗˋ ㄒㄧˊ",
+      "meaning": "Tự học",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "傍晚時分，玻璃自習館裡依然坐滿了專心讀書的同學。",
+        "simp": "傍晚时分，玻璃自习馆里依然坐满了专心读书的同学。",
+        "pinyin": "Bàngwǎn shífēn, bōlí zìxíguǎn lǐ yīrán zuòmǎnle zhuānxīn dúshū de tóngxué.",
+        "meaning": "Lúc chiều tà, nhà tự học bằng kính vẫn ngồi kín sinh viên chăm chú đọc sách."
+      }
+    },
+    {
+      "id": "w4_dh_29",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "校園",
+      "simp": "校园",
+      "pinyin": "xiàoyuán",
+      "zhuyin": "ㄒㄧㄠˋ ㄩㄢˊ",
+      "meaning": "Khuôn viên trường học",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "秋天的校園鋪滿了金黃色的銀杏葉，美得像畫一樣。",
+        "simp": "秋天的校园铺满了金黄色的银杏叶，美得像画一样。",
+        "pinyin": "Qiūtiān de xiàoyuán pūmǎnle jīnhuángsè de yínxìngyè, měi de xiàng huà yíyàng.",
+        "meaning": "Khuôn viên mùa thu trải đầy lá ngân hạnh vàng rực, đẹp như tranh vẽ."
+      }
+    },
+    {
+      "id": "w4_dh_30",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "社團",
+      "simp": "社团",
+      "pinyin": "shètuán",
+      "zhuyin": "ㄕㄜˋ ㄊㄨㄢˊ",
+      "meaning": "Câu lạc bộ (sinh viên)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "參加辯論社團不僅拓展了人脈，還鍛鍊了表達能力。",
+        "simp": "参加辩论社团不仅拓展了人脉，还锻炼了表达能力。",
+        "pinyin": "Cānjiā biànlùn shètuán bùjǐn tuòzhǎnle rénmài, hái duànliànle biǎodá nénglì.",
+        "meaning": "Tham gia câu lạc bộ tranh biện không chỉ mở rộng quan hệ mà còn rèn kỹ năng diễn đạt."
+      }
+    },
+    {
+      "id": "w4_dh_31",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "指導",
+      "simp": "指导",
+      "pinyin": "zhǐdǎo",
+      "zhuyin": "ㄓˇ ㄉㄠˇ",
+      "meaning": "Hướng dẫn, chỉ đạo",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "感謝教授耐心指導，我的研究架構終於清晰多了。",
+        "simp": "感谢教授耐心指导，我的研究架构终于清晰多了。",
+        "pinyin": "Gǎnxiè jiàoshòu nàixīn zhǐdǎo, wǒ de yánjiū jiàgòu zhōngyú qīngxī duō le.",
+        "meaning": "Cảm ơn giáo sư kiên nhẫn hướng dẫn, cấu trúc nghiên cứu của em cuối cùng đã rõ ràng hơn nhiều."
+      }
+    },
+    {
+      "id": "w4_dh_32",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "成果",
+      "simp": "成果",
+      "pinyin": "chéngguǒ",
+      "zhuyin": "ㄔㄥˊ ㄍㄨㄛˇ",
+      "meaning": "Thành quả, kết quả nghiên cứu",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "大家花了一整年完成的實驗成果即將在期刊上發表。",
+        "simp": "大家花了一整年完成的实验成果即将在期刊上发表。",
+        "pinyin": "Dàjiā huāle yì zhěngnián wánchéng de shíyàn chéngguǒ jíjiāng zài qīkān shàng fābiǎo.",
+        "meaning": "Thành quả thực nghiệm mọi người làm suốt một năm sắp được đăng trên tạp chí khoa học."
+      }
+    },
+    {
+      "id": "w4_dh_33",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "探索",
+      "simp": "探索",
+      "pinyin": "tànsuǒ",
+      "zhuyin": "ㄊㄢˋ ㄙㄨㄛˇ",
+      "meaning": "Khám phá, tìm tòi",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "保持好奇心，才能在未知的領域中不斷探索前行。",
+        "simp": "保持好奇心，才能在未知的领域中不断探索前行。",
+        "pinyin": "Bǎochí hàoqíxīn, cái néng zài wèizhī de lǐngyù zhōng búduàn tànsuǒ qiánxíng.",
+        "meaning": "Giữ lòng tò mò mới có thể không ngừng khám phá tiến bước trong lĩnh vực chưa biết."
+      }
+    },
+    {
+      "id": "w4_dh_34",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "領域",
+      "simp": "领域",
+      "pinyin": "lǐngyù",
+      "zhuyin": "ㄌㄧㄥˇ ㄩˋ",
+      "meaning": "Lĩnh vực, chuyên ngành",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這個新興領域不僅需要技術，還需要人文關懷。",
+        "simp": "这个新兴领域不仅需要技术，还需要人文关怀。",
+        "pinyin": "Zhège xīnxīng lǐngyù bùjǐn xūyào jìshù, hái xūyào rénwén guānhuái.",
+        "meaning": "Lĩnh vực mới nổi này không chỉ cần công nghệ mà còn cần sự quan tâm nhân văn."
+      }
+    },
+    {
+      "id": "w4_dh_35",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "理論",
+      "simp": "理论",
+      "pinyin": "lǐlùn",
+      "zhuyin": "ㄌㄧˇ ㄌㄨㄣˋ",
+      "meaning": "Lý thuyết, học thuyết",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "光讀課本上的理論還不夠，必須結合實際案例來思考。",
+        "simp": "光读课本上的理论还不够，必须结合实际案例来思考。",
+        "pinyin": "Guāng dú kèběn shàng de lǐlùn hái búgòu, bìxū jiéhé shíjì ànlì lái sīkǎo.",
+        "meaning": "Chỉ đọc lý thuyết trong giáo trình chưa đủ, phải kết hợp tình huống thực tế để suy ngẫm."
+      }
+    },
+    {
+      "id": "w4_dh_36",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "實踐",
+      "simp": "实践",
+      "pinyin": "shíjiàn",
+      "zhuyin": "ㄕˊ ㄐㄧㄢˋ",
+      "meaning": "Thực tiễn, thực hành",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "把學到的理論運用到社會實踐中，才能真正理解它。",
+        "simp": "把学到的理论运用到社会实践中，才能真正理解它。",
+        "pinyin": "Bǎ xuédào de lǐlùn yùnyòng dào shèhuì shíjiàn zhōng, cái néng zhēnzhèng lǐjiě tā.",
+        "meaning": "Vận dụng lý thuyết đã học vào thực tiễn xã hội mới có thể thực sự thấu hiểu nó."
+      }
+    },
+    {
+      "id": "w4_dh_37",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "資源",
+      "simp": "资源",
+      "pinyin": "zīyuán",
+      "zhuyin": "ㄗ ㄩㄢˊ",
+      "meaning": "Tài nguyên, nguồn lực",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "對學生來說，圖書館的資料庫是最寶貴的學習資源。",
+        "simp": "对学生来说，图书馆的资料库是最宝贵的学习资源。",
+        "pinyin": "Duì xuéshēng láishuō, túshūguǎn de zīliàokù shì zuì bǎoguì de xuéxí zīyuán.",
+        "meaning": "Đối với sinh viên, cơ sở dữ liệu thư viện là nguồn tài nguyên học tập quý giá nhất."
+      }
+    },
+    {
+      "id": "w4_dh_38",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "期刊",
+      "simp": "期刊",
+      "pinyin": "qīkān",
+      "zhuyin": "ㄑㄧ ㄎㄢ",
+      "meaning": "Tạp chí chuyên ngành, tập san",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "查詢論文出處時，一定要核對期刊名稱與卷期頁碼。",
+        "simp": "查询论文出处时，一定要核对期刊名称与卷期页码。",
+        "pinyin": "Cháxún lùnwén chūchù shí, yídìng yào héduì qīkān míngchēng yǔ juànqī yèmǎ.",
+        "meaning": "Khi tra nguồn bài báo, nhất định phải đối chiếu tên tạp chí cùng số tập và trang."
+      }
+    },
+    {
+      "id": "w4_dh_39",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "課題",
+      "simp": "课题",
+      "pinyin": "kètí",
+      "zhuyin": "ㄎㄜˋ ㄊㄧˊ",
+      "meaning": "Đề tài nghiên cứu",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "我們小組選定的研究課題是「如何辨識網路假訊息」。",
+        "simp": "我们小组选定的研究课题是「如何辨识网络假讯息」。",
+        "pinyin": "Wǒmen xiǎozǔ xuǎndìng de yánjiū kètí shì \"rúhé biànshí wǎnglù jiǎ xùnxī\".",
+        "meaning": "Đề tài nghiên cứu nhóm tôi chọn là 'Làm thế nào để nhận diện tin giả trên mạng'."
+      }
+    },
+    {
+      "id": "w4_dh_40",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "答辯",
+      "simp": "答辩",
+      "pinyin": "dábiàn",
+      "zhuyin": "ㄉㄚˊ ㄅㄧㄢˋ",
+      "meaning": "Bảo vệ luận văn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "經過充分準備，蘇欣順利通過了碩士論文口試答辯。",
+        "simp": "经过充分准备，苏欣顺利通过了硕士论文口试答辩。",
+        "pinyin": "Jīngguò chōngfèn zhǔnbèi, Sū Xīn shùnlì tōngguòle shuòshì lùnwén kǒushì dábiàn.",
+        "meaning": "Sau khi chuẩn bị kỹ lưỡng, Tô Hân đã thuận lợi vượt qua buổi bảo vệ luận văn thạc sĩ."
+      }
+    }
+  ]
+}

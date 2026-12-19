@@ -1,0 +1,42 @@
+{
+  "appVersion": "1.2.0",
+  "brand": {
+    "name": "Nabee",
+    "creator": "Nhung nói tiếng Trung",
+    "handle": "@Nhungnoitiengtrung",
+    "tiktokUrl": "https://www.tiktok.com/@Nhungnoitiengtrung",
+    "facebookUrl": "https://www.facebook.com/Nhungnoitiengtrung"
+  },
+  "srs": {
+    "intervalsMinutes": [
+      10,
+      1440,
+      4320,
+      10080,
+      30240,
+      108000
+    ],
+    "consecutiveDueRequiredFromBox": 5
+  },
+  "digestion": {
+    "mode": "wrong_streak",
+    "maxConsecutiveWrong": 6,
+    "cooldownMinutes": 3,
+    "hourlyNewCap": 999,
+    "hourlyWindowMinutes": 15,
+    "dailyNewCap": 999,
+    "backlogLockMultiplier": 99
+  },
+  "rewards": {
+    "baseExp": 15,
+    "reviewBonusExp": 8,
+    "comboStep": 3,
+    "comboBonusExp": 20,
+    "bondPerCorrect": 1
+  },
+  "publicKeys": [],
+  "supabase": {
+    "url": "https://xboezmrbolzfiatokngu.supabase.co",
+    "anonKey": "sb_publishable_uH7yPX9PArkO0YLjUpOE6A_S4iCrjE-"
+  }
+}

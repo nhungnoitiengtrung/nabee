@@ -1,0 +1,807 @@
+{
+  "fileId": "w4_quangbathap",
+  "topic": "w4_quangbathap",
+  "examTag": "HSK4",
+  "items": [
+    {
+      "id": "w4_qb_01",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "媒體",
+      "simp": "媒体",
+      "pinyin": "méitǐ",
+      "zhuyin": "ㄇㄟˊ ㄊㄧˇ",
+      "meaning": "truyền thông, báo chí",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "正規媒體在發布突發消息前，必須經過多方查證。",
+        "simp": "正规媒体在发布突发消息前，必须经过多方查证。",
+        "pinyin": "Zhèngguī méitǐ zài fābù tūfā xiāoxi qián, bìxū jīngguò duōfāng cházhèng.",
+        "meaning": "Truyền thông chính thống trước khi đăng tin nóng đều phải xác minh nhiều nguồn."
+      }
+    },
+    {
+      "id": "w4_qb_02",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "轉播",
+      "simp": "转播",
+      "pinyin": "zhuǎnbō",
+      "zhuyin": "ㄓㄨㄢˇ ㄅㄛ",
+      "meaning": "tiếp sóng, phát trực tiếp",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "廣播塔正在現場轉播市長針對電網安全的澄清記者會。",
+        "simp": "广播塔正在现场转播市长针对电网安全的澄清记者会。",
+        "pinyin": "Guǎngbōtǎ zhèngzài xiànchǎng zhuǎnbō shìzhǎng zhēnduì diànwǎng ānquán de chéngqīng jìzhěhuì.",
+        "meaning": "Quảng Bá Tháp đang tiếp sóng trực tiếp buổi họp báo đính chính về an toàn lưới điện."
+      }
+    },
+    {
+      "id": "w4_qb_03",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "插播",
+      "simp": "插播",
+      "pinyin": "chābō",
+      "zhuyin": "ㄔㄚ ㄅㄛ",
+      "meaning": "phát chèn (bản tin khẩn)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "為了防止謠言擴散，電台決定緊急插播第九集闢謠廣播。",
+        "simp": "为了防止谣言扩散，电台决定紧急插播第九集辟谣广播。",
+        "pinyin": "Wèile fángzhǐ yáoyán kuòsàn, diàntái juédìng jǐnjí chābō dì jiǔ jí pìyáo guǎngbō.",
+        "meaning": "Để ngăn tin đồn lan rộng, đài phát thanh quyết định phát chèn khẩn cấp tập 9 bác bỏ tin giả."
+      }
+    },
+    {
+      "id": "w4_qb_04",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "剪輯",
+      "simp": "剪辑",
+      "pinyin": "jiǎnjí",
+      "zhuyin": "ㄐㄧㄢˇ ㄐㄧˊ",
+      "meaning": "cắt ghép, biên tập (âm thanh/video)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這段錄音其實經過惡意剪輯，完全曲解了發言人的原意。",
+        "simp": "这段录音其实经过恶意剪辑，完全曲解了发言人的原意。",
+        "pinyin": "Zhè duàn lùyīn qíshí jīngguò èyì jiǎnjí, wánquán qūjiě le fāyánrén de yuányì.",
+        "meaning": "Đoạn ghi âm này thực ra bị cắt ghép ác ý, bóp méo hoàn toàn ý gốc của người phát ngôn."
+      }
+    },
+    {
+      "id": "w4_qb_05",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "據說",
+      "simp": "据说",
+      "pinyin": "jùshuō",
+      "zhuyin": "ㄐㄩˋ ㄕㄨㄛ",
+      "meaning": "nghe đồn, nghe nói",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "據說全城今晚會大停電，其實電力系統運作一切正常。",
+        "simp": "据说全城今晚会大停电，其实电力系统运作一切正常。",
+        "pinyin": "Jùshuō quánchéng jīnwǎn huì dà tíngdiàn, qíshí diànlì xìtǒng yùnzuò yīqiè zhèngcháng.",
+        "meaning": "Nghe đồn tối nay toàn thành mất điện lớn, thực ra hệ thống điện vẫn vận hành hoàn toàn bình thường."
+      }
+    },
+    {
+      "id": "w4_qb_06",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "並不",
+      "simp": "并不",
+      "pinyin": "bìng bù",
+      "zhuyin": "ㄅㄧㄥˋ ㄅㄨˋ",
+      "meaning": "chẳng hề, không hề (nhấn mạnh phủ định)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "破解這場謠言風暴其實並不困難，關鍵在於冷靜查核來源。",
+        "simp": "破解这场谣言风暴其实并不困难，关键在于冷静查核来源。",
+        "pinyin": "Pòjiě zhè chǎng yáoyán fēngbào qíshí bìng bù kùnnán, guānjiàn zàiyú lěngjìng cháhé láiyuán.",
+        "meaning": "Phá giải cơn bão tin đồn này thực ra chẳng hề khó, mấu chốt là bình tĩnh kiểm tra nguồn."
+      }
+    },
+    {
+      "id": "w4_qb_07",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "傳聞",
+      "simp": "传闻",
+      "pinyin": "chuánwén",
+      "zhuyin": "ㄔㄨㄢˊ ㄨㄣˊ",
+      "meaning": "tin đồn, lời truyền tai",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "對於網路上沒有出處的傳聞，我們應該保持懷疑態度。",
+        "simp": "对于网路上没有出处的传闻，我们应该保持怀疑态度。",
+        "pinyin": "Duìyú wǎnglù shàng méiyǒu chūchù de chuánwén, wǒmen yīnggāi bǎochí huáiyí tàidù.",
+        "meaning": "Với những lời đồn không rõ xuất xứ trên mạng, ta nên giữ thái độ hoài nghi."
+      }
+    },
+    {
+      "id": "w4_qb_08",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "流言",
+      "simp": "流言",
+      "pinyin": "liúyán",
+      "zhuyin": "ㄌㄧㄡˊ ㄧㄢˊ",
+      "meaning": "lời đồn thất thiệt",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "只要大家拒絕隨手轉發，惡意流言自然會不攻自破。",
+        "simp": "只要大家拒绝随手转发，恶意流言自然会不攻自破。",
+        "pinyin": "Zhǐyào dàjiā jùjué suíshǒu zhuǎnfā, èyì liúyán zìrán huì bùgōngzìpò.",
+        "meaning": "Chỉ cần mọi người từ chối tiện tay chia sẻ, lời đồn ác ý tự khắc tan biến."
+      }
+    },
+    {
+      "id": "w4_qb_09",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "闢謠",
+      "simp": "辟谣",
+      "pinyin": "pìyáo",
+      "zhuyin": "ㄆㄧˋ ㄧㄠˊ",
+      "meaning": "bác bỏ tin đồn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "官方在十分鐘內發布闢謠聲明，成功安撫了焦慮的市民。",
+        "simp": "官方在十分钟内发布辟谣声明，成功安抚了焦虑的市民。",
+        "pinyin": "Guānfāng zài shí fēnzhōng nèi fābù pìyáo shēngmíng, chénggōng ānfǔ le jiāolǜ de shìmín.",
+        "meaning": "Phía chính thức ra thông báo bác bỏ tin đồn trong 10 phút, trấn an thành công người dân."
+      }
+    },
+    {
+      "id": "w4_qb_10",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "查核",
+      "simp": "查核",
+      "pinyin": "cháhé",
+      "zhuyin": "ㄔㄚˊ ㄏㄜˊ",
+      "meaning": "kiểm chứng, đối chiếu sự thật",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "事實查核團隊逐一比對原始畫面，揭穿了假新聞的破綻。",
+        "simp": "事实查核团队逐一比对原始画面，揭穿了假新闻的破绽。",
+        "pinyin": "Shìshí cháhé tuánduì zhúyī bǐduì yuánshǐ huàmiàn, jiēchuān le jiǎ xīnwén de pòzhàn.",
+        "meaning": "Đội ngũ kiểm chứng sự thật đối chiếu từng khung hình gốc, lật tẩy sơ hở của tin giả."
+      }
+    },
+    {
+      "id": "w4_qb_11",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "散播",
+      "simp": "散播",
+      "pinyin": "sànbō",
+      "zhuyin": "ㄙㄢˋ ㄅㄛ",
+      "meaning": "phát tán, gieo rắc",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "蓄意散播不實災情訊息不但違法，還會造成社會恐慌。",
+        "simp": "蓄意散播不实灾情讯息不但违法，还会造成社会恐慌。",
+        "pinyin": "Xùyì sànbō bùshí zāiqíng xùnxī bùdàn wéifǎ, hái huì zàochéng shèhuì kǒnghuāng.",
+        "meaning": "Cố ý phát tán tin thiên tai sai sự thật không chỉ phạm pháp mà còn gây hoang mang xã hội."
+      }
+    },
+    {
+      "id": "w4_qb_12",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "轉發",
+      "simp": "转发",
+      "pinyin": "zhuǎnfā",
+      "zhuyin": "ㄓㄨㄢˇ ㄈㄚ",
+      "meaning": "chuyển tiếp, chia sẻ lại",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "收到驚悚簡訊時別急著轉發，以免無意間成了謠言幫兇。",
+        "simp": "收到惊悚简讯时别急着转发，以免无意间成了谣言帮凶。",
+        "pinyin": "Shōudào jīngsǒng jiǎnxùn shí bié jízhe zhuǎnfā, yǐmiǎn wúyìjiān chéngle yáoyán bāngxiōng.",
+        "meaning": "Nhận tin nhắn giật gân đừng vội chuyển tiếp kẻo vô tình tiếp tay cho tin đồn."
+      }
+    },
+    {
+      "id": "w4_qb_13",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "按讚",
+      "simp": "按赞",
+      "pinyin": "ànzàn",
+      "zhuyin": "ㄢˋ ㄗㄢˋ",
+      "meaning": "thả thích (like)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "演算法會根據你的按讚紀錄，不斷推送相似立場的貼文。",
+        "simp": "演算法会根据你的按赞纪录，不断推送相似立场的贴文。",
+        "pinyin": "Yǎnsuànfǎ huì gēnjù nǐ de ànzàn jìlù, bùduàn tuīsòng xiāngsì lìchǎng de tiēwén.",
+        "meaning": "Thuật toán sẽ dựa vào lịch sử thả thích của bạn để liên tục đẩy bài viết cùng quan điểm."
+      }
+    },
+    {
+      "id": "w4_qb_14",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "留言",
+      "simp": "留言",
+      "pinyin": "liúyán",
+      "zhuyin": "ㄌㄧㄡˊ ㄧㄢˊ",
+      "meaning": "bình luận, để lại lời nhắn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這篇假貼文底下的熱烈留言，其實大多是假帳號洗出來的。",
+        "simp": "这篇假贴文底下的热烈留言，其实大多是假帐号洗出来的。",
+        "pinyin": "Zhè piān jiǎ tiēwén dǐxià de rèliè liúyán, qíshí dàduō shì jiǎ zhànghào xǐ chūlái de.",
+        "meaning": "Những bình luận sôi nổi dưới bài giả này thực ra phần lớn do tài khoản ảo spam."
+      }
+    },
+    {
+      "id": "w4_qb_15",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "輿論",
+      "simp": "舆论",
+      "pinyin": "yúlùn",
+      "zhuyin": "ㄩˊ ㄌㄨㄣˋ",
+      "meaning": "dư luận",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "虛言企圖利用假消息帶動輿論風向，卻被廣播塔及時攔截。",
+        "simp": "虚言企图利用假消息带动舆论风向，却被广播塔及时拦截。",
+        "pinyin": "Xūyán qǐtú lìyòng jiǎ xiāoxi dàidòng yúlùn fēngxiàng, què bèi Guǎngbōtǎ jíshí lánjié.",
+        "meaning": "Hư Ngôn âm mưu dùng tin giả dẫn dắt dư luận nhưng bị Quảng Bá Tháp chặn kịp."
+      }
+    },
+    {
+      "id": "w4_qb_16",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "恐慌",
+      "simp": "恐慌",
+      "pinyin": "kǒnghuāng",
+      "zhuyin": "ㄎㄨㄥˇ ㄏㄨㄤ",
+      "meaning": "hoang mang, hoảng loạn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "謠言往往利用人們的恐慌心理，讓人失去理性判斷能力。",
+        "simp": "谣言往往利用人们的恐慌心理，让人失去理性判断能力。",
+        "pinyin": "Yáoyán wǎngwǎng lìyòng rénmen de kǒnghuāng xīnlǐ, ràng rén shīqù lǐxìng pànduàn nénglì.",
+        "meaning": "Tin đồn thường lợi dụng tâm lý hoang mang khiến con người mất khả năng phán đoán lý trí."
+      }
+    },
+    {
+      "id": "w4_qb_17",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "操弄",
+      "simp": "操弄",
+      "pinyin": "cāonòng",
+      "zhuyin": "ㄘㄠ ㄋㄨㄥˋ",
+      "meaning": "thao túng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "了解媒體識讀技巧，我們就不容易被片面資訊操弄情緒。",
+        "simp": "了解媒体识读技巧，我们就不容易被片面资讯操弄情绪。",
+        "pinyin": "Liǎojiě méitǐ shídú jìqiǎo, wǒmen jiù bù róngyì bèi piànmiàn zīxùn cāonòng qíngxù.",
+        "meaning": "Hiểu kỹ năng đọc hiểu truyền thông sẽ giúp ta không dễ bị thông tin phiến diện thao túng cảm xúc."
+      }
+    },
+    {
+      "id": "w4_qb_18",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "演算法",
+      "simp": "演算法",
+      "pinyin": "yǎnsuànfǎ",
+      "zhuyin": "ㄧㄢˇ ㄙㄨㄢˋ ㄈㄚˇ",
+      "meaning": "thuật toán",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "別只依賴社群演算法推薦新聞，主動多看不同觀點更健康。",
+        "simp": "别只依赖社群演算法推荐新闻，主动多看不同观点更健康。",
+        "pinyin": "Bié zhǐ yīlài shèqún yǎnsuànfǎ tuījiàn xīnwén, zhǔdòng duō kàn bùtóng guāndiǎn gèng jiànkāng.",
+        "meaning": "Đừng chỉ phụ thuộc thuật toán mạng xã hội gợi ý tin, chủ động xem nhiều góc nhìn sẽ lành mạnh hơn."
+      }
+    },
+    {
+      "id": "w4_qb_19",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "同溫層",
+      "simp": "同温层",
+      "pinyin": "tóngwēncéng",
+      "zhuyin": "ㄊㄨㄥˊ ㄨㄣ ㄘㄥˊ",
+      "meaning": "vùng cộng hưởng quan điểm (echo chamber)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "長期待在網路同溫層裡，容易誤以為所有人都和自己想的一樣。",
+        "simp": "长期待在网路同温层里，容易误以为所有人都和自己想的一样。",
+        "pinyin": "Chángqī dāizài wǎnglù tóngwēncéng lǐ, róngyì wùyǐwéi suǒyǒurén dōu hé zìjǐ xiǎngde yīyàng.",
+        "meaning": "Ở lâu trong vùng cộng hưởng trên mạng dễ ngộ nhận rằng ai cũng nghĩ giống mình."
+      }
+    },
+    {
+      "id": "w4_qb_20",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "標題黨",
+      "simp": "标题党",
+      "pinyin": "biāotídǎng",
+      "zhuyin": "ㄅㄧㄠ ㄊㄧˊ ㄉㄤˇ",
+      "meaning": "giật tít câu view",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這篇文章根本是標題黨，點進去讀完才發現內文與標題不符。",
+        "simp": "这篇文章根本是标题党，点进去读完才发现内文与标题不符。",
+        "pinyin": "Zhè piān wénzhāng gēnběn shì biāotídǎng, diǎn jìnqù dúwán cái fāxiàn nèiwén yǔ biāotí bùfú.",
+        "meaning": "Bài viết này đúng kiểu giật tít câu view, bấm vào đọc xong mới thấy nội dung chẳng khớp tiêu đề."
+      }
+    },
+    {
+      "id": "w4_qb_21",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "匿名",
+      "simp": "匿名",
+      "pinyin": "nìmíng",
+      "zhuyin": "ㄋㄧˋ ㄇㄧㄥˊ",
+      "meaning": "ẩn danh",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "匿名論壇上的爆料缺乏實名背書，可信度其實並不高。",
+        "simp": "匿名论坛上的爆料缺乏实名背书，可信度其实并不高。",
+        "pinyin": "Nìmíng lùntán shàng de bàoliào quēfá shímíng bèishū, kěxìndù qíshí bìng bù gāo.",
+        "meaning": "Tin bóc phốt trên diễn đàn ẩn danh thiếu xác thực danh tính, độ tin cậy thực ra chẳng cao."
+      }
+    },
+    {
+      "id": "w4_qb_22",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "駭客",
+      "simp": "骇客",
+      "pinyin": "hàikè",
+      "zhuyin": "ㄏㄞˋ ㄎㄜˋ",
+      "meaning": "tin tặc (hacker)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "資安團隊迅速修補系統漏洞，成功擋下駭客的深夜攻擊。",
+        "simp": "资安团队迅速修补系统漏洞，成功挡下骇客的深夜攻击。",
+        "pinyin": "Zīān tuánduì xùnsù xiūbǔ xìtǒng lòudòng, chénggōng dǎngxià hàikè de shēnyè gōngjī.",
+        "meaning": "Đội an ninh mạng nhanh chóng vá lỗ hổng hệ thống, chặn đứng cuộc tấn công nửa đêm của tin tặc."
+      }
+    },
+    {
+      "id": "w4_qb_23",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "資安",
+      "simp": "资安",
+      "pinyin": "zīān",
+      "zhuyin": "ㄗ ㄢ",
+      "meaning": "an ninh thông tin / an ninh mạng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "定期更新軟體與開啟雙重驗證，是最基本的個人資安習慣。",
+        "simp": "定期更新软体与开启双重验证，是最基本的个人资安习惯。",
+        "pinyin": "Dìngqí gēngxīn ruǎntǐ yǔ kāiqǐ shuāngchóng yànzhèng, shì zuì jīběn de gèrén zīān xíguàn.",
+        "meaning": "Cập nhật phần mềm định kỳ và bật xác thực hai lớp là thói quen an ninh mạng cơ bản nhất."
+      }
+    },
+    {
+      "id": "w4_qb_24",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "隱私",
+      "simp": "隐私",
+      "pinyin": "yǐnsī",
+      "zhuyin": "ㄧㄣˇ ㄙ",
+      "meaning": "quyền riêng tư",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "在社群平台分享生活照時，記得留意背景是否暴露個人隱私。",
+        "simp": "在社群平台分享生活照时，记得留意背景是否暴露个人隐私。",
+        "pinyin": "Zài shèqún píngtái fēnxiǎng shēnghuózhào shí, jìdé liúyì bèijǐng shìfǒu bàolù gèrén yǐnsī.",
+        "meaning": "Khi chia sẻ ảnh đời thường lên mạng xã hội, nhớ để ý hậu cảnh có lộ quyền riêng tư không."
+      }
+    },
+    {
+      "id": "w4_qb_25",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "個資",
+      "simp": "个资",
+      "pinyin": "gèzī",
+      "zhuyin": "ㄍㄜˋ ㄗ",
+      "meaning": "dữ liệu cá nhân",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "千萬別在來路不明的網頁填寫身分證字號等敏感個資。",
+        "simp": "千万别在来路不明的网页填写身分证字号等敏感个资。",
+        "pinyin": "Qiānwàn bié zài láilù bùmíng de wǎngyè tiánxiě shēnfènzhèng zìhào děng mǐngǎn gèzī.",
+        "meaning": "Tuyệt đối đừng điền số căn cước hay dữ liệu cá nhân nhạy cảm lên trang web không rõ nguồn."
+      }
+    },
+    {
+      "id": "w4_qb_26",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "密碼",
+      "simp": "密码",
+      "pinyin": "mìmǎ",
+      "zhuyin": "ㄇㄧˋ ㄇㄚˇ",
+      "meaning": "mật khẩu",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "為了保護帳號安全，不同網站應該設定各自獨立的強密碼。",
+        "simp": "为了保护帐号安全，不同网站应该设定各自独立的强密码。",
+        "pinyin": "Wèile bǎohù zhànghào ānquán, bùtóng wǎngzhàn yīnggāi shèdìng gèzì dúlì de qiáng mìmǎ.",
+        "meaning": "Để bảo vệ tài khoản, mỗi trang web nên đặt mật khẩu mạnh riêng biệt."
+      }
+    },
+    {
+      "id": "w4_qb_27",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "驗證碼",
+      "simp": "验证码",
+      "pinyin": "yànzhèngmǎ",
+      "zhuyin": "ㄧㄢˋ ㄓㄥˋ ㄇㄚˇ",
+      "meaning": "mã xác thực (OTP)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "簡訊驗證碼絕對不可告訴陌生人，官方客服並不會向您索取。",
+        "simp": "简讯验证码绝对不可告诉陌生人，官方客服并不会向您索取。",
+        "pinyin": "Jiǎnxùn yànzhèngmǎ juéduì bùkě gàosù mòshēngrén, guānfāng kèfú bìng bùhuì xiàng nín suǒqǔ.",
+        "meaning": "Mã xác thực SMS tuyệt đối không nói cho người lạ, tổng đài chính thức không hề yêu cầu mã này."
+      }
+    },
+    {
+      "id": "w4_qb_28",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "釣魚",
+      "simp": "钓鱼",
+      "pinyin": "diàoyú",
+      "zhuyin": "ㄉㄧㄠˋ ㄩˊ",
+      "meaning": "lừa đảo giả mạo (phishing)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這封假冒停電通知的簡訊，其實是偷取密碼的釣魚陷阱。",
+        "simp": "这封假冒停电通知的简讯，其实是偷取密码的钓鱼陷阱。",
+        "pinyin": "Zhè fēng jiǎmào tíngdiàn tōngzhī de jiǎnxùn, qíshí shì tōuqǔ mìmǎ de diàoyú xiànjǐng.",
+        "meaning": "Tin nhắn giả mạo thông báo mất điện này thực chất là bẫy lừa đảo đánh cắp mật khẩu."
+      }
+    },
+    {
+      "id": "w4_qb_29",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "詐騙",
+      "simp": "诈骗",
+      "pinyin": "zhàpiàn",
+      "zhuyin": "ㄓㄚˋ ㄆㄧㄢˋ",
+      "meaning": "lừa đảo",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "接到要求立刻匯款的陌生來電時，請先掛斷並撥打反詐騙專線。",
+        "simp": "接到要求立刻汇款的陌生来电时，请先挂断并拨打反诈骗专线。",
+        "pinyin": "Jiēdào yāoqiú lìkè huìkuǎn de mòshēng láidiàn shí, qǐng xiān guàduàn bìng bōdǎ fǎn zhàpiàn zhuānxiàn.",
+        "meaning": "Nhận cuộc gọi lạ yêu cầu chuyển tiền gấp, hãy cúp máy trước và gọi đường dây nóng chống lừa đảo."
+      }
+    },
+    {
+      "id": "w4_qb_30",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "加密",
+      "simp": "加密",
+      "pinyin": "jiāmì",
+      "zhuyin": "ㄐㄧㄚ ㄇㄧˋ",
+      "meaning": "mã hóa",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "廣播塔的所有主頻訊號都已全面加密，杜絕惡意竄改。",
+        "simp": "广播塔的所有主频讯号都已全面加密，杜绝恶意窜改。",
+        "pinyin": "Guǎngbōtǎ de suǒyǒu zhǔpín xùnhào dōu yǐ quánmiàn jiāmì, dùjué èyì cuàngǎi.",
+        "meaning": "Toàn bộ tín hiệu tần số chính của Quảng Bá Tháp đã được mã hóa hoàn toàn, chặn đứng sửa đổi ác ý."
+      }
+    },
+    {
+      "id": "w4_qb_31",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "防護",
+      "simp": "防护",
+      "pinyin": "fánghù",
+      "zhuyin": "ㄈㄤˊ ㄏㄨˋ",
+      "meaning": "bảo vệ, phòng thủ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "升級防火牆防護等級後，轉播系統順利抵禦了雜訊攻擊。",
+        "simp": "升级防火墙防护等级后，转播系统顺利抵御了杂讯攻击。",
+        "pinyin": "Shēngjí fánghuǒqiáng fánghù děngjí hòu, zhuǎnbō xìtǒng shùnlì dǐyù le záxùn gōngjī.",
+        "meaning": "Sau khi nâng cấp mức phòng thủ tường lửa, hệ thống tiếp sóng đã chống đỡ thành công đợt tấn công nhiễu."
+      }
+    },
+    {
+      "id": "w4_qb_32",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "外洩",
+      "simp": "外泄",
+      "pinyin": "wàixiè",
+      "zhuyin": "ㄨㄞˋ ㄒㄧㄝˋ",
+      "meaning": "rò rỉ (dữ liệu/thông tin)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "一旦發現企業資料庫外洩，必須立刻通知用戶更改密碼。",
+        "simp": "一旦发现企业资料库外泄，必须立刻通知用户更改密码。",
+        "pinyin": "Yīdàn fāxiàn qǐyè zīliàokù wàixiè, bìxū lìkè tōngzhī yònghù gēnggǎi mìmǎ.",
+        "meaning": "Một khi phát hiện cơ sở dữ liệu doanh nghiệp rò rỉ, phải lập tức báo người dùng đổi mật khẩu."
+      }
+    },
+    {
+      "id": "w4_qb_33",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "入侵",
+      "simp": "入侵",
+      "pinyin": "rùqīn",
+      "zhuyin": "ㄖㄨˋ ㄑㄧㄣ",
+      "meaning": "xâm nhập",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "系統警報響起，顯示虛言正試圖入侵高空廣播塔的主機。",
+        "simp": "系统警报响起，显示虚言正试图入侵高空广播塔的主机。",
+        "pinyin": "Xìtǒng jǐngbào xiǎngqǐ, xiǎnshì Xūyán zhèng shìtú rùqīn gāokōng Guǎngbōtǎ de zhǔjī.",
+        "meaning": "Chuông cảnh báo hệ thống vang lên, cho thấy Hư Ngôn đang tìm cách xâm nhập máy chủ Quảng Bá Tháp."
+      }
+    },
+    {
+      "id": "w4_qb_34",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "封鎖",
+      "simp": "封锁",
+      "pinyin": "fēngsuǒ",
+      "zhuyin": "ㄈㄥ ㄙㄨㄛˇ",
+      "meaning": "chặn, phong tỏa",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "管理員已經封鎖了那批專門散播恐慌謠言的惡意帳號。",
+        "simp": "管理员已经封锁了那批专门散播恐慌谣言的恶意帐号。",
+        "pinyin": "Guǎnlǐyuán yǐjīng fēngsuǒ le nà pī zhuānmén sànbō kǒnghuāng yáoyán de èyì zhànghào.",
+        "meaning": "Quản trị viên đã chặn nhóm tài khoản độc hại chuyên phát tán tin đồn gây hoang mang."
+      }
+    },
+    {
+      "id": "w4_qb_35",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "舉報",
+      "simp": "举报",
+      "pinyin": "jǔbào",
+      "zhuyin": "ㄐㄩˇ ㄅㄠˋ",
+      "meaning": "báo cáo vi phạm, tố giác",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "在網路上看到明顯的詐騙廣告時，請順手點擊舉報按鈕。",
+        "simp": "在网路上看到明显的诈骗广告时，请顺手点击举报按钮。",
+        "pinyin": "Zài wǎnglù shàng kàndào míngxiǎn de zhàpiàn guǎnggào shí, qǐng shùnshǒu diǎnjī jǔbào ànniǔ.",
+        "meaning": "Khi thấy quảng cáo lừa đảo rõ ràng trên mạng, hãy tiện tay nhấn nút báo cáo vi phạm."
+      }
+    },
+    {
+      "id": "w4_qb_36",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "防線",
+      "simp": "防线",
+      "pinyin": "fángxiàn",
+      "zhuyin": "ㄈㄤˊ ㄒㄧㄢˋ",
+      "meaning": "phòng tuyến",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "每位市民的理性查證，都是守護萬聲城最重要的資訊防線。",
+        "simp": "每位市民的理性查证，都是守护万声城最重要的资讯防线。",
+        "pinyin": "Měi wèi shìmín de lǐxìng cházhèng, dōu shì shǒuhù Wànshēngchéng zuì zhòngyào de zīxùn fángxiàn.",
+        "meaning": "Sự kiểm chứng lý trí của mỗi cư dân là phòng tuyến thông tin quan trọng nhất bảo vệ Vạn Thanh Thành."
+      }
+    },
+    {
+      "id": "w4_qb_37",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "破綻",
+      "simp": "破绽",
+      "pinyin": "pòzhàn",
+      "zhuyin": "ㄆㄛˋ ㄓㄢˋ",
+      "meaning": "sơ hở, điểm bất hợp lý",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "仔細核對時間軸與背景音，假新聞的破綻立刻原形畢露。",
+        "simp": "仔细核对时间轴与背景音，假新闻的破绽立刻原形毕露。",
+        "pinyin": "Zǐxì héduì shíjiānzhóu yǔ bèijǐngyīn, jiǎ xīnwén de pòzhàn lìkè yuánxíngbìlù.",
+        "meaning": "Đối chiếu kỹ dòng thời gian và âm thanh nền, sơ hở của tin giả lập tức lộ nguyên hình."
+      }
+    },
+    {
+      "id": "w4_qb_38",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "授權",
+      "simp": "授权",
+      "pinyin": "shòuquán",
+      "zhuyin": "ㄕㄡˋ ㄑㄩㄢˊ",
+      "meaning": "ủy quyền, cấp phép",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "下載新應用程式時，別隨便同意非必要的聯絡人存取授權。",
+        "simp": "下载新应用程式时，别随便同意非必要的联络人存取授权。",
+        "pinyin": "Xiàzài xīn yìngyòng chéngshì shí, bié suíbiàn tóngyì fēi bìyào de liánluòrén cúnqǔ shòuquán.",
+        "meaning": "Khi tải ứng dụng mới, đừng tùy tiện cấp quyền truy cập danh bạ không cần thiết."
+      }
+    },
+    {
+      "id": "w4_qb_39",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "備份",
+      "simp": "备份",
+      "pinyin": "bèifèn",
+      "zhuyin": "ㄅㄟˋ ㄈㄣˋ",
+      "meaning": "sao lưu",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "為了避免重要檔案因病毒損毀，平時應該養成定期備份習慣。",
+        "simp": "为了避免重要档案因病毒损毁，平时应该养成定期备份习惯。",
+        "pinyin": "Wèile bìmiǎn zhòngyào dàngàn yīn bìngdú sǔnhuǐ, píngshí yīnggāi yǎngchéng dìngqí bèifèn xíguàn.",
+        "meaning": "Để tránh tệp quan trọng hư hại vì virus, thường ngày nên tập thói quen sao lưu định kỳ."
+      }
+    },
+    {
+      "id": "w4_qb_40",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "假新聞",
+      "simp": "假新闻",
+      "pinyin": "jiǎ xīnwén",
+      "zhuyin": "ㄐㄧㄚˇ ㄒㄧㄣ ㄨㄣˊ",
+      "meaning": "tin giả",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "面對情緒化的假新聞，多花十秒鐘查證就能避免被誤導。",
+        "simp": "面对情绪化的假新闻，多花十秒钟查证就能避免被误导。",
+        "pinyin": "Miànduì qíngxùhuà de jiǎ xīnwén, duō huā shí miǎozhōng cházhèng jiù néng bìmiǎn bèi wùdǎo.",
+        "meaning": "Trước tin giả kích động cảm xúc, bỏ thêm 10 giây kiểm chứng sẽ tránh bị dẫn dắt."
+      }
+    }
+  ]
+}

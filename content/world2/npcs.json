@@ -1,0 +1,462 @@
+{
+  "npcs": [
+    {
+      "id": "w2_nabee_travel",
+      "name": "Cô Nhung (Bản Du Hành)",
+      "hanziTitle": "雲海導師 · 絨老師",
+      "role": "Người Dẫn Đường Quần Đảo Vân Hải",
+      "gender": "female",
+      "mapId": "w2_vankieu",
+      "x": 23,
+      "y": 72,
+      "sprite": "content/core/assets/npcs/npc_nabee.webp",
+      "portrait": "content/world2/assets/npcs/portrait_w2_nabee_travel.webp",
+      "greeting": "Chào mừng học trò cưng tới Ga Tàu Mây Vân Kiều! Lên HSK 2 / TOCFL A2 rồi, mình không chỉ thuộc từ đơn mà sẽ ghép thành câu hỏi đường, bắt tàu, xem giờ cực tự nhiên nha!",
+      "tips": [
+        "Từ 2 sao trở đi, Sương Mù sẽ ẩn Pinyin lúc hỏi để mắt bạn đọc thẳng chữ Hán — nếu quên cứ bấm 🏮 Soi Đèn Lồng (-10 Xu, soi liên tiếp sẽ nhân đôi phí!) ngay trong khung câu hỏi nhé!",
+        "Ghé nói chuyện & đấu thử thách với Tiểu Miên và Trưởng Ga Thiết Vân ngay trên sân ga để luyện phản xạ giao tiếp HSK 2 và kiếm thêm Rương Báu!",
+        "Học vững 28/40 từ Giao thông ở sân ga để thắp sáng 🏮 Hải Đăng #1, mở tuyến tàu sang Phố Thương Hội Cẩm Tú!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w2_nabee_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Hế lô học trò cưng! Chào mừng bạn tới Ga Tàu Mây Vân Kiều nha! Lên HSK 2 rồi, cùng cô Nhung vừa học chữ Hán vừa vi vu Quần Đảo Vân Hải siêu vui luôn đó!"
+        },
+        {
+          "id": "studio_w2_nabee_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎來到雲橋車站！跟著絨老師一起挑戰 HSK 二級，開心學中文吧！",
+          "pinyin": "Huānyíng láidào Yúnqiáo chēzhàn! Gēnzhe Róng lǎoshī yìqǐ tiǎozhàn HSK èrjí, kāixīn xué Zhōngwén ba!"
+        }
+      ]
+    },
+    {
+      "id": "w2_tieumien",
+      "name": "Tiểu Miên",
+      "hanziTitle": "雲橋導覽員 · 小棉",
+      "role": "Hướng Dẫn Viên Ga Vân Kiều",
+      "gender": "female",
+      "mapId": "w2_vankieu",
+      "x": 50,
+      "y": 67,
+      "sprite": "content/world2/assets/npcs/npc_w2_tieumien.webp",
+      "portrait": "content/world2/assets/npcs/portrait_w2_tieumien.webp",
+      "greeting": "Xin chào hành khách! Mình là Tiểu Miên — cầm sẵn đèn lồng & bản đồ đợi bạn nè! Hỏi đường HSK 2 dễ ợt: 「請問，火車站怎麼走？」 (Xin hỏi, đi ga tàu hỏa đường nào?)",
+      "tips": [
+        "Công thức vàng HSK 2: 【A 離 B 很近 / 很遠】 (A cách B rất gần / rất xa). VD: 學校離我家很近 (Trường cách nhà tôi rất gần).",
+        "Chỉ hướng chuẩn dân bản xứ: 往前走 (đi thẳng), 往左轉 (rẽ trái), 往右轉 (rẽ phải). Nhớ đặt 往 (wǎng) trước hướng đi nhé!",
+        "Đi MRT (捷運) ở Đài Loan: thấy biển 出口 (chūkǒu — lối ra) & 入口 (rùkǒu — lối vào), cần đổi tuyến thì tìm chữ 轉乘 / 換車!",
+        "Từ 2 sao bạn sẽ gặp bài nhìn nghĩa tiếng Việt chọn chữ Hán, còn 3 sao trở lên là bài điền từ vào câu giao tiếp thực tế — luyện xong đọc biển báo siêu nhanh!",
+        "Đèn lồng của Tiểu Miên có thể xua Sương Mù Phiên Âm bất cứ lúc nào — chỉ tốn 10 Xu Mực (soi liên tiếp sẽ tăng gấp đôi) mà lại nhớ mặt chữ sâu gấp đôi!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w2_tieumien_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Xin chào hành khách đáng yêu! Mình là Tiểu Miên nè! Nếu sương mù che mất phiên âm thì nhớ bấm Đèn Lồng Gợi Ý để mình soi đường cho nhé!"
+        },
+        {
+          "id": "studio_w2_tieumien_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好呀！請問火車站怎麼走？往前走，看到紅綠燈往右轉就到了！",
+          "pinyin": "Nǐ hǎo ya! Qǐngwèn huǒchēzhàn zěnme zǒu? Wǎng qián zǒu, kàndào hónglǜdēng wǎng yòu zhuǎn jiù dàole!"
+        }
+      ]
+    },
+    {
+      "id": "w2_thietvan",
+      "name": "Trưởng Ga Thiết Vân",
+      "hanziTitle": "雲橋站長 · 鐵雲",
+      "role": "Trưởng Ga Tàu Mây & Người Gác Hải Đăng #1",
+      "gender": "male",
+      "mapId": "w2_vankieu",
+      "x": 78,
+      "y": 71,
+      "sprite": "content/world2/assets/npcs/npc_w2_thietvan.webp",
+      "portrait": "content/world2/assets/npcs/portrait_w2_thietvan.webp",
+      "greeting": "Tích tắc... Tàu mây Vân Kiều chạy đúng từng giây! Muốn qua biển sương mù mà không 迷路 (lạc đường) hay 遲到 (trễ giờ), hành khách hãy thử bản lĩnh đọc biển HSK 2 với ta nào!",
+      "tips": [
+        "Phân biệt 3 động từ đi lại hay thi HSK 2 nhất: 坐 (ngồi xe buýt/tàu/máy bay: 坐火車), 開 (lái ô tô: 開車), 騎 (đi xe đạp/xe máy: 騎自行車).",
+        "Hỏi thời gian di chuyển cực chuẩn: 「從這裡到機場要多長時間？」 (Từ đây đến sân bay mất bao lâu?) — trả lời: 「坐高鐵只要二十分鐘。」",
+        "Đừng nhầm 過 (guò — băng qua đường: 過馬路) với 離 (lí — khoảng cách). Đi qua đèn đỏ nhớ nhìn 紅綠燈 (hónglǜdēng) nha!",
+        "Khi đi du lịch Đài Loan/Trung Quốc, nhớ 3 từ sống còn ở nhà ga: 車票 (vé tàu), 月台 (sân ga), 準時 (đúng giờ) — gặp là hiểu liền!",
+        "Ngọn Hải Đăng #1 ở cuối sân ga cần 28/40 từ Giao thông đạt 2 sao trở lên để thắp sáng — đấu thử thách cùng ta để rèn tốc độ nhé!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w2_thietvan_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Tích tắc, tích tắc! Tàu mây Vân Kiều chạy đúng từng giây! Học vững 28 từ giao thông để thắp sáng Hải Đăng số 1 cùng ta nhé!"
+        },
+        {
+          "id": "studio_w2_thietvan_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "雲橋火車準時出發！從這裡到機場只要二十分鐘，千萬別遲到喔！",
+          "pinyin": "Yúnqiáo huǒchē zhǔnshí chūfā! Cóng zhèlǐ dào jīchǎng zhǐyào èrshí fēnzhōng, qiānwàn bié chídào o!"
+        }
+      ]
+    },
+    {
+      "id": "w2_hoanuong",
+      "name": "Hoa Nương Chưởng Quầy",
+      "hanziTitle": "錦繡掌櫃 · 花娘",
+      "role": "Chủ Phố Thương Hội & Cao Thủ Mặc Cả",
+      "gender": "female",
+      "mapId": "w2_camtu",
+      "x": 52,
+      "y": 70,
+      "sprite": "content/world2/assets/npcs/npc_w2_hoanuong.webp",
+      "portrait": "content/world2/assets/npcs/portrait_w2_hoanuong.webp",
+      "greeting": "Chào quý khách ghé Phố Thương Hội Cẩm Tú! Muốn săn đồ đẹp giá hời thì nhớ câu thần chú HSK 2: 「老闆，可以便宜一點嗎？」 (Ông chủ ơi, rẻ hơn chút được không?)",
+      "tips": [
+        "Cẩn thận bẫy giảm giá cực hay thi HSK 2: 【打八折】 nghĩa là trả 80% giá gốc (giảm 20%), còn 【打七折】 là giảm 30% nhé!",
+        "Bộ 3 lượng từ quần áo sống còn: 一件外套 (áo), 一條褲子 (quần/váy), 一雙鞋子 (giày/tất) — nhớ nhuyễn là đi shopping như người bản xứ!",
+        "So sánh hơn cực dễ: 【A 比 B + Tính từ】 (KHÔNG thêm 很!). VD: 這件比那件便宜一點 (Chiếc này rẻ hơn chiếc kia một chút).",
+        "Khi hỏi chọn A hay B (quẹt thẻ hay tiền mặt?): luôn dùng 【還是】 — 「您要刷卡還是付現金？」",
+        "Ghé mở 🐾 Linh thú để đón bé 🐳 Tiểu Kình Mây (+20% EXP Sở Trường ngay tại Phố Cẩm Tú này đó nha!)"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w2_hoanuong_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào quý khách ghé Phố Thương Hội Cẩm Tú! Mình là Hoa Nương Chưởng Quầy nè! Mua đồ ở đây mà biết mặc cả bằng tiếng Trung HSK 2 là mình giảm ngay 20% luôn đó!"
+        },
+        {
+          "id": "studio_w2_hoanuong_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎光臨錦繡商街！這件外套今天打八折，您可以刷卡或是付現金喔！",
+          "pinyin": "Huānyíng guānglín Jǐnxiù shāngjiē! Zhè jiàn wàitào jīntiān dǎ bā zhé, nín kěyǐ shuākǎ huòshì fù xiànjīn o!"
+        }
+      ]
+    },
+    {
+      "id": "w2_tranhuong",
+      "name": "Trà Sư Bạch Vân",
+      "hanziTitle": "白雲茶師",
+      "role": "Nghệ Nhân Trà Mây & Ẩm Thực Đài Loan",
+      "mapId": "w2_tramay",
+      "x": 27,
+      "y": 74,
+      "sprite": "content/world2/assets/npcs/npc_w2_tranhuong.webp",
+      "portrait": "content/world2/assets/npcs/portrait_w2_tranhuong.webp",
+      "greeting": "Chào khách quý ghé Quán Trà Mây Chín Tầng! Hôm nay bạn muốn uống trà sữa ít đường hay gọi món gì nào?",
+      "tips": [
+        "Khi gọi trà sữa ở Đài Loan, nhớ cụm 半糖少冰 (nửa đường ít đá) cực kỳ thông dụng!",
+        "Nội dung 40 từ Ẩm thực & Gọi món HSK 2 của Quán Trà Mây sắp khai trương, nhớ quay lại nhé!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w2_tranhuong_vi",
+          "lang": "vi",
+          "text": "Chào khách quý ghé Quán Trà Mây Chín Tầng! Mời bạn ngồi thưởng trà và luyện tiếng Trung gọi món nhé!",
+          "studio": true
+        },
+        {
+          "id": "studio_w2_tranhuong_zh",
+          "lang": "zh",
+          "text": "歡迎光臨九層雲茶館！請問今天要半糖少冰嗎？",
+          "pinyin": "Huānyíng guānglín Jiǔcéng Yún Cháguǎn! Qǐngwèn jīntiān yào bàntáng shǎobīng ma?",
+          "studio": true
+        }
+      ]
+    },
+    {
+      "id": "w2_onmy",
+      "name": "Quản Gia Ôn Mỹ",
+      "hanziTitle": "溫美管家",
+      "role": "Chủ Trọ Suối Khoáng & Thời Tiết Bốn Mùa",
+      "mapId": "w2_suoinong",
+      "x": 26,
+      "y": 76,
+      "sprite": "content/world2/assets/npcs/npc_w2_onmy.webp",
+      "portrait": "content/world2/assets/npcs/portrait_w2_onmy.webp",
+      "greeting": "Trời se lạnh lá phong đỏ rơi đẹp quá! Mời bạn vào Làng Suối Khoáng Vân Sơn nghỉ chân nhé!",
+      "tips": [
+        "Đài Loan có suối khoáng nóng Bắc Đầu (北投溫泉) nổi tiếng ngay gần Đài Bắc!",
+        "Chặng Thời tiết, Bốn mùa & Nghỉ dưỡng HSK 2 sẽ giúp bạn miêu tả nắng, mưa, tuyết thật tự nhiên."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w2_onmy_vi",
+          "lang": "vi",
+          "text": "Mời bạn ghé Làng Suối Khoáng Vân Sơn! Ngâm chân nước ấm và học từ vựng bốn mùa thật thư giãn nhé!",
+          "studio": true
+        },
+        {
+          "id": "studio_w2_onmy_zh",
+          "lang": "zh",
+          "text": "今天天氣有點冷，歡迎來雲山溫泉休息一下！",
+          "pinyin": "Jīntiān tiānqì yǒudiǎn lěng, huānyíng lái Yúnshān Wēnquán xiūxí yíxià!",
+          "studio": true
+        }
+      ]
+    },
+    {
+      "id": "w2_bachmoc",
+      "name": "Lương Y Bạch Mộc",
+      "hanziTitle": "白木醫師",
+      "role": "Thầy Thuốc Thảo Dược & Sức Khỏe",
+      "mapId": "w2_duocquan",
+      "x": 68,
+      "y": 75,
+      "sprite": "content/world2/assets/npcs/npc_w2_bachmoc.webp",
+      "portrait": "content/world2/assets/npcs/portrait_w2_bachmoc.webp",
+      "greeting": "Chào bạn tới Dược Quán Liên Hoa! Học chăm chỉ nhưng nhớ uống đủ nước và giữ gìn sức khỏe nhé.",
+      "tips": [
+        "Khi đi khám bệnh bằng tiếng Trung, hai câu quan trọng nhất là 頭疼 (đau đầu) và 發燒 (sốt).",
+        "Mình đứng ngay trước tủ thuốc thảo dược — chạm vào mình bất cứ lúc nào để luyện hội thoại sức khỏe!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w2_bachmoc_vi",
+          "lang": "vi",
+          "text": "Chào bạn tới Dược Quán Liên Hoa! Nhớ giữ gìn sức khỏe để học tiếng Trung thật bền bỉ nhé!",
+          "studio": true
+        },
+        {
+          "id": "studio_w2_bachmoc_zh",
+          "lang": "zh",
+          "text": "歡迎來到蓮花藥館，記得多喝水、好好照顧身體喔！",
+          "pinyin": "Huānyíng láidào Liánhuā Yàoguǎn, jìdé duō hēshuǐ, hǎohāo zhàogù shēntǐ ō!",
+          "studio": true
+        }
+      ]
+    },
+    {
+      "id": "w2_vokhoi",
+      "name": "Huấn Luyện Viên Võ Khôi",
+      "hanziTitle": "武魁教頭",
+      "role": "Chưởng Môn Võ Đài & Thể Thao Vân Đỉnh",
+      "mapId": "w2_vodai",
+      "x": 50,
+      "y": 69,
+      "sprite": "content/world2/assets/npcs/npc_w2_vokhoi.webp",
+      "portrait": "content/world2/assets/npcs/portrait_w2_vokhoi.webp",
+      "greeting": "Khí thế lắm! Chào mừng lên Võ Đài Vân Đỉnh — nơi rèn luyện từ vựng thể thao, sở thích và câu so sánh!",
+      "tips": [
+        "Trong HSK 2, câu so sánh chữ 比 (A 比 B + tính từ) cực kỳ hay gặp trong đề thi!",
+        "Hãy giữ nhịp học mỗi ngày như tập thể thao — tích tiểu thành đại!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w2_vokhoi_vi",
+          "lang": "vi",
+          "text": "Chào mừng lên Võ Đài Vân Đỉnh! Hôm nay tụi mình cùng rèn thể thao và luyện mẫu câu so sánh nhé!",
+          "studio": true
+        },
+        {
+          "id": "studio_w2_vokhoi_zh",
+          "lang": "zh",
+          "text": "歡迎來到雲頂武台！每天練習一點，你一定會比昨天更厲害！",
+          "pinyin": "Huānyíng láidào Yúndǐng Wǔtái! Měitiān liànxí yìdiǎn, nǐ yídìng huì bǐ zuótiān gèng lìhài!",
+          "studio": true
+        }
+      ]
+    },
+    {
+      "id": "w2_nguyetly",
+      "name": "Ca Nương Nguyệt Ly",
+      "hanziTitle": "月璃歌姬",
+      "role": "Người Giữ Đèn Lồng & Lễ Hội Nguyệt Lâu",
+      "mapId": "w2_nguyetlau",
+      "x": 34,
+      "y": 75,
+      "sprite": "content/world2/assets/npcs/npc_w2_nguyetly.webp",
+      "portrait": "content/world2/assets/npcs/portrait_w2_nguyetly.webp",
+      "greeting": "Ánh trăng đêm nay tròn và sáng quá! Chào mừng bạn tới Phố Đêm Nguyệt Lâu!",
+      "tips": [
+        "Lễ hội Trung Thu (中秋節) và Tết Nguyên Tiêu (元宵節) là hai dịp đèn lồng rực rỡ nhất Đài Loan.",
+        "Cùng mình luyện các câu chúc lễ hội, hẹn hò và mời bạn bè nhé!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w2_nguyetly_vi",
+          "lang": "vi",
+          "text": "Chào mừng tới Phố Đêm Nguyệt Lâu! Đêm trăng hoa đào này thật hợp để học tiếng Trung giao tiếp lễ hội!",
+          "studio": true
+        },
+        {
+          "id": "studio_w2_nguyetly_zh",
+          "lang": "zh",
+          "text": "今晚月色真美，歡迎來到月樓夜市賞燈喔！",
+          "pinyin": "Jīnwǎn yuèsè zhēn měi, huānyíng láidào Yuèlóu Yèshì shǎngdēng ō!",
+          "studio": true
+        }
+      ]
+    },
+    {
+      "id": "w2_thuky",
+      "name": "Học Giả Thư Kỳ",
+      "hanziTitle": "書琪學士",
+      "role": "Thủ Thư Đại Thư Viện Tinh Tượng",
+      "mapId": "w2_thuvien",
+      "x": 66,
+      "y": 73,
+      "sprite": "content/world2/assets/npcs/npc_w2_thuky.webp",
+      "portrait": "content/world2/assets/npcs/portrait_w2_thuky.webp",
+      "greeting": "Suỵt, chào mừng bạn tới Đại Thư Viện Tinh Tượng! Kho tàng từ vựng học tập và công việc đều ở đây.",
+      "tips": [
+        "Khi nói về kế hoạch tương lai trong HSK 2, đừng quên các từ 打算 (dự định) và 準備 (chuẩn bị).",
+        "Mỗi khi đọc không cần Pinyin, não bạn ghi nhớ mặt chữ Hán nhanh gấp đôi đó!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w2_thuky_vi",
+          "lang": "vi",
+          "text": "Chào mừng tới Đại Thư Viện Tinh Tượng! Hãy cùng mình ôn luyện từ vựng học tập và công việc nhé!",
+          "studio": true
+        },
+        {
+          "id": "studio_w2_thuky_zh",
+          "lang": "zh",
+          "text": "歡迎來到星象大圖書館，今天打算學哪個主題呢？",
+          "pinyin": "Huānyíng láidào Xīngxiàng Dà Túshūguǎn, jīntiān dǎsuàn xué nǎge zhǔtí ne?",
+          "studio": true
+        }
+      ]
+    },
+    {
+      "id": "w2_hoavu",
+      "name": "Hướng Dẫn Viên Hoa Vũ",
+      "hanziTitle": "花雨導遊",
+      "role": "Hướng Dẫn Viên Đại Lộ Hoa Đăng & Du Lịch",
+      "mapId": "w2_hoapho",
+      "x": 33,
+      "y": 76,
+      "sprite": "content/world2/assets/npcs/npc_w2_hoavu.webp",
+      "portrait": "content/world2/assets/npcs/portrait_w2_hoavu.webp",
+      "greeting": "Chong chóng quay tít rồi nè! Chào mừng đến Đại Lộ Hoa Đăng — trạm cuối cùng trước Thiên Cung Đại Khảo!",
+      "tips": [
+        "Đi du lịch Đài Loan, chỉ cần nhớ 照相 (chụp ảnh), 風景 (phong cảnh) và 好玩 (vui chơi) là giao tiếp cực tự tin!",
+        "Thắp sáng Hải Đăng #9 ở đây là cánh cổng Thiên Cung Đại Khảo sẽ mở ra!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w2_hoavu_vi",
+          "lang": "vi",
+          "text": "Chào mừng đến Đại Lộ Hoa Đăng! Cầm bản đồ lên và cùng mình dạo chơi học tiếng Trung du lịch nha!",
+          "studio": true
+        },
+        {
+          "id": "studio_w2_hoavu_zh",
+          "lang": "zh",
+          "text": "這裡的風景超美！我們一起去摩天輪那邊拍照吧！",
+          "pinyin": "Zhèlǐ de fēngjǐng chāo měi! Wǒmen yìqǐ qù mótiānlún nàbiān pāizhào ba!",
+          "studio": true
+        }
+      ]
+    },
+    {
+      "id": "w2_thienkhao",
+      "name": "Vân Hải Đại Chủ Khảo",
+      "hanziTitle": "雲海大主考",
+      "role": "Giám Khảo Tối Cao Đại Khảo HSK 2 / TOCFL A2",
+      "mapId": "w2_daikhao",
+      "x": 50,
+      "y": 69,
+      "sprite": "content/world2/assets/npcs/npc_w2_thienkhao.webp",
+      "portrait": "content/world2/assets/npcs/portrait_w2_thienkhao.webp",
+      "greeting": "Bản tọa chúc mừng học viên đã đặt chân lên Thiên Cung Đại Khảo Vân Hải! Khi đủ 9 ngọn Hải Đăng, hãy ứng thí vượt Thế Giới II!",
+      "tips": [
+        "Đại Khảo Thế Giới II kiểm tra toàn diện HSK 2 / TOCFL A2 — đọc chữ Hán không phụ thuộc Pinyin.",
+        "Vượt qua kỳ thi tại Thiên Cung này, cánh cổng Thế Giới III sẽ rộng mở trước mắt bạn!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w2_thienkhao_vi",
+          "lang": "vi",
+          "text": "Chào mừng tới Thiên Cung Đại Khảo Vân Hải! Hãy chuẩn bị thật vững để chinh phục kỳ thi HSK 2 nhé!",
+          "studio": true
+        },
+        {
+          "id": "studio_w2_thienkhao_zh",
+          "lang": "zh",
+          "text": "歡迎登上雲海大考殿！點亮九座燈塔，便能迎接破界試煉！",
+          "pinyin": "Huānyíng dēngshàng Yúnhǎi Dàkǎodiàn! Diǎnliàng jiǔzuò dēngtǎ, biàn néng yíngjiē pòjiè shìliàn!",
+          "studio": true
+        }
+      ]
+    },
+    {
+      "id": "w2_ngokhong",
+      "name": "Tề Thiên Bựa Thánh",
+      "hanziTitle": "孫悟空 · 語法大師",
+      "role": "Thánh Ngữ Pháp Bựa Nhân (Từ Map 2 – Map 10)",
+      "mapId": "w2_camtu",
+      "x": 79,
+      "y": 73,
+      "isGrammarMentor": true,
+      "mapPositions": {
+        "w2_camtu": {
+          "x": 79,
+          "y": 73
+        },
+        "w2_tramay": {
+          "x": 76,
+          "y": 74
+        },
+        "w2_suoinong": {
+          "x": 75,
+          "y": 77
+        },
+        "w2_duocquan": {
+          "x": 30,
+          "y": 76
+        },
+        "w2_vodai": {
+          "x": 78,
+          "y": 73
+        },
+        "w2_nguyetlau": {
+          "x": 74,
+          "y": 75
+        },
+        "w2_thuvien": {
+          "x": 28,
+          "y": 74
+        },
+        "w2_hoapho": {
+          "x": 74,
+          "y": 76
+        },
+        "w2_daikhao": {
+          "x": 78,
+          "y": 74
+        }
+      },
+      "sprite": "assets/npcs/w2_ngokhong.webp",
+      "portrait": "assets/npcs/w2_ngokhong_portrait.webp",
+      "greeting": "Này {PET}! Lão Tôn đi thỉnh kinh về rồi, giờ mở Lò Luyện Ngữ Pháp cho đỡ thất nghiệp! Bấm vô học ngay kẻo ăn Gậy Như Ý nha!",
+      "tips": [
+        "Ngữ pháp tiếng Trung không cần học vẹt — chỉ cần nhớ công thức bựa + né Cạm Bẫy Yêu Quái của Lão Tôn là chuẩn ngay!",
+        "Ở mỗi map, Lão Tôn CHỈ dùng từ vựng đệ tử đã mở tới đúng map hiện tại để đệ tử ghép câu không bị choáng váng!",
+        "Vào tab 🧩 Ghép Câu hoặc 🔨 Đập Lỗi Sai hoàn thành 5 câu là rinh ngay +35 EXP kèm 1 tràng cà khịa miễn phí!"
+      ],
+      "voiceLines": [
+        {
+          "id": "npc_w2_ngokhong_1",
+          "lang": "vi",
+          "studio": true,
+          "file": "content/world2/audio/vocab/npc_w2_ngokhong_1.mp3",
+          "text": "Này đệ tử! Vô Lò Ngữ Pháp của Lão Tôn học ngay kẻo ăn Gậy Như Ý nha!"
+        },
+        {
+          "id": "npc_w2_ngokhong_2",
+          "lang": "vi",
+          "studio": true,
+          "file": "content/world2/audio/vocab/npc_w2_ngokhong_2.mp3",
+          "text": "Ngữ pháp dễ ợt như hút trà sữa thôi! Vô chơi với Lão Tôn đi!"
+        }
+      ]
+    }
+  ]
+}

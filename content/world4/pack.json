@@ -1,0 +1,55 @@
+{
+  "packId": "world4",
+  "world": 4,
+  "name": "Nabee Thế Giới IV — Vạn Thanh Thành",
+  "title": "📻 Bản Đồ Vạn Thanh Thành",
+  "version": "4.0.0",
+  "creator": "Nhung nói tiếng Trung",
+  "handle": "@Nhungnoitiengtrung",
+  "topics": [
+    "w4_vanthanhtram"
+  ],
+  "itemFiles": [
+    "items/w4_vanthanhtram.json",
+    "items/w4_thanbao.json",
+    "items/w4_trabien.json",
+    "items/w4_daihoc.json",
+    "items/w4_vandoan.json",
+    "items/w4_nhantam.json",
+    "items/w4_lucdinh.json",
+    "items/w4_quangcao.json",
+    "items/w4_quangbathap.json",
+    "items/w4_congnghi.json"
+  ],
+  "pets": [
+    "w4_diendaiho",
+    "w4_dahockieu",
+    "w4_chihac",
+    "w4_nghehongmac",
+    "w4_tungthu"
+  ],
+  "unlock": [
+    {
+      "type": "has_flag",
+      "flag": "world3_cleared"
+    }
+  ],
+  "card": {
+    "name": "📻 Vạn Thanh Thành (Thế Giới IV)",
+    "subtitle": "HSK 4 / TOCFL B2 • Trang Thiên Thư 論 (Luận) · Nabee FM & Chống Hư Ngôn",
+    "bg": "content/world4/assets/maps/w4_vanthanhtram.webp",
+    "lockedText": "Đậu Đại Khảo Quyển Vĩ (Thế Giới III, ≥ 70%) để khép Sơn Hà Họa Quyển và bắt sóng Vạn Thanh Thành!"
+  },
+  "rules": {
+    "itemPrefix": "w4_",
+    "phoneticPolicy": "hidden",
+    "allowedQuestionTypes": [
+      "meaning_choice",
+      "hanzi_from_meaning",
+      "grammar_fill",
+      "listen_pick_hanzi"
+    ],
+    "petExpMode": "since_entry",
+    "hintCostCoins": 24
+  }
+}

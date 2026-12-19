@@ -1,0 +1,337 @@
+{
+  "bosses": [
+    {
+      "id": "boss_w4_vanthanhtram",
+      "name": "Khảo Hạch Vạn Thanh Trạm (既然…就… & 只要…就…)",
+      "hanziName": "萬聲站真偽考驗",
+      "rankLabel": "Thử Thách Map 1 Thế Giới IV • HSK 4 / TOCFL B2",
+      "description": "Phóng Viên Hạ Vũ mở thử thách 12 câu tổng ôn ngữ pháp 既然…就… · 只要…就… và từ vựng giao thông, truyền thông, kiểm chứng tin tức (không phiên âm!). Đạt ≥ 70% để nhận Huy hiệu W4-VT, +320 EXP & Hào Quang Sóng Thật!",
+      "mapId": "w4_vanthanhtram",
+      "guardianNpcId": "w4_havu",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w4_vanthanhtram"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_vanthanhtram",
+          "count": 20
+        }
+      ],
+      "rewardExp": 320,
+      "certificateCode": "W4-VT",
+      "crest": "📻",
+      "grantsFlags": [
+        "boss_w4_vanthanhtram_cleared"
+      ],
+      "grantsCosmetics": [
+        "w4_aura_vanthanh"
+      ]
+    },
+    {
+      "id": "boss_w4_thanbao",
+      "name": "Khảo Hạch Thần Báo Xã (Đọc Lướt & Hiệu Đính)",
+      "hanziName": "晨報社頭版考驗",
+      "rankLabel": "Thử Thách Map 2 Thế Giới IV • HSK 4 / TOCFL B2",
+      "description": "Tổng Biên Tập Trần Mặc mở bài khảo hạch 12 câu tổng ôn từ vựng báo chí, đọc lướt ý chính và các từ nối 依據 · 實際上 · 反而 · 畢竟 (không phiên âm!). Đạt ≥ 70% để nhận Huy hiệu W4-TB, +340 EXP & Hào Quang Mực Báo Sớm!",
+      "mapId": "w4_thanbao",
+      "guardianNpcId": "w4_tongbientap",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w4_thanbao"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_thanbao",
+          "count": 20
+        }
+      ],
+      "rewardExp": 340,
+      "certificateCode": "W4-TB",
+      "crest": "📰",
+      "grantsFlags": [
+        "boss_w4_thanbao_cleared"
+      ],
+      "grantsCosmetics": [
+        "w4_aura_thanbao"
+      ]
+    },
+    {
+      "id": "boss_w4_trabien",
+      "name": "Boss 1 Thế Giới IV: Biện Luận Trà Quán (我認為 · 儘管…還是…)",
+      "hanziName": "茶館辯論大考 · 第一關主",
+      "rankLabel": "🏆 BOSS 1 THẾ GIỚI IV • HSK 4 / TOCFL B2",
+      "description": "Biện Sĩ Bạch Yến chính thức khai mở đại chiến Boss 1 Thế Giới IV gồm 15 câu tổng ôn tranh biện, lập luận (論點 · 論據 · 反駁 · 邏輯) và mẫu câu 儘管…還是… · 然而 · 否則 (ẩn hoàn toàn phiên âm!). Đạt ≥ 75% để giành Huy hiệu W4-B1, +520 EXP & Hào Quang Trà Đạo Biện Luận!",
+      "mapId": "w4_trabien",
+      "guardianNpcId": "w4_bienthu",
+      "questionCount": 15,
+      "passPercent": 75,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w4_trabien"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_trabien",
+          "count": 20
+        }
+      ],
+      "rewardExp": 520,
+      "certificateCode": "W4-B1",
+      "crest": "🍵",
+      "grantsFlags": [
+        "boss_w4_trabien_cleared"
+      ],
+      "grantsCosmetics": [
+        "w4_aura_trabien"
+      ]
+    },
+    {
+      "id": "boss_w4_daihoc",
+      "name": "Khảo Hạch Đại Học Thành (不僅…還… & 對…來說)",
+      "hanziName": "大學城學術考驗",
+      "rankLabel": "Thử Thách Map 4 Thế Giới IV • HSK 4 / TOCFL B2",
+      "description": "Giáo Sư Lâm Học Văn mở bài khảo hạch 12 câu tổng ôn từ vựng học thuật, nghiên cứu, trích dẫn và cấu trúc 不僅…還… · 對…來說 (ẩn hoàn toàn phiên âm!). Đạt ≥ 70% để nhận Huy hiệu W4-DH, +360 EXP & Hào Quang Ginkgo Học Thuật!",
+      "mapId": "w4_daihoc",
+      "guardianNpcId": "w4_giaosu",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w4_daihoc"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_daihoc",
+          "count": 20
+        }
+      ],
+      "rewardExp": 360,
+      "certificateCode": "W4-DH",
+      "crest": "🎓",
+      "grantsFlags": [
+        "boss_w4_daihoc_cleared"
+      ],
+      "grantsCosmetics": [
+        "w4_aura_daihoc"
+      ]
+    },
+    {
+      "id": "boss_w4_vandoan",
+      "name": "Khảo Hạch Vân Đoan Chức Trường (Email & Dự Án)",
+      "hanziName": "雲端職場實務考驗",
+      "rankLabel": "Thử Thách Map 5 Thế Giới IV • HSK 4 / TOCFL B2",
+      "description": "Quản Lý Dự Án Thẩm Du mở bài khảo hạch 12 câu tổng ôn từ vựng công sở, email, họp nhóm, bảo mật và cấu trúc 無論…都… (ẩn hoàn toàn phiên âm!). Đạt ≥ 70% để nhận Huy hiệu W4-VD, +380 EXP & Hào Quang Mây Trắng Công Sở!",
+      "mapId": "w4_vandoan",
+      "guardianNpcId": "w4_quanlyduan",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w4_vandoan"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_vandoan",
+          "count": 20
+        }
+      ],
+      "rewardExp": 380,
+      "certificateCode": "W4-VD",
+      "crest": "💼",
+      "grantsFlags": [
+        "boss_w4_vandoan_cleared"
+      ],
+      "grantsCosmetics": [
+        "w4_aura_vandoan"
+      ]
+    },
+    {
+      "id": "boss_w4_nhantam",
+      "name": "Khảo Hạch Nhân Tâm Y Viện (應該 · 千萬別 · 否則)",
+      "hanziName": "仁心醫院健康考驗",
+      "rankLabel": "Thử Thách Map 6 Thế Giới IV • HSK 4 / TOCFL B2",
+      "description": "Bác Sĩ Tạ Minh An mở bài khảo hạch 12 câu tổng ôn từ vựng y tế, chăm sóc sức khỏe, phòng bệnh và mẫu câu 應該 · 千萬別 · 否則 (ẩn hoàn toàn phiên âm!). Đạt ≥ 70% để nhận Huy hiệu W4-NT, +390 EXP & Hào Quang Chữa Lành Nhân Tâm!",
+      "mapId": "w4_nhantam",
+      "guardianNpcId": "w4_bacsi",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w4_nhantam"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_nhantam",
+          "count": 20
+        }
+      ],
+      "rewardExp": 390,
+      "certificateCode": "W4-NT",
+      "crest": "🏥",
+      "grantsFlags": [
+        "boss_w4_nhantam_cleared"
+      ],
+      "grantsCosmetics": [
+        "w4_aura_nhantam"
+      ]
+    },
+    {
+      "id": "boss_w4_lucdinh",
+      "name": "Khảo Hạch Lục Đỉnh Hoa Viên (為了 · 以免)",
+      "hanziName": "綠頂花園生態考驗",
+      "rankLabel": "Thử Thách Map 7 Thế Giới IV • HSK 4 / TOCFL B2",
+      "description": "Viên Lâm Sư Hà Thanh Mộc mở bài khảo hạch 12 câu tổng ôn từ vựng môi trường, năng lượng xanh, tuần hoàn nước và mẫu câu 為了 · 以免 (ẩn hoàn toàn phiên âm!). Đạt ≥ 70% để nhận Huy hiệu W4-LD, +400 EXP & Hào Quang Lục Đỉnh Sinh Thái!",
+      "mapId": "w4_lucdinh",
+      "guardianNpcId": "w4_vienlin",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w4_lucdinh"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_lucdinh",
+          "count": 20
+        }
+      ],
+      "rewardExp": 400,
+      "certificateCode": "W4-LD",
+      "crest": "🌿",
+      "grantsFlags": [
+        "boss_w4_lucdinh_cleared"
+      ],
+      "grantsCosmetics": [
+        "w4_aura_lucdinh"
+      ]
+    },
+    {
+      "id": "boss_w4_quangcao",
+      "name": "Khảo Hạch Dạ Thị Quảng Cáo Nhai (看起來…其實… · 與其…不如…)",
+      "hanziName": "夜市廣告街理性考驗",
+      "rankLabel": "Thử Thách Map 8 Thế Giới IV • HSK 4 / TOCFL B2",
+      "description": "Chuyên Viên Phương Minh Triết mở bài khảo hạch 12 câu tổng ôn từ vựng quảng cáo, khuyến mãi, quyền lợi người tiêu dùng và mẫu câu 看起來…其實… · 與其…不如… (ẩn hoàn toàn phiên âm!). Đạt ≥ 70% để nhận Huy hiệu W4-QC, +420 EXP & Hào Quang Neon Lý Trí!",
+      "mapId": "w4_quangcao",
+      "guardianNpcId": "w4_kiemdinh",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w4_quangcao"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_quangcao",
+          "count": 20
+        }
+      ],
+      "rewardExp": 420,
+      "certificateCode": "W4-QC",
+      "crest": "🌃",
+      "grantsFlags": [
+        "boss_w4_quangcao_cleared"
+      ],
+      "grantsCosmetics": [
+        "w4_aura_quangcao"
+      ]
+    },
+    {
+      "id": "boss_w4_quangbathap",
+      "name": "Boss 2 Thế Giới IV: Cơn Bão Tin Đồn (據說 · 其實 · 並不)",
+      "hanziName": "謠言風暴大考 · 第二關主",
+      "rankLabel": "🏆 BOSS 2 THẾ GIỚI IV • HSK 4 / TOCFL B2",
+      "description": "Tháp Trưởng Trình Khải Minh khai mở đại chiến Boss 2 Thế Giới IV gồm 18 câu tổng ôn truyền thông đại chúng, phản bác tin giả, an ninh mạng và mẫu câu 據說 · 其實 · 並不 (ẩn hoàn toàn phiên âm!). Đạt ≥ 75% để giành Huy hiệu W4-B2, +680 EXP, mở Chương 60 & nhận Hào Quang Sóng Thanh Tịnh!",
+      "mapId": "w4_quangbathap",
+      "guardianNpcId": "w4_thaptruong",
+      "questionCount": 18,
+      "passPercent": 75,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w4_quangbathap"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_quangbathap",
+          "count": 20
+        }
+      ],
+      "rewardExp": 680,
+      "certificateCode": "W4-B2",
+      "crest": "📡",
+      "grantsFlags": [
+        "boss_w4_quangbathap_cleared"
+      ],
+      "grantsCosmetics": [
+        "w4_aura_quangbathap"
+      ]
+    },
+    {
+      "id": "boss_w4_congnghi",
+      "name": "Boss 3 — Đại Khảo Công Nghị (Chung Kết Thế Giới IV · 首先…其次…總之)",
+      "hanziName": "公議廳萬聲大考 · 終章關主",
+      "rankLabel": "🏆 BOSS CHUNG KẾT THẾ GIỚI IV • TỔNG ÔN 400 TỪ HSK 4 / TOCFL B2",
+      "description": "Nghị Trưởng Thẩm Chính Ngôn mở kỳ Đại Khảo Công Nghị tối cao gồm 25 câu tổng hợp toàn diện 400 từ vựng & ngữ pháp HSK 4 / TOCFL B2 của Vạn Thanh Thành (ẩn hoàn toàn phiên âm!). Đạt ≥ 75% để đánh bại Hư Ngôn, mở Chương 62, nhận Chứng Chỉ W4-FINAL, cờ world4_cleared, +850 EXP, Danh hiệu 🏛️ Bách Ngôn Sứ & Hào Quang 👑 Kim Luận Công Nghị!",
+      "mapId": "w4_congnghi",
+      "guardianNpcId": "w4_nghitruong",
+      "questionCount": 25,
+      "passPercent": 75,
+      "maxMistakes": 6,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w4_congnghi"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_congnghi",
+          "count": 20
+        }
+      ],
+      "rewardExp": 850,
+      "certificateCode": "W4-FINAL",
+      "crest": "🏛️",
+      "grantsFlags": [
+        "boss_w4_congnghi_cleared",
+        "w4_boss3_cleared",
+        "world4_cleared"
+      ],
+      "grantsCosmetics": [
+        "w4_title_bach_ngon_su",
+        "w4_aura_congnghi"
+      ]
+    }
+  ]
+}

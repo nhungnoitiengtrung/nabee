@@ -1,0 +1,71 @@
+{
+  "prologue": {
+    "badge": "📻 Chương 49–50 • Trang Thiên Thư 論 (Luận)",
+    "title": "Vạn Thanh Thành",
+    "hanziTitle": "萬聲城 · HSK 4 / TOCFL B2",
+    "backdrop": "content/world4/assets/maps/w4_vanthanhtram.webp",
+    "ctaText": "🦊 Chọn Linh Thú Vạn Thanh →",
+    "introLines": [
+      "Cuộn Sơn Hà Họa Quyển vừa khép lại trong tiếng ồn chói tai, đưa bạn rơi xuống Vạn Thanh Thành — đô thị hiện đại nhiều tầng đầy tháp phát sóng, tàu điện trên cao, tòa soạn và trà quán tranh luận.",
+      "Tại đây, Hư Ngôn (虛言) đang bám vào lời nói và nhân bản thành tin đồn khắp thành phố. Phiên âm sẽ ẩn hoàn toàn — Cô Nhung chỉ còn dẫn đường qua giọng nói trên Đài Nabee FM tốc độ thật!",
+      "Hãy chọn 1 trong 5 Linh Thú Vạn Thanh để cùng Phóng Viên Hạ Vũ, Robot Tần Âm và A Giao lắng nghe, kiểm chứng thật giả và thu hồi Trang Thiên Thư 論 (Luận)!"
+    ]
+  },
+  "characters": [
+    {
+      "id": "w4_diendaiho",
+      "name": "Điện Đài Hồ",
+      "hanziName": "電台狐",
+      "title": "Cáo Con Ăng-Ten • Sở trường Nghe Radio & Truyền Thông (+20% EXP Vạn Thanh Trạm)",
+      "avatar": "content/world4/assets/sprites/w4_diendaiho/lv1.webp",
+      "motto": "「萬頻共鳴，聽見真相！」— Vạn tần cộng hưởng, nghe rõ sự thật!",
+      "originStory": "Chú cáo nhỏ mang đôi tai ăng-ten sinh ra ngay dưới tháp phát sóng Nabee FM, có thể bắt được mọi tần số sạch giữa biển nhiễu Hư Ngôn.",
+      "storyFlag": "w4_pet_diendaiho",
+      "welcomeLine": "Bắt sóng rồi! Tai ăng-ten của Điện Đài Hồ đã sẵn sàng cùng bạn nghe Đài Nabee FM tốc độ thật!"
+    },
+    {
+      "id": "w4_dahockieu",
+      "name": "Dạ Học Kiêu",
+      "hanziName": "夜學梟",
+      "title": "Cú Con Đeo Kính • Sở trường Giáo Dục & Học Thuật",
+      "avatar": "content/world4/assets/sprites/w4_dahockieu/lv1.webp",
+      "motto": "「博學明辨，以理服人！」— Học rộng suy sâu, lấy lý thuyết phục!",
+      "originStory": "Chú cú đêm đeo kính gọng đồng thích đọc sách báo suốt đêm tại Đại Học Thành, cực giỏi phân tích cấu trúc câu phức và lập luận.",
+      "storyFlag": "w4_pet_dahockieu",
+      "welcomeLine": "Hú hú! Đeo kính lên nào, Dạ Học Kiêu sẽ cùng bạn phân tích mọi lập luận HSK 4!"
+    },
+    {
+      "id": "w4_chihac",
+      "name": "Chỉ Hạc Tín Sứ",
+      "hanziName": "紙鶴信使",
+      "title": "Hạc Giấy Dấu Sáp • Sở trường Công Việc, Email & Thư Từ",
+      "avatar": "content/world4/assets/sprites/w4_chihac/lv1.webp",
+      "motto": "「一紙千鈞，萬里必達！」— Một trang thư nặng nghĩa, vạn dặm tất tới!",
+      "originStory": "Chú hạc giấy gấp từ trang báo sạch mang dấu sáp đỏ, chuyên chuyển thư từ công sở chính xác và đúng văn phong.",
+      "storyFlag": "w4_pet_chihac",
+      "welcomeLine": "Xào xạc! Chỉ Hạc Tín Sứ đã gấp gọn cánh — sẵn sàng bay khắp Vạn Thanh Thành đưa tin chuẩn xác!"
+    },
+    {
+      "id": "w4_nghehongmac",
+      "name": "Nghê Hồng Mạc",
+      "hanziName": "霓虹貘",
+      "title": "Mạc Con Sọc Neon • Sở trường Kiểm Chứng Tin Tức & Ăn Lời Nói Dối (+20% EXP Vạn Thanh Trạm)",
+      "avatar": "content/world4/assets/sprites/w4_nghehongmac/lv1.webp",
+      "motto": "「吞盡虛言，只留真實！」— Nuốt sạch Hư Ngôn, chỉ giữ chân lý!",
+      "originStory": "Theo truyền thuyết loài Mạc ăn ác mộng, còn tại Vạn Thanh Thành, Nghê Hồng Mạc chuyên ăn sạch tin đồn thất thiệt để trả lại sự thật.",
+      "storyFlag": "w4_pet_nghehongmac",
+      "welcomeLine": "Măm măm! Nghe mùi tin đồn ở Vạn Thanh Trạm rồi — mau kiểm chứng để Nghê Hồng Mạc nuốt gọn Hư Ngôn nào!"
+    },
+    {
+      "id": "w4_tungthu",
+      "name": "Lục Đỉnh Tùng Thử",
+      "hanziName": "綠頂松鼠",
+      "title": "Sóc Con Mầm Xanh • Sở trường Môi Trường, Sức Khỏe & Đời Sống Đô Thị",
+      "avatar": "content/world4/assets/sprites/w4_tungthu/lv1.webp",
+      "motto": "「城市綠洲，生生不息！」— Ốc đảo xanh giữa đô thị, sinh sôi bất tận!",
+      "originStory": "Chú sóc nhỏ sống trên những khu vườn mái xanh mát của Vạn Thanh Thành, mang lại sự bình tĩnh và lối sống lành mạnh giữa thành phố ồn ào.",
+      "storyFlag": "w4_pet_tungthu",
+      "welcomeLine": "Chít chít! Hít thở thật sâu nào — Lục Đỉnh Tùng Thử sẽ giữ tâm trí bạn luôn tỉnh táo giữa Vạn Thanh Thành!"
+    }
+  ]
+}

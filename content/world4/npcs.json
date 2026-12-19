@@ -1,0 +1,952 @@
+{
+  "npcs": [
+    {
+      "id": "w4_havu",
+      "name": "Phóng Viên Hạ Vũ",
+      "hanziTitle": "記者 · 夏宇",
+      "role": "Phóng Viên Điều Tra & Người Bạn Đồng Hành Vạn Thanh Thành",
+      "gender": "male",
+      "mapId": "w4_vanthanhtram",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_havu.webp",
+      "portrait": "content/world4/assets/npcs/w4_havu.webp",
+      "greeting": "Chào bạn mới tới Vạn Thanh Trạm! Mình là Hạ Vũ, phóng viên điều tra. Đã tới đây rồi thì chỉ cần nghe kỹ bản tin gốc trên Đài Nabee FM là chúng ta sẽ bóc trần ngay tin đồn giao thông tối nay!",
+      "tips": [
+        "Cấu trúc suy luận HSK 4: 既然…就… (Đã… thì…) dùng để nêu sự thật đã rõ rồi đưa ra quyết định hợp lý.",
+        "Cấu trúc điều kiện đủ: 只要…就… (Chỉ cần… thì…) — bấm thanh 📻 Đài Nabee FM ở phía trên để nghe bản tin tốc độ thật và Kiểm Chứng Hư Ngôn!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_havu_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn mới tới Vạn Thanh Trạm! Mình là Hạ Vũ, phóng viên điều tra của thành phố này. Mình từng lỡ viết một bản tin chưa kiểm chứng nên giờ quyết tâm truy tìm Hư Ngôn đến cùng! Đã đến đây rồi thì chỉ cần mở Đài Nabee FM nghe kỹ bản tin gốc, chúng ta sẽ bóc trần được ngay tin đồn giao thông tối nay!"
+        },
+        {
+          "id": "studio_w4_havu_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，剛來到萬聲站的旅人！我是記者夏宇。因為我以前曾經誤報過一則假消息，所以現在決心把城裡的虛言徹底查清楚！既然你已經到了這裡，只要仔細收聽 Nabee FM 的廣播快報，就能立刻分辨真假新聞！",
+          "pinyin": "Nǐ hǎo, gāng láidào Wànshēngzhàn de lǚrén! Wǒ shì jìzhě Xià Yǔ. Yīnwèi wǒ yǐqián céngjīng wùbào guo yì zé jiǎ xiāoxi, suǒyǐ xiànzài juéxīn bǎ chénglǐ de Xūyán chèdǐ cháqīngchu! Jìrán nǐ yǐjīng dàole zhèlǐ, zhǐyào zǐxì shōutīng Nabee FM de guǎngbō kuàibào, jiù néng lìkè fēnbiàn zhēnjiǎ xīnwén!"
+        }
+      ]
+    },
+    {
+      "id": "w4_tanam",
+      "name": "Phát Thanh Viên Robot Tần Âm",
+      "hanziTitle": "廣播機器人 · 頻音",
+      "role": "Điều Phối Tần Số & Hỗ Trợ Hành Khách Vạn Thanh Trạm",
+      "gender": "male",
+      "mapId": "w4_vanthanhtram",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world4/assets/npcs/w4_tanam.webp",
+      "portrait": "content/world4/assets/npcs/w4_tanam.webp",
+      "greeting": "Bíp bíp! Xin chào hành khách! Mình là Tần Âm, phát thanh viên robot của Vạn Thanh Trạm! Ở Thế Giới IV phiên âm được ẩn hoàn toàn — hãy luyện tai nghe tốc độ thật nhé!",
+      "tips": [
+        "Ở Thế Giới IV, Pinyin/Zhuyin ẩn hoàn toàn (Đèn Lồng Gợi Ý giá 24 Xu) để rèn phản xạ nhận chữ & nghe hiểu chuẩn HSK 4 / TOCFL B2.",
+        "Bộ từ khóa tín hiệu & kiểm chứng: 訊號 (tín hiệu), 雜訊 (nhiễu sóng), 謠言 (tin đồn), 屬實 (đúng sự thật), 查證 (kiểm chứng)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_tanam_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Bíp bíp! Xin chào hành khách! Mình là Tần Âm, phát thanh viên robot của Vạn Thanh Trạm! Ở Thế Giới Bốn, phiên âm sẽ ẩn hoàn toàn để rèn phản xạ nghe đọc như người bản xứ. Chỉ cần bạn chú ý cặp cấu trúc Đã… thì… và Chỉ cần… thì…, tín hiệu phát sóng của cả nhà ga sẽ trong vắt trở lại ngay!"
+        },
+        {
+          "id": "studio_w4_tanam_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "逼逼！各位旅客好，我是萬聲站的廣播機器人頻音！在萬聲城裡，所有拼音提示都會隱藏，這樣才能練出真正的聽說實力。只要你熟練運用「既然…就…」和「只要…就…」，就能幫車站清除所有干擾雜訊喔！",
+          "pinyin": "Bībī! Gèwèi lǚkè hǎo, wǒ shì Wànshēngzhàn de guǎngbō jīqìrén Pínyīn! Zài Wànshēngchéng lǐ, suǒyǒu pīnyīn tíshì dōu huì yǐncáng, zhèyàng cái néng liànchū zhēnzhèng de tīngshuō shílì. Zhǐyào nǐ shúliàn yùnyòng 'jìrán…jiù…' hé 'zhǐyào…jiù…', jiù néng bāng chēzhàn qīngchú suǒyǒu gānrǎo záxùn o!"
+        }
+      ]
+    },
+    {
+      "id": "w4_agiao",
+      "name": "Lữ Khách Văn Hóa A Giao",
+      "hanziTitle": "文化旅人 · 阿交",
+      "role": "Người Dẫn Chuyện Văn Hóa Đình (Giao Thoa Việt – Hoa)",
+      "gender": "female",
+      "mapId": "w4_vanthanhtram",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_agiao.webp",
+      "portrait": "content/world4/assets/npcs/w4_agiao.webp",
+      "greeting": "Xin chào! Mình là A Giao từ Văn Hóa Đình ở Vạn Thanh Trạm! Từ cách xưng hô lịch sự '您' nơi công sở cho tới họ Nguyễn (阮), Trần (陳), Lê (黎) bằng chữ Hán — hãy cùng mình khám phá nhé!",
+      "tips": [
+        "Giao thoa Việt–Hoa: Tiếng Hoa công sở dùng 您 để thể hiện sự kính trọng (gần với cách xưng anh/chị/ngài lịch sự ở Việt Nam).",
+        "Nhiều họ quen thuộc của người Việt đều có chữ Hán tương ứng: 阮 (Nguyễn), 陳 (Trần), 黎 (Lê), 范 (Phạm), 黃 (Hoàng)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_agiao_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Xin chào! Mình là A Giao, lữ khách văn hóa đi cùng bạn từ Văn Hóa Đình ở Vạn Thanh Trạm. Thành phố hiện đại này có rất nhiều điều thú vị về giao thoa Việt Hoa: từ cách xưng hô lịch sự nơi công sở, chợ đêm nhộn nhịp cho tới những họ quen thuộc như Nguyễn, Trần, Lê viết bằng chữ Hán. Hãy cùng mình vừa học HSK Bốn vừa khám phá nhé!"
+        },
+        {
+          "id": "studio_w4_agiao_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好呀！我是文化旅人阿交，負責在萬聲站的文化亭帶你探索台越文化交流！從職場禮貌稱呼「您」、熱鬧的夜市文化，到越南常見姓氏「阮、陳、黎」的漢字寫法，這裡都有滿滿的驚喜等你發掘喔！",
+          "pinyin": "Nǐ hǎo ya! Wǒ shì wénhuà lǚrén Ājiāo, fùzé zài Wànshēngzhàn de Wénhuàtíng dài nǐ tànsuǒ Tái-Yuè wénhuà jiāoliú! Cóng zhíchǎng lǐmào chēnghu 'nín', rènào de yèshì wénhuà, dào Yuènán chángjiàn xìngshì 'Ruǎn, Chén, Lí' de Hànzì xiěfǎ, zhèlǐ dōu yǒu mǎnmǎn de jīngxǐ děng nǐ fājué o!"
+        }
+      ]
+    },
+    {
+      "id": "w4_tongbientap",
+      "name": "Tổng Biên Tập Trần Mặc",
+      "hanziTitle": "總編輯 · 陳默",
+      "role": "Tổng Biên Tập Thần Báo Xã — Chuyên Gia Đọc Lướt & Hiệu Đính Tiêu Đề",
+      "gender": "male",
+      "mapId": "w4_thanbao",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_tongbientap.webp",
+      "portrait": "content/world4/assets/npcs/w4_tongbientap.webp",
+      "greeting": "Chào bạn trẻ! Tôi là Trần Mặc, Tổng Biên Tập Thần Báo Xã. Hư Ngôn vừa trà trộn vào tòa soạn biến tin thường thành tiêu đề giật gân. Hãy luyện đọc lướt tìm ý chính và đối chiếu nguồn tin gốc nhé!",
+      "tips": [
+        "Kỹ năng đọc lướt HSK 4 (瀏覽): Đọc câu mở đầu (摘要) và các từ khóa 依據 / 實際上 để nắm đại ý trong 10 giây.",
+        "Cặp liên từ nhượng bộ 雖然…但是… (Tuy… nhưng…) thường ẩn sự thật cốt lõi ở vế sau chữ 但是!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_tongbientap_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn trẻ! Tôi là Trần Mặc, Tổng Biên Tập của Thần Báo Xã. Sáng nay Hư Ngôn đã trà trộn vào tòa soạn, biến tin bình thường thành tiêu đề giật gân gây hoang mang. Tuy nhiên, chỉ cần bạn luyện kỹ năng đọc lướt tìm ý chính và đối chiếu theo nguồn tin gốc, sự thật sẽ lập tức hiện rõ!"
+        },
+        {
+          "id": "studio_w4_tongbientap_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，年輕的旅人！我是晨報社總編輯陳默。今天早上虛言混進編輯部，把許多正常的報導改成了誇張的假標題。雖然標題看起來很嚇人，但是只要根據可靠的消息來源快速瀏覽內文重點，就能一眼看穿真假！",
+          "pinyin": "Nǐ hǎo, niánqīng de lǚrén! Wǒ shì Chénbàoshè zǒngbiānjí Chén Mò. Jīntiān zǎoshang Xūyán hùnjìn biānjíbù, bǎ xǔduō zhèngcháng de bàodǎo gǎichéngle kuāzhāng de jiǎ biāotí. Suīrán biāotí kànqǐlái hěn xiàrén, dànshì zhǐyào gēnjù kěkào de xiāoxi láiyuán kuàisù liúlǎn nèiwén zhòngdiǎn, jiù néng yìyǎn kànchuān zhēnjiǎ!"
+        }
+      ]
+    },
+    {
+      "id": "w4_phongsukien",
+      "name": "Phóng Viên Ảnh Tiểu Lộ",
+      "hanziTitle": "攝影記者 · 小露",
+      "role": "Phóng Viên Ảnh Hiện Trường — Người Kiểm Chứng Ảnh & Chú Thích Gốc",
+      "gender": "female",
+      "mapId": "w4_thanbao",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world4/assets/npcs/w4_phongsukien.webp",
+      "portrait": "content/world4/assets/npcs/w4_phongsukien.webp",
+      "greeting": "Chào bạn! Mình là Tiểu Lộ, phóng viên ảnh Thần Báo Xã. Một bức ảnh hiện trường thật luôn có sức thuyết phục hơn trăm lời đồn thổi — nhớ soi kỹ chi tiết và thời gian chụp nhé!",
+      "tips": [
+        "Từ vựng báo chí hiện trường: 攝影 (nhiếp ảnh), 採訪 (phỏng vấn), 細節 (chi tiết), 說服力 (sức thuyết phục).",
+        "Cảnh giác với ảnh cũ bị gắn tiêu đề mới (竟然 — không ngờ lại dám) để gây hiểu lầm (誤導)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_phongsukien_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là Tiểu Lộ, phóng viên ảnh của Thần Báo Xã. Một bức ảnh thật luôn nói lên nhiều hơn trăm lời đồn thổi! Nhiều khi tiêu đề trên mạng viết rất giật gân, nhưng thực ra nhìn kỹ ảnh hiện trường và chú thích gốc là biết ngay ai đang cắt ghép sự thật đó!"
+        },
+        {
+          "id": "studio_w4_phongsukien_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "嗨，你好！我是晨報社的攝影記者小露。一張真實的現場照片，往往比一百句流言更有說服力！很多網路文章的標題雖然很吸引人，其實仔細核對照片和原始圖說，馬上就能抓出被篡改的地方喔！",
+          "pinyin": "Hāi, nǐ hǎo! Wǒ shì Chénbàoshè de shèyǐng jìzhě Xiǎo Lù. Yì zhāng zhēnshí de xiànchǎng zhàopiàn, wǎngwǎng bǐ yìbǎi jù liúyán gèng yǒu shuōfúlì! Hěnduō wǎnglù wénzhāng de biāotí suīrán hěn xīyǐnrén, qíshí zǐxì héduì zhàopiàn hé yuánshǐ túshuō, mǎshàng jiù néng zhuāchū bèi cuàngǎi de dìfāng o!"
+        }
+      ]
+    },
+    {
+      "id": "w4_thoinan",
+      "name": "Chú Sắp Chữ Lão Tấn",
+      "hanziTitle": "排字師傅 · 老晉",
+      "role": "Nghệ Nhân Sắp Chữ Xưởng In — Người Giữ Chuẩn Mực Chữ In Thần Báo Xã",
+      "gender": "male",
+      "mapId": "w4_thanbao",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_thoinan.webp",
+      "portrait": "content/world4/assets/npcs/w4_thoinan.webp",
+      "greeting": "Chào cháu! Bác là Lão Tấn, thợ sắp chữ hơn 40 năm ở xưởng in Thần Báo Xã. Hư Ngôn chỉ cần tráo đổi một chữ là bóp méo cả trang nhất — cháu giúp bác hiệu đính lại bản in sáng nay nhé!",
+      "tips": [
+        "Từ vựng xưởng in & biên tập: 印刷 (in ấn), 校對 (hiệu đính), 修改 (chỉnh sửa), 更正 (đính chính), 頭版 (trang nhất).",
+        "Các phó từ lập luận HSK 4 hay gặp: 原本 (vốn dĩ), 反而 (trái lại), 畢竟 (suy cho cùng), 難怪 (thảo nào)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_thoinan_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào cháu! Bác là Lão Tấn, thợ sắp chữ hơn bốn mươi năm ở xưởng in Thần Báo Xã. Mỗi con chữ in lên trang báo đều mang trọng lượng của sự thật. Hư Ngôn chỉ cần tráo đổi một chữ là bóp méo cả bài báo, nên bác rất cần cháu giúp kiểm tra và chỉnh lại bản in sáng nay!"
+        },
+        {
+          "id": "studio_w4_thoinan_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "年輕人，早安！我是排字師傅老晉，在印刷廠工作四十多年了。印在報紙上的每一個漢字都代表著責任與真相。虛言只要偷偷換掉一個關鍵詞，整篇新聞的意思就會完全變樣，今天就請你幫忙校對早報的標題吧！",
+          "pinyin": "Niánqīngrén, zǎo'ān! Wǒ shì páizì shīfù Lǎo Jìn, zài yìnshuāchǎng gōngzuò sìshí duō nián le. Yìn zài bàozhǐ shàng de měi yígè Hànzì dōu dàibiǎozhe zérèn yǔ zhēnxiàng. Xūyán zhǐyào tōutōu huàndiào yígè guānjiàncí, zhěng piān xīnwén de yìsi jiù huì wánquán biànyàng, jīntiān jiù qǐng nǐ bāngmáng jiàoduì zǎobào de biāotí ba!"
+        }
+      ]
+    },
+    {
+      "id": "w4_chutra",
+      "name": "Chủ Trà Quán Bạch Khê",
+      "hanziTitle": "茶館掌櫃 · 白溪",
+      "role": "Chủ Trà Quán Biện Phường — Người Điều Phối Tranh Biện Ôn Hòa",
+      "gender": "female",
+      "mapId": "w4_trabien",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_chutra.webp",
+      "portrait": "content/world4/assets/npcs/w4_chutra.webp",
+      "greeting": "Mời bạn vào dùng chén trà nóng! Tôi là Bạch Khê, chủ Trà Quán Biện Phường. Ở đây dù quan điểm khác nhau đến mấy, trước khi phản bác ai cũng uống một ngụm trà và lắng nghe nhau trước!",
+      "tips": [
+        "Mẫu câu trình bày quan điểm HSK 4: 我認為… (Tôi cho rằng…) kết hợp 觀點 (quan điểm), 立場 (lập trường), 論據 (luận cứ).",
+        "Mẫu câu nhượng bộ sâu: 儘管…還是… (Mặc dù… nhưng vẫn…) giúp lời phản biện vừa mềm mỏng vừa chắc chắn!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_chutra_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Mời bạn vào dùng chén trà nóng! Tôi là Bạch Khê, chủ Trà Quán Biện Phường. Ở quán tôi có một quy tắc rất giản dị: dù quan điểm khác nhau đến mấy, trước khi phản bác ai cũng phải uống một ngụm trà và lắng nghe hết lời đối phương. Tôi cho rằng sự bình tĩnh chính là khởi đầu của mọi lý lẽ thuyết phục!"
+        },
+        {
+          "id": "studio_w4_chutra_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "請進來喝杯熱茶吧！我是茶館辯坊的掌櫃白溪。我們茶館有個規矩：儘管大家的立場各不相同，開口反駁之前還是得先喝口茶、靜靜傾聽對方的想法。我認為，唯有保持冷靜與尊重，辯論才會變得真正有意義！",
+          "pinyin": "Qǐng jìnlái hē bēi rèchá ba! Wǒ shì Cháguǎn Biànfāng de zhǎngguì Bái Xī. Wǒmen cháguǎn yǒu gè guījǔ: jǐnguǎn dàjiā de lìchǎng gè bù xiāngtóng, kāikǒu fǎnbó zhīqián háishì děi xiān hē kǒu chá, jìngjìng qīngtīng duìfāng de xiǎngfǎ. Wǒ rènwéi, wéiyǒu bǎochí lěngjìng yǔ zūnzhòng, biànlùn cái huì biànde zhēnzhèng yǒu yìyì!"
+        }
+      ]
+    },
+    {
+      "id": "w4_bienthu",
+      "name": "Biện Sĩ Bạch Yến",
+      "hanziTitle": "辯論師 · 白硯",
+      "role": "Quán Quân Tranh Biện & Thủ Lĩnh Boss 1 Thế Giới IV (Biện Luận Trà Quán)",
+      "gender": "male",
+      "mapId": "w4_trabien",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world4/assets/npcs/w4_bienthu.webp",
+      "portrait": "content/world4/assets/npcs/w4_bienthu.webp",
+      "greeting": "Ồ, vị khách từ Thần Báo Xã tới rồi sao? Tôi là Bạch Yến! Muốn thắng tôi trong trận Boss 1 Biện Luận Trà Quán thì phải dùng luận cứ (論據) và lô-gíc (邏輯) chứ không thể chỉ nói lớn tiếng đâu nhé!",
+      "tips": [
+        "Từ vựng phản biện sắc bén: 論點 (luận điểm), 論據 (luận cứ), 反駁 (phản bác), 邏輯 (lô-gíc), 前提 (tiền đề), 推論 (suy luận).",
+        "Thành thạo 20 từ tại Trà Quán Biện Phường để mở trận Boss 1 Thế Giới IV — Biện Luận Trà Quán (W4-B1)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_bienthu_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Ồ, vị khách từ Thần Báo Xã đã tới rồi sao? Tôi là Bạch Yến, biện sĩ giữ đài của Trà Quán Biện Phường! Muốn thắng tôi trong trận Boss Biện Luận Trà Quán thì không thể chỉ nói lớn tiếng đâu nhé! Dù lập luận có sắc bén đến đâu, nếu thiếu dẫn chứng và lô-gíc thì vẫn sẽ bị phản bác ngay lập tức. Chuẩn bị sẵn sàng chưa nào?"
+        },
+        {
+          "id": "studio_w4_bienthu_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "哦，從晨報社過來的旅人終於到了嗎？我是茶館辯坊的辯論師白硯！想在茶館辯論大考裡贏過我，光靠聲音大可不行喔！儘管你的觀點很有創意，還是得拿出扎實的論據與邏輯，才不會被我一眼反駁。準備好接招了嗎？",
+          "pinyin": "Ó, cóng Chénbàoshè guòlái de lǚrén zhōngyú dàole ma? Wǒ shì Cháguǎn Biànfāng de biànlùnshī Bái Yàn! Xiǎng zài cháguǎn biànlùn dàkǎo lǐ yíngguò wǒ, guāng kào shēngyīn dà kě bùxíng o! Jǐnguǎn nǐ de guāndiǎn hěn yǒu chuàngyì, háishì děi náchū zhāshí de lùnjù yǔ luójí, cái búhuì bèi wǒ yìyǎn fǎnbó. Zhǔnbèi hǎo jiēzhāo le ma?"
+        }
+      ]
+    },
+    {
+      "id": "w4_thuvienkhach",
+      "name": "Lão Trà Khách Chu Đạo",
+      "hanziTitle": "老茶客 · 周道",
+      "role": "Giáo Viên Triết Học Về Hưu — Người Truyền Cảm Hứng Tư Duy Toàn Diện",
+      "gender": "male",
+      "mapId": "w4_trabien",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_thuvienkhach.webp",
+      "portrait": "content/world4/assets/npcs/w4_thuvienkhach.webp",
+      "greeting": "Chào cháu, ngồi xuống nhấp ngụm trà đã! Bác là Chu Đạo. Tranh luận không phải để đè bẹp đối phương, mà để cùng nhìn thấy góc khuất mình còn bỏ sót và tìm ra đồng thuận (共識)!",
+      "tips": [
+        "Cặp từ đối lập HSK 4 cực hay: 片面 (phiến diện) ↔ 全面 (toàn diện), 主觀 (chủ quan) ↔ 中立 (trung lập), 分歧 (bất đồng) ↔ 共識 (đồng thuận).",
+        "Dùng 固然 (tuy rằng), 然而 (tuy nhiên), 未必 (chưa chắc), 否則 (nếu không thì) để nâng câu nói lên chuẩn TOCFL B2!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_thuvienkhach_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào cháu nhé, ngồi xuống nhấp ngụm trà đã! Bác là Chu Đạo, giáo viên triết học về hưu, chiều nào cũng ra đây nghe lớp trẻ tranh biện. Cháu nhớ nhé: tranh luận không phải để đè bẹp nhau, mà để cùng nhìn thấy góc khuất mình còn thiếu. Mặc dù hai bên có nhiều bất đồng, chỉ cần giữ phong độ và lắng nghe, cuối cùng vẫn sẽ tìm được đồng thuận!"
+        },
+        {
+          "id": "studio_w4_thuvienkhach_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "年輕人，坐下來喝口茶吧！我是退休的哲學老師周道，每天下午都來聽大家辯論。記住啊，辯論不是為了壓倒對方，而是為了看見自己忽略的角度。儘管雙方起初充滿分歧，只要彼此保持風度、理性溝通，最後還是能找到共識的！",
+          "pinyin": "Niánqīngrén, zuòxiàlái hē kǒu chá ba! Wǒ shì tuìxiū de zhéxué lǎoshī Zhōu Dào, měitiān xiàwǔ dōu lái tīng dàjiā biànlùn. Jìzhù a, biànlùn búshì wèile yādǎo duìfāng, érshì wèile kànjiàn zìjǐ hūlüè de jiǎodù. Jǐnguǎn shuāngfāng qǐchū chōngmǎn fēnqí, zhǐyào bǐcǐ bǎochí fēngdù, lǐxìng gōutōng, zuìhòu háishì néng zhǎodào gòngshí de!"
+        }
+      ]
+    },
+    {
+      "id": "w4_giaosu",
+      "name": "Giáo Sư Lâm Học Văn",
+      "hanziTitle": "教授 · 林學文",
+      "role": "Giảng Viên Hướng Dẫn Nghiên Cứu — Đại Học Thành",
+      "gender": "male",
+      "mapId": "w4_daihoc",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_giaosu.webp",
+      "portrait": "content/world4/assets/npcs/w4_giaosu.webp",
+      "greeting": "Chào em đến với Đại Học Thành! Thầy là Lâm Học Văn. Đối với người làm học thuật mà nói, một bài luận giá trị không chỉ cần kiến giải mới mẻ mà còn phải có số liệu và trích dẫn trung thực!",
+      "tips": [
+        "Cấu trúc tăng tiến HSK 4: 不僅…還… (Không chỉ… mà còn…) giúp mở rộng lập luận chặt chẽ hơn 1 bậc so với 不但…而且….",
+        "Cấu trúc nêu đối tượng đánh giá: 對…來說 (Đối với… mà nói) — cực kỳ thông dụng trong bài viết học thuật và thi TOCFL B2!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_giaosu_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào em, rất vui được đón em tới Đại Học Thành! Thầy là Lâm Học Văn, giảng viên hướng dẫn nghiên cứu ở đây. Đối với người làm học thuật mà nói, một bài luận giá trị không chỉ cần ý tưởng mới mẻ, mà còn phải có số liệu và trích dẫn minh bạch. Cùng thầy kiểm tra lại các nguồn tài liệu bị Hư Ngôn làm nhiễu nhé!"
+        },
+        {
+          "id": "studio_w4_giaosu_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "同學你好，歡迎來到大學城！我是這裡的指導教授林學文。對從事學術研究的人來說，一篇好論文不僅要有獨到的見解，還必須具備嚴謹的數據與真實的文獻引用。一起來把被虛言干擾的參考資料核對清楚吧！",
+          "pinyin": "Tóngxué nǐ hǎo, huānyíng láidào Dàxuéchéng! Wǒ shì zhèlǐ de zhǐdǎo jiàoshòu Lín Xuéwén. Duì cóngshì xuéshù yánjiū de rén láishuō, yì piān hǎo lùnwén bùjǐn yào yǒu dúdào de jiànjiě, hái bìxū jùbèi yánjǐn de shùjù yǔ zhēnshí de wénxiàn yǐnyòng. Yìqǐ lái bǎ bèi Xūyán gānrǎo de cānkǎo zīliào héduì qīngchu ba!"
+        }
+      ]
+    },
+    {
+      "id": "w4_nghiencuusinh",
+      "name": "Nghiên Cứu Sinh Tô Hân",
+      "hanziTitle": "研究生 · 蘇欣",
+      "role": "Học Viên Cao Học Thạc Sĩ — Đại Diện Sinh Viên Đại Học Thành",
+      "gender": "female",
+      "mapId": "w4_daihoc",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world4/assets/npcs/w4_nghiencuusinh.webp",
+      "portrait": "content/world4/assets/npcs/w4_nghiencuusinh.webp",
+      "greeting": "Chào bạn! Mình là Tô Hân, nghiên cứu sinh năm hai. Mấy hôm nay Hư Ngôn tung tin đồn cắt giảm suất học bổng làm cả khuôn viên lo lắng — nhớ nghe Đài Nabee FM #4 để kiểm chứng nhé!",
+      "tips": [
+        "Từ vựng đời sống đại học: 學期 (học kỳ), 學分 (tín chỉ), 選修 (tự chọn), 必修 (bắt buộc), 講座 (tọa đàm), 社團 (câu lạc bộ).",
+        "Cẩn thận giữa 'cắt giảm chỉ tiêu' (名額) và 'dời hạn chót' (截止日期) — Hư Ngôn rất hay đánh tráo khái niệm này!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_nghiencuusinh_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là Tô Hân, nghiên cứu sinh năm hai ở Đại Học Thành. Mấy hôm nay Hư Ngôn cứ tung tin đồn học bổng trao đổi bị cắt giảm làm sinh viên lo sốt vó! Thực ra, đối với sinh viên tụi mình mà nói, thư viện không chỉ mở thêm giờ tự học mà còn có dịch vụ kiểm tra trích dẫn miễn phí nữa đó!"
+        },
+        {
+          "id": "studio_w4_nghiencuusinh_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "嗨，你好！我是大學城的碩士研究生蘇欣。這幾天虛言到處散播交換獎學金減半的謠言，讓好多同學緊張得不得了！其實對我們學生來說，圖書館不僅延長了自習時間，還提供免費的論文引用查核服務，真的非常貼心呢！",
+          "pinyin": "Hāi, nǐ hǎo! Wǒ shì Dàxuéchéng de shuòshì yánjiūshēng Sū Xīn. Zhè jǐ tiān Xūyán dàochù sànbō jiāohuàn jiǎngxuéjīn jiǎnbàn de yáoyán, ràng hǎoduō tóngxué jǐnzhāng de bùdéliǎo! Qíshí duì wǒmen xuéshēng láishuō, túshūguǎn bùjǐn yánchángle zìxí shíjiān, hái tígōng miǎnfèi de lùnwén yǐnyòng cháhé fúwù, zhēnde fēicháng tiēxīn ne!"
+        }
+      ]
+    },
+    {
+      "id": "w4_thuthu",
+      "name": "Thủ Thư Thư Phòng Kỷ Bình",
+      "hanziTitle": "圖書館員 · 紀平",
+      "role": "Chuyên Viên Lưu Trữ & Kiểm Chứng Trích Dẫn — Thư Phòng Đại Học Thành",
+      "gender": "male",
+      "mapId": "w4_daihoc",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_thuthu.webp",
+      "portrait": "content/world4/assets/npcs/w4_thuthu.webp",
+      "greeting": "Chào bạn tới Thư Phòng Đại Học Thành! Mình là Kỷ Bình. Hư Ngôn chuyên sửa tên tác giả và số tạp chí trong trích dẫn — hãy cùng mình đối chiếu tài liệu gốc nhé!",
+      "tips": [
+        "Từ vựng học thuật cốt lõi: 文獻 (tài liệu tham khảo), 引用 (trích dẫn), 期刊 (tạp chí), 原創 (nguyên bản), 抄襲 (đạo văn), 答辯 (bảo vệ luận văn).",
+        "Cặp khái niệm bổ trợ: 理論 (lý thuyết) + 實踐 (thực tiễn) = nền tảng học tập bền vững!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_thuthu_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn đến Thư Phòng Đại Học Thành! Mình là Kỷ Bình, thủ thư phụ trách kho tài liệu lưu trữ. Hư Ngôn thích nhất là sửa sai tên tác giả và năm xuất bản trong danh mục tham khảo. Không chỉ cần đọc kỹ nội dung, bạn còn phải đối chiếu bản gốc ở thư phòng để giữ sự chuẩn xác tuyệt đối nhé!"
+        },
+        {
+          "id": "studio_w4_thuthu_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎來到大學城書房！我是負責文獻典藏的圖書館員紀平。虛言最喜歡偷偷竄改參考書目裡的作者姓名和出版年份。我們不僅要讀懂文章內容，還得回頭查證原始文獻，才能守住學術的真實與嚴謹喔！",
+          "pinyin": "Huānyíng láidào Dàxuéchéng shūfáng! Wǒ shì fùzé wénxiàn diǎncáng de túshūguǎnyuán Jì Píng. Xūyán zuì xǐhuan tōutōu cuàngǎi cānkǎo shūmù lǐ de zuòzhě xìngmíng hé chūbǎn niánfèn. Wǒmen bùjǐn yào dúdǒng wénzhāng nèiróng, hái děi huítóu cházhèng yuánshǐ wénxiàn, cái néng shǒuzhù xuéshù de zhēnshí yǔ yánjǐn o!"
+        }
+      ]
+    },
+    {
+      "id": "w4_quanlyduan",
+      "name": "Quản Lý Dự Án Thẩm Du",
+      "hanziTitle": "專案經理 · 沈瑜",
+      "role": "Quản Lý Dự Án & Điều Phối Liên Phòng Ban — Vân Đoan Chức Trường",
+      "gender": "female",
+      "mapId": "w4_vandoan",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_quanlyduan.webp",
+      "portrait": "content/world4/assets/npcs/w4_quanlyduan.webp",
+      "greeting": "Chào bạn, rất vui được hợp tác! Mình là Thẩm Du, quản lý dự án tại Vân Đoan Chức Trường. Dù tiến độ dự án gấp đến đâu, mọi điều chỉnh quan trọng đều phải xác nhận qua email chính thức!",
+      "tips": [
+        "Cấu trúc điều kiện tổng quát HSK 4: 無論…都… (Bất kể… đều…) dùng cực nhiều trong báo cáo công sở và họp dự án!",
+        "Từ vựng dự án cốt lõi: 專案 (dự án), 進度 (tiến độ), 流程 (quy trình), 議程 (nội dung họp), 提案 (đề xuất), 執行 (triển khai)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_quanlyduan_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn, rất vui được hợp tác! Mình là Thẩm Du, quản lý dự án tại Vân Đoan Chức Trường. Trong công việc nhóm, dù tiến độ có gấp đến đâu, mọi thay đổi đều phải xác nhận qua biên bản họp và email chính thức. Cùng mình rà soát lại các thông báo bị Hư Ngôn làm nhiễu sáng nay nhé!"
+        },
+        {
+          "id": "studio_w4_quanlyduan_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，很高興跟你合作！我是雲端職場的專案經理沈瑜。在團隊合作裡，無論專案進度多麼緊湊，所有重要調整都必須以正式會議紀錄與官方郵件為準。一起來把今天早上被虛言干擾的專案通知核對清楚吧！",
+          "pinyin": "Nǐ hǎo, hěn gāoxìng gēn nǐ hézuò! Wǒ shì Yúnduān Zhíchǎng de zhuān'àn jīnglǐ Shěn Yú. Zài tuánduì hézuò lǐ, wúlùn zhuān'àn jìndù duōme jǐncòu, suǒyǒu zhòngyào tiáozhěng dōu bìxū yǐ zhèngshì huìyì jìlù yǔ guānfāng yóujiàn wéi zhǔn. Yìqǐ lái bǎ jīntiān zǎoshang bèi Xūyán gānrǎo de zhuān'àn tōngzhī héduì qīngchu ba!"
+        }
+      ]
+    },
+    {
+      "id": "w4_kysuvan",
+      "name": "Kỹ Sư Đám Mây Trình Hạo",
+      "hanziTitle": "雲端工程師 · 程浩",
+      "role": "Kỹ Sư Hệ Thống & An Toàn Email Đám Mây — Vân Đoan Chức Trường",
+      "gender": "male",
+      "mapId": "w4_vandoan",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world4/assets/npcs/w4_kysuvan.webp",
+      "portrait": "content/world4/assets/npcs/w4_kysuvan.webp",
+      "greeting": "Chào bạn! Mình là Trình Hạo, kỹ sư đám mây. Hư Ngôn vừa phát tán email giả mạo gắn link lạ dọa hủy chế độ làm việc linh hoạt — tuyệt đối đừng bấm vào đường link chưa xác minh nhé!",
+      "tips": [
+        "Từ vựng email & bảo mật: 郵件 (email), 主旨 (tiêu đề), 附件 (tệp đính kèm), 連結 (đường link), 帳號 (tài khoản), 權限 (quyền hạn), 異常 (bất thường).",
+        "Gặp thư gắn mác 緊急 (khẩn cấp) từ nguồn lạ, nhớ kiểm tra trên hệ thống thông báo chính thức trước khi 轉寄 (chuyển tiếp)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_kysuvan_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là Trình Hạo, kỹ sư đám mây ở đây. Sáng nay Hư Ngôn lén phát tán một email giả mạo có gắn đường link lạ, hù rằng công ty hủy chế độ làm việc linh hoạt! Nhớ nhé: dù tiêu đề email có ghi khẩn cấp đến mấy, tuyệt đối đừng bấm vào đường dẫn chưa xác minh mà hãy kiểm tra trên hệ thống thông báo chính thức!"
+        },
+        {
+          "id": "studio_w4_kysuvan_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "嗨，你好！我是這裡的雲端工程師程浩。今天早上虛言偷偷發了一封帶有陌生連結的釣魚郵件，謊稱公司要取消彈性工時！記住喔，無論郵件主旨寫得多麼緊急，都千萬別隨便點擊未經確認的連結，一定要先上官方公告系統查證！",
+          "pinyin": "Hāi, nǐ hǎo! Wǒ shì zhèlǐ de yúnduān gōngchéngshī Chéng Hào. Jīntiān zǎoshang Xūyán tōutōu fāle yì fēng dàiyǒu mòshēng liánjié de diàoyú yóujiàn, huǎngchēng gōngsī yào qǔxiāo tánxìng gōngshí! Jìzhù o, wúlùn yóujiàn zhǔzhǐ xiě de duōme jǐnjí, dōu qiānwàn bié suíbiàn diǎnjī wèijīng quèrèn de liánjié, yídìng yào xiān shàng guānfāng gōnggào xìtǒng cházhèng!"
+        }
+      ]
+    },
+    {
+      "id": "w4_nhansu",
+      "name": "Chuyên Viên Nhân Sự Hứa Nghi",
+      "hanziTitle": "人資專員 · 許儀",
+      "role": "Chuyên Viên Nhân Sự & Văn Hóa Giao Tiếp Công Sở",
+      "gender": "female",
+      "mapId": "w4_vandoan",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_nhansu.webp",
+      "portrait": "content/world4/assets/npcs/w4_nhansu.webp",
+      "greeting": "Chào mừng bạn tới Vân Đoan Chức Trường! Mình là Hứa Nghi. Giao tiếp công sở tốt nằm ở sự rõ ràng, lịch sự và phản hồi kịp thời — dù làm tại văn phòng hay từ xa!",
+      "tips": [
+        "Từ vựng nhân sự & quy chế: 遠距 (từ xa), 彈性工時 (giờ làm linh hoạt), 績效 (thành tích KPI), 培訓 (đào tạo), 入職 (nhận việc), 合約 (hợp đồng), 條款 (điều khoản).",
+        "Nghe Đài Nabee FM #5 ở thanh trên để nắm chính xác quy định làm việc kết hợp và bóc trần email giả mạo!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_nhansu_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào mừng bạn đến Vân Đoan Chức Trường! Mình là Hứa Nghi, chuyên viên nhân sự. Giao tiếp công sở hiệu quả không nằm ở những lời hoa mỹ, mà ở sự rõ ràng, lịch sự và minh bạch về trách nhiệm. Dù làm việc tại văn phòng hay từ xa, cả nhóm vẫn có thể phối hợp nhịp nhàng nhờ lịch họp và phản hồi kịp thời!"
+        },
+        {
+          "id": "studio_w4_nhansu_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎來到雲端職場！我是人資專員許儀。有效的職場溝通不在於華麗的詞藻，而在於清楚、禮貌以及明確的分工。無論大家選擇進辦公室還是遠距辦公，只要準時同步進度並給予即時回饋，團隊都能配合得非常默契！",
+          "pinyin": "Huānyíng láidào Yúnduān Zhíchǎng! Wǒ shì rénzī zhuānyuán Xǔ Yí. Yǒuxiào de zhíchǎng gōutōng búzàiyú huálì de cízǎo, érzàiyú qīngchu, lǐmào yǐjí míngquè de fēngōng. Wúlùn dàjiā xuǎnzé jìn bàngōngshì háishì yuǎnjù bàngōng, zhǐyào zhǔnshí tóngbù jìndù bìng jǐyǔ jíshí huíkuì, tuánduì dōu néng pèihé de fēicháng mòqì!"
+        }
+      ]
+    },
+    {
+      "id": "w4_bacsi",
+      "name": "Bác Sĩ Tạ Minh An",
+      "hanziTitle": "醫師 · 謝明安",
+      "role": "Bác Sĩ Nội Khoa — Nhân Tâm Y Viện",
+      "gender": "male",
+      "mapId": "w4_nhantam",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_bacsi.webp",
+      "portrait": "content/world4/assets/npcs/w4_bacsi.webp",
+      "greeting": "Chào bạn! Tôi là bác sĩ Tạ Minh An. Sức khỏe không bao giờ là chuyện để thử theo tin đồn! Khi có triệu chứng bất thường, bạn nên đi khám sớm, tuyệt đối đừng tin bài thuốc truyền miệng nhé!",
+      "tips": [
+        "Bộ ba khuyên nhủ & cảnh báo HSK 4: 應該 (nên) · 千萬別 (tuyệt đối đừng) · 否則 (nếu không thì).",
+        "Từ vựng y tế cốt lõi: 症狀 (triệu chứng), 診斷 (chẩn đoán), 治療 (điều trị), 門診 (khám ngoại trú), 急診 (cấp cứu)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_bacsi_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Tôi là bác sĩ Tạ Minh An ở Nhân Tâm Y Viện. Sức khỏe không bao giờ là chuyện để thử nghiệm theo tin đồn trên mạng! Khi cơ thể có triệu chứng bất thường, bạn nên đi khám và tuân theo chỉ dẫn của bác sĩ, tuyệt đối đừng tin vào bài thuốc truyền miệng không rõ nguồn gốc, nếu không sẽ gây hại nghiêm trọng cho sức khỏe!"
+        },
+        {
+          "id": "studio_w4_bacsi_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，我是仁心醫院的謝明安醫師。健康絕對不能拿來聽信網路謠言！身體出現不適症狀時，應該及早就醫並配合專業診斷，千萬別輕信來路不明的偏方，否則很容易延誤治療、傷害身體喔！",
+          "pinyin": "Nǐ hǎo, wǒ shì Rénxīn Yīyuàn de Xiè Míng'ān yīshī. Jiànkāng juéduì bùnéng nálái tīngxìn wǎnglù yáoyán! Shēntǐ chūxiàn búshì zhèngzhuàng shí, yīnggāi jízǎo jiùyī bìng pèihé zhuānyè zhěnduàn, qiānwàn bié qīngxìn láilù bùmíng de piānfāng, fǒuzé hěn róngyì yánwù zhìliáo, shānghài shēntǐ o!"
+        }
+      ]
+    },
+    {
+      "id": "w4_duocsi",
+      "name": "Dược Sĩ Lâm Thanh Hà",
+      "hanziTitle": "藥師 · 林清荷",
+      "role": "Dược Sĩ Lâm Sàng & Tư Vấn Dùng Thuốc An Toàn",
+      "gender": "female",
+      "mapId": "w4_nhantam",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world4/assets/npcs/w4_duocsi.webp",
+      "portrait": "content/world4/assets/npcs/w4_duocsi.webp",
+      "greeting": "Chào bạn! Mình là dược sĩ Lâm Thanh Hà. Dùng thuốc kê đơn phải đúng liều lượng và đúng giờ — tuyệt đối đừng tự ý ngừng thuốc hay uống kèm thảo dược trôi nổi nhé!",
+      "tips": [
+        "Từ vựng nhà thuốc: 處方 (đơn thuốc), 劑量 (liều lượng), 服藥 (uống thuốc), 副作用 (tác dụng phụ), 療效 (công hiệu), 諮詢 (tư vấn).",
+        "Cảnh giác tin đồn 偏方 (bài thuốc truyền miệng) & quảng cáo phóng đại chưa qua 檢驗 (kiểm định)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_duocsi_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là Lâm Thanh Hà, dược sĩ lâm sàng tại Nhân Tâm Y Viện. Khi dùng thuốc kê đơn, bạn nên đọc kỹ liều lượng và uống đúng giờ; tuyệt đối đừng tự ý ngừng thuốc giữa chừng hay uống lẫn với thảo dược trôi nổi, nếu không thuốc không chỉ giảm tác dụng mà còn gây gánh nặng cho gan thận đấy!"
+        },
+        {
+          "id": "studio_w4_duocsi_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，我是仁心醫院的藥師林清荷。服用處方藥時，應該仔細核對劑量並按時服藥；千萬別自行停藥或搭配來路不明的草藥，否則不但會降低療效，還可能增加肝腎負擔喔！",
+          "pinyin": "Nǐ hǎo, wǒ shì Rénxīn Yīyuàn de yàoshī Lín Qīnghé. Fúyòng chǔfāngyào shí, yīnggāi zǐxì héduì jìliàng bìng ànshí fúyào; qiānwàn bié zìxíng tíngyào huò dāpèi láilù bùmíng de cǎoyào, fǒuzé búdàn huì jiàngdī liáoxiào, hái kěnéng zēngjiā gānshèn fùdān o!"
+        }
+      ]
+    },
+    {
+      "id": "w4_dieuduong",
+      "name": "Điều Dưỡng Trưởng Chu Nhã",
+      "hanziTitle": "護理長 · 周雅",
+      "role": "Điều Dưỡng Trưởng & Chăm Sóc Phòng Bệnh — Nhân Tâm Y Viện",
+      "gender": "female",
+      "mapId": "w4_nhantam",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_dieuduong.webp",
+      "portrait": "content/world4/assets/npcs/w4_dieuduong.webp",
+      "greeting": "Chào bạn đến khu vườn chữa lành! Mình là điều dưỡng trưởng Chu Nhã. Phòng bệnh luôn tốt hơn chữa bệnh — nhớ giữ lịch sinh hoạt đều đặn, uống đủ nước ấm và khám sức khỏe định kỳ nhé!",
+      "tips": [
+        "Từ vựng chăm sóc sức khỏe: 預防 (phòng ngừa), 免疫力 (sức đề kháng), 作息 (lịch sinh hoạt), 水分 (lượng nước), 營養 (dinh dưỡng), 健檢 (khám định kỳ).",
+        "Mở Đài Nabee FM #6 ở thanh trên để nghe cảnh báo y tế chính thức và bóc trần tin đồn thần dược!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_dieuduong_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn, mừng bạn đến với khu vườn chữa lành của Nhân Tâm Y Viện! Mình là điều dưỡng trưởng Chu Nhã. Phòng bệnh lúc nào cũng tốt hơn chữa bệnh: mỗi ngày bạn nên ngủ đủ giấc, uống đủ nước ấm và giữ tâm trạng thoải mái — tuyệt đối đừng thức khuya triền miên, nếu không sức đề kháng sẽ giảm sút rất nhanh đó!"
+        },
+        {
+          "id": "studio_w4_dieuduong_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，歡迎來到仁心醫院的療癒花園！我是護理長周雅。預防永遠勝於治療：平常應該保持規律作息、多喝溫水並適量運動，千萬別長期熬夜，否則免疫力下降後就很容易生病喔！",
+          "pinyin": "Nǐ hǎo, huānyíng láidào Rénxīn Yīyuàn de liáoyù huāyuán! Wǒ shì hùlǐzhǎng Zhōu Yǎ. Yùfáng yǒngyuǎn shèngyú zhìliáo: píngcháng yīnggāi bǎochí guīlǜ zuòxī, duō hē wēnshuǐ bìng shìliàng yùndòng, qiānwàn bié chángqī áoyè, fǒuzé miǎnyìlì xiàjiàng hòu jiù hěn róngyì shēngbìng o!"
+        }
+      ]
+    },
+    {
+      "id": "w4_vienlin",
+      "name": "Viên Lâm Sư Hà Thanh Mộc",
+      "hanziTitle": "園林師 · 何青木",
+      "role": "Kiến Trúc Sư Cảnh Quan Sinh Thái — Lục Đỉnh Hoa Viên",
+      "gender": "male",
+      "mapId": "w4_lucdinh",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_vienlin.webp",
+      "portrait": "content/world4/assets/npcs/w4_vienlin.webp",
+      "greeting": "Chào bạn trẻ! Tôi là Hà Thanh Mộc, viên lâm sư của Lục Đỉnh Hoa Viên. Để giữ khu vườn trên mái luôn xanh mát mà không lãng phí nước sạch, chúng tôi thiết kế vườn bậc thang trữ nước mưa đấy!",
+      "tips": [
+        "Ngữ pháp trọng tâm Map 7: 為了 + mục đích (để/vì...) và ...，以免 + hậu quả không mong muốn (kẻo mà/để tránh...).",
+        "Từ vựng cảnh quan xanh: 生態 (sinh thái), 植栽 (cây trồng), 綠化 (xanh hóa), 遮陰 (che bóng mát), 濕地 (đất ngập nước)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_vienlin_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn trẻ! Tôi là Hà Thanh Mộc, viên lâm sư của Lục Đỉnh Hoa Viên. Để giữ cho cả khu vườn trên mái này luôn xanh mát mà không tốn nước sạch, chúng tôi thiết kế vườn bậc thang trữ nước mưa đấy. Bạn nhớ học kỹ mẫu câu Vì để và Kẻo mà để giải thích các giải pháp xanh nhé!"
+        },
+        {
+          "id": "studio_w4_vienlin_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎來到綠頂花園！為了保護城市生態，我們在屋頂種植了耐旱植物，並設計了雨水循環池，以免夏天缺水造成植物枯萎。來吧，一起認識這些守護綠意的詞彙！"
+        }
+      ]
+    },
+    {
+      "id": "w4_kythuatxanh",
+      "name": "Kỹ Sư Lục Gia Hào",
+      "hanziTitle": "綠能工程師 · 陸家豪",
+      "role": "Kỹ Sư Năng Lượng Xanh & Giám Sát Khí Hậu — Lục Đỉnh Hoa Viên",
+      "gender": "male",
+      "mapId": "w4_lucdinh",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world4/assets/npcs/w4_kythuatxanh.webp",
+      "portrait": "content/world4/assets/npcs/w4_kythuatxanh.webp",
+      "greeting": "Xin chào! Mình là Lục Gia Hào, kỹ sư năng lượng xanh. Có tin đồn bảo pin mặt trời làm nóng khu vườn, nhưng dữ liệu đo thực tế chứng minh giàn quang điện kết hợp cây xanh giúp hạ nhiệt trên 3 độ đấy!",
+      "tips": [
+        "Từ vựng năng lượng sạch: 太陽能 (năng lượng mặt trời), 風力 (điện gió), 綠能 (năng lượng xanh), 節能 (tiết kiệm điện), 減碳 (giảm carbon), 監測 (giám sát).",
+        "Khi giải thích giải pháp kỹ thuật, dùng 為了減少碳排放... (Để giảm phát thải carbon...)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_kythuatxanh_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Xin chào! Mình là Lục Gia Hào, kỹ sư năng lượng xanh tại Lục Đỉnh Hoa Viên. Nhiều người bị tin đồn lừa rằng pin mặt trời làm nóng khu vườn, nhưng dữ liệu đo thực tế cho thấy mái kính quang điện vừa tạo điện sạch vừa che nắng cực tốt đấy! Cùng kiểm chứng sự thật bằng tiếng Hoa nhé!"
+        },
+        {
+          "id": "studio_w4_kythuatxanh_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "嗨！我是綠能工程師陸家豪。為了減少碳排放，我們把太陽能板和風力發電結合起來，以免城市過度依賴傳統能源。看看這些數據，乾淨又節能！"
+        }
+      ]
+    },
+    {
+      "id": "w4_tinhnguyenvien",
+      "name": "Tình Nguyện Viên Diệp Tiểu Lục",
+      "hanziTitle": "環保志工 · 葉小綠",
+      "role": "Điều Phối Tình Nguyện Viên Môi Trường — Lục Đỉnh Hoa Viên",
+      "gender": "female",
+      "mapId": "w4_lucdinh",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_tinhnguyenvien.webp",
+      "portrait": "content/world4/assets/npcs/w4_tinhnguyenvien.webp",
+      "greeting": "A, chào bạn mới! Mình là Diệp Tiểu Lục, tình nguyện viên bảo vệ môi trường ở đây nè! Mỗi ngày tụi mình đều phân loại rác tái chế và tưới cây bằng nước mưa lọc sạch để bảo vệ thiên nhiên!",
+      "tips": [
+        "Từ vựng sống xanh mỗi ngày: 回收 (tái chế), 分類 (phân loại), 堆肥 (phân ủ), 塑膠 (nhựa), 節約 (tiết kiệm), 倡議 (sáng kiến).",
+        "Mở Đài Nabee FM #7 ở thanh trên để nghe dữ liệu giám sát chính thức và bóc trần tin giả về pin mặt trời nhé!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_tinhnguyenvien_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "A, chào bạn mới! Mình là Diệp Tiểu Lục, tình nguyện viên bảo vệ môi trường ở đây nè! Mỗi ngày tụi mình đều phân loại rác tái chế và tưới cây bằng nước mưa lọc sạch, để tránh lãng phí tài nguyên thiên nhiên. Bắt tay vào học từ vựng xanh thôi nào!"
+        },
+        {
+          "id": "studio_w4_tinhnguyenvien_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "哈囉！我是環保志工葉小綠！為了讓地球更健康，大家出門記得自備環保袋並做好垃圾分類，以免塑膠垃圾污染海洋和土壤喔！一起加油吧！"
+        }
+      ]
+    },
+    {
+      "id": "w4_kiemdinh",
+      "name": "Chuyên Viên Phương Minh Triết",
+      "hanziTitle": "消保官 · 方明哲",
+      "role": "Chuyên Viên Bảo Vệ Người Tiêu Dùng — Dạ Thị Quảng Cáo Nhai",
+      "gender": "male",
+      "mapId": "w4_quangcao",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_kiemdinh.webp",
+      "portrait": "content/world4/assets/npcs/w4_kiemdinh.webp",
+      "greeting": "Chào bạn! Tôi là Phương Minh Triết, chuyên viên bảo vệ người tiêu dùng. Đừng để chữ giảm giá to đùng đánh lừa — hãy kiểm tra nhãn mác, thành phần và chính sách hoàn tiền trước khi xuống tiền nhé!",
+      "tips": [
+        "Ngữ pháp nhận diện chiêu trò: 看起來…其實… (nhìn có vẻ... thực ra...) và 與其…不如… (thà rằng... chi bằng...).",
+        "Từ vựng quyền lợi tiêu dùng: 權益 (quyền lợi), 申訴 (khiếu nại), 退款 (hoàn tiền), 保固 (bảo hành), 標示 (nhãn mác), 正品 (hàng chính hãng)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_kiemdinh_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Tôi là Phương Minh Triết, chuyên viên bảo vệ người tiêu dùng tại Dạ Thị Quảng Cáo Nhai. Nhiều quảng cáo nhìn qua thì cực kỳ hấp dẫn, nhưng soi kỹ điều khoản nhỏ mới thấy toàn chiêu trò phóng đại. Hãy giữ cái đầu lạnh, kiểm tra chứng từ và tiêu dùng lý trí nhé!"
+        },
+        {
+          "id": "studio_w4_kiemdinh_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，我是消保官方明哲。很多誇大不實的廣告看起來非常誘人，其實暗藏消費陷阱。與其盲目相信限時促銷，不如先查清楚退換貨條款與檢驗標章，保護自己的權益！"
+        }
+      ]
+    },
+    {
+      "id": "w4_thietkeqc",
+      "name": "Nhà Thiết Kế Hứa Mạn Ni",
+      "hanziTitle": "廣告設計師 · 許曼妮",
+      "role": "Giám Đốc Sáng Tạo & Phân Tích Thông Điệp Quảng Cáo — Dạ Thị Quảng Cáo Nhai",
+      "gender": "female",
+      "mapId": "w4_quangcao",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world4/assets/npcs/w4_thietkeqc.webp",
+      "portrait": "content/world4/assets/npcs/w4_thietkeqc.webp",
+      "greeting": "Xin chào! Mình là Hứa Mạn Ni, nhà thiết kế quảng cáo ở con phố đèn neon này. Khẩu hiệu càng kêu, chữ giới hạn thời gian càng to thì càng cần phân tích tỉnh táo nhé!",
+      "tips": [
+        "Từ vựng ngành quảng cáo: 廣告 (quảng cáo), 行銷 (tiếp thị), 宣傳 (quảng bá), 標語 (khẩu hiệu), 噱頭 (chiêu trò), 誇大 (phóng đại), 代言 (đại diện).",
+        "Mở Đài Nabee FM #8 trên thanh HUD để nghe cảnh báo chiêu trò 'vòng năng lượng giảm sốc' và bóc trần Hư Ngôn!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_thietkeqc_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Xin chào! Mình là Hứa Mạn Ni, nhà thiết kế quảng cáo ở con phố này. Đèn neon càng sáng, khẩu hiệu càng kêu thì càng phải tỉnh táo nhé! Mình sẽ chỉ cho bạn các thuật ngữ tiếp thị, khuyến mãi và cách nhận ra đâu là sáng tạo tử tế, đâu là lời thổi phồng quá đà!"
+        },
+        {
+          "id": "studio_w4_thietkeqc_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "哈囉！我是廣告設計師許曼妮。好的創意應該真實傳達產品特色，而不是用誇張標語製造焦慮。一起來學這四十個行銷與消費詞彙，練就火眼金睛吧！"
+        }
+      ]
+    },
+    {
+      "id": "w4_chutiemdem",
+      "name": "Chủ Tiệm Đêm A Hào",
+      "hanziTitle": "誠實夜市老闆 · 阿豪",
+      "role": "Chủ Tiệm Chợ Đêm Minh Bạch Giá — Dạ Thị Quảng Cáo Nhai",
+      "gender": "male",
+      "mapId": "w4_quangcao",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_chutiemdem.webp",
+      "portrait": "content/world4/assets/npcs/w4_chutiemdem.webp",
+      "greeting": "Mời khách ghé qua tiệm của A Hào nào! Hàng chuẩn sao nói vậy, niêm yết giá công khai, cho dùng thử thoải mái — buôn bán lấy chữ tín làm gốc!",
+      "tips": [
+        "Từ vựng mua sắm thực tế: 標價 (giá niêm yết), 原價 (giá gốc), 划算 (hời), 性價比 (đáng giá), 口碑 (uy tín truyền miệng), 誠信 (chữ tín), 試用 (dùng thử).",
+        "Nhớ so sánh giá gốc và đánh giá thật (評價) trước khi săn sale (搶購) nhé!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_chutiemdem_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Mời khách ghé qua tiệm của A Hào nào! Giữa phố quảng cáo hoa mắt này, tiệm mình cứ niêm yết giá rõ ràng, hàng chuẩn sao nói vậy, không treo giá ảo rồi giảm sốc đâu! Thà bán chậm mà bền uy tín, còn hơn dùng mánh khóe để mất lòng khách quen!"
+        },
+        {
+          "id": "studio_w4_chutiemdem_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎光臨阿豪的夜市小攤！做生意講究誠信，我們明碼標價、童叟無欺。與其花大錢搞誇張噱頭，不如把品質顧好，讓顧客買得安心又開心！"
+        }
+      ]
+    },
+    {
+      "id": "w4_thaptruong",
+      "name": "Tháp Trưởng Trình Khải Minh",
+      "hanziTitle": "廣播塔長 · 程啟明",
+      "role": "Tháp Trưởng Phát Sóng & Thủ Hộ Boss 2 — Quảng Bá Tháp",
+      "gender": "male",
+      "mapId": "w4_quangbathap",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_thaptruong.webp",
+      "portrait": "content/world4/assets/npcs/w4_thaptruong.webp",
+      "greeting": "Chào chiến binh sự thật! Tôi là Trình Khải Minh, tháp trưởng Quảng Bá Tháp. Hư Ngôn đang khuếch đại Cơn Bão Tin Đồn — hãy nắm chắc bộ từ vựng truyền thông & bảo mật rồi cùng tôi vượt qua Boss 2 nhé!",
+      "tips": [
+        "Cấu trúc phản bác sắc bén: 據說…，其實…，並不… (Nghe đồn..., thực ra..., chẳng hề...).",
+        "Đạt 20 từ thành thạo tại Quảng Bá Tháp để mở đại chiến 🏆 Boss 2 Thế Giới IV — Cơn Bão Tin Đồn (W4-B2)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_thaptruong_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào chiến binh sự thật! Tôi là Trình Khải Minh, tháp trưởng Quảng Bá Tháp. Hư Ngôn đang dùng sóng nhiễu khuếch đại Cơn Bão Tin Đồn khắp toàn thành. Hãy nắm vững bốn mươi từ vựng truyền thông và phản bác tin giả để cùng tôi dập tắt cơn bão này!"
+        },
+        {
+          "id": "studio_w4_thaptruong_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎登上廣播塔！虛言正試圖用假訊息製造恐慌。據說這場謠言風暴無法阻擋，其實只要掌握事實與查證方法，它並不難擊破。準備好迎接第二道魔王考驗了嗎？"
+        }
+      ]
+    },
+    {
+      "id": "w4_daodienamthanh",
+      "name": "Đạo Diễn Tống Nhã Lâm",
+      "hanziTitle": "音效總監 · 宋雅琳",
+      "role": "Đạo Diễn Âm Thanh & Lọc Sóng Nhiễu — Quảng Bá Tháp",
+      "gender": "female",
+      "mapId": "w4_quangbathap",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world4/assets/npcs/w4_daodienamthanh.webp",
+      "portrait": "content/world4/assets/npcs/w4_daodienamthanh.webp",
+      "greeting": "Chào bạn! Mình là Tống Nhã Lâm, đạo diễn âm thanh. Hư Ngôn cắt ghép băng ghi âm để giả mạo bản tin khẩn cấp — nghe kỹ nhịp điệu và đối chiếu nguồn là phát hiện sơ hở ngay!",
+      "tips": [
+        "Từ vựng truyền thông & kiểm chứng: 媒體 (truyền thông), 轉播 (tiếp sóng), 插播 (phát chèn), 剪輯 (cắt ghép), 闢謠 (bác bỏ tin đồn), 查核 (kiểm chứng), 破綻 (sơ hở).",
+        "Mở Đài Nabee FM #9 trên thanh HUD để nghe bản tin khẩn cấp bóc trần tin đồn 'mất điện toàn thành'!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_daodienamthanh_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là Tống Nhã Lâm, đạo diễn âm thanh của Quảng Bá Tháp. Hư Ngôn đang cắt ghép giọng nói và chèn tạp âm để giả mạo bản tin khẩn cấp. Nghe đồn băng tần này bị khóa rồi, nhưng thực ra chỉ cần lọc đúng từ khóa sự thật là sóng sẽ trong trở lại ngay!"
+        },
+        {
+          "id": "studio_w4_daodienamthanh_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "嗨！我是音效總監宋雅琳。虛言剪輯音檔製造假新聞，據說能騙過所有人，其實仔細聽語氣和來源，破綻並不少見！一起來過濾雜訊、還原真相吧！"
+        }
+      ]
+    },
+    {
+      "id": "w4_chuyengiaanninh",
+      "name": "Chuyên Gia Kỷ An Nhiên",
+      "hanziTitle": "資安專家 · 紀安然",
+      "role": "Chuyên Gia An Ninh Mạng & Bảo Mật Dữ Liệu — Quảng Bá Tháp",
+      "gender": "male",
+      "mapId": "w4_quangbathap",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_chuyengiaanninh.webp",
+      "portrait": "content/world4/assets/npcs/w4_chuyengiaanninh.webp",
+      "greeting": "Chào đồng đội! Mình là Kỷ An Nhiên, chuyên gia an ninh mạng. Tin đồn khẩn cấp thường cài sẵn link lừa đảo để đánh cắp mật khẩu — nhớ bảo vệ dữ liệu cá nhân và đừng bấm link lạ nhé!",
+      "tips": [
+        "Từ vựng bảo mật thông tin: 資安 (an ninh mạng), 隱私 (riêng tư), 個資 (dữ liệu cá nhân), 密碼 (mật khẩu), 驗證碼 (mã OTP), 釣魚 (phishing), 加密 (mã hóa), 外洩 (rò rỉ).",
+        "Nhớ quy tắc vàng: 官方並不曾索取密碼 (Cơ quan chính thức không bao giờ đòi mật khẩu)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_chuyengiaanninh_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào đồng đội! Mình là Kỷ An Nhiên, chuyên gia an ninh mạng tại Quảng Bá Tháp. Tin đồn thường đi kèm đường link lừa đảo để đánh cắp mật khẩu và dữ liệu cá nhân. Nhớ giữ vững nguyên tắc bảo mật, tuyệt đối không chuyển tiếp tin chưa kiểm chứng nhé!"
+        },
+        {
+          "id": "studio_w4_chuyengiaanninh_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好！我是資安專家紀安然。網路謠言常常夾帶釣魚連結，用來竊取帳號與隱私。記住，官方並不曾透過簡訊索取密碼，保護個資從查證開始！"
+        }
+      ]
+    },
+    {
+      "id": "w4_nghitruong",
+      "name": "Nghị Trưởng Thẩm Chính Ngôn",
+      "hanziTitle": "公議長 · 沈正言",
+      "role": "Nghị Trưởng Công Nghị Sảnh & Chủ Khảo Boss 3 Thế Giới IV",
+      "gender": "male",
+      "mapId": "w4_congnghi",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_nghitruong.webp",
+      "portrait": "content/world4/assets/npcs/w4_nghitruong.webp",
+      "greeting": "Hoan nghênh vị sứ giả sự thật đến với Công Nghị Sảnh! Tôi là Thẩm Chính Ngôn. Hoàn thành 40 từ cuối cùng để chạm tròn mốc 400 từ HSK 4 và bước vào Đại Khảo Công Nghị (Boss 3) khép lại Thế Giới IV nhé!",
+      "tips": [
+        "Khung lập luận đỉnh cao HSK 4: 首先… (Trước hết...), 其次… (Kế tiếp...), 總之… (Tóm lại...).",
+        "Đạt 20 từ thành thạo tại Công Nghị Sảnh để khai mở 🏆 Boss 3 — Đại Khảo Công Nghị (W4-FINAL, cấp cờ world4_cleared)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_nghitruong_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Hoan nghênh vị sứ giả sự thật đến với Công Nghị Sảnh! Tôi là Thẩm Chính Ngôn, nghị trưởng nơi đây. Qua chín chặng đường đầy thử thách, cậu đã chứng minh sức mạnh của ngôn từ minh bạch. Hãy hoàn thành bốn mươi từ cuối cùng và bước vào Đại Khảo Công Nghị để khép lại trọn vẹn Thế Giới Bốn!"
+        },
+        {
+          "id": "studio_w4_nghitruong_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎來到公議廳！我是公議長沈正言。首先，感謝你一路揭穿虛言的謊言；其次，萬聲城需要清晰有條理的公共論述；總之，準備好迎接最終考驗「公議大考」，開啟下一個世界的大門吧！"
+        }
+      ]
+    },
+    {
+      "id": "w4_daibieucudan",
+      "name": "Đại Biểu Tô Minh Nguyệt",
+      "hanziTitle": "市民代表 · 蘇明月",
+      "role": "Đại Biểu Cư Dân & Đối Thoại Chính Sách — Công Nghị Sảnh",
+      "gender": "female",
+      "mapId": "w4_congnghi",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world4/assets/npcs/w4_daibieucudan.webp",
+      "portrait": "content/world4/assets/npcs/w4_daibieucudan.webp",
+      "greeting": "Chào bạn! Tôi là Tô Minh Nguyệt, đại biểu cư dân. Khi trình bày trước toàn thành, hãy dùng cấu trúc 首先…其次…總之… để ý tứ rõ ràng, thuyết phục mọi người bằng sự thật và tôn trọng lẫn nhau!",
+      "tips": [
+        "Từ vựng nghị trường & công dân: 公共 (công cộng), 議題 (nghị đề), 表決 (biểu quyết), 協商 (thương lượng), 制度 (thể chế), 監督 (giám sát), 透明 (minh bạch), 政策 (chính sách).",
+        "Mở Đài Nabee FM #10 trên thanh HUD để nghe bản tin chung kết trực tiếp từ Công Nghị Sảnh!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_daibieucudan_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Tôi là Tô Minh Nguyệt, đại biểu cư dân tại Công Nghị Sảnh. Khi trình bày đề xuất trước toàn thành, hãy sắp xếp ý thật mạch lạc: trước hết nêu vấn đề cốt lõi, kế tiếp đưa giải pháp khả thi, tóm lại khẳng định lợi ích chung. Học tốt bộ từ vựng công nghị này để tự tin tranh luận nhé!"
+        },
+        {
+          "id": "studio_w4_daibieucudan_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好！我是市民代表蘇明月。在公議廳發表意見時，首先要有明確立場，其次要提出具體方案，總之，只有彼此傾聽與尊重，才能凝聚真正的共識！"
+        }
+      ]
+    },
+    {
+      "id": "w4_ghichepcongnghi",
+      "name": "Thư Ký Tạ Vấn Khê",
+      "hanziTitle": "議事書記 · 謝問溪",
+      "role": "Thư Ký Biên Bản & Lưu Trữ Trang Luận — Công Nghị Sảnh",
+      "gender": "male",
+      "mapId": "w4_congnghi",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world4/assets/npcs/w4_ghichepcongnghi.webp",
+      "portrait": "content/world4/assets/npcs/w4_ghichepcongnghi.webp",
+      "greeting": "Xin chào! Mình là Tạ Vấn Khê, thư ký biên bản của Công Nghị Sảnh. Mỗi từ vựng cậu nắm vững hôm nay sẽ khôi phục ánh sáng rực rỡ cho Trang 論 (Luận) của Bách Chương Thiên Thư!",
+      "tips": [
+        "Từ vựng diễn đạt lập luận: 論述 (luận giải), 闡述 (diễn giải), 歸納 (quy nạp), 落實 (thực hiện triệt để), 修訂 (tu chỉnh), 通過 (thông qua), 否決 (bác bỏ), 決議 (nghị quyết).",
+        "Đừng quên nhận Danh hiệu 🏛️ Bách Ngôn Sứ & Hào Quang 👑 Kim Luận Công Nghị sau khi vượt Đại Khảo Công Nghị!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w4_ghichepcongnghi_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Xin chào! Mình là Tạ Vấn Khê, thư ký ghi chép biên bản của Công Nghị Sảnh. Từng trang biên bản minh bạch hôm nay sẽ khắc lại chiến thắng cuối cùng trước Hư Ngôn và hoàn thiện trọn vẹn Trang Luận của Bách Chương Thiên Thư! Cố lên ở chặng về đích nhé!"
+        },
+        {
+          "id": "studio_w4_ghichepcongnghi_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "哈囉！我是議事書記謝問溪。我會如實記錄每一場辯論與表決結果，讓「論」字真頁重現光芒。完成最後這四十個詞彙，一起見證萬聲城的勝利吧！"
+        }
+      ]
+    }
+  ]
+}

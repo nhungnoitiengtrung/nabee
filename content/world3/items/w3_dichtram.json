@@ -1,0 +1,807 @@
+{
+  "fileId": "w3_dichtram",
+  "topic": "w3_dichtram",
+  "examTag": "HSK3",
+  "items": [
+    {
+      "id": "w3_dt_01",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "驛站",
+      "simp": "驿站",
+      "pinyin": "yìzhàn",
+      "zhuyin": "ㄧˋ ㄓㄢˋ",
+      "meaning": "Dịch trạm (trạm chuyển thư cổ)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "那封神秘的信是從古道驛站寄出來的。",
+        "simp": "那封神秘的信是从古道驿站寄出来的。",
+        "pinyin": "Nà fēng shénmì de xìn shì cóng gǔdào yìzhàn jì chūlái de.",
+        "meaning": "Lá thư bí ẩn đó được gửi ra từ Dịch Trạm Cổ Đạo."
+      }
+    },
+    {
+      "id": "w3_dt_02",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "寄",
+      "simp": "寄",
+      "pinyin": "jì",
+      "zhuyin": "ㄐㄧˋ",
+      "meaning": "Gửi (thư, bưu phẩm)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "他昨天給江南的朋友寄了一幅小畫。",
+        "simp": "他昨天给江南的朋友寄了一幅小画。",
+        "pinyin": "Tā zuótiān gěi Jiāngnán de péngyou jì le yì fú xiǎohuà.",
+        "meaning": "Hôm qua anh ấy đã gửi một bức tranh nhỏ cho bạn ở Giang Nam."
+      }
+    },
+    {
+      "id": "w3_dt_03",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "寄出",
+      "simp": "寄出",
+      "pinyin": "jìchū",
+      "zhuyin": "ㄐㄧˋ ㄔㄨ",
+      "meaning": "Gửi đi",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "重要包裹已經在今天早上被寄出了。",
+        "simp": "重要包裹已经在今天早上被寄出了。",
+        "pinyin": "Zhòngyào bāoguǒ yǐjīng zài jīntiān zǎoshang bèi jìchū le.",
+        "meaning": "Kiện hàng quan trọng đã được gửi đi vào sáng nay."
+      }
+    },
+    {
+      "id": "w3_dt_04",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "信封",
+      "simp": "信封",
+      "pinyin": "xìnfēng",
+      "zhuyin": "ㄒㄧㄣˋ ㄈㄥ",
+      "meaning": "Phong bì, bao thư",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "信封上的名字被褪墨擦得看不清楚了。",
+        "simp": "信封上的名字被褪墨擦得看不清楚了。",
+        "pinyin": "Xìnfēng shàng de míngzi bèi Tuìmò cā de kàn bù qīngchu le.",
+        "meaning": "Tên trên phong bì đã bị Phai Mực xóa đến mức không nhìn rõ nữa."
+      }
+    },
+    {
+      "id": "w3_dt_05",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "郵票",
+      "simp": "邮票",
+      "pinyin": "yóupiào",
+      "zhuyin": "ㄧㄡˊ ㄆㄧㄠˋ",
+      "meaning": "Tem thư",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "寄信以前，記得把郵票貼在右上角。",
+        "simp": "寄信以前，记得把邮票貼在右上角。",
+        "pinyin": "Jìxìn yǐqián, jìde bǎ yóupiào tiē zài yòushàngjiǎo.",
+        "meaning": "Trước khi gửi thư, nhớ dán tem ở góc trên bên phải nhé."
+      }
+    },
+    {
+      "id": "w3_dt_06",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "包裹",
+      "simp": "包裹",
+      "pinyin": "bāoguǒ",
+      "zhuyin": "ㄅㄠ ㄍㄨㄛˇ",
+      "meaning": "Bưu kiện, gói hàng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這個包裹被驛丞仔細地包好了。",
+        "simp": "这个包裹被驿丞仔细地包好了。",
+        "pinyin": "Zhège bāoguǒ bèi yìchéng zǐxì de bāohǎo le.",
+        "meaning": "Bưu kiện này đã được Dịch Thừa gói lại cẩn thận rồi."
+      }
+    },
+    {
+      "id": "w3_dt_07",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "地址",
+      "simp": "地址",
+      "pinyin": "dìzhǐ",
+      "zhuyin": "ㄉㄧˋ ㄓˇ",
+      "meaning": "Địa chỉ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "請把收件人的地址寫清楚，別弄錯了。",
+        "simp": "请把收件人的地址写清楚，别弄错了。",
+        "pinyin": "Qǐng bǎ shōujiànrén de dìzhǐ xiě qīngchu, bié nòngcuò le.",
+        "meaning": "Xin hãy viết rõ địa chỉ người nhận, đừng nhầm lẫn nhé."
+      }
+    },
+    {
+      "id": "w3_dt_08",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "寄件人",
+      "simp": "寄件人",
+      "pinyin": "jìjiànrén",
+      "zhuyin": "ㄐㄧˋ ㄐㄧㄢˋ ㄖㄣˊ",
+      "meaning": "Người gửi",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這封信的寄件人到底是誰呢？",
+        "simp": "这封信的寄件人到底是谁呢？",
+        "pinyin": "Zhè fēng xìn de jìjiànrén dàodǐ shì shéi ne?",
+        "meaning": "Người gửi lá thư này rốt cuộc là ai nhỉ?"
+      }
+    },
+    {
+      "id": "w3_dt_09",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "收件人",
+      "simp": "收件人",
+      "pinyin": "shōujiànrén",
+      "zhuyin": "ㄕㄡ ㄐㄧㄢˋ ㄖㄣˊ",
+      "meaning": "Người nhận",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "信封上寫著收件人是無名畫師。",
+        "simp": "信封上写着收件人是無名画师。",
+        "pinyin": "Xìnfēng shàng xiězhe shōujiànrén shì Wúmíng Huàshī.",
+        "meaning": "Trên phong bì ghi người nhận là Họa Sư Vô Danh."
+      }
+    },
+    {
+      "id": "w3_dt_10",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "簽名",
+      "simp": "签名",
+      "pinyin": "qiānmíng",
+      "zhuyin": "ㄑㄧㄢ ㄇㄧㄥˊ",
+      "meaning": "Ký tên, chữ ký",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "收到包裹後，請在紀錄本上簽名。",
+        "simp": "收到包裹后，请在紀录本上签名。",
+        "pinyin": "Shōudào bāoguǒ hòu, qǐng zài jìlùběn shàng qiānmíng.",
+        "meaning": "Sau khi nhận bưu kiện, xin hãy ký tên vào sổ ghi chép."
+      }
+    },
+    {
+      "id": "w3_dt_11",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "回信",
+      "simp": "回信",
+      "pinyin": "huíxìn",
+      "zhuyin": "ㄏㄨㄟˊ ㄒㄧㄣˋ",
+      "meaning": "Hồi âm, trả lời thư",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我等了好幾天，終於收到她的回信了。",
+        "simp": "我等了好幾天，終於收到她的回信了。",
+        "pinyin": "Wǒ děng le hǎo jǐ tiān, zhōngyú shōudào tā de huíxìn le.",
+        "meaning": "Tôi đợi mấy ngày liền, cuối cùng cũng nhận được thư hồi âm của cô ấy."
+      }
+    },
+    {
+      "id": "w3_dt_12",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "寫信",
+      "simp": "写信",
+      "pinyin": "xiěxìn",
+      "zhuyin": "ㄒㄧㄝˇ ㄒㄧㄣˋ",
+      "meaning": "Viết thư",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "以前的人常常給遠方的家人寫信。",
+        "simp": "以前的人常常给遠方的家人写信。",
+        "pinyin": "Yǐqián de rén chángcháng gěi yuǎnfāng de jiārén xiěxìn.",
+        "meaning": "Người xưa thường viết thư cho người nhà ở phương xa."
+      }
+    },
+    {
+      "id": "w3_dt_13",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "收到",
+      "simp": "收到",
+      "pinyin": "shōudào",
+      "zhuyin": "ㄕㄡ ㄉㄠˋ",
+      "meaning": "Nhận được",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "你給我們寄的茶葉已經收到了！",
+        "simp": "你给我们寄的茶叶已经收到了！",
+        "pinyin": "Nǐ gěi wǒmen jì de cháyè yǐjīng shōudào le!",
+        "meaning": "Trà bạn gửi cho chúng tôi đã nhận được rồi!"
+      }
+    },
+    {
+      "id": "w3_dt_14",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "送達",
+      "simp": "送达",
+      "pinyin": "sòngdá",
+      "zhuyin": "ㄙㄨㄥˋ ㄉㄚˊ",
+      "meaning": "Giao tới nơi, chuyển đến",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "快馬加鞭，信件一定能按時送達。",
+        "simp": "快马加鞭，信件一定能按时送达。",
+        "pinyin": "Kuàimǎ jiābiān, xìnjiàn yídìng néng ànshí sòngdá.",
+        "meaning": "Phi ngựa hỏa tốc, thư từ chắc chắn sẽ giao tới đúng hẹn."
+      }
+    },
+    {
+      "id": "w3_dt_15",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "拆開",
+      "simp": "拆开",
+      "pinyin": "chāikāi",
+      "zhuyin": "ㄔㄞ ㄎㄞ",
+      "meaning": "Mở ra, bóc (thư/gói hàng)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這封信還沒被任何人拆開過。",
+        "simp": "这封信还没被任何人拆开过。",
+        "pinyin": "Zhè fēng xìn hái méi bèi rènhé rén chāikāi guò.",
+        "meaning": "Lá thư này vẫn chưa từng bị bất kỳ ai bóc ra."
+      }
+    },
+    {
+      "id": "w3_dt_16",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "信箱",
+      "simp": "信箱",
+      "pinyin": "xìnxiāng",
+      "zhuyin": "ㄒㄧㄣˋ ㄒㄧㄤ",
+      "meaning": "Hòm thư, hộp thư",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們在碼頭旁邊的木信箱裡發現了線索。",
+        "simp": "我们在碼头旁邊的木信箱里发現了線索。",
+        "pinyin": "Wǒmen zài mǎtóu pángbiān de mù xìnxiāng lǐ fāxiàn le xiànsuǒ.",
+        "meaning": "Chúng tôi tìm thấy manh mối trong hòm thư gỗ cạnh bến thuyền."
+      }
+    },
+    {
+      "id": "w3_dt_17",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "印章",
+      "simp": "印章",
+      "pinyin": "yìnzhāng",
+      "zhuyin": "ㄧㄣˋ ㄓㄤ",
+      "meaning": "Con dấu, ấn triện",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "信封背面蓋著一個紅色的驛站印章。",
+        "simp": "信封背面蓋着一个紅色的驿站印章。",
+        "pinyin": "Xìnfēng bèimiàn gàizhe yí gè hóngsè de yìzhàn yìnzhāng.",
+        "meaning": "Mặt sau phong bì có đóng một con dấu Dịch Trạm màu đỏ."
+      }
+    },
+    {
+      "id": "w3_dt_18",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "日期",
+      "simp": "日期",
+      "pinyin": "rìqī",
+      "zhuyin": "ㄖˋ ㄑㄧˊ",
+      "meaning": "Ngày tháng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "信紙上的日期被水浸濕了。",
+        "simp": "信紙上的日期被水浸濕了。",
+        "pinyin": "Xìnzhǐ shàng de rìqī bèi shuǐ jìnshī le.",
+        "meaning": "Ngày tháng trên giấy thư đã bị nước làm ướt nhòe."
+      }
+    },
+    {
+      "id": "w3_dt_19",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "紀錄",
+      "simp": "记录",
+      "pinyin": "jìlù",
+      "zhuyin": "ㄐㄧˋ ㄌㄨˋ",
+      "meaning": "Bản ghi chép, hồ sơ, sổ sách",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "驛丞翻開舊紀錄，仔細核對每一筆信件。",
+        "simp": "驿丞翻开旧紀录，仔细核对每一笔信件。",
+        "pinyin": "Yìchéng fānkāi jiù jìlù, zǐxì héduì měi yì bǐ xìnjiàn.",
+        "meaning": "Dịch Thừa lật cuốn sổ cũ, cẩn thận đối chiếu từng bức thư."
+      }
+    },
+    {
+      "id": "w3_dt_20",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "消息",
+      "simp": "消息",
+      "pinyin": "xiāoxi",
+      "zhuyin": "ㄒㄧㄠ ㄒㄧˊ",
+      "meaning": "Tin tức, thông tin",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "好消息已經很快地傳到整個水鄉了。",
+        "simp": "好消息已经很快地传到整个水乡了。",
+        "pinyin": "Hǎo xiāoxi yǐjīng hěn kuài de chuándào zhěnggè shuǐxiāng le.",
+        "meaning": "Tin vui đã nhanh chóng truyền khắp cả thị trấn sông nước."
+      }
+    },
+    {
+      "id": "w3_dt_21",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "通知",
+      "simp": "通知",
+      "pinyin": "tōngzhī",
+      "zhuyin": "ㄊㄨㄥ ㄓ",
+      "meaning": "Thông báo",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "請你幫忙通知大家明天參加說書會。",
+        "simp": "请你帮忙通知大家明天參加說书会。",
+        "pinyin": "Qǐng nǐ bāngmáng tōngzhī dàjiā míngtiān cānjiā shuōshūhuì.",
+        "meaning": "Nhờ bạn thông báo mọi người ngày mai tham gia Hội Kể Chuyện nhé."
+      }
+    },
+    {
+      "id": "w3_dt_22",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "聯絡",
+      "simp": "联络",
+      "pinyin": "liánluò",
+      "zhuyin": "ㄌㄧㄢˊ ㄌㄨㄛˋ",
+      "meaning": "Liên lạc, kết nối",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "只要保持聯絡，距離再遠也不怕。",
+        "simp": "只要保持联絡，距离再遠也不怕。",
+        "pinyin": "Zhǐyào bǎochí liánluò, jùlí zài yuǎn yě bú pà.",
+        "meaning": "Chỉ cần giữ liên lạc, khoảng cách xa đến mấy cũng không ngại."
+      }
+    },
+    {
+      "id": "w3_dt_23",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "傳達",
+      "simp": "传达",
+      "pinyin": "chuándá",
+      "zhuyin": "ㄔㄨㄢˊ ㄉㄚˊ",
+      "meaning": "Truyền đạt, chuyển lời",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "你的心意已經順利傳達給船娘阿蓮了。",
+        "simp": "你的心意已经顺利传达给船娘阿蓮了。",
+        "pinyin": "Nǐ de xīnyì yǐjīng shùnlì chuándá gěi chuánniáng Ālián le.",
+        "meaning": "Tấm lòng của bạn đã được truyền đạt thuận lợi tới Thuyền Nương A Liên rồi."
+      }
+    },
+    {
+      "id": "w3_dt_24",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "交代",
+      "simp": "交代",
+      "pinyin": "jiāodài",
+      "zhuyin": "ㄐㄧㄠ ㄉㄞˋ",
+      "meaning": "Dặn dò, bàn giao",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "徐霞客交代我們要好好保護這本筆記。",
+        "simp": "徐霞客交代我们要好好保护这本笔记。",
+        "pinyin": "Xú Xiákè jiāodài wǒmen yào hǎohǎo bǎohù zhè běn bǐjì.",
+        "meaning": "Từ Hà Khách dặn dò chúng tôi phải bảo vệ thật tốt cuốn sổ tay này."
+      }
+    },
+    {
+      "id": "w3_dt_25",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "交給",
+      "simp": "交给",
+      "pinyin": "jiāogěi",
+      "zhuyin": "ㄐㄧㄠ ㄍㄟˇ",
+      "meaning": "Giao cho",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "請把這封回信親手交給驛丞吧。",
+        "simp": "请把这封回信親手交给驿丞吧。",
+        "pinyin": "Qǐng bǎ zhè fēng huíxìn qīnshǒu jiāogěi yìchéng ba.",
+        "meaning": "Xin hãy tận tay giao lá thư hồi âm này cho Dịch Thừa nhé."
+      }
+    },
+    {
+      "id": "w3_dt_26",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "送給",
+      "simp": "送给",
+      "pinyin": "sònggěi",
+      "zhuyin": "ㄙㄨㄥˋ ㄍㄟˇ",
+      "meaning": "Tặng cho",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "畫師把一張風景明信片送給了我們。",
+        "simp": "画师把一张风景明信片送给了我们。",
+        "pinyin": "Huàshī bǎ yì zhāng fēngjǐng míngxìnpiàn sònggěi le wǒmen.",
+        "meaning": "Họa Sư đã tặng cho chúng tôi một tấm bưu thiếp phong cảnh."
+      }
+    },
+    {
+      "id": "w3_dt_27",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "借給",
+      "simp": "借给",
+      "pinyin": "jiègěi",
+      "zhuyin": "ㄐㄧㄝˋ ㄍㄟˇ",
+      "meaning": "Cho mượn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "驛丞把放大鏡借給我檢查印章。",
+        "simp": "驿丞把放大鏡借给我檢查印章。",
+        "pinyin": "Yìchéng bǎ fàngdàjìng jiègěi wǒ jiǎnchá yìnzhāng.",
+        "meaning": "Dịch Thừa cho tôi mượn kính lúp để kiểm tra con dấu."
+      }
+    },
+    {
+      "id": "w3_dt_28",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "還給",
+      "simp": "还给",
+      "pinyin": "huángěi",
+      "zhuyin": "ㄏㄨㄢˊ ㄍㄟˇ",
+      "meaning": "Trả lại cho",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "用完之後，別忘了把工具還給大家。",
+        "simp": "用完之后，别忘了把工具还给大家。",
+        "pinyin": "Yòngwán zhīhòu, bié wàng le bǎ gōngjù huángěi dàjiā.",
+        "meaning": "Dùng xong rồi đừng quên trả lại dụng cụ cho mọi người nhé."
+      }
+    },
+    {
+      "id": "w3_dt_29",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "計劃",
+      "simp": "计划",
+      "pinyin": "jìhuà",
+      "zhuyin": "ㄐㄧˋ ㄏㄨㄚˋ",
+      "meaning": "Kế hoạch",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們計劃明天一早出發前往皮影戲台。",
+        "simp": "我们计划明天一早出发前往皮影戲台。",
+        "pinyin": "Wǒmen jìhuà míngtiān yìzǎo chūfā qiánwǎng Píyǐng Xìtái.",
+        "meaning": "Chúng tôi lên kế hoạch sáng sớm mai khởi hành tới Bì Ảnh Hí Đài."
+      }
+    },
+    {
+      "id": "w3_dt_30",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "安排",
+      "simp": "安排",
+      "pinyin": "ānpái",
+      "zhuyin": "ㄢ ㄆㄞˊ",
+      "meaning": "Sắp xếp, bố trí",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "說書會的行程已經被安排得很妥當了。",
+        "simp": "說书会的行程已经被安排得很妥当了。",
+        "pinyin": "Shuōshūhuì de xíngchéng yǐjīng bèi ānpái de hěn tuǒdàng le.",
+        "meaning": "Lịch trình Hội Kể Chuyện đã được sắp xếp rất chu đáo rồi."
+      }
+    },
+    {
+      "id": "w3_dt_31",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "完成",
+      "simp": "完成",
+      "pinyin": "wánchéng",
+      "zhuyin": "ㄨㄢˊ ㄔㄥˊ",
+      "meaning": "Hoàn thành",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "所有的寄信任務都已經順利完成了！",
+        "simp": "所有的寄信任務都已经顺利完成了！",
+        "pinyin": "Suǒyǒu de jìxìn rènwù dōu yǐjīng shùnlì wánchéng le!",
+        "meaning": "Mọi nhiệm vụ gửi thư đều đã hoàn thành thuận lợi!"
+      }
+    },
+    {
+      "id": "w3_dt_32",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "按時",
+      "simp": "按时",
+      "pinyin": "ànshí",
+      "zhuyin": "ㄢˋ ㄕˊ",
+      "meaning": "Đúng giờ, đúng hẹn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這批茶葉包裹必須按時送到江南。",
+        "simp": "这批茶叶包裹必須按时送到江南。",
+        "pinyin": "Zhè pī cháyè bāoguǒ bìxū ànshí sòngdào Jiāngnán.",
+        "meaning": "Lô bưu kiện trà này bắt buộc phải giao đúng hẹn tới Giang Nam."
+      }
+    },
+    {
+      "id": "w3_dt_33",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "來得及",
+      "simp": "来得及",
+      "pinyin": "láidejí",
+      "zhuyin": "ㄌㄞˊ ㄉㄜ˙ ㄐㄧˊ",
+      "meaning": "Kịp giờ, còn kịp",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "現在快馬出發，肯定還來得及！",
+        "simp": "現在快马出发，肯定还来得及！",
+        "pinyin": "Xiànzài kuàimǎ chūfā, kěndìng hái láidejí!",
+        "meaning": "Bây giờ phi ngựa xuất phát thì chắc chắn vẫn còn kịp!"
+      }
+    },
+    {
+      "id": "w3_dt_34",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "來不及",
+      "simp": "来不及",
+      "pinyin": "láibují",
+      "zhuyin": "ㄌㄞˊ ㄅㄨˋ ㄐㄧˊ",
+      "meaning": "Không kịp nữa",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "如果再拖延下去，送信就要來不及了。",
+        "simp": "如果再拖延下去，送信就要来不及了。",
+        "pinyin": "Rúguǒ zài tuōyán xiàqù, sòngxìn jiù yào láibují le.",
+        "meaning": "Nếu còn chần chừ nữa thì đưa thư sẽ không kịp mất."
+      }
+    },
+    {
+      "id": "w3_dt_35",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "弄丟",
+      "simp": "弄丢",
+      "pinyin": "nòngdiū",
+      "zhuyin": "ㄋㄨㄥˋ ㄉㄧㄡ",
+      "meaning": "Làm mất",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "真糟糕，郵袋差點在半路上被弄丟了。",
+        "simp": "真糟糕，邮袋差点在半路上被弄丢了。",
+        "pinyin": "Zhēn zāogāo, yóudài chàdiǎn zài bànlù shàng bèi nòngdiū le.",
+        "meaning": "Nguy thật, túi thư suýt chút nữa bị làm mất giữa đường."
+      }
+    },
+    {
+      "id": "w3_dt_36",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "弄錯",
+      "simp": "弄错",
+      "pinyin": "nòngcuò",
+      "zhuyin": "ㄋㄨㄥˋ ㄘㄨㄛˋ",
+      "meaning": "Làm nhầm, nhầm lẫn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "原來兩個包裹的地址被粗心的夥計弄錯了。",
+        "simp": "原来兩个包裹的地址被粗心的夥计弄错了。",
+        "pinyin": "Yuánlái liǎng gè bāoguǒ de dìzhǐ bèi cūxīn de huǒji nòngcuò le.",
+        "meaning": "Hóa ra địa chỉ của hai bưu kiện bị người phụ việc bất cẩn ghi nhầm."
+      }
+    },
+    {
+      "id": "w3_dt_37",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "確認",
+      "simp": "确认",
+      "pinyin": "quèrèn",
+      "zhuyin": "ㄑㄩㄝˋ ㄖㄣˋ",
+      "meaning": "Xác nhận",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "請再確認一次寄件日期和收件人姓名。",
+        "simp": "请再确認一次寄件日期和收件人姓名。",
+        "pinyin": "Qǐng zài quèrèn yícì jìjiàn rìqī hé shōujiànrén xìngmíng.",
+        "meaning": "Xin hãy xác nhận lại một lần nữa ngày gửi và họ tên người nhận."
+      }
+    },
+    {
+      "id": "w3_dt_38",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "解決",
+      "simp": "解决",
+      "pinyin": "jiějué",
+      "zhuyin": "ㄐㄧㄝˇ ㄐㄩㄝˊ",
+      "meaning": "Giải quyết",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "在大家的幫助下，這場誤會終於被解決了。",
+        "simp": "在大家的帮助下，这場誤会終於被解决了。",
+        "pinyin": "Zài dàjiā de bāngzhù xià, zhè chǎng wùhuì zhōngyú bèi jiějué le.",
+        "meaning": "Nhờ sự giúp đỡ của mọi người, hiểu lầm này cuối cùng đã được giải quyết."
+      }
+    },
+    {
+      "id": "w3_dt_39",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "保護",
+      "simp": "保护",
+      "pinyin": "bǎohù",
+      "zhuyin": "ㄅㄠˇ ㄏㄨˋ",
+      "meaning": "Bảo vệ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這些古老的信件被好好地保護在木箱裡。",
+        "simp": "这些古老的信件被好好地保护在木箱里。",
+        "pinyin": "Zhèxiē gǔlǎo de xìnjiàn bèi hǎohǎo de bǎohù zài mùxiāng lǐ.",
+        "meaning": "Những bức thư cổ này được bảo vệ cẩn thận trong rương gỗ."
+      }
+    },
+    {
+      "id": "w3_dt_40",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "仔細",
+      "simp": "仔细",
+      "pinyin": "zǐxì",
+      "zhuyin": "ㄗˇ ㄒㄧˋ",
+      "meaning": "Cẩn thận, tỉ mỉ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "他仔細地讀完信，露出了開心的笑容。",
+        "simp": "他仔细地讀完信，露出了开心的笑容。",
+        "pinyin": "Tā zǐxì de dúwán xìn, lùchū le kāixīn de xiàoróng.",
+        "meaning": "Anh ấy đọc kỹ lá thư xong liền nở nụ cười vui vẻ."
+      }
+    }
+  ]
+}

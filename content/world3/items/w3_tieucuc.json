@@ -1,0 +1,807 @@
+{
+  "fileId": "w3_tieucuc",
+  "topic": "w3_tieucuc",
+  "examTag": "HSK3",
+  "items": [
+    {
+      "id": "w3_tc_01",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "只好",
+      "simp": "只好",
+      "pinyin": "zhǐhǎo",
+      "zhuyin": "ㄓˇ ㄏㄠˇ",
+      "meaning": "Đành phải, chỉ còn cách",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "前方山路被濃霧擋住了，我們只好先在哨站休息。",
+        "simp": "前方山路被浓雾挡住了，我们只好先在哨站休息。",
+        "pinyin": "Qiánfāng shānlù bèi nóngwù dǎngzhù le, wǒmen zhǐhǎo xiān zài shàozhàn xiūxi.",
+        "meaning": "Đường núi phía trước bị sương dày chắn mất, chúng tôi đành phải nghỉ tạm ở trạm gác."
+      }
+    },
+    {
+      "id": "w3_tc_02",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "鏢局",
+      "simp": "镖局",
+      "pinyin": "biāojú",
+      "zhuyin": "ㄅㄧㄠ ㄐㄩˊ",
+      "meaning": "Tiêu cục (đội hộ tống cổ)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這間古老的鏢局專門負責護送珍貴的畫卷與顏料。",
+        "simp": "这间古老的镖局专门负责护送珍贵的画卷与颜料。",
+        "pinyin": "Zhè jiān gǔlǎo de biāojú zhuānmén fùzé hùsòng zhēnguì de huàjuàn yǔ yánliào.",
+        "meaning": "Tiêu cục cổ xưa này chuyên phụ trách hộ tống họa quyển và màu vẽ quý giá."
+      }
+    },
+    {
+      "id": "w3_tc_03",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "鏢師",
+      "simp": "镖师",
+      "pinyin": "biāoshī",
+      "zhuyin": "ㄅㄧㄠ ㄕ",
+      "meaning": "Tiêu sư (người hộ tống)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "經驗豐富的鏢師們冷靜面對突發狀況，絕不慌張。",
+        "simp": "经验丰富的镖师们冷静面对突发状况，绝不慌张。",
+        "pinyin": "Jīngyàn fēngfù de biāoshīmen lěngjìng miànduì tūfā zhuàngkuàng, juébù huāngzhāng.",
+        "meaning": "Các tiêu sư dày dạn kinh nghiệm bình tĩnh đối mặt sự cố bất ngờ, tuyệt không hoảng loạn."
+      }
+    },
+    {
+      "id": "w3_tc_04",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "山道",
+      "simp": "山道",
+      "pinyin": "shāndào",
+      "zhuyin": "ㄕㄢ ㄉㄠˋ",
+      "meaning": "Sơn đạo (đường đèo núi)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "清晨的鏢局山道上，紅色旗幟在微風中迎風飄揚。",
+        "simp": "清晨的镖局山道上，红色旗帜在微风中迎风飘扬。",
+        "pinyin": "Qīngchén de Biāojú Shāndào shàng, hóngsè qízhì zài wēifēng zhōng yíngfēng piāoyáng.",
+        "meaning": "Trên Tiêu Cục Sơn Đạo sáng sớm, cờ đỏ tung bay trong gió nhẹ."
+      }
+    },
+    {
+      "id": "w3_tc_05",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "山路",
+      "simp": "山路",
+      "pinyin": "shānlù",
+      "zhuyin": "ㄕㄢ ㄌㄨˋ",
+      "meaning": "Đường núi",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這段山路彎彎曲曲的，推著馬車前進一定要格外小心。",
+        "simp": "这段山路弯弯曲曲的，推着马车前进一定要格外小心。",
+        "pinyin": "Zhè duàn shānlù wānwān-qūqū de, tuīzhe mǎchē qiánjìn yídìng yào géwài xiǎoxīn.",
+        "meaning": "Đoạn đường núi này quanh co, đẩy xe ngựa tiến lên nhất định phải hết sức cẩn thận."
+      }
+    },
+    {
+      "id": "w3_tc_06",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "困難",
+      "simp": "困难",
+      "pinyin": "kùnnan",
+      "zhuyin": "ㄎㄨㄣˋ ㄋㄢˊ",
+      "meaning": "Khó khăn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "不管遇到多大的困難，只要大家團結合作就能克服。",
+        "simp": "不管遇到多大的困难，只要大家团结合作就能克服。",
+        "pinyin": "Bùguǎn yùdào duōdà de kùnnan, zhǐyào dàjiā tuánjié hézuò jiù néng kèfú.",
+        "meaning": "Dù gặp khó khăn lớn đến đâu, chỉ cần mọi người đoàn kết hợp tác là vượt qua được."
+      }
+    },
+    {
+      "id": "w3_tc_07",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "危險",
+      "simp": "危险",
+      "pinyin": "wēixiǎn",
+      "zhuyin": "ㄨㄟ ㄒㄧㄢˇ",
+      "meaning": "Nguy hiểm",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "大霧天氣走峭壁旁的小路太危險了，我們只好繞路。",
+        "simp": "大雾天气走峭壁旁的小路太危险了，我们只好绕路。",
+        "pinyin": "Dàwù tiānqì zǒu qiàobì páng de xiǎolù tài wēixiǎn le, wǒmen zhǐhǎo ràolù.",
+        "meaning": "Trời sương dày đi lối nhỏ bên vách đá quá nguy hiểm, chúng tôi đành phải đi vòng."
+      }
+    },
+    {
+      "id": "w3_tc_08",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "平安",
+      "simp": "平安",
+      "pinyin": "píng'ān",
+      "zhuyin": "ㄆㄧㄥˊ ㄢ",
+      "meaning": "Bình an, an toàn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "經過大家一路守護，顏料箱終於平安抵達目的地。",
+        "simp": "经过大家一路守护，颜料箱终于平安抵达目的地。",
+        "pinyin": "Jīngguò dàjiā yílù shǒuhù, yánliàoxiāng zhōngyú píng'ān dǐdá mùdìdì.",
+        "meaning": "Nhờ mọi người bảo vệ suốt chặng đường, hộp màu cuối cùng đã bình an tới đích."
+      }
+    },
+    {
+      "id": "w3_tc_09",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "克服",
+      "simp": "克服",
+      "pinyin": "kèfú",
+      "zhuyin": "ㄎㄜˋ ㄈㄨˊ",
+      "meaning": "Khắc phục, vượt qua",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "結果我們一起克服了所有障礙，順利走出了濃霧。",
+        "simp": "结果我们一起克服了所有障碍，顺利走出了浓雾。",
+        "pinyin": "Jiéguǒ wǒmen yìqǐ kèfú le suǒyǒu zhàng'ài, shùnlì zǒuchū le nóngwù.",
+        "meaning": "Kết quả là chúng tôi đã cùng nhau vượt qua mọi trở ngại, thuận lợi thoát khỏi sương mù."
+      }
+    },
+    {
+      "id": "w3_tc_10",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "面對",
+      "simp": "面对",
+      "pinyin": "miànduì",
+      "zhuyin": "ㄇㄧㄢˋ ㄉㄨㄟˋ",
+      "meaning": "Đối mặt",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "勇敢面對考驗的人，往往能收穫最意想不到的成長。",
+        "simp": "勇敢面对考验的人，往往能收获最意想不到的成长。",
+        "pinyin": "Yǒnggǎn miànduì kǎoyàn de rén, wǎngwǎng néng shōuhuò zuì yìxiǎngbúdào de chéngzhǎng.",
+        "meaning": "Người dũng cảm đối mặt thử thách thường gặt hái sự trưởng thành bất ngờ nhất."
+      }
+    },
+    {
+      "id": "w3_tc_11",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "勇敢",
+      "simp": "勇敢",
+      "pinyin": "yǒnggǎn",
+      "zhuyin": "ㄩㄥˇ ㄍㄢˇ",
+      "meaning": "Dũng cảm",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "秦紅英是一位非常勇敢又細心的女鏢師。",
+        "simp": "秦红英是一位非常勇敢又细心的女镖师。",
+        "pinyin": "Qín Hóngyīng shì yí wèi fēicháng yǒnggǎn yòu xìxīn de nǚ biāoshī.",
+        "meaning": "Tần Hồng Anh là một nữ tiêu sư vô cùng dũng cảm và tỉ mỉ."
+      }
+    },
+    {
+      "id": "w3_tc_12",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "守護",
+      "simp": "守护",
+      "pinyin": "shǒuhù",
+      "zhuyin": "ㄕㄡˇ ㄏㄨˋ",
+      "meaning": "Bảo vệ, gìn giữ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "守護山河畫卷的色彩，是我們這趟旅程共同的任務。",
+        "simp": "守护山河画卷的色彩，是我们这趟旅程共同的任务。",
+        "pinyin": "Shǒuhù Shānhé Huàjuàn de sècǎi, shì wǒmen zhè tàng lǚchéng gòngtóng de rènwu.",
+        "meaning": "Gìn giữ sắc màu cho Sơn Hà Họa Quyển là nhiệm vụ chung của hành trình này."
+      }
+    },
+    {
+      "id": "w3_tc_13",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "護送",
+      "simp": "护送",
+      "pinyin": "hùsòng",
+      "zhuyin": "ㄏㄨˋ ㄙㄨㄥˋ",
+      "meaning": "Hộ tống",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "趙鐵山親自帶隊護送這批珍貴的礦石顏料過山。",
+        "simp": "赵铁山亲自带队护送这批珍贵的矿石颜料过山。",
+        "pinyin": "Zhào Tiěshān qīnzì dàiduì hùsòng zhè pī zhēnguì de kuàngshí yánliào guòshān.",
+        "meaning": "Triệu Thiết Sơn đích thân dẫn đội hộ tống lô khoáng sắc quý này vượt núi."
+      }
+    },
+    {
+      "id": "w3_tc_14",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "任務",
+      "simp": "任务",
+      "pinyin": "rènwu",
+      "zhuyin": "ㄖㄣˋ ㄨˋ",
+      "meaning": "Nhiệm vụ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "雖然路途艱難，結果鏢隊還是圓滿完成了護送任務！",
+        "simp": "虽然路途艰难，结果镖队还是圆满完成了护送任务！",
+        "pinyin": "Suīrán lùtú jiānnán, jiéguǒ biāoduì háishi yuánmǎn wánchéng le hùsòng rènwu!",
+        "meaning": "Tuy đường đi gian nan, kết quả là đội tiêu vẫn hoàn thành viên mãn nhiệm vụ hộ tống!"
+      }
+    },
+    {
+      "id": "w3_tc_15",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "團結",
+      "simp": "团结",
+      "pinyin": "tuánjié",
+      "zhuyin": "ㄊㄨㄢˊ ㄐㄧㄝˊ",
+      "meaning": "Đoàn kết",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "越是遇到困難的時候，大家越要團結一致。",
+        "simp": "越是遇到困难的时候，大家越要团结一致。",
+        "pinyin": "Yuè shì yùdào kùnnan de shíhou, dàjiā yuè yào tuánjié yízhì.",
+        "meaning": "Càng lúc gặp khó khăn, mọi người càng phải đoàn kết một lòng."
+      }
+    },
+    {
+      "id": "w3_tc_16",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "合作",
+      "simp": "合作",
+      "pinyin": "hézuò",
+      "zhuyin": "ㄏㄜˊ ㄗㄨㄛˋ",
+      "meaning": "Hợp tác",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "旅人與鏢師默契合作，很快便找到了正確的方向。",
+        "simp": "旅人与镖师默契合作，很快便找到了正确的方向。",
+        "pinyin": "Lǚrén yǔ biāoshī mòqì hézuò, hěnkuài biàn zhǎodào le zhèngquè de fāngxiàng.",
+        "meaning": "Lữ khách và tiêu sư hợp tác ăn ý, chẳng mấy chốc đã tìm đúng hướng đi."
+      }
+    },
+    {
+      "id": "w3_tc_17",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "互相",
+      "simp": "互相",
+      "pinyin": "hùxiāng",
+      "zhuyin": "ㄏㄨˋ ㄒㄧㄤ",
+      "meaning": "Lẫn nhau, cùng nhau",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "山路上大家互相提醒、互相照顧，誰也沒有掉隊。",
+        "simp": "山路上大家互相提醒、互相照顾，谁也没有掉队。",
+        "pinyin": "Shānlù shàng dàjiā hùxiāng tíxǐng, hùxiāng zhàogù, shéi yě méiyǒu diàoduì.",
+        "meaning": "Trên đường núi mọi người nhắc nhở, chăm sóc lẫn nhau, không ai bị tụt lại."
+      }
+    },
+    {
+      "id": "w3_tc_18",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "支持",
+      "simp": "支持",
+      "pinyin": "zhīchí",
+      "zhuyin": "ㄓ ㄔˊ",
+      "meaning": "Ủng hộ, hỗ trợ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "謝謝夥伴們一路上的支持，給了我前進的勇氣。",
+        "simp": "谢谢伙伴们一路上的支持，给了我前进的勇气。",
+        "pinyin": "Xièxie huǒbànmen yílù shàng de zhīchí, gěile wǒ qiánjìn de yǒngqì.",
+        "meaning": "Cảm ơn sự ủng hộ của đồng đội suốt chặng đường, tiếp thêm cho tôi dũng khí tiến lên."
+      }
+    },
+    {
+      "id": "w3_tc_19",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "鼓勵",
+      "simp": "鼓励",
+      "pinyin": "gǔlì",
+      "zhuyin": "ㄍㄨˇ ㄌㄧˋ",
+      "meaning": "Động viên, khích lệ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "聽到總鏢頭的鼓勵，大家立刻充滿了力量。",
+        "simp": "听到总镖头的鼓励，大家立刻充满了力量。",
+        "pinyin": "Tīngdào zǒngbiāotóu de gǔlì, dàjiā lìkè chōngmǎn le lìliàng.",
+        "meaning": "Nghe lời khích lệ của Tổng Tiêu Đầu, mọi người lập tức tràn đầy sức mạnh."
+      }
+    },
+    {
+      "id": "w3_tc_20",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "意外",
+      "simp": "意外",
+      "pinyin": "yìwài",
+      "zhuyin": "ㄧˋ ㄨㄞˋ",
+      "meaning": "Bất ngờ, ngoài ý muốn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "原本以為會耽誤行程，結果意外發現了一條更近的捷徑。",
+        "simp": "原本以为会耽误行程，结果意外发现了一条更近的捷径。",
+        "pinyin": "Yuánběn yǐwéi huì dānwu xíngchéng, jiéguǒ yìwài fāxiàn le yì tiáo gèng jìn de jiéjìng.",
+        "meaning": "Vốn tưởng sẽ lỡ hành trình, kết quả lại bất ngờ phát hiện một lối tắt gần hơn."
+      }
+    },
+    {
+      "id": "w3_tc_21",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "狀況",
+      "simp": "状况",
+      "pinyin": "zhuàngkuàng",
+      "zhuyin": "ㄓㄨㄤˋ ㄎㄨㄤˋ",
+      "meaning": "Tình hình, trạng thái",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "出發前，阿虎仔細確認了馬車和木箱的狀況。",
+        "simp": "出发前，阿虎仔细确认了马车和木箱的状况。",
+        "pinyin": "Chūfā qián, Āhǔ zǐxì quèrèn le mǎchē hé mùxiāng de zhuàngkuàng.",
+        "meaning": "Trước khi xuất phát, A Hổ kiểm tra kỹ tình trạng xe ngựa và thùng gỗ."
+      }
+    },
+    {
+      "id": "w3_tc_22",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "辦法",
+      "simp": "办法",
+      "pinyin": "bànfǎ",
+      "zhuyin": "ㄅㄢˋ ㄈㄚˇ",
+      "meaning": "Biện pháp, cách giải quyết",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "別灰心，只要保持冷靜，我們一定能想出好辦法。",
+        "simp": "别灰心，只要保持冷静，我们一定能想出好办法。",
+        "pinyin": "Bié huīxīn, zhǐyào bǎochí lěngjìng, wǒmen yídìng néng xiǎngchū hǎo bànfǎ.",
+        "meaning": "Đừng nản lòng, chỉ cần giữ bình tĩnh, chúng ta nhất định nghĩ ra cách hay."
+      }
+    },
+    {
+      "id": "w3_tc_23",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "改道",
+      "simp": "改道",
+      "pinyin": "gǎidào",
+      "zhuyin": "ㄍㄞˇ ㄉㄠˋ",
+      "meaning": "Đổi đường, chuyển tuyến",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "主路被落石堵住了，鏢隊只好臨時改道走松林坡。",
+        "simp": "主路被落石堵住了，镖队只好临时改道走松林坡。",
+        "pinyin": "Zhǔlù bèi luòshí dǔzhù le, biāoduì zhǐhǎo línshí gǎidào zǒu sōnglínpō.",
+        "meaning": "Đường chính bị đá lở chặn mất, đội tiêu đành tạm đổi sang dốc rừng thông."
+      }
+    },
+    {
+      "id": "w3_tc_24",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "暫時",
+      "simp": "暂时",
+      "pinyin": "zànshí",
+      "zhuyin": "ㄗㄢˋ ㄕˊ",
+      "meaning": "Tạm thời",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "山裡起霧了，大家只好暫時停在屋簷下避風。",
+        "simp": "山里起雾了，大家只好暂时停在屋檐下避风。",
+        "pinyin": "Shānlǐ qǐwù le, dàjiā zhǐhǎo zànshí tíng zài wūyán xià bìfēng.",
+        "meaning": "Trong núi nổi sương mù, mọi người đành tạm dừng dưới mái hiên tránh gió."
+      }
+    },
+    {
+      "id": "w3_tc_25",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "抵達",
+      "simp": "抵达",
+      "pinyin": "dǐdá",
+      "zhuyin": "ㄉㄧˇ ㄉㄚˊ",
+      "meaning": "Đến nơi, tới đích",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "只要翻過這座山頭，天黑前就能順利抵達燈會古城。",
+        "simp": "只要翻过这座山头，天黑前就能顺利抵达灯会古城。",
+        "pinyin": "Zhǐyào fānguò zhè zuò shāntóu, tiānhēi qián jiù néng shùnlì dǐdá Dēnghuì Gǔchéng.",
+        "meaning": "Chỉ cần vượt qua ngọn núi này, trước khi trời tối là tới được Đăng Hội Cổ Thành."
+      }
+    },
+    {
+      "id": "w3_tc_26",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "濃霧",
+      "simp": "浓雾",
+      "pinyin": "nóngwù",
+      "zhuyin": "ㄋㄨㄥˊ ㄨˋ",
+      "meaning": "Sương mù dày đặc",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "陽光升起的時候，籠罩山谷的濃霧漸漸散開了。",
+        "simp": "阳光升起的时候，笼罩山谷的浓雾渐渐散开了。",
+        "pinyin": "Yángguāng shēngqǐ de shíhou, lǒngzhào shāngǔ de nóngwù jiànjiàn sànkāi le.",
+        "meaning": "Lúc nắng lên, màn sương dày bao phủ thung lũng dần tan ra."
+      }
+    },
+    {
+      "id": "w3_tc_27",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "路標",
+      "simp": "路标",
+      "pinyin": "lùbiāo",
+      "zhuyin": "ㄌㄨˋ ㄅㄧㄠ",
+      "meaning": "Biển chỉ đường, cột mốc",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "褪墨把木頭路標擦花了，我們只好拿出指南針辨認方向。",
+        "simp": "褪墨把木头路标擦花了，我们只好拿出指南针辨认方向。",
+        "pinyin": "Tuìmò bǎ mùtou lùbiāo cāhuā le, wǒmen zhǐhǎo náchū zhǐnánzhēn biànrèn fāngxiàng.",
+        "meaning": "Phai Mực làm nhòe biển chỉ đường gỗ, chúng tôi đành lấy la bàn xác định phương hướng."
+      }
+    },
+    {
+      "id": "w3_tc_28",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "指南針",
+      "simp": "指南针",
+      "pinyin": "zhǐnánzhēn",
+      "zhuyin": "ㄓˇ ㄋㄢˊ ㄓㄣ",
+      "meaning": "La bàn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "秦紅英舉起指南針，準確指出了通往古城的路線。",
+        "simp": "秦红英举起指南针，准确指出了通往古城的路线。",
+        "pinyin": "Qín Hóngyīng jǔqǐ zhǐnánzhēn, zhǔnquè zhǐchū le tōngwǎng gǔchéng de lùxiàn.",
+        "meaning": "Tần Hồng Anh giơ la bàn lên, chỉ chuẩn xác tuyến đường dẫn tới cổ thành."
+      }
+    },
+    {
+      "id": "w3_tc_29",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "木箱",
+      "simp": "木箱",
+      "pinyin": "mùxiāng",
+      "zhuyin": "ㄇㄨˋ ㄒㄧㄤ",
+      "meaning": "Thùng gỗ, rương gỗ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "馬車上整齊地疊著幾個封條完好的大木箱。",
+        "simp": "马车上整齐地叠着几个封条完好的大木箱。",
+        "pinyin": "Mǎchē shàng zhěngqí de diézhe jǐ ge fēngtiáo wánhǎo de dà mùxiāng.",
+        "meaning": "Trên xe ngựa xếp ngay ngắn mấy chiếc rương gỗ lớn còn nguyên niêm phong."
+      }
+    },
+    {
+      "id": "w3_tc_30",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "顏料",
+      "simp": "颜料",
+      "pinyin": "yánliào",
+      "zhuyin": "ㄧㄢˊ ㄌㄧㄠˋ",
+      "meaning": "Màu vẽ, phẩm màu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "箱子裡裝著恢復整幅畫卷所需的珍貴礦石顏料。",
+        "simp": "箱子里装着恢复整幅画卷所需的珍贵矿石颜料。",
+        "pinyin": "Xiāngzi lǐ zhuāngzhe huīfù zhěng fú huàjuàn suǒxū de zhēnguì kuàngshí yánliào.",
+        "meaning": "Trong rương đựng khoáng sắc quý cần thiết để khôi phục cả bức họa quyển."
+      }
+    },
+    {
+      "id": "w3_tc_31",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "馬車",
+      "simp": "马车",
+      "pinyin": "mǎchē",
+      "zhuyin": "ㄇㄚˇ ㄔㄜ",
+      "meaning": "Xe ngựa",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "阿虎熟練地檢查馬車輪子，確保山路行駛平穩。",
+        "simp": "阿虎熟练地检查马车轮子，确保山路行驶平稳。",
+        "pinyin": "Āhǔ shúliàn de jiǎnchá mǎchē lúnzi, quèbǎo shānlù xíngshǐ píngwěn.",
+        "meaning": "A Hổ thuần thục kiểm tra bánh xe ngựa để đảm bảo đi đường núi êm ái."
+      }
+    },
+    {
+      "id": "w3_tc_32",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "繩子",
+      "simp": "绳子",
+      "pinyin": "shéngzi",
+      "zhuyin": "ㄕㄥˊ ㄗ˙",
+      "meaning": "Dây thừng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "為了防止貨物滑落，阿虎用粗繩子把木箱牢牢固定。",
+        "simp": "为了防止货物滑落，阿虎用粗绳子把木箱牢牢固定。",
+        "pinyin": "Wèile fángzhǐ huòwù huáluò, Āhǔ yòng cū shéngzi bǎ mùxiāng láoláo gùdìng.",
+        "meaning": "Để tránh hàng trượt rơi, A Hổ dùng dây thừng to buộc chặt rương gỗ."
+      }
+    },
+    {
+      "id": "w3_tc_33",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "旗幟",
+      "simp": "旗帜",
+      "pinyin": "qízhì",
+      "zhuyin": "ㄑㄧˊ ㄓˋ",
+      "meaning": "Cờ, ngọn cờ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "哨站前高高豎起鏢局的紅底金紋旗幟，十分醒目。",
+        "simp": "哨站前高高竖起镖局的红底金纹旗帜，十分醒目。",
+        "pinyin": "Shàozhàn qián gāogāo shùqǐ biāojú de hóngdǐ jīnwén qízhì, shífēn xǐngmù.",
+        "meaning": "Trước trạm gác dựng cao lá cờ nền đỏ hoa văn vàng của tiêu cục, vô cùng nổi bật."
+      }
+    },
+    {
+      "id": "w3_tc_34",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "冷靜",
+      "simp": "冷静",
+      "pinyin": "lěngjìng",
+      "zhuyin": "ㄌㄥˇ ㄐㄧㄥˋ",
+      "meaning": "Bình tĩnh",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "遇到突發意外時，先深呼吸保持冷靜最重要。",
+        "simp": "遇到突发意外时，先深呼吸保持冷静最重要。",
+        "pinyin": "Yùdào tūfā yìwài shí, xiān shēnhūxī bǎochí lěngjìng zuì zhòngyào.",
+        "meaning": "Khi gặp sự cố bất ngờ, hít thở sâu giữ bình tĩnh là quan trọng nhất."
+      }
+    },
+    {
+      "id": "w3_tc_35",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "堅強",
+      "simp": "坚强",
+      "pinyin": "jiānqiáng",
+      "zhuyin": "ㄐㄧㄢ ㄑㄧㄤˊ",
+      "meaning": "Kiên cường, vững vàng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "一路走過八張地圖，你和靈獸都變得越來越堅強。",
+        "simp": "一路走过八张地图，你和灵兽都变得越来越坚强。",
+        "pinyin": "Yílù zǒuguò bā zhāng dìtú, nǐ hé língshòu dōu biànde yuèláiyuè jiānqiáng.",
+        "meaning": "Đi qua tám bản đồ, cả bạn và linh thú đều trở nên ngày càng kiên cường."
+      }
+    },
+    {
+      "id": "w3_tc_36",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "突破",
+      "simp": "突破",
+      "pinyin": "tūpò",
+      "zhuyin": "ㄊㄨˊ ㄆㄛˋ",
+      "meaning": "Đột phá, vượt qua",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "只要突破這場山道大考，就能迎來燈會古城的盛典！",
+        "simp": "只要突破这场山道大考，就能迎来灯会古城的盛典！",
+        "pinyin": "Zhǐyào tūpò zhè chǎng shāndào dàkǎo, jiù néng yínglái Dēnghuì Gǔchéng de shèngdiǎn!",
+        "meaning": "Chỉ cần vượt qua đại khảo sơn đạo này là sẽ đón đại hội Đăng Hội Cổ Thành!"
+      }
+    },
+    {
+      "id": "w3_tc_37",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "考驗",
+      "simp": "考验",
+      "pinyin": "kǎoyàn",
+      "zhuyin": "ㄎㄠˇ ㄧㄢˋ",
+      "meaning": "Thử thách, khảo nghiệm",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "總鏢頭設下的十五道考驗，正好複習前幾站的精華。",
+        "simp": "总镖头设下的十五道考验，正好复习前几站的精华。",
+        "pinyin": "Zǒngbiāotóu shèxià de shíwǔ dào kǎoyàn, zhènghǎo fùxí qián jǐ zhàn de jīnghuá.",
+        "meaning": "Mười lăm câu thử thách Tổng Tiêu Đầu đặt ra vừa hay ôn lại tinh hoa các chặng trước."
+      }
+    },
+    {
+      "id": "w3_tc_38",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "提醒",
+      "simp": "提醒",
+      "pinyin": "tíxǐng",
+      "zhuyin": "ㄊㄧˊ ㄒㄧㄥˇ",
+      "meaning": "Nhắc nhở",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "秦紅英溫柔地提醒大家：山坡濕滑，走路要看腳下。",
+        "simp": "秦红英温柔地提醒大家：山坡湿滑，走路要看脚下。",
+        "pinyin": "Qín Hóngyīng wēnróu de tíxǐng dàjiā: shānpō shīhuá, zǒulù yào kàn jiǎoxià.",
+        "meaning": "Tần Hồng Anh dịu dàng nhắc mọi người: sườn núi trơn ướt, đi đường nhớ nhìn dưới chân."
+      }
+    },
+    {
+      "id": "w3_tc_39",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "確保",
+      "simp": "确保",
+      "pinyin": "quèbǎo",
+      "zhuyin": "ㄑㄩㄝˋ ㄅㄠˇ",
+      "meaning": "Đảm bảo, chắc chắn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們再次核對封條，確保這箱礦石顏料萬無一失。",
+        "simp": "我们再次核对封条，确保这箱矿石颜料万无一失。",
+        "pinyin": "Wǒmen zàicì héduì fēngtiáo, quèbǎo zhè xiāng kuàngshí yánliào wànwúyìshī.",
+        "meaning": "Chúng tôi đối chiếu lại niêm phong, đảm bảo rương khoáng sắc này vạn phần an toàn."
+      }
+    },
+    {
+      "id": "w3_tc_40",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "負責",
+      "simp": "负责",
+      "pinyin": "fùzé",
+      "zhuyin": "ㄈㄨˋ ㄗㄜˊ",
+      "meaning": "Phụ trách, chịu trách nhiệm",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "趙鐵山負責開路，秦紅英負責看圖，阿虎負責趕車！",
+        "simp": "赵铁山负责开路，秦红英负责看图，阿虎负责赶车！",
+        "pinyin": "Zhào Tiěshān fùzé kāilù, Qín Hóngyīng fùzé kàntú, Āhǔ fùzé gǎnchē!",
+        "meaning": "Triệu Thiết Sơn phụ trách mở đường, Tần Hồng Anh phụ trách xem bản đồ, A Hổ phụ trách đánh xe!"
+      }
+    }
+  ]
+}

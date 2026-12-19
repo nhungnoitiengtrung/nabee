@@ -1,0 +1,3810 @@
+{
+  "version": 3,
+  "totalQuestions": 200,
+  "cloze": [
+    {
+      "trad": "我每天早上 ___ 一杯熱茶。",
+      "simp": "我每天早上 ___ 一杯热茶。",
+      "pinyin": "Wǒ měitiān zǎoshang ___ yì bēi rèchá.",
+      "ansTrad": "喝",
+      "ansSimp": "喝",
+      "optsTrad": [
+        "喝",
+        "吃",
+        "寫",
+        "坐"
+      ],
+      "optsSimp": [
+        "喝",
+        "吃",
+        "写",
+        "坐"
+      ]
+    },
+    {
+      "trad": "明天星期六，我 ___ 去學校。",
+      "simp": "明天星期六，我 ___ 去学校。",
+      "pinyin": "Míngtiān xīngqīliù, wǒ ___ qù xuéxiào.",
+      "ansTrad": "不",
+      "ansSimp": "不",
+      "optsTrad": [
+        "不",
+        "沒",
+        "很",
+        "嗎"
+      ],
+      "optsSimp": [
+        "不",
+        "没",
+        "很",
+        "吗"
+      ]
+    },
+    {
+      "trad": "這本書 ___ 漂亮，我很喜歡。",
+      "simp": "这本书 ___ 漂亮，我很喜欢。",
+      "pinyin": "Zhè běn shū ___ piàoliang, wǒ hěn xǐhuan.",
+      "ansTrad": "很",
+      "ansSimp": "很",
+      "optsTrad": [
+        "很",
+        "嗎",
+        "在",
+        "和"
+      ],
+      "optsSimp": [
+        "很",
+        "吗",
+        "在",
+        "和"
+      ]
+    },
+    {
+      "trad": "請問，火車站 ___ 哪裡？",
+      "simp": "请问，火车站 ___ 哪里？",
+      "pinyin": "Qǐngwèn, huǒchēzhàn ___ nǎlǐ?",
+      "ansTrad": "在",
+      "ansSimp": "在",
+      "optsTrad": [
+        "在",
+        "有",
+        "是",
+        "看"
+      ],
+      "optsSimp": [
+        "在",
+        "有",
+        "是",
+        "看"
+      ]
+    },
+    {
+      "trad": "我昨天買了兩 ___ 中文漢字書。",
+      "simp": "我昨天买了两 ___ 中文汉字书。",
+      "pinyin": "Wǒ zuótiān mǎi le liǎng ___ Zhōngwén Hànzì shū.",
+      "ansTrad": "本",
+      "ansSimp": "本",
+      "optsTrad": [
+        "本",
+        "塊",
+        "歲",
+        "點"
+      ],
+      "optsSimp": [
+        "本",
+        "块",
+        "岁",
+        "点"
+      ]
+    },
+    {
+      "trad": "請問，你是台灣老師 ___？",
+      "simp": "请问，你是台湾老师 ___？",
+      "pinyin": "Qǐngwèn, nǐ shì Táiwān lǎoshī ___?",
+      "ansTrad": "嗎",
+      "ansSimp": "吗",
+      "optsTrad": [
+        "嗎",
+        "的",
+        "了",
+        "和"
+      ],
+      "optsSimp": [
+        "吗",
+        "的",
+        "了",
+        "和"
+      ]
+    },
+    {
+      "trad": "這是我媽媽 ___ 新手機。",
+      "simp": "这是我妈妈 ___ 新手机。",
+      "pinyin": "Zhè shì wǒ māma ___ xīn shǒujī.",
+      "ansTrad": "的",
+      "ansSimp": "的",
+      "optsTrad": [
+        "的",
+        "嗎",
+        "不",
+        "也"
+      ],
+      "optsSimp": [
+        "的",
+        "吗",
+        "不",
+        "也"
+      ]
+    },
+    {
+      "trad": "我 ___ 哥哥都是大學生。",
+      "simp": "我 ___ 哥哥都是大学生。",
+      "pinyin": "Wǒ ___ gēge dōu shì dàxuéshēng.",
+      "ansTrad": "和",
+      "ansSimp": "和",
+      "optsTrad": [
+        "和",
+        "在",
+        "很",
+        "嗎"
+      ],
+      "optsSimp": [
+        "和",
+        "在",
+        "很",
+        "吗"
+      ]
+    },
+    {
+      "trad": "今天天氣太冷 ___，多穿衣服！",
+      "simp": "今天天气太冷 ___，多穿衣服！",
+      "pinyin": "Jīntiān tiānqì tài lěng ___, duō chuān yīfu!",
+      "ansTrad": "了",
+      "ansSimp": "了",
+      "optsTrad": [
+        "了",
+        "嗎",
+        "的",
+        "不"
+      ],
+      "optsSimp": [
+        "了",
+        "吗",
+        "的",
+        "不"
+      ]
+    },
+    {
+      "trad": "我家裡 ___ 一個可愛的小貓。",
+      "simp": "我家里 ___ 一个可爱的小猫。",
+      "pinyin": "Wǒ jiālǐ ___ yígè kěài de xiǎomāo.",
+      "ansTrad": "有",
+      "ansSimp": "有",
+      "optsTrad": [
+        "有",
+        "是",
+        "去",
+        "做"
+      ],
+      "optsSimp": [
+        "有",
+        "是",
+        "去",
+        "做"
+      ]
+    },
+    {
+      "trad": "他今年二十 ___，正在讀大學。",
+      "simp": "他今年二十 ___，正在读大学。",
+      "pinyin": "Tā jīnnián èrshí ___, zhèngzài dú dàxué.",
+      "ansTrad": "歲",
+      "ansSimp": "岁",
+      "optsTrad": [
+        "歲",
+        "本",
+        "塊",
+        "次"
+      ],
+      "optsSimp": [
+        "岁",
+        "本",
+        "块",
+        "次"
+      ]
+    },
+    {
+      "trad": "因為下雨，___ 我在家休息。",
+      "simp": "因为下雨，___ 我在家休息。",
+      "pinyin": "Yīnwèi xiàyǔ, ___ wǒ zài jiā xiūxi.",
+      "ansTrad": "所以",
+      "ansSimp": "所以",
+      "optsTrad": [
+        "所以",
+        "但是",
+        "非常",
+        "一起"
+      ],
+      "optsSimp": [
+        "所以",
+        "但是",
+        "非常",
+        "一起"
+      ]
+    },
+    {
+      "trad": "我 ___ 說一點兒漢語。",
+      "simp": "我 ___ 说一点儿汉语。",
+      "pinyin": "Wǒ ___ shuō yìdiǎnr Hànyǔ.",
+      "ansTrad": "會",
+      "ansSimp": "会",
+      "optsTrad": [
+        "會",
+        "在",
+        "有",
+        "看"
+      ],
+      "optsSimp": [
+        "会",
+        "在",
+        "有",
+        "看"
+      ]
+    },
+    {
+      "trad": "明天上午我們 ___ 去公園吧！",
+      "simp": "明天上午我们 ___ 去公园吧！",
+      "pinyin": "Míngtiān shàngwǔ wǒmen ___ qù gōngyuán ba!",
+      "ansTrad": "一起",
+      "ansSimp": "一起",
+      "optsTrad": [
+        "一起",
+        "多少",
+        "什麼",
+        "怎麼"
+      ],
+      "optsSimp": [
+        "一起",
+        "多少",
+        "什么",
+        "怎么"
+      ]
+    },
+    {
+      "trad": "請問，這個蘋果多少 ___？",
+      "simp": "请问，这个苹果多少 ___？",
+      "pinyin": "Qǐngwèn, zhège píngguǒ duōshao ___?",
+      "ansTrad": "錢",
+      "ansSimp": "钱",
+      "optsTrad": [
+        "錢",
+        "歲",
+        "點",
+        "年"
+      ],
+      "optsSimp": [
+        "钱",
+        "岁",
+        "点",
+        "年"
+      ]
+    },
+    {
+      "trad": "我昨天 ___ 去超市買水果。",
+      "simp": "我昨天 ___ 去超市买水果。",
+      "pinyin": "Wǒ zuótiān ___ qù chāoshì mǎi shuǐguǒ.",
+      "ansTrad": "沒",
+      "ansSimp": "没",
+      "optsTrad": [
+        "沒",
+        "很",
+        "嗎",
+        "的"
+      ],
+      "optsSimp": [
+        "没",
+        "很",
+        "吗",
+        "的"
+      ]
+    },
+    {
+      "trad": "你 ___ 什麼名字？",
+      "simp": "你 ___ 什么名字？",
+      "pinyin": "Nǐ ___ shénme míngzi?",
+      "ansTrad": "叫",
+      "ansSimp": "叫",
+      "optsTrad": [
+        "叫",
+        "喝",
+        "坐",
+        "買"
+      ],
+      "optsSimp": [
+        "叫",
+        "喝",
+        "坐",
+        "买"
+      ]
+    },
+    {
+      "trad": "他每天晚上十點 ___ 睡覺。",
+      "simp": "他每天晚上十点 ___ 睡觉。",
+      "pinyin": "Tā měitiān wǎnshang shí diǎn ___ shuìjiào.",
+      "ansTrad": "半",
+      "ansSimp": "半",
+      "optsTrad": [
+        "半",
+        "塊",
+        "本",
+        "個"
+      ],
+      "optsSimp": [
+        "半",
+        "块",
+        "本",
+        "个"
+      ]
+    },
+    {
+      "trad": "這件衣服很好看，___ 太貴了。",
+      "simp": "这件衣服很好看，___ 太贵了。",
+      "pinyin": "Zhè jiàn yīfu hěn hǎokàn, ___ tài guì le.",
+      "ansTrad": "但是",
+      "ansSimp": "但是",
+      "optsTrad": [
+        "但是",
+        "所以",
+        "因為",
+        "和"
+      ],
+      "optsSimp": [
+        "但是",
+        "所以",
+        "因为",
+        "和"
+      ]
+    },
+    {
+      "trad": "我爸爸 ___ 醫院工作。",
+      "simp": "我爸爸 ___ 医院工作。",
+      "pinyin": "Wǒ bàba ___ yīyuàn gōngzuò.",
+      "ansTrad": "在",
+      "ansSimp": "在",
+      "optsTrad": [
+        "在",
+        "去",
+        "回",
+        "來"
+      ],
+      "optsSimp": [
+        "在",
+        "去",
+        "回",
+        "来"
+      ]
+    },
+    {
+      "trad": "桌子上 ___ 兩杯咖啡。",
+      "simp": "桌子上 ___ 两杯咖啡。",
+      "pinyin": "Zhuōzi shàng ___ liǎng bēi kāfēi.",
+      "ansTrad": "有",
+      "ansSimp": "有",
+      "optsTrad": [
+        "有",
+        "是",
+        "喝",
+        "吃"
+      ],
+      "optsSimp": [
+        "有",
+        "是",
+        "喝",
+        "吃"
+      ]
+    },
+    {
+      "trad": "我們坐飛機 ___ 北京。",
+      "simp": "我们坐飞机 ___ 北京。",
+      "pinyin": "Wǒmen zuò fēijī ___ Běijīng.",
+      "ansTrad": "去",
+      "ansSimp": "去",
+      "optsTrad": [
+        "去",
+        "看",
+        "聽",
+        "說"
+      ],
+      "optsSimp": [
+        "去",
+        "看",
+        "听",
+        "说"
+      ]
+    },
+    {
+      "trad": "請問，現在 ___ 點了？",
+      "simp": "请问，现在 ___ 点了？",
+      "pinyin": "Qǐngwèn, xiànzài ___ diǎn le?",
+      "ansTrad": "幾",
+      "ansSimp": "几",
+      "optsTrad": [
+        "幾",
+        "誰",
+        "哪",
+        "怎麼"
+      ],
+      "optsSimp": [
+        "几",
+        "谁",
+        "哪",
+        "怎么"
+      ]
+    },
+    {
+      "trad": "你認識 ___ 位老師嗎？",
+      "simp": "你认识 ___ 位老师吗？",
+      "pinyin": "Nǐ rènshi ___ wèi lǎoshī ma?",
+      "ansTrad": "那",
+      "ansSimp": "那",
+      "optsTrad": [
+        "那",
+        "誰",
+        "嗎",
+        "了"
+      ],
+      "optsSimp": [
+        "那",
+        "谁",
+        "吗",
+        "了"
+      ]
+    },
+    {
+      "trad": "我想 ___ 一碗牛肉麵。",
+      "simp": "我想 ___ 一碗牛肉面。",
+      "pinyin": "Wǒ xiǎng ___ yì wǎn niúròumiàn.",
+      "ansTrad": "吃",
+      "ansSimp": "吃",
+      "optsTrad": [
+        "吃",
+        "喝",
+        "寫",
+        "聽"
+      ],
+      "optsSimp": [
+        "吃",
+        "喝",
+        "写",
+        "听"
+      ]
+    },
+    {
+      "trad": "你喜歡喝茶 ___ 喝咖啡？",
+      "simp": "你喜欢喝茶 ___ 喝咖啡？",
+      "pinyin": "Nǐ xǐhuan hē chá ___ hē kāfēi?",
+      "ansTrad": "還是",
+      "ansSimp": "还是",
+      "optsTrad": [
+        "還是",
+        "因為",
+        "所以",
+        "已經"
+      ],
+      "optsSimp": [
+        "还是",
+        "因为",
+        "所以",
+        "已经"
+      ]
+    },
+    {
+      "trad": "她是我 ___ 最好的朋友。",
+      "simp": "她是我 ___ 最好的朋友。",
+      "pinyin": "Tā shì wǒ ___ zuì hǎo de péngyou.",
+      "ansTrad": "的",
+      "ansSimp": "的",
+      "optsTrad": [
+        "的",
+        "了",
+        "嗎",
+        "呢"
+      ],
+      "optsSimp": [
+        "的",
+        "了",
+        "吗",
+        "呢"
+      ]
+    },
+    {
+      "trad": "我妹妹很喜歡 ___ 音樂。",
+      "simp": "我妹妹很喜欢 ___ 音乐。",
+      "pinyin": "Wǒ mèimei hěn xǐhuan ___ yīnyuè.",
+      "ansTrad": "聽",
+      "ansSimp": "听",
+      "optsTrad": [
+        "聽",
+        "吃",
+        "寫",
+        "穿"
+      ],
+      "optsSimp": [
+        "听",
+        "吃",
+        "写",
+        "穿"
+      ]
+    },
+    {
+      "trad": "今天星期三，明天 ___ 星期四。",
+      "simp": "今天星期三，明天 ___ 星期四。",
+      "pinyin": "Jīntiān xīngqīsān, míngtiān ___ xīngqīsì.",
+      "ansTrad": "是",
+      "ansSimp": "是",
+      "optsTrad": [
+        "是",
+        "有",
+        "在",
+        "做"
+      ],
+      "optsSimp": [
+        "是",
+        "有",
+        "在",
+        "做"
+      ]
+    },
+    {
+      "trad": "請問，去飛機場 ___ 走？",
+      "simp": "请问，去飞机场 ___ 走？",
+      "pinyin": "Qǐngwèn, qù fēijīchǎng ___ zǒu?",
+      "ansTrad": "怎麼",
+      "ansSimp": "怎么",
+      "optsTrad": [
+        "怎麼",
+        "什麼",
+        "多少",
+        "誰"
+      ],
+      "optsSimp": [
+        "怎么",
+        "什么",
+        "多少",
+        "谁"
+      ]
+    },
+    {
+      "trad": "我每天早上七點 ___ 床。",
+      "simp": "我每天早上七点 ___ 床。",
+      "pinyin": "Wǒ měitiān zǎoshang qī diǎn ___ chuáng.",
+      "ansTrad": "起",
+      "ansSimp": "起",
+      "optsTrad": [
+        "起",
+        "坐",
+        "回",
+        "看"
+      ],
+      "optsSimp": [
+        "起",
+        "坐",
+        "回",
+        "看"
+      ]
+    },
+    {
+      "trad": "他正在教室裡 ___ 漢字。",
+      "simp": "他正在教室里 ___ 汉字。",
+      "pinyin": "Tā zhèngzài jiàoshì lǐ ___ Hànzì.",
+      "ansTrad": "寫",
+      "ansSimp": "写",
+      "optsTrad": [
+        "寫",
+        "喝",
+        "吃",
+        "睡"
+      ],
+      "optsSimp": [
+        "写",
+        "喝",
+        "吃",
+        "睡"
+      ]
+    },
+    {
+      "trad": "我哥哥是醫生，我 ___ 是醫生。",
+      "simp": "我哥哥是医生，我 ___ 是医生。",
+      "pinyin": "Wǒ gēge shì yīshēng, wǒ ___ shì yīshēng.",
+      "ansTrad": "也",
+      "ansSimp": "也",
+      "optsTrad": [
+        "也",
+        "很",
+        "嗎",
+        "在"
+      ],
+      "optsSimp": [
+        "也",
+        "很",
+        "吗",
+        "在"
+      ]
+    },
+    {
+      "trad": "我們班有二十 ___ 學生。",
+      "simp": "我们班有二十 ___ 学生。",
+      "pinyin": "Wǒmen bān yǒu èrshí ___ xuésheng.",
+      "ansTrad": "個",
+      "ansSimp": "个",
+      "optsTrad": [
+        "個",
+        "本",
+        "杯",
+        "塊"
+      ],
+      "optsSimp": [
+        "个",
+        "本",
+        "杯",
+        "块"
+      ]
+    },
+    {
+      "trad": "請問，洗手間在 ___？",
+      "simp": "请问，洗手间在 ___？",
+      "pinyin": "Qǐngwèn, xǐshǒujiān zài ___?",
+      "ansTrad": "哪裡",
+      "ansSimp": "哪里",
+      "optsTrad": [
+        "哪裡",
+        "什麼",
+        "誰",
+        "幾點"
+      ],
+      "optsSimp": [
+        "哪里",
+        "什么",
+        "谁",
+        "几点"
+      ]
+    },
+    {
+      "trad": "昨天晚上我 ___ 了一個好看的電影。",
+      "simp": "昨天晚上我 ___ 了一个好看的电影。",
+      "pinyin": "Zuótiān wǎnshàng wǒ ___ le yígè hǎokàn de diànyǐng.",
+      "ansTrad": "看",
+      "ansSimp": "看",
+      "optsTrad": [
+        "看",
+        "聽",
+        "吃",
+        "喝"
+      ],
+      "optsSimp": [
+        "看",
+        "听",
+        "吃",
+        "喝"
+      ]
+    },
+    {
+      "trad": "天氣太熱了，我 ___ 想出去。",
+      "simp": "天气太热了，我 ___ 想出去。",
+      "pinyin": "Tiānqì tài rè le, wǒ ___ xiǎng chūqù.",
+      "ansTrad": "不",
+      "ansSimp": "不",
+      "optsTrad": [
+        "不",
+        "嗎",
+        "的",
+        "和"
+      ],
+      "optsSimp": [
+        "不",
+        "吗",
+        "的",
+        "和"
+      ]
+    },
+    {
+      "trad": "你 ___ 哪國人？",
+      "simp": "你 ___ 哪国人？",
+      "pinyin": "Nǐ ___ nǎ guó rén?",
+      "ansTrad": "是",
+      "ansSimp": "是",
+      "optsTrad": [
+        "是",
+        "有",
+        "在",
+        "去"
+      ],
+      "optsSimp": [
+        "是",
+        "有",
+        "在",
+        "去"
+      ]
+    },
+    {
+      "trad": "我每天 ___ 出租車上班。",
+      "simp": "我每天 ___ 出租车上班。",
+      "pinyin": "Wǒ měitiān ___ chūzūchē shàngbān.",
+      "ansTrad": "坐",
+      "ansSimp": "坐",
+      "optsTrad": [
+        "坐",
+        "吃",
+        "寫",
+        "買"
+      ],
+      "optsSimp": [
+        "坐",
+        "吃",
+        "写",
+        "买"
+      ]
+    },
+    {
+      "trad": "這杯奶茶 ___ 好喝了！",
+      "simp": "这杯奶茶 ___ 好喝了！",
+      "pinyin": "Zhè bēi nǎichá ___ hǎohē le!",
+      "ansTrad": "太",
+      "ansSimp": "太",
+      "optsTrad": [
+        "太",
+        "嗎",
+        "在",
+        "有"
+      ],
+      "optsSimp": [
+        "太",
+        "吗",
+        "在",
+        "有"
+      ]
+    },
+    {
+      "trad": "你家裡有 ___ 口人？",
+      "simp": "你家里有 ___ 口人？",
+      "pinyin": "Nǐ jiālǐ yǒu ___ kǒu rén?",
+      "ansTrad": "幾",
+      "ansSimp": "几",
+      "optsTrad": [
+        "幾",
+        "誰",
+        "哪",
+        "怎麼"
+      ],
+      "optsSimp": [
+        "几",
+        "谁",
+        "哪",
+        "怎么"
+      ]
+    },
+    {
+      "trad": "請進，請 ___！",
+      "simp": "请进，请 ___！",
+      "pinyin": "Qǐng jìn, qǐng ___!",
+      "ansTrad": "坐",
+      "ansSimp": "坐",
+      "optsTrad": [
+        "坐",
+        "睡",
+        "買",
+        "寫"
+      ],
+      "optsSimp": [
+        "坐",
+        "睡",
+        "买",
+        "写"
+      ]
+    },
+    {
+      "trad": "我已經 ___ 好中文學習了。",
+      "simp": "我已经 ___ 好中文学习了。",
+      "pinyin": "Wǒ yǐjīng ___ hǎo Zhōngwén xuéxí le.",
+      "ansTrad": "做",
+      "ansSimp": "做",
+      "optsTrad": [
+        "做",
+        "喝",
+        "坐",
+        "去"
+      ],
+      "optsSimp": [
+        "做",
+        "喝",
+        "坐",
+        "去"
+      ]
+    },
+    {
+      "trad": "明天我 ___ 朋友一起吃晚飯。",
+      "simp": "明天我 ___ 朋友一起吃晚饭。",
+      "pinyin": "Míngtiān wǒ ___ péngyǒu yìqǐ chī wǎnfàn.",
+      "ansTrad": "和",
+      "ansSimp": "和",
+      "optsTrad": [
+        "和",
+        "很",
+        "太",
+        "嗎"
+      ],
+      "optsSimp": [
+        "和",
+        "很",
+        "太",
+        "吗"
+      ]
+    },
+    {
+      "trad": "今天的天氣 ___ 樣？",
+      "simp": "今天的天气 ___ 样？",
+      "pinyin": "Jīntiān de tiānqì ___ yàng?",
+      "ansTrad": "怎麼",
+      "ansSimp": "怎么",
+      "optsTrad": [
+        "怎麼",
+        "什麼",
+        "多少",
+        "哪裡"
+      ],
+      "optsSimp": [
+        "怎么",
+        "什么",
+        "多少",
+        "哪里"
+      ]
+    },
+    {
+      "trad": "這 ___ 電腦是新買的。",
+      "simp": "这 ___ 电脑是新买的。",
+      "pinyin": "Zhè ___ diànnǎo shì xīn mǎi de.",
+      "ansTrad": "台",
+      "ansSimp": "台",
+      "optsTrad": [
+        "台",
+        "歲",
+        "杯",
+        "口"
+      ],
+      "optsSimp": [
+        "台",
+        "岁",
+        "杯",
+        "口"
+      ]
+    },
+    {
+      "trad": "我下午五點 ___ 家。",
+      "simp": "我下午五点 ___ 家。",
+      "pinyin": "Wǒ xiàwǔ wǔ diǎn ___ jiā.",
+      "ansTrad": "回",
+      "ansSimp": "回",
+      "optsTrad": [
+        "回",
+        "看",
+        "吃",
+        "寫"
+      ],
+      "optsSimp": [
+        "回",
+        "看",
+        "吃",
+        "写"
+      ]
+    },
+    {
+      "trad": "請問，你是王小姐 ___？",
+      "simp": "请问，你是王小姐 ___？",
+      "pinyin": "Qǐngwèn, nǐ shì Wáng xiǎojiě ___?",
+      "ansTrad": "嗎",
+      "ansSimp": "吗",
+      "optsTrad": [
+        "嗎",
+        "和",
+        "在",
+        "很"
+      ],
+      "optsSimp": [
+        "吗",
+        "和",
+        "在",
+        "很"
+      ]
+    },
+    {
+      "trad": "他正在給媽媽 ___ 電話。",
+      "simp": "他正在给妈妈 ___ 电话。",
+      "pinyin": "Tā zhèngzài gěi māma ___ diànhuà.",
+      "ansTrad": "打",
+      "ansSimp": "打",
+      "optsTrad": [
+        "打",
+        "吃",
+        "穿",
+        "喝"
+      ],
+      "optsSimp": [
+        "打",
+        "吃",
+        "穿",
+        "喝"
+      ]
+    },
+    {
+      "trad": "我非常 ___ 學習中文。",
+      "simp": "我非常 ___ 学习中文。",
+      "pinyin": "Wǒ fēicháng ___ xuéxí Zhōngwén.",
+      "ansTrad": "喜歡",
+      "ansSimp": "喜欢",
+      "optsTrad": [
+        "喜歡",
+        "認識",
+        "工作",
+        "休息"
+      ],
+      "optsSimp": [
+        "喜欢",
+        "认识",
+        "工作",
+        "休息"
+      ]
+    },
+    {
+      "trad": "這個星期天我 ___ 家看書。",
+      "simp": "这个星期天我 ___ 家看书。",
+      "pinyin": "Zhège xīngqītiān wǒ ___ jiā kànshū.",
+      "ansTrad": "在",
+      "ansSimp": "在",
+      "optsTrad": [
+        "在",
+        "去",
+        "來",
+        "有"
+      ],
+      "optsSimp": [
+        "在",
+        "去",
+        "来",
+        "有"
+      ]
+    },
+    {
+      "trad": "請問，你 ___ 喝點兒什麼？",
+      "simp": "请问，你 ___ 喝点儿什么？",
+      "pinyin": "Qǐngwèn, nǐ ___ hē diǎnr shénme?",
+      "ansTrad": "想",
+      "ansSimp": "想",
+      "optsTrad": [
+        "想",
+        "是",
+        "在",
+        "做"
+      ],
+      "optsSimp": [
+        "想",
+        "是",
+        "在",
+        "做"
+      ]
+    },
+    {
+      "trad": "他比我 ___ 兩歲。",
+      "simp": "他比我 ___ 两岁。",
+      "pinyin": "Tā bǐ wǒ ___ liǎng suì.",
+      "ansTrad": "大",
+      "ansSimp": "大",
+      "optsTrad": [
+        "大",
+        "多",
+        "很",
+        "太"
+      ],
+      "optsSimp": [
+        "大",
+        "多",
+        "很",
+        "太"
+      ]
+    },
+    {
+      "trad": "我們上午九點 ___ 始上課。",
+      "simp": "我们上午九点 ___ 始上课。",
+      "pinyin": "Wǒmen shàngwǔ jiǔ diǎn ___ shǐ shàngkè.",
+      "ansTrad": "開",
+      "ansSimp": "开",
+      "optsTrad": [
+        "開",
+        "回",
+        "去",
+        "來"
+      ],
+      "optsSimp": [
+        "开",
+        "回",
+        "去",
+        "来"
+      ]
+    },
+    {
+      "trad": "外面下雨了，你 ___ 進房間吧！",
+      "simp": "外面下雨了，你 ___ 进房间吧！",
+      "pinyin": "Wàimiàn xiàyǔ le, nǐ ___ jìn fángjiān ba!",
+      "ansTrad": "快",
+      "ansSimp": "快",
+      "optsTrad": [
+        "快",
+        "很",
+        "太",
+        "嗎"
+      ],
+      "optsSimp": [
+        "快",
+        "很",
+        "太",
+        "吗"
+      ]
+    },
+    {
+      "trad": "這個桌子 ___ 乾淨。",
+      "simp": "这个桌子 ___ 干净。",
+      "pinyin": "Zhège zhuōzi ___ gānjìng.",
+      "ansTrad": "非常",
+      "ansSimp": "非常",
+      "optsTrad": [
+        "非常",
+        "多少",
+        "什麼",
+        "怎麼"
+      ],
+      "optsSimp": [
+        "非常",
+        "多少",
+        "什么",
+        "怎么"
+      ]
+    },
+    {
+      "trad": "我昨天 ___ 見了我的老師。",
+      "simp": "我昨天 ___ 见了我的老师。",
+      "pinyin": "Wǒ zuótiān ___ jiàn le wǒ de lǎoshī.",
+      "ansTrad": "看",
+      "ansSimp": "看",
+      "optsTrad": [
+        "看",
+        "喝",
+        "吃",
+        "坐"
+      ],
+      "optsSimp": [
+        "看",
+        "喝",
+        "吃",
+        "坐"
+      ]
+    },
+    {
+      "trad": "請給我一 ___ 熱牛奶。",
+      "simp": "请给我一 ___ 热牛奶。",
+      "pinyin": "Qǐng gěi wǒ yì ___ rè niúnǎi.",
+      "ansTrad": "杯",
+      "ansSimp": "杯",
+      "optsTrad": [
+        "杯",
+        "本",
+        "歲",
+        "台"
+      ],
+      "optsSimp": [
+        "杯",
+        "本",
+        "岁",
+        "台"
+      ]
+    },
+    {
+      "trad": "他 ___ 在圖書館學習呢。",
+      "simp": "他 ___ 在图书馆学习呢。",
+      "pinyin": "Tā ___ zài túshūguǎn xuéxí ne.",
+      "ansTrad": "正",
+      "ansSimp": "正",
+      "optsTrad": [
+        "正",
+        "沒",
+        "不",
+        "嗎"
+      ],
+      "optsSimp": [
+        "正",
+        "没",
+        "不",
+        "吗"
+      ]
+    },
+    {
+      "trad": "這件衣服 ___ 紅色的。",
+      "simp": "这件衣服 ___ 红色的。",
+      "pinyin": "Zhè jiàn yīfú ___ hóngsè de.",
+      "ansTrad": "是",
+      "ansSimp": "是",
+      "optsTrad": [
+        "是",
+        "有",
+        "在",
+        "喝"
+      ],
+      "optsSimp": [
+        "是",
+        "有",
+        "在",
+        "喝"
+      ]
+    },
+    {
+      "trad": "我還沒去 ___ 中國。",
+      "simp": "我还没去 ___ 中国。",
+      "pinyin": "Wǒ hái méi qù ___ Zhōngguó.",
+      "ansTrad": "過",
+      "ansSimp": "过",
+      "optsTrad": [
+        "過",
+        "了",
+        "嗎",
+        "的"
+      ],
+      "optsSimp": [
+        "过",
+        "了",
+        "吗",
+        "的"
+      ]
+    },
+    {
+      "trad": "這裡離學校 ___ 十分鐘。",
+      "simp": "这里离学校 ___ 十分钟。",
+      "pinyin": "Zhèlǐ lí xuéxiào ___ shí fēnzhōng.",
+      "ansTrad": "要",
+      "ansSimp": "要",
+      "optsTrad": [
+        "要",
+        "喝",
+        "吃",
+        "寫"
+      ],
+      "optsSimp": [
+        "要",
+        "喝",
+        "吃",
+        "写"
+      ]
+    },
+    {
+      "trad": "你的漢字寫 ___ 真好看！",
+      "simp": "你的汉字写 ___ 真好看！",
+      "pinyin": "Nǐ de Hànzì xiě ___ zhēn hǎokàn!",
+      "ansTrad": "得",
+      "ansSimp": "得",
+      "optsTrad": [
+        "得",
+        "的",
+        "了",
+        "嗎"
+      ],
+      "optsSimp": [
+        "得",
+        "的",
+        "了",
+        "吗"
+      ]
+    },
+    {
+      "trad": "我們 ___ 是好朋友。",
+      "simp": "我们 ___ 是好朋友。",
+      "pinyin": "Wǒmen ___ shì hǎo péngyou.",
+      "ansTrad": "都",
+      "ansSimp": "都",
+      "optsTrad": [
+        "都",
+        "很",
+        "太",
+        "嗎"
+      ],
+      "optsSimp": [
+        "都",
+        "很",
+        "太",
+        "吗"
+      ]
+    },
+    {
+      "trad": "房間裡一個學生 ___ 沒有。",
+      "simp": "房间里一个学生 ___ 没有。",
+      "pinyin": "Fángjiān lǐ yígè xuéshēng ___ méiyǒu.",
+      "ansTrad": "也",
+      "ansSimp": "也",
+      "optsTrad": [
+        "也",
+        "和",
+        "在",
+        "是"
+      ],
+      "optsSimp": [
+        "也",
+        "和",
+        "在",
+        "是"
+      ]
+    },
+    {
+      "trad": "請問，這裡 ___ 銀行遠嗎？",
+      "simp": "请问，这里 ___ 银行远吗？",
+      "pinyin": "Qǐngwèn, zhèlǐ ___ yínháng yuǎn ma?",
+      "ansTrad": "離",
+      "ansSimp": "离",
+      "optsTrad": [
+        "離",
+        "在",
+        "去",
+        "回"
+      ],
+      "optsSimp": [
+        "离",
+        "在",
+        "去",
+        "回"
+      ]
+    },
+    {
+      "trad": "我每天晚上看半個 ___ 電視。",
+      "simp": "我每天晚上看半个 ___ 电视。",
+      "pinyin": "Wǒ měitiān wǎnshang kàn bàn gè ___ diànshì.",
+      "ansTrad": "小時",
+      "ansSimp": "小时",
+      "optsTrad": [
+        "小時",
+        "分鐘",
+        "歲",
+        "塊"
+      ],
+      "optsSimp": [
+        "小时",
+        "分钟",
+        "岁",
+        "块"
+      ]
+    },
+    {
+      "trad": "她今天穿了 ___ 新衣服。",
+      "simp": "她今天穿了 ___ 新衣服。",
+      "pinyin": "Tā jīnnián chuān le ___ xīn yīfu.",
+      "ansTrad": "一件",
+      "ansSimp": "一件",
+      "optsTrad": [
+        "一件",
+        "一本",
+        "一杯",
+        "一口"
+      ],
+      "optsSimp": [
+        "一件",
+        "一本",
+        "一杯",
+        "一口"
+      ]
+    },
+    {
+      "trad": "你能不能幫我 ___ 一下門？",
+      "simp": "你能不能帮我 ___ 一下门？",
+      "pinyin": "Nǐ néng bù néng bāng wǒ ___ yíxià mén?",
+      "ansTrad": "開",
+      "ansSimp": "开",
+      "optsTrad": [
+        "開",
+        "喝",
+        "吃",
+        "睡"
+      ],
+      "optsSimp": [
+        "开",
+        "喝",
+        "吃",
+        "睡"
+      ]
+    },
+    {
+      "trad": "我的書 ___ 在桌子上了。",
+      "simp": "我的书 ___ 在桌子上了。",
+      "pinyin": "Wǒ de shū ___ zài zhuōzi shàng le.",
+      "ansTrad": "放",
+      "ansSimp": "放",
+      "optsTrad": [
+        "放",
+        "喝",
+        "聽",
+        "說"
+      ],
+      "optsSimp": [
+        "放",
+        "喝",
+        "听",
+        "说"
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "trad": "A：現在幾點？\nB：上午九點半。\n問：現在幾點？",
+      "simp": "A：现在几点？\nB：上午九点半。\n问：现在几点？",
+      "pinyin": "A: Xiànzài jǐ diǎn?\nB: Shàngwǔ jiǔ diǎn bàn.\nWèn: Xiànzài jǐ diǎn?",
+      "ansTrad": "九點半 (jiǔ diǎn bàn)",
+      "ansSimp": "九点半 (jiǔ diǎn bàn)",
+      "optsTrad": [
+        "九點半 (jiǔ diǎn bàn)",
+        "十點 (shí diǎn)",
+        "八點半 (bā diǎn bàn)",
+        "九點 (jiǔ diǎn)"
+      ],
+      "optsSimp": [
+        "九点半 (jiǔ diǎn bàn)",
+        "十点 (shí diǎn)",
+        "八点半 (bā diǎn bàn)",
+        "九点 (jiǔ diǎn)"
+      ]
+    },
+    {
+      "trad": "A：你喝茶還是咖啡？\nB：我喜歡喝茶。\n問：B 喜歡喝什麼？",
+      "simp": "A：你喝茶还是咖啡？\nB：我喜欢喝茶。\n问：B 喜欢喝什么？",
+      "pinyin": "A: Nǐ hē chá háishi kāfēi?\nB: Wǒ xǐhuan hē chá.\nWèn: B xǐhuan hē shénme?",
+      "ansTrad": "茶 (chá)",
+      "ansSimp": "茶 (chá)",
+      "optsTrad": [
+        "茶 (chá)",
+        "咖啡 (kāfēi)",
+        "牛奶 (niúnǎi)",
+        "水 (shuǐ)"
+      ],
+      "optsSimp": [
+        "茶 (chá)",
+        "咖啡 (kāfēi)",
+        "牛奶 (niúnǎi)",
+        "水 (shuǐ)"
+      ]
+    },
+    {
+      "trad": "A：明天你去哪裡？\nB：我去醫院看醫生。\n問：明天 B 去哪裡？",
+      "simp": "A：明天你去哪里？\nB：我去医院看医生。\n问：明天 B 去哪里？",
+      "pinyin": "A: Míngtiān nǐ qù nǎlǐ?\nB: Wǒ qù yīyuàn kàn yīshēng.\nWèn: Míngtiān B qù nǎlǐ?",
+      "ansTrad": "醫院 (yīyuàn)",
+      "ansSimp": "医院 (yīyuàn)",
+      "optsTrad": [
+        "醫院 (yīyuàn)",
+        "學校 (xuéxiào)",
+        "超市 (chāoshì)",
+        "公園 (gōngyuán)"
+      ],
+      "optsSimp": [
+        "医院 (yīyuàn)",
+        "学校 (xuéxiào)",
+        "超市 (chāoshì)",
+        "公园 (gōngyuán)"
+      ]
+    },
+    {
+      "trad": "A：這件衣服多少錢？\nB：一百塊。\n問：衣服多少錢？",
+      "simp": "A：这件衣服多少钱？\nB：一百块。\n问：衣服多少钱？",
+      "pinyin": "A: Zhè jiàn yīfu duōshao qián?\nB: Yìbǎi kuài.\nWèn: Yīfu duōshao qián?",
+      "ansTrad": "一百塊 (yìbǎi kuài)",
+      "ansSimp": "一百块 (yìbǎi kuài)",
+      "optsTrad": [
+        "一百塊 (yìbǎi kuài)",
+        "十塊 (shí kuài)",
+        "兩百塊 (liǎngbǎi kuài)",
+        "五十塊 (wǔshí kuài)"
+      ],
+      "optsSimp": [
+        "一百块 (yìbǎi kuài)",
+        "十块 (shí kuài)",
+        "两百块 (liǎngbǎi kuài)",
+        "五十块 (wǔshí kuài)"
+      ]
+    },
+    {
+      "trad": "A：你會說漢語嗎？\nB：會一點兒，不會寫。\n問：B 會寫漢字嗎？",
+      "simp": "A：你会说汉语吗？\nB：会一点儿，不会写。\n问：B 会写汉字吗？",
+      "pinyin": "A: Nǐ huì shuō Hànyǔ ma?\nB: Huì yìdiǎnr, bú huì xiě.\nWèn: B huì xiě Hànzì ma?",
+      "ansTrad": "不會 (bú huì)",
+      "ansSimp": "不会 (bú huì)",
+      "optsTrad": [
+        "不會 (bú huì)",
+        "很會 (hěn huì)",
+        "會寫很多 (huì xiě hěn duō)",
+        "是老師 (shì lǎoshī)"
+      ],
+      "optsSimp": [
+        "不会 (bú huì)",
+        "很会 (hěn huì)",
+        "会写很多 (huì xiě hěn duō)",
+        "是老师 (shì lǎoshī)"
+      ]
+    },
+    {
+      "trad": "A：圖書館在學校前面嗎？\nB：不，在學校後面。\n問：圖書館在哪裡？",
+      "simp": "A：图书馆在学校前面吗？\nB：不，在学校后面。\n问：图书馆在哪里？",
+      "pinyin": "A: Túshūguǎn zài xuéxiào qiánmiàn ma?\nB: Bù, zài xuéxiào hòumiàn.\nWèn: Túshūguǎn zài nǎlǐ?",
+      "ansTrad": "學校後面 (hòumiàn)",
+      "ansSimp": "学校后面 (hòumiàn)",
+      "optsTrad": [
+        "學校後面 (hòumiàn)",
+        "學校前面 (qiánmiàn)",
+        "公園裡面 (lǐmiàn)",
+        "醫院旁邊 (pángbiān)"
+      ],
+      "optsSimp": [
+        "学校后面 (hòumiàn)",
+        "学校前面 (qiánmiàn)",
+        "公园里面 (lǐmiàn)",
+        "医院旁边 (pángbiān)"
+      ]
+    },
+    {
+      "trad": "A：昨天怎麼沒上課？\nB：我太累了，在家休息。\n問：B 為什麼沒上課？",
+      "simp": "A：昨天怎么没上课？\nB：我太累了，在家休息。\n问：B 为什么没上课？",
+      "pinyin": "A: Zuótiān zěnme méi shàngkè?\nB: Wǒ tài lèi le, zài jiā xiūxi.\nWèn: B wèishénme méi shàngkè?",
+      "ansTrad": "太累了 (tài lèi le)",
+      "ansSimp": "太累了 (tài lèi le)",
+      "optsTrad": [
+        "太累了 (tài lèi le)",
+        "下雨了 (xiàyǔ le)",
+        "去旅行 (qù lǚxíng)",
+        "看電影 (kàn diànyǐng)"
+      ],
+      "optsSimp": [
+        "太累了 (tài lèi le)",
+        "下雨了 (xiàyǔ le)",
+        "去旅行 (qù lǚxíng)",
+        "看电影 (kàn diànyǐng)"
+      ]
+    },
+    {
+      "trad": "A：下午去游泳吧！\nB：好，三點在公園見。\n問：他們在哪裡見面？",
+      "simp": "A：下午去游泳吧！\nB：好，三点在公园见。\n问：他们在哪里见面？",
+      "pinyin": "A: Xiàwǔ qù yóuyǒng ba!\nB: Hǎo, sān diǎn zài gōngyuán jiàn.\nWèn: Tāmen zài nǎlǐ jiànmiàn?",
+      "ansTrad": "公園 (gōngyuán)",
+      "ansSimp": "公园 (gōngyuán)",
+      "optsTrad": [
+        "公園 (gōngyuán)",
+        "學校 (xuéxiào)",
+        "超市 (chāoshì)",
+        "車站 (chēzhàn)"
+      ],
+      "optsSimp": [
+        "公园 (gōngyuán)",
+        "学校 (xuéxiào)",
+        "超市 (chāoshì)",
+        "车站 (chēzhàn)"
+      ]
+    },
+    {
+      "trad": "A：你家有幾口人？\nB：四口人：爸媽、妹妹和我。\n問：B 家有幾口人？",
+      "simp": "A：你家有几口人？\nB：四口人：爸妈、妹妹和我。\n问：B 家有几口人？",
+      "pinyin": "A: Nǐ jiā yǒu jǐ kǒu rén?\nB: Sì kǒu rén: bàmā, mèimei hé wǒ.\nWèn: B jiā yǒu jǐ kǒu rén?",
+      "ansTrad": "四口人 (sì kǒu rén)",
+      "ansSimp": "四口人 (sì kǒu rén)",
+      "optsTrad": [
+        "四口人 (sì kǒu rén)",
+        "三口人 (sān kǒu rén)",
+        "五口人 (wǔ kǒu rén)",
+        "兩口人 (liǎng kǒu rén)"
+      ],
+      "optsSimp": [
+        "四口人 (sì kǒu rén)",
+        "三口人 (sān kǒu rén)",
+        "五口人 (wǔ kǒu rén)",
+        "两口人 (liǎng kǒu rén)"
+      ]
+    },
+    {
+      "trad": "A：這個蘋果真好吃！\nB：我在超市買的。\n問：蘋果在哪裡買的？",
+      "simp": "A：这个苹果真好吃！\nB：我在超市买的。\n问：苹果在哪里买的？",
+      "pinyin": "A: Zhège píngguǒ zhēn hǎochī!\nB: Wǒ zài chāoshì mǎi de.\nWèn: Píngguǒ zài nǎlǐ mǎi de?",
+      "ansTrad": "超市 (chāoshì)",
+      "ansSimp": "超市 (chāoshì)",
+      "optsTrad": [
+        "超市 (chāoshì)",
+        "飯店 (fàndiàn)",
+        "醫院 (yīyuàn)",
+        "學校 (xuéxiào)"
+      ],
+      "optsSimp": [
+        "超市 (chāoshì)",
+        "饭店 (fàndiàn)",
+        "医院 (yīyuàn)",
+        "学校 (xuéxiào)"
+      ]
+    },
+    {
+      "trad": "A：你爸爸在哪裡工作？\nB：他在醫院是醫生。\n問：他爸爸做什麼工作？",
+      "simp": "A：你爸爸在哪里工作？\nB：他在医院是医生。\n问：他爸爸做什么工作？",
+      "pinyin": "A: Nǐ bàba zài nǎlǐ gōngzuò?\nB: Tā zài yīyuàn shì yīshēng.\nWèn: Tā bàba zuò shénme gōngzuò?",
+      "ansTrad": "醫生 (yīshēng)",
+      "ansSimp": "医生 (yīshēng)",
+      "optsTrad": [
+        "醫生 (yīshēng)",
+        "老師 (lǎoshī)",
+        "工人 (gōngrén)",
+        "學生 (xuéshēng)"
+      ],
+      "optsSimp": [
+        "医生 (yīshēng)",
+        "老师 (lǎoshī)",
+        "工人 (gōngrén)",
+        "学生 (xuésheng)"
+      ]
+    },
+    {
+      "trad": "A：今天天氣怎麼樣？\nB：很熱，也沒有風。\n問：今天天氣怎麼樣？",
+      "simp": "A：今天天气怎么样？\nB：很热，也没有风。\n问：今天天气怎么样？",
+      "pinyin": "A: Jīntiān tiānqì zěnmeyàng?\nB: Hěn rè, yě méiyǒu fēng.\nWèn: Jīntiān tiānqì zěnmeyàng?",
+      "ansTrad": "很熱 (hěn rè)",
+      "ansSimp": "很热 (hěn rè)",
+      "optsTrad": [
+        "很熱 (hěn rè)",
+        "很冷 (hěn lěng)",
+        "下雨 (xiàyǔ)",
+        "晴天 (qíngtiān)"
+      ],
+      "optsSimp": [
+        "很热 (hěn rè)",
+        "很冷 (hěn lěng)",
+        "下雨 (xiàyǔ)",
+        "晴天 (qíngtiān)"
+      ]
+    },
+    {
+      "trad": "A：你去過台灣嗎？\nB：去過，去年夏天去的。\n問：B 什麼時候去台灣？",
+      "simp": "A：你去过台湾吗？\nB：去过，去年夏天去的。\n问：B 什么时候去台湾？",
+      "pinyin": "A: Nǐ qùguò Táiwān ma?\nB: Qùguò, qùnián xiàtiān qù de.\nWèn: B shénme shíhòu qù Táiwān?",
+      "ansTrad": "去年夏天 (qùnián xiàtiān)",
+      "ansSimp": "去年夏天 (qùnián xiàtiān)",
+      "optsTrad": [
+        "去年夏天 (qùnián xiàtiān)",
+        "今年秋天 (jīnnián qiūtiān)",
+        "明天 (míngtiān)",
+        "沒去過 (méi qùguò)"
+      ],
+      "optsSimp": [
+        "去年夏天 (qùnián xiàtiān)",
+        "今年秋天 (jīnnián qiūtiān)",
+        "明天 (míngtiān)",
+        "没去过 (méi qùguò)"
+      ]
+    },
+    {
+      "trad": "A：這本書是誰的？\nB：是我哥哥的中文書。\n問：這本書是誰的？",
+      "simp": "A：这本书是谁的？\nB：是我哥哥的中文书。\n问：这本书是谁的？",
+      "pinyin": "A: Zhè běn shū shì shéi de?\nB: Shì wǒ gēge de Zhōngwén shū.\nWèn: Zhè běn shū shì shéi de?",
+      "ansTrad": "哥哥的 (gēge de)",
+      "ansSimp": "哥哥的 (gēge de)",
+      "optsTrad": [
+        "哥哥的 (gēge de)",
+        "媽媽的 (māma de)",
+        "老師的 (lǎoshī de)",
+        "妹妹的 (mèimei de)"
+      ],
+      "optsSimp": [
+        "哥哥的 (gēge de)",
+        "妈妈的 (māma de)",
+        "老师的 (lǎoshī de)",
+        "妹妹的 (mèimei de)"
+      ]
+    },
+    {
+      "trad": "A：你怎麼去學校？\nB：我每天走路去。\n問：B 怎麼去學校？",
+      "simp": "A：你怎么去学校？\nB：我每天走路去。\n问：B 怎么去学校？",
+      "pinyin": "A: Nǐ zěnme qù xuéxiào?\nB: Wǒ měitiān zǒulù qù.\nWèn: B zěnme qù xuéxiào?",
+      "ansTrad": "走路 (zǒulù)",
+      "ansSimp": "走路 (zǒulù)",
+      "optsTrad": [
+        "走路 (zǒulù)",
+        "坐飛機 (zuò fēijī)",
+        "坐火車 (zuò huǒchē)",
+        "開車 (kāichē)"
+      ],
+      "optsSimp": [
+        "走路 (zǒulù)",
+        "坐飞机 (zuò fēijī)",
+        "坐火车 (zuò huǒchē)",
+        "开车 (kāichē)"
+      ]
+    },
+    {
+      "trad": "A：請問，王老師在嗎？\nB：不在，他去開會了。\n問：王老師去哪裡了？",
+      "simp": "A：请问，王老师在吗？\nB：不在，他去开会了。\n问：王老师去哪里了？",
+      "pinyin": "A: Qǐngwèn, Wáng lǎoshī zài ma?\nB: Búzài, tā qù kāihuì le.\nWèn: Wáng lǎoshī qù nǎlǐ le?",
+      "ansTrad": "去開會 (qù kāihuì)",
+      "ansSimp": "去开会 (qù kāihuì)",
+      "optsTrad": [
+        "去開會 (qù kāihuì)",
+        "去睡覺 (qù shuìjiào)",
+        "去買菜 (qù mǎicài)",
+        "在教室 (zài jiàoshì)"
+      ],
+      "optsSimp": [
+        "去开会 (qù kāihuì)",
+        "去睡觉 (qù shuìjiào)",
+        "去买菜 (qù mǎicài)",
+        "在教室 (zài jiàoshì)"
+      ]
+    },
+    {
+      "trad": "A：你早上吃什麼了？\nB：吃了兩個包子和牛奶。\n問：B 早上吃了什麼？",
+      "simp": "A：你早上吃什么了？\nB：吃了两个包子和牛奶。\n问：B 早上吃了什么？",
+      "pinyin": "A: Nǐ zǎoshang chī shénme le?\nB: Chīle liǎng gè bāozi hé niúnǎi.\nWèn: B zǎoshang chīle shénme?",
+      "ansTrad": "包子和牛奶 (bāozi hé niúnǎi)",
+      "ansSimp": "包子和牛奶 (bāozi hé niúnǎi)",
+      "optsTrad": [
+        "包子和牛奶 (bāozi hé niúnǎi)",
+        "米飯 (mǐfàn)",
+        "蘋果 (píngguǒ)",
+        "麵條 (miàntiáo)"
+      ],
+      "optsSimp": [
+        "包子和牛奶 (bāozi hé niúnǎi)",
+        "米饭 (mǐfàn)",
+        "苹果 (píngguǒ)",
+        "面条 (miàntiáo)"
+      ]
+    },
+    {
+      "trad": "A：今天星期幾？\nB：星期五，明天不上課！\n問：明天星期幾？",
+      "simp": "A：今天星期几？\nB：星期五，明天不上课！\n问：明天星期几？",
+      "pinyin": "A: Jīntiān xīngqí jǐ?\nB: Xīngqí wǔ, míngtiān bú shàngkè!\nWèn: Míngtiān xīngqí jǐ?",
+      "ansTrad": "星期六 (xīngqí liù)",
+      "ansSimp": "星期六 (xīngqī liù)",
+      "optsTrad": [
+        "星期六 (xīngqí liù)",
+        "星期五 (xīngqí wǔ)",
+        "星期一 (xīngqí yī)",
+        "星期三 (xīngqí sān)"
+      ],
+      "optsSimp": [
+        "星期六 (xīngqī liù)",
+        "星期五 (xīngqī wǔ)",
+        "星期一 (xīngqī yī)",
+        "星期三 (xīngqī sān)"
+      ]
+    },
+    {
+      "trad": "A：你的小貓幾歲了？\nB：小貓今年兩歲，很愛睡覺。\n問：小貓幾歲了？",
+      "simp": "A：你的小猫几岁了？\nB：小猫今年两岁，很爱睡觉。\n问：小猫几岁了？",
+      "pinyin": "A: Nǐ de xiǎomāo jǐ suì le?\nB: Xiǎomāo jīnnián liǎng suì, hěn ài shuìjiào.\nWèn: Xiǎomāo jǐ suì le?",
+      "ansTrad": "兩歲 (liǎng suì)",
+      "ansSimp": "两岁 (liǎng suì)",
+      "optsTrad": [
+        "兩歲 (liǎng suì)",
+        "一歲 (yí suì)",
+        "五歲 (wǔ suì)",
+        "十歲 (shí suì)"
+      ],
+      "optsSimp": [
+        "两岁 (liǎng suì)",
+        "一岁 (yí suì)",
+        "五岁 (wǔ suì)",
+        "十岁 (shí suì)"
+      ]
+    },
+    {
+      "trad": "A：你買了幾杯奶茶？\nB：三杯，大家一起喝。\n問：B 買了幾杯奶茶？",
+      "simp": "A：你买了几杯奶茶？\nB：三杯，大家一起喝。\n问：B 买了几杯奶茶？",
+      "pinyin": "A: Nǐ mǎile jǐ bēi nǎichá?\nB: Sān bēi, dàjiā yìqǐ hē.\nWèn: B mǎile jǐ bēi nǎichá?",
+      "ansTrad": "三杯 (sān bēi)",
+      "ansSimp": "三杯 (sān bēi)",
+      "optsTrad": [
+        "三杯 (sān bēi)",
+        "一杯 (yì bēi)",
+        "兩杯 (liǎng bēi)",
+        "五杯 (wǔ bēi)"
+      ],
+      "optsSimp": [
+        "三杯 (sān bēi)",
+        "一杯 (yì bēi)",
+        "两杯 (liǎng bēi)",
+        "五杯 (wǔ bēi)"
+      ]
+    },
+    {
+      "trad": "A：電影幾點開始？\nB：晚上七點半。\n問：電影幾點開始？",
+      "simp": "A：电影几点开始？\nB：晚上七点半。\n问：电影几点开始？",
+      "pinyin": "A: Diànyǐng jǐ diǎn kāishǐ?\nB: Wǎnshang qī diǎn bàn.\nWèn: Diànyǐng jǐ diǎn kāishǐ?",
+      "ansTrad": "七點半 (qī diǎn bàn)",
+      "ansSimp": "七点半 (qī diǎn bàn)",
+      "optsTrad": [
+        "七點半 (qī diǎn bàn)",
+        "八點 (bā diǎn)",
+        "六點半 (liù diǎn bàn)",
+        "九點 (jiǔ diǎn)"
+      ],
+      "optsSimp": [
+        "七点半 (qī diǎn bàn)",
+        "八点 (bā diǎn)",
+        "六点半 (liù diǎn bàn)",
+        "九点 (jiǔ diǎn)"
+      ]
+    },
+    {
+      "trad": "A：這是誰的手機？\nB：是我的，謝謝你！\n問：手機是誰的？",
+      "simp": "A：这是谁的手机？\nB：是我的，谢谢你！\n问：手机是谁的？",
+      "pinyin": "A: Zhè shì shéi de shǒujī?\nB: Shì wǒ de, xièxie nǐ!\nWèn: Shǒujī shì shéi de?",
+      "ansTrad": "B 的 (B de)",
+      "ansSimp": "B 的 (B de)",
+      "optsTrad": [
+        "B 的 (B de)",
+        "A 的 (A de)",
+        "老師的 (lǎoshī de)",
+        "爸爸的 (bàba de)"
+      ],
+      "optsSimp": [
+        "B 的 (B de)",
+        "A 的 (A de)",
+        "老师的 (lǎoshī de)",
+        "爸爸的 (bàba de)"
+      ]
+    },
+    {
+      "trad": "A：你認識李明嗎？\nB：認識，他是我同學。\n問：李明是 B 的誰？",
+      "simp": "A：你认识李明吗？\nB：认识，他是我同学。\n问：李明是 B 的谁？",
+      "pinyin": "A: Nǐ rènshi Lǐ Míng ma?\nB: Rènshi, tā shì wǒ tóngxué.\nWèn: Lǐ Míng shì B de shéi?",
+      "ansTrad": "同學 (tóngxué)",
+      "ansSimp": "同学 (tóngxué)",
+      "optsTrad": [
+        "同學 (tóngxué)",
+        "哥哥 (gēge)",
+        "老師 (lǎoshī)",
+        "醫生 (yīshēng)"
+      ],
+      "optsSimp": [
+        "同学 (tóngxué)",
+        "哥哥 (gēge)",
+        "老师 (lǎoshī)",
+        "医生 (yīshēng)"
+      ]
+    },
+    {
+      "trad": "A：你想買什麼水果？\nB：我想買西瓜和蘋果。\n問：B 想買什麼？",
+      "simp": "A：你想买什么水果？\nB：我想买西瓜和苹果。\n问：B 想买什么？",
+      "pinyin": "A: Nǐ xiǎng mǎi shénme shuǐguǒ?\nB: Wǒ xiǎng mǎi xīguā hàn píngguǒ.\nWèn: B xiǎng mǎi shénme?",
+      "ansTrad": "西瓜和蘋果 (xīguā, píngguǒ)",
+      "ansSimp": "西瓜和苹果 (xīguā, píngguǒ)",
+      "optsTrad": [
+        "西瓜和蘋果 (xīguā, píngguǒ)",
+        "麵包 (miànbāo)",
+        "包子 (bāozi)",
+        "米飯 (mǐfàn)"
+      ],
+      "optsSimp": [
+        "西瓜和苹果 (xīguā, píngguǒ)",
+        "面包 (miànbāo)",
+        "包子 (bāozi)",
+        "米饭 (mǐfàn)"
+      ]
+    },
+    {
+      "trad": "A：週末你做什麼？\nB：我去看爺爺奶奶。\n問：週末 B 去看誰？",
+      "simp": "A：周末你做什么？\nB：我去看爷爷奶奶。\n问：周末 B 去看谁？",
+      "pinyin": "A: Zhōumò nǐ zuò shénme?\nB: Wǒ qù kàn yéye nǎinai.\nWèn: Zhōumò B qù kàn shéi?",
+      "ansTrad": "爺爺奶奶 (yéye nǎinai)",
+      "ansSimp": "爷爷奶奶 (yéye nǎinai)",
+      "optsTrad": [
+        "爺爺奶奶 (yéye nǎinai)",
+        "同學 (tóngxué)",
+        "醫生 (yīshēng)",
+        "老師 (lǎoshī)"
+      ],
+      "optsSimp": [
+        "爷爷奶奶 (yéye nǎinai)",
+        "同学 (tóngxué)",
+        "医生 (yīshēng)",
+        "老师 (lǎoshī)"
+      ]
+    },
+    {
+      "trad": "A：你學中文幾年了？\nB：學了半年了。\n問：B 學中文幾年了？",
+      "simp": "A：你学中文几年了？\nB：学了半年了。\n问：B 学中文几年了？",
+      "pinyin": "A: Nǐ xué Zhōngwén jǐ nián le?\nB: Xué le bànnián le.\nWèn: B xué Zhōngwén jǐ nián le?",
+      "ansTrad": "半年 (bànnián)",
+      "ansSimp": "半年 (bànnián)",
+      "optsTrad": [
+        "半年 (bànnián)",
+        "兩年 (liǎng nián)",
+        "一個月 (yígè yuè)",
+        "三天 (sān tiān)"
+      ],
+      "optsSimp": [
+        "半年 (bànnián)",
+        "两年 (liǎng nián)",
+        "一个月 (yígè yuè)",
+        "三天 (sān tiān)"
+      ]
+    },
+    {
+      "trad": "A：明天會冷嗎？\nB：會，要多穿衣服。\n問：明天要做什麼？",
+      "simp": "A：明天会冷吗？\nB：会，要多穿衣服。\n问：明天要做什么？",
+      "pinyin": "A: Míngtiān huì lěng ma?\nB: Huì, yào duō chuān yīfú.\nWèn: Míngtiān yào zuò shénme?",
+      "ansTrad": "多穿衣服 (duō chuān yīfú)",
+      "ansSimp": "多穿衣服 (duō chuān yīfu)",
+      "optsTrad": [
+        "多穿衣服 (duō chuān yīfú)",
+        "去游泳 (qù yóuyǒng)",
+        "吃西瓜 (chī xīguā)",
+        "買電腦 (mǎi diànnǎo)"
+      ],
+      "optsSimp": [
+        "多穿衣服 (duō chuān yīfu)",
+        "去游泳 (qù yóuyǒng)",
+        "吃西瓜 (chī xīguā)",
+        "买电脑 (mǎi diànnǎo)"
+      ]
+    },
+    {
+      "trad": "A：這家飯店的菜好吃嗎？\nB：很好吃，也不貴。\n問：這家飯店怎麼樣？",
+      "simp": "A：这家饭店的菜好吃吗？\nB：很好吃，也不贵。\n问：这家饭店怎么样？",
+      "pinyin": "A: Zhè jiā fàndiàn de cài hǎochī ma?\nB: Hěn hǎochī, yě bú guì.\nWèn: Zhè jiā fàndiàn zěnmeyàng?",
+      "ansTrad": "好吃不貴 (hǎochī bú guì)",
+      "ansSimp": "好吃不贵 (hǎochī bú guì)",
+      "optsTrad": [
+        "好吃不貴 (hǎochī bú guì)",
+        "太貴了 (tài guì le)",
+        "不好吃 (bù hǎochī)",
+        "很遠 (hěn yuǎn)"
+      ],
+      "optsSimp": [
+        "好吃不贵 (hǎochī bú guì)",
+        "太贵了 (tài guì le)",
+        "不好吃 (bù hǎochī)",
+        "很远 (hěn yuǎn)"
+      ]
+    },
+    {
+      "trad": "A：火車站離這裡遠嗎？\nB：不遠，走路十分鐘。\n問：走路要幾分鐘？",
+      "simp": "A：火车站离这里远吗？\nB：不远，走路十分钟。\n问：走路要几分钟？",
+      "pinyin": "A: Huǒchēzhàn lí zhèlǐ yuǎn ma?\nB: Bù yuǎn, zǒulù shí fēnzhōng.\nWèn: Zǒulù yào jǐ fēnzhōng?",
+      "ansTrad": "十分鐘 (shí fēnzhōng)",
+      "ansSimp": "十分钟 (shí fēnzhōng)",
+      "optsTrad": [
+        "十分鐘 (shí fēnzhōng)",
+        "一小時 (yì xiǎoshí)",
+        "五分鐘 (wǔ fēnzhōng)",
+        "三十分鐘 (sānshí fēnzhōng)"
+      ],
+      "optsSimp": [
+        "十分钟 (shí fēnzhōng)",
+        "一小时 (yì xiǎoshí)",
+        "五分钟 (wǔ fēnzhōng)",
+        "三十分钟 (sānshí fēnzhōng)"
+      ]
+    },
+    {
+      "trad": "A：你妹妹在做什麼？\nB：她在房間聽音樂。\n問：妹妹在做什麼？",
+      "simp": "A：你妹妹在做什么？\nB：她在房间听音乐。\n问：妹妹在做什么？",
+      "pinyin": "A: Nǐ mèimei zài zuò shénme?\nB: Tā zài fángjiān tīng yīnyuè.\nWèn: Mèimei zài zuò shénme?",
+      "ansTrad": "聽音樂 (tīng yīnyuè)",
+      "ansSimp": "听音乐 (tīng yīnyuè)",
+      "optsTrad": [
+        "聽音樂 (tīng yīnyuè)",
+        "看電視 (kàn diànshì)",
+        "寫漢字 (xiě Hànzì)",
+        "做飯 (zuòfàn)"
+      ],
+      "optsSimp": [
+        "听音乐 (tīng yīnyuè)",
+        "看电视 (kàn diànshì)",
+        "写汉字 (xiě Hànzì)",
+        "做饭 (zuòfàn)"
+      ]
+    },
+    {
+      "trad": "A：你幾點起床？\nB：我每天六點半起床。\n問：B 幾點起床？",
+      "simp": "A：你几点起床？\nB：我每天六点半起床。\n问：B 几点起床？",
+      "pinyin": "A: Nǐ jǐ diǎn qǐchuáng?\nB: Wǒ měitiān liù diǎn bàn qǐchuáng.\nWèn: B jǐ diǎn qǐchuáng?",
+      "ansTrad": "六點半 (liù diǎn bàn)",
+      "ansSimp": "六点半 (liù diǎn bàn)",
+      "optsTrad": [
+        "六點半 (liù diǎn bàn)",
+        "七點 (qī diǎn)",
+        "八點 (bā diǎn)",
+        "五點 (wǔ diǎn)"
+      ],
+      "optsSimp": [
+        "六点半 (liù diǎn bàn)",
+        "七点 (qī diǎn)",
+        "八点 (bā diǎn)",
+        "五点 (wǔ diǎn)"
+      ]
+    },
+    {
+      "trad": "A：桌上有什麼？\nB：有一台電腦和一杯水。\n問：桌上有什麼？",
+      "simp": "A：桌上有什么？\nB：有一台电脑和一杯水。\n问：桌上有什么？",
+      "pinyin": "A: Zhuō shàng yǒu shénme?\nB: Yǒu yì tái diànnǎo hàn yì bēi shuǐ.\nWèn: Zhuō shàng yǒu shénme?",
+      "ansTrad": "電腦和水 (diànnǎo, shuǐ)",
+      "ansSimp": "电脑和水 (diànnǎo, shuǐ)",
+      "optsTrad": [
+        "電腦和水 (diànnǎo, shuǐ)",
+        "書和茶 (shū, chá)",
+        "手機 (shǒujī)",
+        "小貓 (xiǎomāo)"
+      ],
+      "optsSimp": [
+        "电脑和水 (diànnǎo, shuǐ)",
+        "书和茶 (shū, chá)",
+        "手机 (shǒujī)",
+        "小猫 (xiǎomāo)"
+      ]
+    },
+    {
+      "trad": "A：你是哪國人？\nB：我是越南人。\n問：B 是哪國人？",
+      "simp": "A：你是哪国人？\nB：我是越南人。\n问：B 是哪国人？",
+      "pinyin": "A: Nǐ shì nǎ guó rén?\nB: Wǒ shì Yuènán rén.\nWèn: B shì nǎ guó rén?",
+      "ansTrad": "越南人 (Yuènán rén)",
+      "ansSimp": "越南人 (Yuènán rén)",
+      "optsTrad": [
+        "越南人 (Yuènán rén)",
+        "中國人 (Zhōngguó rén)",
+        "日本人 (Rìběn rén)",
+        "美國人 (Měiguó rén)"
+      ],
+      "optsSimp": [
+        "越南人 (Yuènán rén)",
+        "中国人 (Zhōngguó rén)",
+        "日本人 (Rìběn rén)",
+        "美国人 (Měiguó rén)"
+      ]
+    },
+    {
+      "trad": "A：你最喜歡藍色還是紅色？\nB：我最喜歡藍色。\n問：B 喜歡什麼色？",
+      "simp": "A：你最喜欢蓝色还是红色？\nB：我最喜欢蓝色。\n问：B 喜欢什么色？",
+      "pinyin": "A: Nǐ zuì xǐhuān lánsè háishì hóngsè?\nB: Wǒ zuì xǐhuān lánsè.\nWèn: B xǐhuān shénme sè?",
+      "ansTrad": "藍色 (lánsè)",
+      "ansSimp": "蓝色 (lánsè)",
+      "optsTrad": [
+        "藍色 (lánsè)",
+        "紅色 (hóngsè)",
+        "白色 (báisè)",
+        "黑色 (hēisè)"
+      ],
+      "optsSimp": [
+        "蓝色 (lánsè)",
+        "红色 (hóngsè)",
+        "白色 (báisè)",
+        "黑色 (hēisè)"
+      ]
+    },
+    {
+      "trad": "A：你的生日是幾月幾號？\nB：五月十號。\n問：B 的生日是哪天？",
+      "simp": "A：你的生日是几月几号？\nB：五月十号。\n问：B 的生日是哪天？",
+      "pinyin": "A: Nǐ de shēngrì shì jǐ yuè jǐ hào?\nB: Wǔ yuè shí hào.\nWèn: B de shēngrì shì nǎ tiān?",
+      "ansTrad": "五月十號 (wǔ yuè shí hào)",
+      "ansSimp": "五月十号 (wǔ yuè shí hào)",
+      "optsTrad": [
+        "五月十號 (wǔ yuè shí hào)",
+        "十月五號 (shí yuè wǔ hào)",
+        "五月一號 (wǔ yuè yī hào)",
+        "六月十號 (liù yuè shí hào)"
+      ],
+      "optsSimp": [
+        "五月十号 (wǔ yuè shí hào)",
+        "十月五号 (shí yuè wǔ hào)",
+        "五月一号 (wǔ yuè yī hào)",
+        "六月十号 (liù yuè shí hào)"
+      ]
+    },
+    {
+      "trad": "A：你會做中國菜嗎？\nB：會，我會做牛肉麵。\n問：B 會做什麼菜？",
+      "simp": "A：你会做中国菜吗？\nB：会，我会做牛肉面。\n问：B 会做什么菜？",
+      "pinyin": "A: Nǐ huì zuò Zhōngguó cài ma?\nB: Huì, wǒ huì zuò niúròumiàn.\nWèn: B huì zuò shénme cài?",
+      "ansTrad": "牛肉麵 (niúròumiàn)",
+      "ansSimp": "牛肉面 (niúròumiàn)",
+      "optsTrad": [
+        "牛肉麵 (niúròumiàn)",
+        "餃子 (jiǎozi)",
+        "麵包 (miànbāo)",
+        "咖啡 (kāfēi)"
+      ],
+      "optsSimp": [
+        "牛肉面 (niúròumiàn)",
+        "饺子 (jiǎozi)",
+        "面包 (miànbāo)",
+        "咖啡 (kāfēi)"
+      ]
+    },
+    {
+      "trad": "A：你哥哥今年幾歲？\nB：他今年二十五歲。\n問：哥哥幾歲？",
+      "simp": "A：你哥哥今年几岁？\nB：他今年二十五岁。\n问：哥哥几岁？",
+      "pinyin": "A: Nǐ gēge jīnnián jǐ suì?\nB: Tā jīnnián èrshíwǔ suì.\nWèn: Gēge jǐ suì?",
+      "ansTrad": "二十五歲 (èrshíwǔ suì)",
+      "ansSimp": "二十五岁 (èrshíwǔ suì)",
+      "optsTrad": [
+        "二十五歲 (èrshíwǔ suì)",
+        "十五歲 (shíwǔ suì)",
+        "二十歲 (èrshí suì)",
+        "三十歲 (sānshí suì)"
+      ],
+      "optsSimp": [
+        "二十五岁 (èrshíwǔ suì)",
+        "十五岁 (shíwǔ suì)",
+        "二十岁 (èrshí suì)",
+        "三十岁 (sānshí suì)"
+      ]
+    },
+    {
+      "trad": "A：你去買什麼了？\nB：我買了一本中文書。\n問：B 買了什麼？",
+      "simp": "A：你去买什么了？\nB：我买了一本中文书。\n问：B 买了什么？",
+      "pinyin": "A: Nǐ qù mǎi shénme le?\nB: Wǒ mǎi le yì běn Zhōngwén shū.\nWèn: B mǎi le shénme?",
+      "ansTrad": "中文書 (Zhōngwén shū)",
+      "ansSimp": "中文书 (Zhōngwén shū)",
+      "optsTrad": [
+        "中文書 (Zhōngwén shū)",
+        "衣服 (yīfú)",
+        "手機 (shǒujī)",
+        "水果 (shuǐguǒ)"
+      ],
+      "optsSimp": [
+        "中文书 (Zhōngwén shū)",
+        "衣服 (yīfu)",
+        "手机 (shǒujī)",
+        "水果 (shuǐguǒ)"
+      ]
+    },
+    {
+      "trad": "A：你下午有課嗎？\nB：沒有，下午我有時間。\n問：B 下午有課嗎？",
+      "simp": "A：你下午有课吗？\nB：没有，下午我有时间。\n问：B 下午有课吗？",
+      "pinyin": "A: Nǐ xiàwǔ yǒu kè ma?\nB: Méiyǒu, xiàwǔ wǒ yǒu shíjiān.\nWèn: B xiàwǔ yǒu kè ma?",
+      "ansTrad": "沒有課 (méiyǒu kè)",
+      "ansSimp": "没有课 (méiyǒu kè)",
+      "optsTrad": [
+        "沒有課 (méiyǒu kè)",
+        "有三課 (yǒu sān kè)",
+        "很忙 (hěn máng)",
+        "去上班 (qù shàngbān)"
+      ],
+      "optsSimp": [
+        "没有课 (méiyǒu kè)",
+        "有三课 (yǒu sān kè)",
+        "很忙 (hěn máng)",
+        "去上班 (qù shàngbān)"
+      ]
+    },
+    {
+      "trad": "A：這件衣服太大了！\nB：那我換小一點的。\n問：這件衣服怎麼了？",
+      "simp": "A：这件衣服太大了！\nB：那我换小一点的。\n问：这件衣服怎么了？",
+      "pinyin": "A: Zhè jiàn yīfú tài dà le!\nB: Nà wǒ huàn xiǎo yìdiǎn de.\nWèn: Zhè jiàn yīfú zěnme le?",
+      "ansTrad": "太大了 (tài dà le)",
+      "ansSimp": "太大了 (tài dà le)",
+      "optsTrad": [
+        "太大了 (tài dà le)",
+        "太小了 (tài xiǎo le)",
+        "太貴了 (tài guì le)",
+        "太舊了 (tài jiù le)"
+      ],
+      "optsSimp": [
+        "太大了 (tài dà le)",
+        "太小了 (tài xiǎo le)",
+        "太贵了 (tài guì le)",
+        "太旧了 (tài jiù le)"
+      ]
+    },
+    {
+      "trad": "A：你每天幾點吃午飯？\nB：中午十二點。\n問：B 幾點吃午飯？",
+      "simp": "A：你每天几点吃午饭？\nB：中午十二点。\n问：B 几点吃午饭？",
+      "pinyin": "A: Nǐ měitiān jǐ diǎn chī wǔfàn?\nB: Zhōngwǔ shí'èr diǎn.\nWèn: B jǐ diǎn chī wǔfàn?",
+      "ansTrad": "十二點 (shí'èr diǎn)",
+      "ansSimp": "十二点 (shí'èr diǎn)",
+      "optsTrad": [
+        "十二點 (shí'èr diǎn)",
+        "十一點 (shíyī diǎn)",
+        "一點 (yì diǎn)",
+        "兩點 (liǎng diǎn)"
+      ],
+      "optsSimp": [
+        "十二点 (shí'èr diǎn)",
+        "十一点 (shíyī diǎn)",
+        "一点 (yì diǎn)",
+        "两点 (liǎng diǎn)"
+      ]
+    },
+    {
+      "trad": "A：誰在打電話？\nB：是媽媽打來的。\n問：誰打電話來？",
+      "simp": "A：谁在打电话？\nB：是妈妈打来的。\n问：谁打电话来？",
+      "pinyin": "A: Shéi zài dǎ diànhuà?\nB: Shì māma dǎlái de.\nWèn: Shéi dǎ diànhuà lái?",
+      "ansTrad": "媽媽 (māma)",
+      "ansSimp": "妈妈 (māma)",
+      "optsTrad": [
+        "媽媽 (māma)",
+        "爸爸 (bàba)",
+        "朋友 (péngyou)",
+        "老師 (lǎoshī)"
+      ],
+      "optsSimp": [
+        "妈妈 (māma)",
+        "爸爸 (bàba)",
+        "朋友 (péngyou)",
+        "老师 (lǎoshī)"
+      ]
+    },
+    {
+      "trad": "A：你喜歡運動嗎？\nB：喜歡，我愛游泳。\n問：B 喜歡什麼運動？",
+      "simp": "A：你喜欢运动吗？\nB：喜欢，我爱游泳。\n问：B 喜欢什么运动？",
+      "pinyin": "A: Nǐ xǐhuān yùndòng ma?\nB: Xǐhuān, wǒ ài yóuyǒng.\nWèn: B xǐhuān shénme yùndòng?",
+      "ansTrad": "游泳 (yóuyǒng)",
+      "ansSimp": "游泳 (yóuyǒng)",
+      "optsTrad": [
+        "游泳 (yóuyǒng)",
+        "跑步 (pǎobù)",
+        "跳舞 (tiàowǔ)",
+        "睡覺 (shuìjiào)"
+      ],
+      "optsSimp": [
+        "游泳 (yóuyǒng)",
+        "跑步 (pǎobù)",
+        "跳舞 (tiàowǔ)",
+        "睡觉 (shuìjiào)"
+      ]
+    },
+    {
+      "trad": "A：這裡可以喝茶嗎？\nB：對不起，這裡不能喝。\n問：這裡能喝茶嗎？",
+      "simp": "A：这里可以喝茶吗？\nB：对不起，这里不能喝。\n问：这里能喝茶吗？",
+      "pinyin": "A: Zhèlǐ kěyǐ hē chá ma?\nB: Duìbuqǐ, zhèlǐ bù néng hē.\nWèn: Zhèlǐ néng hē chá ma?",
+      "ansTrad": "不能 (bù néng)",
+      "ansSimp": "不能 (bù néng)",
+      "optsTrad": [
+        "不能 (bù néng)",
+        "可以 (kěyǐ)",
+        "要錢 (yào qián)",
+        "明天可以 (míngtiān kěyǐ)"
+      ],
+      "optsSimp": [
+        "不能 (bù néng)",
+        "可以 (kěyǐ)",
+        "要钱 (yào qián)",
+        "明天可以 (míngtiān kěyǐ)"
+      ]
+    },
+    {
+      "trad": "A：你住在哪裡？\nB：我住在學校旁邊。\n問：B 住在哪裡？",
+      "simp": "A：你住在哪里？\nB：我住在学校旁边。\n问：B 住在哪里？",
+      "pinyin": "A: Nǐ zhù zài nǎlǐ?\nB: Wǒ zhù zài xuéxiào pángbiān.\nWèn: B zhù zài nǎlǐ?",
+      "ansTrad": "學校旁邊 (xuéxiào pángbiān)",
+      "ansSimp": "学校旁边 (xuéxiào pángbiān)",
+      "optsTrad": [
+        "學校旁邊 (xuéxiào pángbiān)",
+        "飯店 (fàndiàn)",
+        "公司 (gōngsī)",
+        "公園旁 (gōngyuán páng)"
+      ],
+      "optsSimp": [
+        "学校旁边 (xuéxiào pángbiān)",
+        "饭店 (fàndiàn)",
+        "公司 (gōngsī)",
+        "公园旁 (gōngyuán páng)"
+      ]
+    },
+    {
+      "trad": "A：昨天你睡得好嗎？\nB：很好，睡了八小時。\n問：B 睡了幾小時？",
+      "simp": "A：昨天你睡得好吗？\nB：很好，睡了八小时。\n问：B 睡了几小时？",
+      "pinyin": "A: Zuótiān nǐ shuì de hǎo ma?\nB: Hěn hǎo, shuìle bā xiǎoshí.\nWèn: B shuìle jǐ xiǎoshí?",
+      "ansTrad": "八小時 (bā xiǎoshí)",
+      "ansSimp": "八小时 (bā xiǎoshí)",
+      "optsTrad": [
+        "八小時 (bā xiǎoshí)",
+        "五小時 (wǔ xiǎoshí)",
+        "十小時 (shí xiǎoshí)",
+        "沒睡 (méi shuì)"
+      ],
+      "optsSimp": [
+        "八小时 (bā xiǎoshí)",
+        "五小时 (wǔ xiǎoshí)",
+        "十小时 (shí xiǎoshí)",
+        "没睡 (méi shuì)"
+      ]
+    },
+    {
+      "trad": "A：你怎麼去機場？\nB：我坐計程車去。\n問：B 坐什麼去機場？",
+      "simp": "A：你怎么去机场？\nB：我坐计程车去。\n问：B 坐什么去机场？",
+      "pinyin": "A: Nǐ zěnme qù jīchǎng?\nB: Wǒ zuò jìchéngchē qù.\nWèn: B zuò shénme qù jīchǎng?",
+      "ansTrad": "計程車 (jìchéngchē)",
+      "ansSimp": "计程车 (jìchéngchē)",
+      "optsTrad": [
+        "計程車 (jìchéngchē)",
+        "火車 (huǒchē)",
+        "高鐵 (gāotiě)",
+        "走路 (zǒulù)"
+      ],
+      "optsSimp": [
+        "计程车 (jìchéngchē)",
+        "火车 (huǒchē)",
+        "高铁 (gāotiě)",
+        "走路 (zǒulù)"
+      ]
+    },
+    {
+      "trad": "A：你的漢字寫好了嗎？\nB：寫好了，已經寫好了。\n問：B 寫好漢字了嗎？",
+      "simp": "A：你的汉字写好了吗？\nB：写好了，已经写好了。\n问：B 写好汉字了吗？",
+      "pinyin": "A: Nǐ de Hànzì xiě hǎo le ma?\nB: Xiě hǎo le, yǐjīng xiě hǎo le.\nWèn: B xiě hǎo Hànzì le ma?",
+      "ansTrad": "寫好了 (xiě hǎo le)",
+      "ansSimp": "写好了 (xiě hǎo le)",
+      "optsTrad": [
+        "寫好了 (xiě hǎo le)",
+        "還沒寫 (hái méi xiě)",
+        "不會寫 (bú huì xiě)",
+        "明天寫 (míngtiān xiě)"
+      ],
+      "optsSimp": [
+        "写好了 (xiě hǎo le)",
+        "还没写 (hái méi xiě)",
+        "不会写 (bú huì xiě)",
+        "明天写 (míngtiān xiě)"
+      ]
+    },
+    {
+      "trad": "A：明天我生日，請大家吃飯！\nB：祝你生日快樂！\n問：明天誰生日？",
+      "simp": "A：明天我生日，请大家吃饭！\nB：祝你生日快乐！\n问：明天谁生日？",
+      "pinyin": "A: Míngtiān wǒ shēngrì, qǐng dàjiā chīfàn!\nB: Zhù nǐ shēngrì kuàilè!\nWèn: Míngtiān shéi shēngrì?",
+      "ansTrad": "A 的生日 (A de shēngrì)",
+      "ansSimp": "A 的生日 (A de shēngrì)",
+      "optsTrad": [
+        "A 的生日 (A de shēngrì)",
+        "B 的生日 (B de shēngrì)",
+        "老師生日 (lǎoshī shēngrì)",
+        "昨天 (zuótiān)"
+      ],
+      "optsSimp": [
+        "A 的生日 (A de shēngrì)",
+        "B 的生日 (B de shēngrì)",
+        "老师生日 (lǎoshī shēngrì)",
+        "昨天 (zuótiān)"
+      ]
+    },
+    {
+      "trad": "A：喂，你在做什麼？\nB：我在家看電視。\n問：B 在做什麼？",
+      "simp": "A：喂，你在做什么？\nB：我在家看电视。\n问：B 在做什么？",
+      "pinyin": "A: Wéi, nǐ zài zuò shénme?\nB: Wǒ zài jiā kàn diànshì.\nWèn: B zài zuò shénme?",
+      "ansTrad": "看電視 (kàn diànshì)",
+      "ansSimp": "看电视 (kàn diànshì)",
+      "optsTrad": [
+        "看電視 (kàn diànshì)",
+        "買東西 (mǎi dōngxi)",
+        "睡覺 (shuìjiào)",
+        "上班 (shàngbān)"
+      ],
+      "optsSimp": [
+        "看电视 (kàn diànshì)",
+        "买东西 (mǎi dōngxi)",
+        "睡觉 (shuìjiào)",
+        "上班 (shàngbān)"
+      ]
+    },
+    {
+      "trad": "A：你去哪兒了？\nB：我去銀行換錢了。\n問：B 今天去哪裡？",
+      "simp": "A：你去哪儿了？\nB：我去银行换钱了。\n问：B 今天去哪里？",
+      "pinyin": "A: Nǐ qù nǎr le?\nB: Wǒ qù yínháng huànqián le.\nWèn: B jīntiān qù nǎlǐ?",
+      "ansTrad": "銀行 (yínháng)",
+      "ansSimp": "银行 (yínháng)",
+      "optsTrad": [
+        "銀行 (yínháng)",
+        "醫院 (yīyuàn)",
+        "學校 (xuéxiào)",
+        "公園 (gōngyuán)"
+      ],
+      "optsSimp": [
+        "银行 (yínháng)",
+        "医院 (yīyuàn)",
+        "学校 (xuéxiào)",
+        "公园 (gōngyuán)"
+      ]
+    },
+    {
+      "trad": "A：請問，電影票多少錢？\nB：一個五十塊。\n問：兩個電影票多少錢？",
+      "simp": "A：请问，电影票多少钱？\nB：一个五十块。\n问：两个电影票多少钱？",
+      "pinyin": "A: Qǐngwèn, diànyǐngpiào duōshǎo qián?\nB: Yígè wǔshí kuài.\nWèn: Liǎng gè diànyǐngpiào duōshǎo qián?",
+      "ansTrad": "一百塊 (yìbǎi kuài)",
+      "ansSimp": "一百块 (yìbǎi kuài)",
+      "optsTrad": [
+        "一百塊 (yìbǎi kuài)",
+        "五十塊 (wǔshí kuài)",
+        "二十五塊 (èrshíwǔ kuài)",
+        "兩百塊 (liǎngbǎi kuài)"
+      ],
+      "optsSimp": [
+        "一百块 (yìbǎi kuài)",
+        "五十块 (wǔshí kuài)",
+        "二十五块 (èrshíwǔ kuài)",
+        "两百块 (liǎngbǎi kuài)"
+      ]
+    },
+    {
+      "trad": "A：你會開車嗎？\nB：不會，我坐火車上班。\n問：B 會開車嗎？",
+      "simp": "A：你会开车吗？\nB：不会，我坐火车上班。\n问：B 会开车吗？",
+      "pinyin": "A: Nǐ huì kāichē ma?\nB: Bú huì, wǒ zuò huǒchē shàngbān.\nWèn: B huì kāichē ma?",
+      "ansTrad": "不會 (bú huì)",
+      "ansSimp": "不会 (bú huì)",
+      "optsTrad": [
+        "不會 (bú huì)",
+        "很會 (hěn huì)",
+        "每天開 (měitiān kāi)",
+        "有新車 (yǒu xīnchē)"
+      ],
+      "optsSimp": [
+        "不会 (bú huì)",
+        "很会 (hěn huì)",
+        "每天开 (měitiān kāi)",
+        "有新车 (yǒu xīnchē)"
+      ]
+    },
+    {
+      "trad": "A：今天幾月幾號？\nB：十月一號，我生日！\n問：今天幾號？",
+      "simp": "A：今天几月几号？\nB：十月一号，我生日！\n问：今天几号？",
+      "pinyin": "A: Jīntiān jǐ yuè jǐ hào?\nB: Shí yuè yī hào, wǒ shēngrì!\nWèn: Jīntiān jǐ hào?",
+      "ansTrad": "十月一號 (shí yuè yī hào)",
+      "ansSimp": "十月一号 (shí yuè yī hào)",
+      "optsTrad": [
+        "十月一號 (shí yuè yī hào)",
+        "一月十號 (yī yuè shí hào)",
+        "五月一號 (wǔ yuè yī hào)",
+        "十月十號 (shí yuè shí hào)"
+      ],
+      "optsSimp": [
+        "十月一号 (shí yuè yī hào)",
+        "一月十号 (yī yuè shí hào)",
+        "五月一号 (wǔ yuè yī hào)",
+        "十月十号 (shí yuè shí hào)"
+      ]
+    },
+    {
+      "trad": "A：這杯咖啡是你的嗎？\nB：不是，我喝的是茶。\n問：B 喝的是什麼？",
+      "simp": "A：这杯咖啡是你的吗？\nB：不是，我喝的是茶。\n问：B 喝的是什么？",
+      "pinyin": "A: Zhè bēi kāfēi shì nǐ de ma?\nB: Búshì, wǒ hē de shì chá.\nWèn: B hē de shì shénme?",
+      "ansTrad": "茶 (chá)",
+      "ansSimp": "茶 (chá)",
+      "optsTrad": [
+        "茶 (chá)",
+        "咖啡 (kāfēi)",
+        "牛奶 (niúnǎi)",
+        "奶茶 (nǎichá)"
+      ],
+      "optsSimp": [
+        "茶 (chá)",
+        "咖啡 (kāfēi)",
+        "牛奶 (niúnǎi)",
+        "奶茶 (nǎichá)"
+      ]
+    },
+    {
+      "trad": "A：你姐姐有孩子嗎？\nB：有，她有一個兒子。\n問：姐姐有幾個孩子？",
+      "simp": "A：你姐姐有孩子吗？\nB：有，她有一个儿子。\n问：姐姐有几个孩子？",
+      "pinyin": "A: Nǐ jiějie yǒu háizi ma?\nB: Yǒu, tā yǒu yígè érzi.\nWèn: Jiějie yǒu jǐ gè háizi?",
+      "ansTrad": "一個兒子 (yígè érzi)",
+      "ansSimp": "一个儿子 (yígè érzi)",
+      "optsTrad": [
+        "一個兒子 (yígè érzi)",
+        "兩個女兒 (liǎng gè nǚ'ér)",
+        "沒有孩子 (méiyǒu háizi)",
+        "三個 (sān gè)"
+      ],
+      "optsSimp": [
+        "一个儿子 (yígè érzi)",
+        "两个女儿 (liǎng gè nǚ'ér)",
+        "没有孩子 (méiyǒu háizi)",
+        "三个 (sān gè)"
+      ]
+    },
+    {
+      "trad": "A：我們坐車還是走路？\nB：走路吧，天氣很涼快。\n問：B 想怎麼去？",
+      "simp": "A：我们坐车还是走路？\nB：走路吧，天气很凉快。\n问：B 想怎么去？",
+      "pinyin": "A: Wǒmen zuòchē háishì zǒulù?\nB: Zǒulù ba, tiānqì hěn liángkuai.\nWèn: B xiǎng zěnme qù?",
+      "ansTrad": "走路 (zǒulù)",
+      "ansSimp": "走路 (zǒulù)",
+      "optsTrad": [
+        "走路 (zǒulù)",
+        "坐車 (zuòchē)",
+        "坐飛機 (zuò fēijī)",
+        "坐火車 (zuò huǒchē)"
+      ],
+      "optsSimp": [
+        "走路 (zǒulù)",
+        "坐车 (zuòchē)",
+        "坐飞机 (zuò fēijī)",
+        "坐火车 (zuò huǒchē)"
+      ]
+    },
+    {
+      "trad": "A：你的新手機多少錢？\nB：三千塊，非常好用。\n問：新手機怎麼樣？",
+      "simp": "A：你的新手机多少钱？\nB：三千块，非常好用。\n问：新手机怎么样？",
+      "pinyin": "A: Nǐ de xīn shǒujī duōshǎo qián?\nB: Sānqiān kuài, fēicháng hǎoyòng.\nWèn: Xīn shǒujī zěnmeyàng?",
+      "ansTrad": "非常好用 (fēicháng hǎoyòng)",
+      "ansSimp": "非常好用 (fēicháng hǎoyòng)",
+      "optsTrad": [
+        "非常好用 (fēicháng hǎoyòng)",
+        "太貴了 (tài guì le)",
+        "很舊 (hěn jiù)",
+        "太小 (tài xiǎo)"
+      ],
+      "optsSimp": [
+        "非常好用 (fēicháng hǎoyòng)",
+        "太贵了 (tài guì le)",
+        "很旧 (hěn jiù)",
+        "太小 (tài xiǎo)"
+      ]
+    },
+    {
+      "trad": "A：你昨天看書看到幾點？\nB：看到晚上十一點。\n問：B 昨晚看書到幾點？",
+      "simp": "A：你昨天看书看到几点？\nB：看到晚上十一点。\n问：B 昨晚看书到几点？",
+      "pinyin": "A: Nǐ zuótiān kànshū kàn dào jǐ diǎn?\nB: Kàn dào wǎnshang shíyī diǎn.\nWèn: B zuówǎn kànshū dào jǐ diǎn?",
+      "ansTrad": "十一點 (shíyī diǎn)",
+      "ansSimp": "十一点 (shíyī diǎn)",
+      "optsTrad": [
+        "十一點 (shíyī diǎn)",
+        "九點 (jiǔ diǎn)",
+        "八點 (bā diǎn)",
+        "十二點 (shí'èr diǎn)"
+      ],
+      "optsSimp": [
+        "十一点 (shíyī diǎn)",
+        "九点 (jiǔ diǎn)",
+        "八点 (bā diǎn)",
+        "十二点 (shí'èr diǎn)"
+      ]
+    },
+    {
+      "trad": "A：你喜歡下雨天嗎？\nB：不喜歡，下雨太冷了。\n問：B 為什麼不喜歡下雨？",
+      "simp": "A：你喜欢下雨天吗？\nB：不喜欢，下雨太冷了。\n问：B 为什么不喜欢下雨？",
+      "pinyin": "A: Nǐ xǐhuān xiàyǔ tiān ma?\nB: Bù xǐhuān, xiàyǔ tài lěng le.\nWèn: B wèishénme bù xǐhuān xiàyǔ?",
+      "ansTrad": "太冷了 (tài lěng le)",
+      "ansSimp": "太冷了 (tài lěng le)",
+      "optsTrad": [
+        "太冷了 (tài lěng le)",
+        "太熱了 (tài rè le)",
+        "太遠了 (tài yuǎn le)",
+        "沒有風 (méiyǒu fēng)"
+      ],
+      "optsSimp": [
+        "太冷了 (tài lěng le)",
+        "太热了 (tài rè le)",
+        "太远了 (tài yuǎn le)",
+        "没有风 (méiyǒu fēng)"
+      ]
+    },
+    {
+      "trad": "A：請問，洗手間在哪裡？\nB：在前面左邊。\n問：洗手間在哪裡？",
+      "simp": "A：请问，洗手间在哪里？\nB：在前面左边。\n问：洗手间在哪里？",
+      "pinyin": "A: Qǐngwèn, xǐshǒujiān zài nǎlǐ?\nB: Zài qiánmiàn zuǒbiān.\nWèn: Xǐshǒujiān zài nǎlǐ?",
+      "ansTrad": "前面左邊 (qiánmiàn zuǒbiān)",
+      "ansSimp": "前面左边 (qiánmiàn zuǒbiān)",
+      "optsTrad": [
+        "前面左邊 (qiánmiàn zuǒbiān)",
+        "後面右邊 (hòumiàn yòubiān)",
+        "裡面 (lǐmiàn)",
+        "外面 (wàimiàn)"
+      ],
+      "optsSimp": [
+        "前面左边 (qiánmiàn zuǒbiān)",
+        "后面右边 (hòumiàn yòubiān)",
+        "里面 (lǐmiàn)",
+        "外面 (wàimiàn)"
+      ]
+    },
+    {
+      "trad": "A：你弟弟在做什麼？\nB：他在公園裡和小狗玩。\n問：弟弟和誰玩？",
+      "simp": "A：你弟弟在做什么？\nB：他在公园里和小狗玩。\n问：弟弟和谁玩？",
+      "pinyin": "A: Nǐ dìdi zài zuò shénme?\nB: Tā zài gōngyuán lǐ hàn xiǎogǒu wán.\nWèn: Dìdi hàn shéi wán?",
+      "ansTrad": "小狗 (xiǎogǒu)",
+      "ansSimp": "小狗 (xiǎogǒu)",
+      "optsTrad": [
+        "小狗 (xiǎogǒu)",
+        "小貓 (xiǎomāo)",
+        "老師 (lǎoshī)",
+        "爸爸 (bàba)"
+      ],
+      "optsSimp": [
+        "小狗 (xiǎogǒu)",
+        "小猫 (xiǎomāo)",
+        "老师 (lǎoshī)",
+        "爸爸 (bàba)"
+      ]
+    },
+    {
+      "trad": "A：這個西瓜甜嗎？\nB：非常甜，也很好吃。\n問：這個西瓜怎麼樣？",
+      "simp": "A：这个西瓜甜吗？\nB：非常甜，也很好吃。\n问：这个西瓜怎么样？",
+      "pinyin": "A: Zhège xīguā tián ma?\nB: Fēicháng tián, yě hěn hǎochī.\nWèn: Zhège xīguā zěnmeyàng?",
+      "ansTrad": "非常甜 (fēicháng tián)",
+      "ansSimp": "非常甜 (fēicháng tián)",
+      "optsTrad": [
+        "非常甜 (fēicháng tián)",
+        "太貴了 (tài guì le)",
+        "太冷了 (tài lěng le)",
+        "不好吃 (bù hǎochī)"
+      ],
+      "optsSimp": [
+        "非常甜 (fēicháng tián)",
+        "太贵了 (tài guì le)",
+        "太冷了 (tài lěng le)",
+        "不好吃 (bù hǎochī)"
+      ]
+    },
+    {
+      "trad": "A：你明天幾點上班？\nB：早上八點半。\n問：B 幾點上班？",
+      "simp": "A：你明天几点上班？\nB：早上八点半。\n问：B 几点上班？",
+      "pinyin": "A: Nǐ míngtiān jǐ diǎn shàngbān?\nB: Zǎoshang bā diǎn bàn.\nWèn: B jǐ diǎn shàngbān?",
+      "ansTrad": "八點半 (bā diǎn bàn)",
+      "ansSimp": "八点半 (bā diǎn bàn)",
+      "optsTrad": [
+        "八點半 (bā diǎn bàn)",
+        "九點 (jiǔ diǎn)",
+        "七點 (qī diǎn)",
+        "十點 (shí diǎn)"
+      ],
+      "optsSimp": [
+        "八点半 (bā diǎn bàn)",
+        "九点 (jiǔ diǎn)",
+        "七点 (qī diǎn)",
+        "十点 (shí diǎn)"
+      ]
+    },
+    {
+      "trad": "A：請問，這裡賣水果嗎？\nB：賣，蘋果和西瓜都有。\n問：這裡賣什麼？",
+      "simp": "A：请问，这里卖水果吗？\nB：卖，苹果和西瓜都有。\n问：这里卖什么？",
+      "pinyin": "A: Qǐngwèn, zhèlǐ mài shuǐguǒ ma?\nB: Mài, píngguǒ hàn xīguā dōu yǒu.\nWèn: Zhèlǐ mài shénme?",
+      "ansTrad": "蘋果和西瓜 (píngguǒ, xīguā)",
+      "ansSimp": "苹果和西瓜 (píngguǒ, xīguā)",
+      "optsTrad": [
+        "蘋果和西瓜 (píngguǒ, xīguā)",
+        "電腦 (diànnǎo)",
+        "衣服 (yīfú)",
+        "手機 (shǒujī)"
+      ],
+      "optsSimp": [
+        "苹果和西瓜 (píngguǒ, xīguā)",
+        "电脑 (diànnǎo)",
+        "衣服 (yīfu)",
+        "手机 (shǒujī)"
+      ]
+    },
+    {
+      "trad": "A：你家離公司遠嗎？\nB：有點遠，要坐火車。\n問：B 怎麼去公司？",
+      "simp": "A：你家离公司远吗？\nB：有点远，要坐火车。\n问：B 怎么去公司？",
+      "pinyin": "A: Nǐ jiā lí gōngsī yuǎn ma?\nB: Yǒudiǎn yuǎn, yào zuò huǒchē.\nWèn: B zěnme qù gōngsī?",
+      "ansTrad": "坐火車 (zuò huǒchē)",
+      "ansSimp": "坐火车 (zuò huǒchē)",
+      "optsTrad": [
+        "坐火車 (zuò huǒchē)",
+        "走路 (zǒulù)",
+        "跑步 (pǎobù)",
+        "坐飛機 (zuò fēijī)"
+      ],
+      "optsSimp": [
+        "坐火车 (zuò huǒchē)",
+        "走路 (zǒulù)",
+        "跑步 (pǎobù)",
+        "坐飞机 (zuò fēijī)"
+      ]
+    },
+    {
+      "trad": "A：你買這件白衣服吧！\nB：好，白色很好看。\n問：B 買了什麼色？",
+      "simp": "A：你买这件白衣服吧！\nB：好，白色很好看。\n问：B 买了什么色？",
+      "pinyin": "A: Nǐ mǎi zhè jiàn bái yīfú ba!\nB: Hǎo, báisè hěn hǎokàn.\nWèn: B mǎi le shénme sè?",
+      "ansTrad": "白色 (báisè)",
+      "ansSimp": "白色 (báisè)",
+      "optsTrad": [
+        "白色 (báisè)",
+        "黑色 (hēisè)",
+        "紅色 (hóngsè)",
+        "黃色 (huángsè)"
+      ],
+      "optsSimp": [
+        "白色 (báisè)",
+        "黑色 (hēisè)",
+        "红色 (hóngsè)",
+        "黄色 (huángsè)"
+      ]
+    },
+    {
+      "trad": "A：教室裡有幾個學生？\nB：十五個女孩，十個男孩。\n問：教室裡有幾個人？",
+      "simp": "A：教室里有几个学生？\nB：十五个女孩，十个男孩。\n问：教室里有几个人？",
+      "pinyin": "A: Jiàoshì lǐ yǒu jǐ gè xuéshēng?\nB: Shíwǔ gè nǚhái, shí gè nánhái.\nWèn: Jiàoshì lǐ yǒu jǐ gè rén?",
+      "ansTrad": "二十五人 (èrshíwǔ rén)",
+      "ansSimp": "二十五人 (èrshíwǔ rén)",
+      "optsTrad": [
+        "二十五人 (èrshíwǔ rén)",
+        "十五人 (shíwǔ rén)",
+        "十人 (shí rén)",
+        "三十人 (sānshí rén)"
+      ],
+      "optsSimp": [
+        "二十五人 (èrshíwǔ rén)",
+        "十五人 (shíwǔ rén)",
+        "十人 (shí rén)",
+        "三十人 (sānshí rén)"
+      ]
+    },
+    {
+      "trad": "A：我們去吃餃子吧！\nB：太好了，我最愛餃子！\n問：B 喜歡吃餃子嗎？",
+      "simp": "A：我们去吃饺子吧！\nB：太好了，我最爱饺子！\n问：B 喜欢吃饺子吗？",
+      "pinyin": "A: Wǒmen qù chī jiǎozi ba!\nB: Tài hǎo le, wǒ zuì ài jiǎozi!\nWèn: B xǐhuān chī jiǎozi ma?",
+      "ansTrad": "非常喜歡 (fēicháng xǐhuān)",
+      "ansSimp": "非常喜欢 (fēicháng xǐhuan)",
+      "optsTrad": [
+        "非常喜歡 (fēicháng xǐhuān)",
+        "不喜歡 (bù xǐhuān)",
+        "太飽了 (tài bǎo le)",
+        "沒吃過 (méi chīguò)"
+      ],
+      "optsSimp": [
+        "非常喜欢 (fēicháng xǐhuan)",
+        "不喜欢 (bù xǐhuan)",
+        "太饱了 (tài bǎo le)",
+        "没吃过 (méi chīguò)"
+      ]
+    },
+    {
+      "trad": "A：你的中文說得真好！\nB：謝謝，我每天都在學習。\n問：B 為什麼中文好？",
+      "simp": "A：你的中文说得真好！\nB：谢谢，我每天都在学习。\n问：B 为什么中文好？",
+      "pinyin": "A: Nǐ de Zhōngwén shuō de zhēn hǎo!\nB: Xièxie, wǒ měitiān dōu zài xuéxí.\nWèn: B wèishénme Zhōngwén hǎo?",
+      "ansTrad": "每天學習 (měitiān xuéxí)",
+      "ansSimp": "每天学习 (měitiān xuéxí)",
+      "optsTrad": [
+        "每天學習 (měitiān xuéxí)",
+        "愛睡覺 (ài shuìjiào)",
+        "不看書 (bú kànshū)",
+        "很忙 (hěn máng)"
+      ],
+      "optsSimp": [
+        "每天学习 (měitiān xuéxí)",
+        "爱睡觉 (ài shuìjiào)",
+        "不看书 (bú kànshū)",
+        "很忙 (hěn máng)"
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "trad": "A：謝謝你的幫忙！\nB：___",
+      "simp": "A：谢谢你的帮忙！\nB：___",
+      "pinyin": "A: Xièxie nǐ de bāngmáng!\nB: ___",
+      "ansTrad": "不客氣 (bú kèqi)",
+      "ansSimp": "不客气 (bú kèqi)",
+      "optsTrad": [
+        "不客氣 (bú kèqi)",
+        "對不起 (duìbuqǐ)",
+        "再見 (zàijiàn)",
+        "沒關係 (méi guānxi)"
+      ],
+      "optsSimp": [
+        "不客气 (bú kèqi)",
+        "对不起 (duìbuqǐ)",
+        "再见 (zàijiàn)",
+        "没关系 (méi guānxi)"
+      ]
+    },
+    {
+      "trad": "A：對不起，我來晚了！\nB：___",
+      "simp": "A：对不起，我来晚了！\nB：___",
+      "pinyin": "A: Duìbuqǐ, wǒ lái wǎn le!\nB: ___",
+      "ansTrad": "沒關係 (méi guānxi)",
+      "ansSimp": "没关系 (méi guānxi)",
+      "optsTrad": [
+        "沒關係 (méi guānxi)",
+        "不客氣 (bú kèqi)",
+        "謝謝 (xièxie)",
+        "你好 (nǐ hǎo)"
+      ],
+      "optsSimp": [
+        "没关系 (méi guānxi)",
+        "不客气 (bú kèqi)",
+        "谢谢 (xièxie)",
+        "你好 (nǐ hǎo)"
+      ]
+    },
+    {
+      "trad": "A：明天見！\nB：___",
+      "simp": "A：明天见！\nB：___",
+      "pinyin": "A: Míngtiān jiàn!\nB: ___",
+      "ansTrad": "再見，明天見 (zàijiàn)",
+      "ansSimp": "再见，明天见 (zàijiàn)",
+      "optsTrad": [
+        "再見，明天見 (zàijiàn)",
+        "沒關係 (méi guānxi)",
+        "不客氣 (bú kèqi)",
+        "請坐 (qǐng zuò)"
+      ],
+      "optsSimp": [
+        "再见，明天见 (zàijiàn)",
+        "没关系 (méi guānxi)",
+        "不客气 (bú kèqi)",
+        "请坐 (qǐng zuò)"
+      ]
+    },
+    {
+      "trad": "A：你好，很高興認識你！\nB：___",
+      "simp": "A：你好，很高兴认识你！\nB：___",
+      "pinyin": "A: Nǐ hǎo, hěn gāoxìng rènshi nǐ!\nB: ___",
+      "ansTrad": "我也很高興認識你 (wǒ yě hěn gāoxìng)",
+      "ansSimp": "我也很高兴认识你 (wǒ yě hěn gāoxìng)",
+      "optsTrad": [
+        "我也很高興認識你 (wǒ yě hěn gāoxìng)",
+        "對不起 (duìbuqǐ)",
+        "一百塊 (yìbǎi kuài)",
+        "太冷了 (tài lěng le)"
+      ],
+      "optsSimp": [
+        "我也很高兴认识你 (wǒ yě hěn gāoxìng)",
+        "对不起 (duìbuqǐ)",
+        "一百块 (yìbǎi kuài)",
+        "太冷了 (tài lěng le)"
+      ]
+    },
+    {
+      "trad": "A：請問，你叫什麼名字？\nB：___",
+      "simp": "A：请问，你叫什么名字？\nB：___",
+      "pinyin": "A: Qǐngwèn, nǐ jiào shénme míngzi?\nB: ___",
+      "ansTrad": "我叫小明 (wǒ jiào Xiǎomíng)",
+      "ansSimp": "我叫小明 (wǒ jiào Xiǎomíng)",
+      "optsTrad": [
+        "我叫小明 (wǒ jiào Xiǎomíng)",
+        "我二十歲 (wǒ èrshí suì)",
+        "我吃米飯 (wǒ chī mǐfàn)",
+        "在醫院 (zài yīyuàn)"
+      ],
+      "optsSimp": [
+        "我叫小明 (wǒ jiào Xiǎomíng)",
+        "我二十岁 (wǒ èrshí suì)",
+        "我吃米饭 (wǒ chī mǐfàn)",
+        "在医院 (zài yīyuàn)"
+      ]
+    },
+    {
+      "trad": "A：你身體怎麼樣？\nB：___",
+      "simp": "A：你身体怎么样？\nB：___",
+      "pinyin": "A: Nǐ shēntǐ zěnmeyàng?\nB: ___",
+      "ansTrad": "很好，謝謝 (hěn hǎo, xièxie)",
+      "ansSimp": "很好，谢谢 (hěn hǎo, xièxie)",
+      "optsTrad": [
+        "很好，謝謝 (hěn hǎo, xièxie)",
+        "九點半 (jiǔ diǎn bàn)",
+        "三本書 (sān běn shū)",
+        "去學校 (qù xuéxiào)"
+      ],
+      "optsSimp": [
+        "很好，谢谢 (hěn hǎo, xièxie)",
+        "九点半 (jiǔ diǎn bàn)",
+        "三本书 (sān běn shū)",
+        "去学校 (qù xuéxiào)"
+      ]
+    },
+    {
+      "trad": "A：歡迎來餐廳！請問幾位？\nB：___",
+      "simp": "A：欢迎来餐厅！请问几位？\nB：___",
+      "pinyin": "A: Huānyíng lái cāntīng! Qǐngwèn jǐ wèi?\nB: ___",
+      "ansTrad": "兩位，謝謝 (liǎng wèi)",
+      "ansSimp": "两位，谢谢 (liǎng wèi)",
+      "optsTrad": [
+        "兩位，謝謝 (liǎng wèi)",
+        "星期二 (xīngqí'èr)",
+        "五十塊 (wǔshí kuài)",
+        "很好喝 (hěn hǎohē)"
+      ],
+      "optsSimp": [
+        "两位，谢谢 (liǎng wèi)",
+        "星期二 (xīngqī'èr)",
+        "五十块 (wǔshí kuài)",
+        "很好喝 (hěn hǎohē)"
+      ]
+    },
+    {
+      "trad": "A：這件衣服可以穿嗎？\nB：___",
+      "simp": "A：这件衣服可以穿吗？\nB：___",
+      "pinyin": "A: Zhè jiàn yīfú kěyǐ chuān ma?\nB: ___",
+      "ansTrad": "可以，請進 (kěyǐ, qǐng jìn)",
+      "ansSimp": "可以，请进 (kěyǐ, qǐng jìn)",
+      "optsTrad": [
+        "可以，請進 (kěyǐ, qǐng jìn)",
+        "明天見 (míngtiān jiàn)",
+        "我叫大明 (wǒ jiào Dàmíng)",
+        "下雨了 (xiàyǔ le)"
+      ],
+      "optsSimp": [
+        "可以，请进 (kěyǐ, qǐng jìn)",
+        "明天见 (míngtiān jiàn)",
+        "我叫大明 (wǒ jiào Dàmíng)",
+        "下雨了 (xiàyǔ le)"
+      ]
+    },
+    {
+      "trad": "A：請問，這些水果多少錢？\nB：___",
+      "simp": "A：请问，这些水果多少钱？\nB：___",
+      "pinyin": "A: Qǐngwèn, zhèxiē shuǐguǒ duōshǎo qián?\nB: ___",
+      "ansTrad": "兩百塊 (liǎngbǎi kuài)",
+      "ansSimp": "两百块 (liǎngbǎi kuài)",
+      "optsTrad": [
+        "兩百塊 (liǎngbǎi kuài)",
+        "請起床 (qǐng qǐchuáng)",
+        "我二十歲 (wǒ èrshí suì)",
+        "在學校 (zài xuéxiào)"
+      ],
+      "optsSimp": [
+        "两百块 (liǎngbǎi kuài)",
+        "请起床 (qǐng qǐchuáng)",
+        "我二十岁 (wǒ èrshí suì)",
+        "在学校 (zài xuéxiào)"
+      ]
+    },
+    {
+      "trad": "A：祝你新年快樂！\nB：___",
+      "simp": "A：祝你新年快乐！\nB：___",
+      "pinyin": "A: Zhù nǐ xīnnián kuàilè!\nB: ___",
+      "ansTrad": "謝謝，新年快樂 (xīnnián kuàilè)",
+      "ansSimp": "谢谢，新年快乐 (xīnnián kuàilè)",
+      "optsTrad": [
+        "謝謝，新年快樂 (xīnnián kuàilè)",
+        "對不起 (duìbuqǐ)",
+        "沒關係 (méi guānxi)",
+        "太貴了 (tài guì le)"
+      ],
+      "optsSimp": [
+        "谢谢，新年快乐 (xīnnián kuàilè)",
+        "对不起 (duìbuqǐ)",
+        "没关系 (méi guānxi)",
+        "太贵了 (tài guì le)"
+      ]
+    },
+    {
+      "trad": "A：請問，去車站怎麼走？\nB：___",
+      "simp": "A：请问，去车站怎么走？\nB：___",
+      "pinyin": "A: Qǐngwèn, qù chēzhàn zěnme zǒu?\nB: ___",
+      "ansTrad": "請往右邊走 (wǎng yòubiān zǒu)",
+      "ansSimp": "请往右边走 (wǎng yòubiān zǒu)",
+      "optsTrad": [
+        "請往右邊走 (wǎng yòubiān zǒu)",
+        "現在八點 (xiànzài bā diǎn)",
+        "我喜歡喝茶 (wǒ xǐhuān hē chá)",
+        "他是醫生 (tā shì yīshēng)"
+      ],
+      "optsSimp": [
+        "请往右边走 (wǎng yòubiān zǒu)",
+        "现在八点 (xiànzài bā diǎn)",
+        "我喜欢喝茶 (wǒ xǐhuan hē chá)",
+        "他是医生 (tā shì yīshēng)"
+      ]
+    },
+    {
+      "trad": "A：請問，這裡旁邊有超市嗎？\nB：___",
+      "simp": "A：请问，这里旁边有超市吗？\nB：___",
+      "pinyin": "A: Qǐngwèn, zhèlǐ pángbiān yǒu chāoshì ma?\nB: ___",
+      "ansTrad": "有，就在前面 (jiù zài qiánmiàn)",
+      "ansSimp": "有，就在前面 (jiù zài qiánmiàn)",
+      "optsTrad": [
+        "有，就在前面 (jiù zài qiánmiàn)",
+        "我很喜歡 (wǒ hěn xǐhuān)",
+        "明天星期三 (míngtiān xīngqí sān)",
+        "三杯水 (sān bēi shuǐ)"
+      ],
+      "optsSimp": [
+        "有，就在前面 (jiù zài qiánmiàn)",
+        "我很喜欢 (wǒ hěn xǐhuan)",
+        "明天星期三 (míngtiān xīngqī sān)",
+        "三杯水 (sān bēi shuǐ)"
+      ]
+    },
+    {
+      "trad": "A：請喝茶！\nB：___",
+      "simp": "A：请喝茶！\nB：___",
+      "pinyin": "A: Qǐng hē chá!\nB: ___",
+      "ansTrad": "謝謝，真好喝 (xièxie, zhēn hǎohē)",
+      "ansSimp": "谢谢，真好喝 (xièxie, zhēn hǎohē)",
+      "optsTrad": [
+        "謝謝，真好喝 (xièxie, zhēn hǎohē)",
+        "對不起 (duìbuqǐ)",
+        "幾點了 (jǐ diǎn le)",
+        "再見 (zàijiàn)"
+      ],
+      "optsSimp": [
+        "谢谢，真好喝 (xièxie, zhēn hǎohē)",
+        "对不起 (duìbuqǐ)",
+        "几点了 (jǐ diǎn le)",
+        "再见 (zàijiàn)"
+      ]
+    },
+    {
+      "trad": "A：不好意思，請給我過一下。\nB：___",
+      "simp": "A：不好意思，请给我过一下。\nB：___",
+      "pinyin": "A: Bùhǎoyìsi, qǐng gěi wǒ guò yíxià.\nB: ___",
+      "ansTrad": "請過，沒關係 (qǐng guò)",
+      "ansSimp": "请过，没关系 (qǐng guò)",
+      "optsTrad": [
+        "請過，沒關係 (qǐng guò)",
+        "多少錢 (duōshǎo qián)",
+        "我在看書 (wǒ zài kànshū)",
+        "很好吃 (hěn hǎochī)"
+      ],
+      "optsSimp": [
+        "请过，没关系 (qǐng guò)",
+        "多少钱 (duōshao qián)",
+        "我在看书 (wǒ zài kànshū)",
+        "很好吃 (hěn hǎochī)"
+      ]
+    },
+    {
+      "trad": "A：你吃飽了嗎？\nB：___",
+      "simp": "A：你吃饱了吗？\nB：___",
+      "pinyin": "A: Nǐ chībǎo le ma?\nB: ___",
+      "ansTrad": "吃飽了，很好吃 (chībǎo le)",
+      "ansSimp": "吃饱了，很好吃 (chībǎo le)",
+      "optsTrad": [
+        "吃飽了，很好吃 (chībǎo le)",
+        "我去學校 (wǒ qù xuéxiào)",
+        "九點半 (jiǔ diǎn bàn)",
+        "明天見 (míngtiān jiàn)"
+      ],
+      "optsSimp": [
+        "吃饱了，很好吃 (chībǎo le)",
+        "我去学校 (wǒ qù xuéxiào)",
+        "九点半 (jiǔ diǎn bàn)",
+        "明天见 (míngtiān jiàn)"
+      ]
+    },
+    {
+      "trad": "A：外面冷不冷？\nB：___",
+      "simp": "A：外面冷不冷？\nB：___",
+      "pinyin": "A: Wàimiàn lěng bu lěng?\nB: ___",
+      "ansTrad": "有點冷，多穿點 (yǒudiǎn lěng)",
+      "ansSimp": "有点冷，多穿点 (yǒudiǎn lěng)",
+      "optsTrad": [
+        "有點冷，多穿點 (yǒudiǎn lěng)",
+        "在圖書館 (zài túshūguǎn)",
+        "三塊錢 (sān kuài qián)",
+        "我會說漢語 (wǒ huì shuō Hànyǔ)"
+      ],
+      "optsSimp": [
+        "有点冷，多穿点 (yǒudiǎn lěng)",
+        "在图书馆 (zài túshūguǎn)",
+        "三块钱 (sān kuài qián)",
+        "我会说汉语 (wǒ huì shuō Hànyǔ)"
+      ]
+    },
+    {
+      "trad": "A：這個字怎麼讀？\nB：___",
+      "simp": "A：这个字怎么读？\nB：___",
+      "pinyin": "A: Zhège zì zěnme dú?\nB: ___",
+      "ansTrad": "這個字讀 shū (dú shū)",
+      "ansSimp": "这个字读 shū (dú shū)",
+      "optsTrad": [
+        "這個字讀 shū (dú shū)",
+        "十塊錢 (shí kuài qián)",
+        "明天去 (míngtiān qù)",
+        "我很好 (wǒ hěn hǎo)"
+      ],
+      "optsSimp": [
+        "这个字读 shū (dú shū)",
+        "十块钱 (shí kuài qián)",
+        "明天去 (míngtiān qù)",
+        "我很好 (wǒ hěn hǎo)"
+      ]
+    },
+    {
+      "trad": "A：晚安，早點睡！\nB：___",
+      "simp": "A：晚安，早点睡！\nB：___",
+      "pinyin": "A: Wǎn'ān, zǎodiǎn shuì!\nB: ___",
+      "ansTrad": "晚安，好夢 (wǎn'ān)",
+      "ansSimp": "晚安，好梦 (wǎn'ān)",
+      "optsTrad": [
+        "晚安，好夢 (wǎn'ān)",
+        "早上好 (zǎoshang hǎo)",
+        "不客氣 (bú kèqi)",
+        "對不起 (duìbuqǐ)"
+      ],
+      "optsSimp": [
+        "晚安，好梦 (wǎn'ān)",
+        "早上好 (zǎoshang hǎo)",
+        "不客气 (bú kèqi)",
+        "对不起 (duìbuqǐ)"
+      ]
+    },
+    {
+      "trad": "A：早上好，王老師！\nB：___",
+      "simp": "A：早上好，王老师！\nB：___",
+      "pinyin": "A: Zǎoshang hǎo, Wáng lǎoshī!\nB: ___",
+      "ansTrad": "早安，同學 (zǎo'ān)",
+      "ansSimp": "早安，同学 (zǎo'ān)",
+      "optsTrad": [
+        "早安，同學 (zǎo'ān)",
+        "晚安 (wǎn'ān)",
+        "不客氣 (bú kèqi)",
+        "太貴了 (tài guì le)"
+      ],
+      "optsSimp": [
+        "早安，同学 (zǎo'ān)",
+        "晚安 (wǎn'ān)",
+        "不客气 (bú kèqi)",
+        "太贵了 (tài guì le)"
+      ]
+    },
+    {
+      "trad": "A：可以開一下電視嗎？\nB：___",
+      "simp": "A：可以开一下电视吗？\nB：___",
+      "pinyin": "A: Kěyǐ kāi yíxià diànshì ma?\nB: ___",
+      "ansTrad": "好的，我現在開 (wǒ xiànzài kāi)",
+      "ansSimp": "好的，我现在开 (wǒ xiànzài kāi)",
+      "optsTrad": [
+        "好的，我現在開 (wǒ xiànzài kāi)",
+        "我是學生 (wǒ shì xuéshēng)",
+        "五歲了 (wǔ suì le)",
+        "昨天去 (zuótiān qù)"
+      ],
+      "optsSimp": [
+        "好的，我现在开 (wǒ xiànzài kāi)",
+        "我是学生 (wǒ shì xuésheng)",
+        "五岁了 (wǔ suì le)",
+        "昨天去 (zuótiān qù)"
+      ]
+    },
+    {
+      "trad": "A：你找誰？\nB：___",
+      "simp": "A：你找谁？\nB：___",
+      "pinyin": "A: Nǐ zhǎo shéi?\nB: ___",
+      "ansTrad": "我找王老師 (wǒ zhǎo Wáng lǎoshī)",
+      "ansSimp": "我找王老师 (wǒ zhǎo Wáng lǎoshī)",
+      "optsTrad": [
+        "我找王老師 (wǒ zhǎo Wáng lǎoshī)",
+        "買蘋果 (mǎi píngguǒ)",
+        "喝咖啡 (hē kāfēi)",
+        "星期六 (xīngqí liù)"
+      ],
+      "optsSimp": [
+        "我找王老师 (wǒ zhǎo Wáng lǎoshī)",
+        "买苹果 (mǎi píngguǒ)",
+        "喝咖啡 (hē kāfēi)",
+        "星期六 (xīngqī liù)"
+      ]
+    },
+    {
+      "trad": "A：這杯奶茶太甜了！\nB：___",
+      "simp": "A：这杯奶茶太甜了！\nB：___",
+      "pinyin": "A: Zhè bēi nǎichá tài tián le!\nB: ___",
+      "ansTrad": "下次喝熱茶吧 (hē rèchá ba)",
+      "ansSimp": "下次喝热茶吧 (hē rèchá ba)",
+      "optsTrad": [
+        "下次喝熱茶吧 (hē rèchá ba)",
+        "我二十歲 (wǒ èrshí suì)",
+        "在機場 (zài jīchǎng)",
+        "謝謝你 (xièxie nǐ)"
+      ],
+      "optsSimp": [
+        "下次喝热茶吧 (hē rèchá ba)",
+        "我二十岁 (wǒ èrshí suì)",
+        "在机场 (zài jīchǎng)",
+        "谢谢你 (xièxie nǐ)"
+      ]
+    },
+    {
+      "trad": "A：你能說慢一點嗎？\nB：___",
+      "simp": "A：你能说慢一点吗？\nB：___",
+      "pinyin": "A: Nǐ néng shuō màn yìdiǎn ma?\nB: ___",
+      "ansTrad": "沒問題，我慢慢說 (wǒ mànman shuō)",
+      "ansSimp": "没问题，我慢慢说 (wǒ mànman shuō)",
+      "optsTrad": [
+        "沒問題，我慢慢說 (wǒ mànman shuō)",
+        "十點半 (shí diǎn bàn)",
+        "我去吃飯 (wǒ qù chīfàn)",
+        "很漂亮 (hěn piàoliang)"
+      ],
+      "optsSimp": [
+        "没问题，我慢慢说 (wǒ mànman shuō)",
+        "十点半 (shí diǎn bàn)",
+        "我去吃饭 (wǒ qù chīfàn)",
+        "很漂亮 (hěn piàoliang)"
+      ]
+    },
+    {
+      "trad": "A：這道題容易嗎？\nB：___",
+      "simp": "A：这道题容易吗？\nB：___",
+      "pinyin": "A: Zhè dào tí róngyì ma?\nB: ___",
+      "ansTrad": "很容易，我會做 (hěn róngyì)",
+      "ansSimp": "很容易，我会做 (hěn róngyì)",
+      "optsTrad": [
+        "很容易，我會做 (hěn róngyì)",
+        "五十塊 (wǔshí kuài)",
+        "去超市 (qù chāoshì)",
+        "在左邊 (zài zuǒbiān)"
+      ],
+      "optsSimp": [
+        "很容易，我会做 (hěn róngyì)",
+        "五十块 (wǔshí kuài)",
+        "去超市 (qù chāoshì)",
+        "在左边 (zài zuǒbiān)"
+      ]
+    },
+    {
+      "trad": "A：祝你明天考試考好！\nB：___",
+      "simp": "A：祝你明天考试考好！\nB：___",
+      "pinyin": "A: Zhù nǐ míngtiān kǎoshì kǎo hǎo!\nB: ___",
+      "ansTrad": "謝謝，我會加油的 (wǒ huì jiāyóu)",
+      "ansSimp": "谢谢，我会加油的 (wǒ huì jiāyóu)",
+      "optsTrad": [
+        "謝謝，我會加油的 (wǒ huì jiāyóu)",
+        "對不起 (duìbuqǐ)",
+        "在後面 (zài hòumiàn)",
+        "三點見 (sān diǎn jiàn)"
+      ],
+      "optsSimp": [
+        "谢谢，我会加油的 (wǒ huì jiāyóu)",
+        "对不起 (duìbuqǐ)",
+        "在后面 (zài hòumiàn)",
+        "三点见 (sān diǎn jiàn)"
+      ]
+    },
+    {
+      "trad": "A：請問，這裡有人坐嗎？\nB：___",
+      "simp": "A：请问，这里有人坐吗？\nB：___",
+      "pinyin": "A: Qǐngwèn, zhèlǐ yǒu rén zuò ma?\nB: ___",
+      "ansTrad": "沒有，請坐吧 (méiyǒu, qǐng zuò)",
+      "ansSimp": "没有，请坐吧 (méiyǒu, qǐng zuò)",
+      "optsTrad": [
+        "沒有，請坐吧 (méiyǒu, qǐng zuò)",
+        "兩百塊 (liǎngbǎi kuài)",
+        "我很累 (wǒ hěn lèi)",
+        "昨天買的 (zuótiān mǎi de)"
+      ],
+      "optsSimp": [
+        "没有，请坐吧 (méiyǒu, qǐng zuò)",
+        "两百块 (liǎngbǎi kuài)",
+        "我很累 (wǒ hěn lèi)",
+        "昨天买的 (zuótiān mǎi de)"
+      ]
+    },
+    {
+      "trad": "A：你的手機在哪裡？\nB：___",
+      "simp": "A：你的手机在哪里？\nB：___",
+      "pinyin": "A: Nǐ de shǒujī zài nǎlǐ?\nB: ___",
+      "ansTrad": "在桌子上 (zài zhuōzi shàng)",
+      "ansSimp": "在桌子上 (zài zhuōzi shàng)",
+      "optsTrad": [
+        "在桌子上 (zài zhuōzi shàng)",
+        "是九點半 (jiǔ diǎn bàn)",
+        "是紅色的 (hóngsè de)",
+        "今天冷 (jīntiān lěng)"
+      ],
+      "optsSimp": [
+        "在桌子上 (zài zhuōzi shàng)",
+        "是九点半 (jiǔ diǎn bàn)",
+        "是红色的 (hóngsè de)",
+        "今天冷 (jīntiān lěng)"
+      ]
+    },
+    {
+      "trad": "A：我們一起唱歌吧！\nB：___",
+      "simp": "A：我们一起唱歌吧！\nB：___",
+      "pinyin": "A: Wǒmen yìqǐ chànggē ba!\nB: ___",
+      "ansTrad": "好，我們一起唱 (yìqǐ chàng)",
+      "ansSimp": "好，我们一起唱 (yìqǐ chàng)",
+      "optsTrad": [
+        "好，我們一起唱 (yìqǐ chàng)",
+        "對不起 (duìbuqǐ)",
+        "不客氣 (bú kèqì)",
+        "我是病人 (wǒ shì bìngrén)"
+      ],
+      "optsSimp": [
+        "好，我们一起唱 (yìqǐ chàng)",
+        "对不起 (duìbuqǐ)",
+        "不客气 (bú kèqi)",
+        "我是病人 (wǒ shì bìngrén)"
+      ]
+    },
+    {
+      "trad": "A：你明天去機場嗎？\nB：___",
+      "simp": "A：你明天去机场吗？\nB：___",
+      "pinyin": "A: Nǐ míngtiān qù jīchǎng ma?\nB: ___",
+      "ansTrad": "對，到了告訴你 (dào le gàosu nǐ)",
+      "ansSimp": "对，到了告诉你 (dào le gàosu nǐ)",
+      "optsTrad": [
+        "對，到了告訴你 (dào le gàosu nǐ)",
+        "生日快樂 (shēngrì kuàilè)",
+        "沒關係 (méi guānxi)",
+        "一百塊 (yìbǎi kuài)"
+      ],
+      "optsSimp": [
+        "对，到了告诉你 (dào le gàosu nǐ)",
+        "生日快乐 (shēngrì kuàilè)",
+        "没关系 (méi guānxi)",
+        "一百块 (yìbǎi kuài)"
+      ]
+    },
+    {
+      "trad": "A：你累了嗎？休息一下吧！\nB：___",
+      "simp": "A：你累了吗？休息一下吧！\nB：___",
+      "pinyin": "A: Nǐ lèi le ma? Xiūxí yíxià ba!\nB: ___",
+      "ansTrad": "好，謝謝你 (hǎo, xièxie nǐ)",
+      "ansSimp": "好，谢谢你 (hǎo, xièxie nǐ)",
+      "optsTrad": [
+        "好，謝謝你 (hǎo, xièxie nǐ)",
+        "我在吃飯 (wǒ zài chīfàn)",
+        "昨天星期一 (zuótiān xīngqí yī)",
+        "三本書 (sān běn shū)"
+      ],
+      "optsSimp": [
+        "好，谢谢你 (hǎo, xièxie nǐ)",
+        "我在吃饭 (wǒ zài chīfàn)",
+        "昨天星期一 (zuótiān xīngqī yī)",
+        "三本书 (sān běn shū)"
+      ]
+    },
+    {
+      "trad": "王小姐每天七點喝咖啡，八點坐車去公司。\n問：王小姐怎麼去公司？",
+      "simp": "王小姐每天七点喝咖啡，八点坐车去公司。\n问：王小姐怎么去公司？",
+      "pinyin": "Wáng xiǎojiě měitiān qī diǎn hē kāfēi, bā diǎn zuòchē qù gōngsī.\nWèn: Wáng xiǎojiě zěnme qù gōngsī?",
+      "ansTrad": "坐車 (zuòchē)",
+      "ansSimp": "坐车 (zuòchē)",
+      "optsTrad": [
+        "坐車 (zuòchē)",
+        "坐飛機 (zuò fēijī)",
+        "走路 (zǒulù)",
+        "跑步 (pǎobù)"
+      ],
+      "optsSimp": [
+        "坐车 (zuòchē)",
+        "坐飞机 (zuò fēijī)",
+        "走路 (zǒulù)",
+        "跑步 (pǎobù)"
+      ]
+    },
+    {
+      "trad": "小明今年十歲，他有一個哥哥和一個妹妹。\n問：小明家有幾個孩子？",
+      "simp": "小明今年十岁，他有一个哥哥和一个妹妹。\n问：小明家有几个孩子？",
+      "pinyin": "Xiǎomíng jīnnián shí suì, tā yǒu yí gè gēge hé yí gè mèimei.\nWèn: Yǒu jǐ gè háizi?",
+      "ansTrad": "三個 (sān gè)",
+      "ansSimp": "三个 (sān gè)",
+      "optsTrad": [
+        "三個 (sān gè)",
+        "兩個 (liǎng gè)",
+        "一個 (yí gè)",
+        "四個 (sì gè)"
+      ],
+      "optsSimp": [
+        "三个 (sān gè)",
+        "两个 (liǎng gè)",
+        "一个 (yí gè)",
+        "四个 (sì gè)"
+      ]
+    },
+    {
+      "trad": "今天下雨了，所以我沒去公園玩，在家看電影。\n問：我今天做了什麼？",
+      "simp": "今天下雨了，所以我没去公园玩，在家看电影。\n问：我今天做了什么？",
+      "pinyin": "Jīntiān xiàyǔ le, suǒyǐ wǒ méi qù gōngyuán wán, zài jiā kàn diànyǐng.\nWèn: Wǒ jīntiān zuò le shénme?",
+      "ansTrad": "在家看電影 (kàn diànyǐng)",
+      "ansSimp": "在家看电影 (kàn diànyǐng)",
+      "optsTrad": [
+        "在家看電影 (kàn diànyǐng)",
+        "去公園玩 (qù gōngyuán wán)",
+        "去超市買菜 (mǎicài)",
+        "去醫院 (qù yīyuàn)"
+      ],
+      "optsSimp": [
+        "在家看电影 (kàn diànyǐng)",
+        "去公园玩 (qù gōngyuán wán)",
+        "去超市买菜 (mǎicài)",
+        "去医院 (qù yīyuàn)"
+      ]
+    },
+    {
+      "trad": "這家書店很大，裡面有中文書，也有新書。\n問：書店裡有什麼？",
+      "simp": "这家书店很大，里面有中文书，也有新书。\n问：书店里有什么？",
+      "pinyin": "Zhè jiā shūdiàn hěn dà, lǐmiàn yǒu Zhōngwén shū, yě yǒu xīnshū.\nWèn: Shūdiàn lǐ yǒu shénme?",
+      "ansTrad": "中文書和新書 (Zhōngwén shū)",
+      "ansSimp": "中文书和新书 (Zhōngwén shū)",
+      "optsTrad": [
+        "中文書和新書 (Zhōngwén shū)",
+        "沒有書 (méiyǒu shū)",
+        "很多水果 (shuǐguǒ)",
+        "很多衣服 (yīfú)"
+      ],
+      "optsSimp": [
+        "中文书和新书 (Zhōngwén shū)",
+        "没有书 (méiyǒu shū)",
+        "很多水果 (shuǐguǒ)",
+        "很多衣服 (yīfu)"
+      ]
+    },
+    {
+      "trad": "媽媽在房間做晚飯，爸爸在桌子旁邊看書。\n問：爸爸在做什麼？",
+      "simp": "妈妈在房间做晚饭，爸爸在桌子旁边看书。\n问：爸爸在做什么？",
+      "pinyin": "Māma zài fángjiān zuò wǎnfàn, bàba zài zhuōzi pángbiān kànshū.\nWèn: Bàba zài zuò shénme?",
+      "ansTrad": "看書 (kànshū)",
+      "ansSimp": "看书 (kànshū)",
+      "optsTrad": [
+        "看書 (kànshū)",
+        "做晚飯 (zuò wǎnfàn)",
+        "去學校 (qù xuéxiào)",
+        "去公司 (qù gōngsī)"
+      ],
+      "optsSimp": [
+        "看书 (kànshū)",
+        "做晚饭 (zuò wǎnfàn)",
+        "去学校 (qù xuéxiào)",
+        "去公司 (qù gōngsī)"
+      ]
+    },
+    {
+      "trad": "昨天我買了三個蘋果和兩個西瓜，六十塊錢。\n問：這些水果多少錢？",
+      "simp": "昨天我买了三个苹果和两个西瓜，六十块钱。\n问：这些水果多少钱？",
+      "pinyin": "Zuótiān wǒ mǎi le sān gè píngguǒ hàn liǎng gè xīguā, liùshí kuài qián.\nWèn: Zhèxiē shuǐguǒ duōshǎo qián?",
+      "ansTrad": "六十塊 (liùshí kuài)",
+      "ansSimp": "六十块 (liùshí kuài)",
+      "optsTrad": [
+        "六十塊 (liùshí kuài)",
+        "三十塊 (sānshí kuài)",
+        "五十塊 (wǔshí kuài)",
+        "一百塊 (yìbǎi kuài)"
+      ],
+      "optsSimp": [
+        "六十块 (liùshí kuài)",
+        "三十块 (sānshí kuài)",
+        "五十块 (wǔshí kuài)",
+        "一百块 (yìbǎi kuài)"
+      ]
+    },
+    {
+      "trad": "王老師是北京人，他現在在台灣教漢語。\n問：王老師現在在哪裡？",
+      "simp": "王老师是北京人，他现在在台湾教汉语。\n问：王老师现在在哪里？",
+      "pinyin": "Wáng lǎoshī shì Běijīng rén, tā xiànzài zài Táiwān jiāo Hànyǔ.\nWèn: Wáng lǎoshī xiànzài zài nǎlǐ?",
+      "ansTrad": "台灣 (Táiwān)",
+      "ansSimp": "台湾 (Táiwān)",
+      "optsTrad": [
+        "台灣 (Táiwān)",
+        "北京 (Běijīng)",
+        "機場 (jīchǎng)",
+        "公園 (gōngyuán)"
+      ],
+      "optsSimp": [
+        "台湾 (Táiwān)",
+        "北京 (Běijīng)",
+        "机场 (jīchǎng)",
+        "公园 (gōngyuán)"
+      ]
+    },
+    {
+      "trad": "小明很喜歡中國菜，最愛吃餃子和牛肉麵。\n問：小明最喜歡吃什麼？",
+      "simp": "小明很喜欢中国菜，最爱吃饺子和牛肉面。\n问：小明最喜欢吃什么？",
+      "pinyin": "Xiǎomíng hěn xǐhuān Zhōngguó cài, zuì ài chī jiǎozi hàn niúròumiàn.\nWèn: Xiǎomíng zuì xǐhuān chī shénme?",
+      "ansTrad": "餃子和牛肉麵 (jiǎozi, niúròumiàn)",
+      "ansSimp": "饺子和牛肉面 (jiǎozi, niúròumiàn)",
+      "optsTrad": [
+        "餃子和牛肉麵 (jiǎozi, niúròumiàn)",
+        "麵包 (miànbāo)",
+        "西瓜 (xīguā)",
+        "咖啡 (kāfēi)"
+      ],
+      "optsSimp": [
+        "饺子和牛肉面 (jiǎozi, niúròumiàn)",
+        "面包 (miànbāo)",
+        "西瓜 (xīguā)",
+        "咖啡 (kāfēi)"
+      ]
+    },
+    {
+      "trad": "明天是星期六，學校不上課，我們去爬山。\n問：明天他們做什麼？",
+      "simp": "明天是星期六，学校不上课，我们去爬山。\n问：明天他们做什么？",
+      "pinyin": "Míngtiān shì xīngqīliù, xuéxiào bú shàngkè, wǒmen qù páshān.\nWèn: Míngtiān zuò shénme?",
+      "ansTrad": "去爬山 (qù páshān)",
+      "ansSimp": "去爬山 (qù páshān)",
+      "optsTrad": [
+        "去爬山 (qù páshān)",
+        "去上課 (qù shàngkè)",
+        "去考試 (qù kǎoshì)",
+        "去上班 (qù shàngbān)"
+      ],
+      "optsSimp": [
+        "去爬山 (qù páshān)",
+        "去上课 (qù shàngkè)",
+        "去考试 (qù kǎoshì)",
+        "去上班 (qù shàngbān)"
+      ]
+    },
+    {
+      "trad": "這個小貓是白色的，大大的，非常可愛。\n問：這個小貓是什麼色？",
+      "simp": "这个小猫是白色的，大大的，非常可爱。\n问：这个小猫是什么色？",
+      "pinyin": "Zhège xiǎomāo shì báisè de, dàdà de, fēicháng kěài.\nWèn: Zhège xiǎomāo shì shénme sè?",
+      "ansTrad": "白色 (báisè)",
+      "ansSimp": "白色 (báisè)",
+      "optsTrad": [
+        "白色 (báisè)",
+        "黑色 (hēisè)",
+        "黃色 (huángsè)",
+        "藍色 (lánsè)"
+      ],
+      "optsSimp": [
+        "白色 (báisè)",
+        "黑色 (hēisè)",
+        "黄色 (huángsè)",
+        "蓝色 (lánsè)"
+      ]
+    },
+    {
+      "trad": "王先生每天晚上十點睡覺，早上六點起床。\n問：他每天睡幾個小時？",
+      "simp": "王先生每天晚上十点睡觉，早上六点起床。\n问：他每天睡几个小时？",
+      "pinyin": "Wáng xiānshēng měitiān wǎnshàng shí diǎn shuìjiào, zǎoshàng liù diǎn qǐchuáng.\nWèn: Tā měitiān shuì jǐ gè xiǎoshí?",
+      "ansTrad": "八小時 (bā xiǎoshí)",
+      "ansSimp": "八小时 (bā xiǎoshí)",
+      "optsTrad": [
+        "八小時 (bā xiǎoshí)",
+        "六小時 (liù xiǎoshí)",
+        "十小時 (shí xiǎoshí)",
+        "四小時 (sì xiǎoshí)"
+      ],
+      "optsSimp": [
+        "八小时 (bā xiǎoshí)",
+        "六小时 (liù xiǎoshí)",
+        "十小时 (shí xiǎoshí)",
+        "四小时 (sì xiǎoshí)"
+      ]
+    },
+    {
+      "trad": "我的朋友下個月坐飛機去台灣旅遊。\n問：朋友怎麼去台灣？",
+      "simp": "我的朋友下个月坐飞机去台湾旅游。\n问：朋友怎么去台湾？",
+      "pinyin": "Wǒ de péngyǒu xià gè yuè zuò fēijī qù Táiwān lǚyóu.\nWèn: Péngyǒu zěnme qù Táiwān?",
+      "ansTrad": "坐飛機 (zuò fēijī)",
+      "ansSimp": "坐飞机 (zuò fēijī)",
+      "optsTrad": [
+        "坐飛機 (zuò fēijī)",
+        "坐火車 (zuò huǒchē)",
+        "開車 (kāichē)",
+        "走路 (zǒulù)"
+      ],
+      "optsSimp": [
+        "坐飞机 (zuò fēijī)",
+        "坐火车 (zuò huǒchē)",
+        "开车 (kāichē)",
+        "走路 (zǒulù)"
+      ]
+    },
+    {
+      "trad": "小紅不會游泳，但她很會跳舞和唱歌。\n問：小紅會做什麼？",
+      "simp": "小红不会游泳，但她很会跳舞和唱歌。\n问：小红会做什么？",
+      "pinyin": "Xiǎohóng bú huì yóuyǒng, dàn tā hěn huì tiàowǔ hé chànggē.\nWèn: Tā huì shénme?",
+      "ansTrad": "跳舞和唱歌 (tiàowǔ, chànggē)",
+      "ansSimp": "跳舞和唱歌 (tiàowǔ, chànggē)",
+      "optsTrad": [
+        "跳舞和唱歌 (tiàowǔ, chànggē)",
+        "游泳 (yóuyǒng)",
+        "開車 (kāichē)",
+        "做飯 (zuòfàn)"
+      ],
+      "optsSimp": [
+        "跳舞和唱歌 (tiàowǔ, chànggē)",
+        "游泳 (yóuyǒng)",
+        "开车 (kāichē)",
+        "做饭 (zuòfàn)"
+      ]
+    },
+    {
+      "trad": "圖書館上午八點開門，晚上九點關門。\n問：圖書館幾點關門？",
+      "simp": "图书馆上午八点开门，晚上九点关门。\n问：图书馆几点关门？",
+      "pinyin": "Túshūguǎn shàngwǔ bā diǎn kāimén, wǎnshang jiǔ diǎn guānmén.\nWèn: Jǐ diǎn guānmén?",
+      "ansTrad": "晚上九點 (wǎnshang jiǔ diǎn)",
+      "ansSimp": "晚上九点 (wǎnshang jiǔ diǎn)",
+      "optsTrad": [
+        "晚上九點 (wǎnshang jiǔ diǎn)",
+        "上午八點 (shàngwǔ bā diǎn)",
+        "中午十二點 (shí'èr diǎn)",
+        "下午五點 (wǔ diǎn)"
+      ],
+      "optsSimp": [
+        "晚上九点 (wǎnshang jiǔ diǎn)",
+        "上午八点 (shàngwǔ bā diǎn)",
+        "中午十二点 (shí'èr diǎn)",
+        "下午五点 (wǔ diǎn)"
+      ]
+    },
+    {
+      "trad": "我昨天累了，醫生叫我多喝熱水，好好休息。\n問：醫生叫我做什麼？",
+      "simp": "我昨天累了，医生叫我多喝热水，好好休息。\n问：医生叫我做什么？",
+      "pinyin": "Wǒ zuótiān lèi le, yīshēng jiào wǒ duō hē rèshuǐ, hǎohǎo xiūxí.\nWèn: Yīshēng jiào wǒ zuò shénme?",
+      "ansTrad": "多喝熱水休息 (xiūxí)",
+      "ansSimp": "多喝热水休息 (xiūxi)",
+      "optsTrad": [
+        "多喝熱水休息 (xiūxí)",
+        "去旅遊 (qù lǚyóu)",
+        "買新衣服 (mǎi xīn yīfú)",
+        "過生日 (guò shēngrì)"
+      ],
+      "optsSimp": [
+        "多喝热水休息 (xiūxi)",
+        "去旅游 (qù lǚyóu)",
+        "买新衣服 (mǎi xīn yīfu)",
+        "过生日 (guò shēngrì)"
+      ]
+    },
+    {
+      "trad": "公園裡有很多人正在一起運動散步。\n問：公園裡的人在做什麼？",
+      "simp": "公园里有很多人正在一起运动散步。\n问：公园里的人在做什么？",
+      "pinyin": "Gōngyuán lǐ yǒu hěn duō rén zhèngzài yìqǐ yùndòng sànbù.\nWèn: Gōngyuán lǐ de rén zài zuò shénme?",
+      "ansTrad": "運動散步 (yùndòng sànbù)",
+      "ansSimp": "运动散步 (yùndòng sànbù)",
+      "optsTrad": [
+        "運動散步 (yùndòng sànbù)",
+        "買水果 (mǎi shuǐguǒ)",
+        "看電影 (kàn diànyǐng)",
+        "寫漢字 (xiě Hànzì)"
+      ],
+      "optsSimp": [
+        "运动散步 (yùndòng sànbù)",
+        "买水果 (mǎi shuǐguǒ)",
+        "看电影 (kàn diànyǐng)",
+        "写汉字 (xiě Hànzì)"
+      ]
+    },
+    {
+      "trad": "這件新衣服很好看，但是有一點短。\n問：這件衣服怎麼樣？",
+      "simp": "这件新衣服很好看，但是有一点短。\n问：这件衣服怎么样？",
+      "pinyin": "Zhè jiàn xīn yīfú hěn hǎokàn, dànshì yǒu yìdiǎn duǎn.\nWèn: Zhè jiàn yīfú zěnmeyàng?",
+      "ansTrad": "有一點短 (yǒu yìdiǎn duǎn)",
+      "ansSimp": "有一点短 (yǒu yìdiǎn duǎn)",
+      "optsTrad": [
+        "有一點短 (yǒu yìdiǎn duǎn)",
+        "太貴了 (tài guì le)",
+        "太冷了 (tài lěng le)",
+        "太長了 (tài cháng le)"
+      ],
+      "optsSimp": [
+        "有一点短 (yǒu yìdiǎn duǎn)",
+        "太贵了 (tài guì le)",
+        "太冷了 (tài lěng le)",
+        "太长了 (tài cháng le)"
+      ]
+    },
+    {
+      "trad": "今天是我奶奶七十歲生日，家人一起吃飯。\n問：奶奶今年幾歲？",
+      "simp": "今天是我奶奶七十岁生日，家人一起吃饭。\n问：奶奶今年几岁？",
+      "pinyin": "Jīntiān shì wǒ nǎinai qīshí suì shēngrì, jiārén yìqǐ chīfàn.\nWèn: Nǎinai jīnnián jǐ suì?",
+      "ansTrad": "七十歲 (qīshí suì)",
+      "ansSimp": "七十岁 (qīshí suì)",
+      "optsTrad": [
+        "七十歲 (qīshí suì)",
+        "六十歲 (liùshí suì)",
+        "八十歲 (bāshí suì)",
+        "五十歲 (wǔshí suì)"
+      ],
+      "optsSimp": [
+        "七十岁 (qīshí suì)",
+        "六十岁 (liùshí suì)",
+        "八十岁 (bāshí suì)",
+        "五十岁 (wǔshí suì)"
+      ]
+    },
+    {
+      "trad": "這家餐廳晚上人很多，有很多好吃的菜。\n問：這家餐廳什麼時候人多？",
+      "simp": "这家餐厅晚上人很多，有很多好吃的菜。\n问：这家餐厅什么时候人多？",
+      "pinyin": "Zhè jiā cāntīng wǎnshàng rén hěn duō, yǒu hěn duō hǎochī de cài.\nWèn: Zhè jiā cāntīng shénme shíhòu rén duō?",
+      "ansTrad": "晚上 (wǎnshàng)",
+      "ansSimp": "晚上 (wǎnshang)",
+      "optsTrad": [
+        "晚上 (wǎnshàng)",
+        "早上 (zǎoshàng)",
+        "中午 (zhōngwǔ)",
+        "上午 (shàngwǔ)"
+      ],
+      "optsSimp": [
+        "晚上 (wǎnshang)",
+        "早上 (zǎoshang)",
+        "中午 (zhōngwǔ)",
+        "上午 (shàngwǔ)"
+      ]
+    },
+    {
+      "trad": "林同學每天聽中文歌，所以他唱得很好聽。\n問：他為什麼唱得好聽？",
+      "simp": "林同学每天听中文歌，所以他唱得很好听。\n问：他为什么唱得好听？",
+      "pinyin": "Lín tóngxué měitiān tīng Zhōngwén gē, suǒyǐ tā chàng de hěn hǎotīng.\nWèn: Tā wèishénme chàng de hǎotīng?",
+      "ansTrad": "每天聽中文歌 (tīng Zhōngwén gē)",
+      "ansSimp": "每天听中文歌 (tīng Zhōngwén gē)",
+      "optsTrad": [
+        "每天聽中文歌 (tīng Zhōngwén gē)",
+        "不看書 (bú kànshū)",
+        "愛睡覺 (ài shuìjiào)",
+        "常去公園 (qù gōngyuán)"
+      ],
+      "optsSimp": [
+        "每天听中文歌 (tīng Zhōngwén gē)",
+        "不看书 (bú kànshū)",
+        "爱睡觉 (ài shuìjiào)",
+        "常去公园 (qù gōngyuán)"
+      ]
+    },
+    {
+      "trad": "我的桌上有手機、電腦和三本書。\n問：桌上有幾本書？",
+      "simp": "我的桌上有手机、电脑和三本书。\n问：桌上有几本书？",
+      "pinyin": "Wǒ de zhuō shàng yǒu shǒujī, diànnǎo hàn sān běn shū.\nWèn: Zhuō shàng yǒu jǐ běn shū?",
+      "ansTrad": "三本書 (sān běn shū)",
+      "ansSimp": "三本书 (sān běn shū)",
+      "optsTrad": [
+        "三本書 (sān běn shū)",
+        "一本書 (yì běn shū)",
+        "兩本書 (liǎng běn shū)",
+        "五本書 (wǔ běn shū)"
+      ],
+      "optsSimp": [
+        "三本书 (sān běn shū)",
+        "一本书 (yì běn shū)",
+        "两本书 (liǎng běn shū)",
+        "五本书 (wǔ běn shū)"
+      ]
+    },
+    {
+      "trad": "這家咖啡店在銀行旁邊，離火車站很近。\n問：咖啡店在哪裡？",
+      "simp": "这家咖啡店在银行旁边，离火车站很近。\n问：咖啡店在哪里？",
+      "pinyin": "Zhè jiā kāfēidiàn zài yínháng pángbiān, lí huǒchēzhàn hěn jìn.\nWèn: Kāfēidiàn zài nǎlǐ?",
+      "ansTrad": "銀行旁邊 (yínháng pángbiān)",
+      "ansSimp": "银行旁边 (yínháng pángbiān)",
+      "optsTrad": [
+        "銀行旁邊 (yínháng pángbiān)",
+        "醫院裡面 (yīyuàn lǐmiàn)",
+        "學校後面 (xuéxiào hòumiàn)",
+        "機場旁邊 (jīchǎng pángbiān)"
+      ],
+      "optsSimp": [
+        "银行旁边 (yínháng pángbiān)",
+        "医院里面 (yīyuàn lǐmiàn)",
+        "学校后面 (xuéxiào hòumiàn)",
+        "机场旁边 (jīchǎng pángbiān)"
+      ]
+    },
+    {
+      "trad": "哥哥比我高，我們都很喜歡一起游泳。\n問：誰高一點？",
+      "simp": "哥哥比我高，我们都很喜欢一起游泳。\n问：谁高一点？",
+      "pinyin": "Gēge bǐ wǒ gāo, wǒmen dōu hěn xǐhuān yìqǐ yóuyǒng.\nWèn: Shéi gāo yìdiǎn?",
+      "ansTrad": "哥哥 (gēge)",
+      "ansSimp": "哥哥 (gēge)",
+      "optsTrad": [
+        "哥哥 (gēge)",
+        "我 (wǒ)",
+        "弟弟 (dìdi)",
+        "妹妹 (mèimei)"
+      ],
+      "optsSimp": [
+        "哥哥 (gēge)",
+        "我 (wǒ)",
+        "弟弟 (dìdi)",
+        "妹妹 (mèimei)"
+      ]
+    },
+    {
+      "trad": "下課以後，學生們一起去飯館吃午飯。\n問：學生們去哪裡吃飯？",
+      "simp": "下课以后，学生们一起去饭馆吃午饭。\n问：学生们去哪里吃饭？",
+      "pinyin": "Xiàkè yǐhòu, xuéshēngmen yìqǐ qù fànguǎn chī wǔfàn.\nWèn: Xuéshēngmen qù nǎlǐ chīfàn?",
+      "ansTrad": "飯館 (fànguǎn)",
+      "ansSimp": "饭馆 (fànguǎn)",
+      "optsTrad": [
+        "飯館 (fànguǎn)",
+        "圖書館 (túshūguǎn)",
+        "醫院 (yīyuàn)",
+        "銀行 (yínháng)"
+      ],
+      "optsSimp": [
+        "饭馆 (fànguǎn)",
+        "图书馆 (túshūguǎn)",
+        "医院 (yīyuàn)",
+        "银行 (yínháng)"
+      ]
+    },
+    {
+      "trad": "秋天到了，山上的樹葉變黃了，風景真美。\n問：山上怎麼樣？",
+      "simp": "秋天到了，山上的树叶变黄了，风景真美。\n问：山上怎么样？",
+      "pinyin": "Qiūtiān dào le, shānshàng de shùyè biàn huáng le, fēngjǐng zhēn měi.\nWèn: Shānshàng zěnmeyàng?",
+      "ansTrad": "風景真美 (fēngjǐng zhēn měi)",
+      "ansSimp": "风景真美 (fēngjǐng zhēn měi)",
+      "optsTrad": [
+        "風景真美 (fēngjǐng zhēn měi)",
+        "很熱 (hěn rè)",
+        "下大雨 (xià dàyǔ)",
+        "沒有人 (méiyǒu rén)"
+      ],
+      "optsSimp": [
+        "风景真美 (fēngjǐng zhēn měi)",
+        "很热 (hěn rè)",
+        "下大雨 (xià dàyǔ)",
+        "没有人 (méiyǒu rén)"
+      ]
+    },
+    {
+      "trad": "這個手機我用了三年，現在還是很好用。\n問：手機用了幾年？",
+      "simp": "这个手机我用了三年，现在还是很好用。\n问：手机用了几年？",
+      "pinyin": "Zhège shǒujī wǒ yòngle sān nián, xiànzài háishi hěn hǎoyòng.\nWèn: Yòngle jǐ nián?",
+      "ansTrad": "三年 (sān nián)",
+      "ansSimp": "三年 (sān nián)",
+      "optsTrad": [
+        "三年 (sān nián)",
+        "一年 (yì nián)",
+        "五年 (wǔ nián)",
+        "半年 (bànnián)"
+      ],
+      "optsSimp": [
+        "三年 (sān nián)",
+        "一年 (yì nián)",
+        "五年 (wǔ nián)",
+        "半年 (bànnián)"
+      ]
+    },
+    {
+      "trad": "今天太忙了，我午飯都還沒時間吃。\n問：我吃午飯了嗎？",
+      "simp": "今天太忙了，我午饭都还没时间吃。\n问：我吃午饭了吗？",
+      "pinyin": "Jīntiān tài máng le, wǒ wǔfàn dōu hái méi shíjiān chī.\nWèn: Wǒ chī wǔfàn le ma?",
+      "ansTrad": "還沒吃 (hái méi chī)",
+      "ansSimp": "还没吃 (hái méi chī)",
+      "optsTrad": [
+        "還沒吃 (hái méi chī)",
+        "吃飽了 (chībǎo le)",
+        "吃了兩碗 (chī le liǎng wǎn)",
+        "不想吃 (bù xiǎng chī)"
+      ],
+      "optsSimp": [
+        "还没吃 (hái méi chī)",
+        "吃饱了 (chībǎo le)",
+        "吃了两碗 (chī le liǎng wǎn)",
+        "不想吃 (bù xiǎng chī)"
+      ]
+    },
+    {
+      "trad": "小明每天學十個新字，一個月就能學三百個。\n問：他每天學幾個字？",
+      "simp": "小明每天学十个新字，一个月就能学三百个。\n问：他每天学几个字？",
+      "pinyin": "Xiǎomíng měitiān xué shí gè xīnzì, yígè yuè jiù néng xué sānbǎi gè.\nWèn: Tā měitiān xué jǐ gè zì?",
+      "ansTrad": "十個 (shí gè)",
+      "ansSimp": "十个 (shí gè)",
+      "optsTrad": [
+        "十個 (shí gè)",
+        "三個 (sān gè)",
+        "三十個 (sānshí gè)",
+        "一百個 (yìbǎi gè)"
+      ],
+      "optsSimp": [
+        "十个 (shí gè)",
+        "三个 (sān gè)",
+        "三十个 (sānshí gè)",
+        "一百个 (yìbǎi gè)"
+      ]
+    },
+    {
+      "trad": "火車九點開車，我們八點半就要到車站。\n問：我們幾點要到車站？",
+      "simp": "火车九点开车，我们八点半就要到车站。\n问：我们几点要到车站？",
+      "pinyin": "Huǒchē jiǔ diǎn kāichē, wǒmen bā diǎn bàn jiù yào dào chēzhàn.\nWèn: Jǐ diǎn dào chēzhàn?",
+      "ansTrad": "八點半 (bā diǎn bàn)",
+      "ansSimp": "八点半 (bā diǎn bàn)",
+      "optsTrad": [
+        "八點半 (bā diǎn bàn)",
+        "九點 (jiǔ diǎn)",
+        "十點 (shí diǎn)",
+        "七點 (qī diǎn)"
+      ],
+      "optsSimp": [
+        "八点半 (bā diǎn bàn)",
+        "九点 (jiǔ diǎn)",
+        "十点 (shí diǎn)",
+        "七点 (qī diǎn)"
+      ]
+    },
+    {
+      "trad": "學中文最好的是每天多聽多說，寫錯字沒關係。\n問：學中文最好做什麼？",
+      "simp": "学中文最好的是每天多听多说，写错字没关系。\n问：学中文最好做什么？",
+      "pinyin": "Xué Zhōngwén zuì hǎo de shì měitiān duō tīng duō shuō, xiě cuò zì méi guānxi.\nWèn: Xué Zhōngwén zuì hǎo zuò shénme?",
+      "ansTrad": "每天多聽多說 (duō tīng duō shuō)",
+      "ansSimp": "每天多听多说 (duō tīng duō shuō)",
+      "optsTrad": [
+        "每天多聽多說 (duō tīng duō shuō)",
+        "買貴書 (mǎi guì shū)",
+        "少說話 (shǎo shuōhuà)",
+        "天天看電視 (kàn diànshì)"
+      ],
+      "optsSimp": [
+        "每天多听多说 (duō tīng duō shuō)",
+        "买贵书 (mǎi guì shū)",
+        "少说话 (shǎo shuōhuà)",
+        "天天看电视 (kàn diànshì)"
+      ]
+    }
+  ]
+}

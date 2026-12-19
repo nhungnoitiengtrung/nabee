@@ -1,0 +1,1 @@
+const r=/\/sprites\/(?:maclong|holydenlong)\/|\/sprites\/baotuhung\/lv[36]\.|\/sprites\/tienhactruc\/lv6\./i;function i(e="",t=null){return t==="left"?!0:t==="right"?!1:r.test(String(e||""))}export{i as isNativeLeftSprite};

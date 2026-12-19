@@ -1,0 +1,361 @@
+{
+  "defaultMapId": "macvien",
+  "maps": {
+    "macvien": {
+      "name": "🏮 Mặc Viên Cổ Tự",
+      "subtitle": "Chặng 1 • Chào hỏi, Đại từ & Số đếm (HSK 1 / A1)",
+      "bg": "content/core/assets/maps/macvien.webp",
+      "fxPreset": "ink_petals",
+      "walkBounds": {
+        "minX": 18,
+        "maxX": 82,
+        "minY": 44,
+        "maxY": 78
+      },
+      "topicWeights": {
+        "maclong": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "vandinh",
+          "label": "Sang ☁️ Vân Đỉnh Thư Viện →",
+          "x": 88,
+          "y": 76
+        }
+      ]
+    },
+    "vandinh": {
+      "name": "☁️ Vân Đỉnh Thư Viện",
+      "subtitle": "Chặng 2 • Trường học & Sách vở (HSK 1 / A1)",
+      "bg": "content/core/assets/maps/vandinh.webp",
+      "fxPreset": "cloud_sparkles",
+      "walkBounds": {
+        "minX": 18,
+        "maxX": 82,
+        "minY": 50,
+        "maxY": 80
+      },
+      "topicWeights": {
+        "w1_thuvien": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "macvien",
+          "label": "← Về 🏮 Mặc Viên Cổ Tự",
+          "x": 12,
+          "y": 76
+        },
+        {
+          "targetMap": "chodem",
+          "label": "Sang 🍜 Chợ Đêm Ẩm Thực →",
+          "x": 88,
+          "y": 76
+        }
+      ]
+    },
+    "chodem": {
+      "name": "🍜 Chợ Đêm Ẩm Thực",
+      "subtitle": "Chặng 3 • Đồ ăn & Thức uống cơ bản (HSK 1 / A1)",
+      "bg": "content/core/assets/maps/chodem.webp",
+      "fxPreset": "ink_petals",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 48,
+        "maxY": 80
+      },
+      "topicWeights": {
+        "w1_chodem": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "vandinh",
+          "label": "← Về ☁️ Vân Đỉnh Thư Viện",
+          "x": 12,
+          "y": 76
+        },
+        {
+          "targetMap": "ngocthien",
+          "label": "Sang 🏡 Ngọc Thiện Các →",
+          "x": 88,
+          "y": 76
+        }
+      ]
+    },
+    "ngocthien": {
+      "name": "🏡 Ngọc Thiện Các",
+      "subtitle": "Chặng 4 • Gia đình & Bạn bè (HSK 1 / A1)",
+      "bg": "content/core/assets/maps/ngocthien.webp",
+      "fxPreset": "cloud_sparkles",
+      "walkBounds": {
+        "minX": 18,
+        "maxX": 82,
+        "minY": 48,
+        "maxY": 78
+      },
+      "topicWeights": {
+        "w1_ngocthien": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "chodem",
+          "label": "← Về 🍜 Chợ Đêm Ẩm Thực",
+          "x": 12,
+          "y": 76
+        },
+        {
+          "targetMap": "hoadang",
+          "label": "Sang 🏮 Phố Hoa Đăng →",
+          "x": 88,
+          "y": 76
+        }
+      ]
+    },
+    "hoadang": {
+      "name": "🏮 Phố Hoa Đăng",
+      "subtitle": "Chặng 5 • Thời gian & Ngày tháng (HSK 1 / A1)",
+      "bg": "content/core/assets/maps/hoadang.webp",
+      "fxPreset": "cloud_sparkles",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 48,
+        "maxY": 80
+      },
+      "topicWeights": {
+        "w1_hoadang": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "ngocthien",
+          "label": "← Về 🏡 Ngọc Thiện Các",
+          "x": 12,
+          "y": 76
+        },
+        {
+          "targetMap": "nguyethoa",
+          "label": "Sang 🛍️ Nguyệt Hoa Đình →",
+          "x": 88,
+          "y": 76
+        }
+      ]
+    },
+    "nguyethoa": {
+      "name": "🛍️ Nguyệt Hoa Đình",
+      "subtitle": "Chặng 6 • Mua sắm & Tiền bạc (HSK 1 / A1)",
+      "bg": "content/core/assets/maps/nguyethoa.webp",
+      "fxPreset": "cloud_sparkles",
+      "walkBounds": {
+        "minX": 18,
+        "maxX": 82,
+        "minY": 48,
+        "maxY": 78
+      },
+      "topicWeights": {
+        "w1_nguyethoa": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "hoadang",
+          "label": "← Về 🏮 Phố Hoa Đăng",
+          "x": 12,
+          "y": 76
+        },
+        {
+          "targetMap": "xuongloban",
+          "label": "Sang 🔨 Xưởng Lỗ Ban →",
+          "x": 88,
+          "y": 76
+        }
+      ]
+    },
+    "xuongloban": {
+      "name": "🔨 Xưởng Lỗ Ban",
+      "subtitle": "Chặng 7 • Đồ vật & Nghề nghiệp (HSK 1 / A1)",
+      "bg": "content/core/assets/maps/xuongloban.webp",
+      "fxPreset": "ink_petals",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 48,
+        "maxY": 80
+      },
+      "topicWeights": {
+        "w1_loban": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "nguyethoa",
+          "label": "← Về 🛍️ Nguyệt Hoa Đình",
+          "x": 12,
+          "y": 76
+        },
+        {
+          "targetMap": "thienco",
+          "label": "Sang 🧭 Thiên Cơ Điện →",
+          "x": 88,
+          "y": 76
+        }
+      ]
+    },
+    "thienco": {
+      "name": "🧭 Thiên Cơ Điện",
+      "subtitle": "Chặng 8 • Phương hướng & Đi lại (HSK 1 / A1)",
+      "bg": "content/core/assets/maps/thienco.webp",
+      "fxPreset": "cloud_sparkles",
+      "walkBounds": {
+        "minX": 18,
+        "maxX": 82,
+        "minY": 48,
+        "maxY": 78
+      },
+      "topicWeights": {
+        "w1_thienco": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "xuongloban",
+          "label": "← Về 🔨 Xưởng Lỗ Ban",
+          "x": 12,
+          "y": 76
+        },
+        {
+          "targetMap": "truclam",
+          "label": "Sang 🎋 Trúc Lâm Cầm Viện →",
+          "x": 88,
+          "y": 76
+        }
+      ]
+    },
+    "truclam": {
+      "name": "🎋 Trúc Lâm Cầm Viện",
+      "subtitle": "Chặng 9 • Thời tiết & Sở thích (HSK 1 / A1)",
+      "bg": "content/core/assets/maps/truclam.webp",
+      "fxPreset": "ink_petals",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 48,
+        "maxY": 80
+      },
+      "topicWeights": {
+        "w1_truclam": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "thienco",
+          "label": "← Về 🧭 Thiên Cơ Điện",
+          "x": 12,
+          "y": 76
+        },
+        {
+          "targetMap": "bichphuong",
+          "label": "Sang 🌸 Bích Phượng Tiên Cảnh →",
+          "x": 88,
+          "y": 76
+        }
+      ]
+    },
+    "bichphuong": {
+      "name": "🌸 Bích Phượng Tiên Cảnh",
+      "subtitle": "Chặng 10 • Tổng ôn & Khởi hành thi Cống Viện (HSK 1 / A1)",
+      "bg": "content/core/assets/maps/bichphuong.webp",
+      "fxPreset": "cloud_sparkles",
+      "walkBounds": {
+        "minX": 18,
+        "maxX": 82,
+        "minY": 48,
+        "maxY": 78
+      },
+      "topicWeights": {
+        "w1_bichphuong": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "truclam",
+          "label": "← Về 🎋 Trúc Lâm Cầm Viện",
+          "x": 12,
+          "y": 76
+        },
+        {
+          "targetMap": "congvien",
+          "label": "🏛️ Lên Cống Viện Khảo Thí →",
+          "x": 88,
+          "y": 76
+        }
+      ]
+    },
+    "congvien": {
+      "name": "🏛️ Phó Bản: Cống Viện Khảo Thí & Ban Danh",
+      "subtitle": "Thi Đổi Tên + Danh Hiệu + 200 Xu & 2 Rương • Mở sau 20 từ HSK 1",
+      "bg": "content/core/assets/maps/congvien.webp",
+      "fxPreset": "golden_aura",
+      "walkBounds": {
+        "minX": 22,
+        "maxX": 78,
+        "minY": 46,
+        "maxY": 74
+      },
+      "topicWeights": {
+        "maclong": 1.0,
+        "w1_thuvien": 1.0,
+        "w1_chodem": 1.0,
+        "w1_ngocthien": 1.0,
+        "w1_hoadang": 1.0,
+        "w1_nguyethoa": 1.0,
+        "w1_loban": 1.0,
+        "w1_thienco": 1.0,
+        "w1_truclam": 1.0,
+        "w1_bichphuong": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "macvien",
+          "label": "← Về Mặc Viên Cổ Tự",
+          "x": 12,
+          "y": 76
+        },
+        {
+          "targetMap": "bichphuong",
+          "label": "🌸 Sang Bích Phượng Tiên Cảnh →",
+          "x": 88,
+          "y": 76
+        }
+      ],
+      "requiresMinWords": 20,
+      "lockedMessage": "🏛️ Cống Viện Khảo Thí mở khóa sau khi bạn học qua 20 từ HSK 1! Hãy dạo Mặc Viên & Vân Đỉnh trước nhé!"
+    },
+    "huyetmac": {
+      "name": "⚔️ Phó Bản: Đấu Trường Song Sinh Ma Vương",
+      "subtitle": "Bẫy 25 chữ Hán dễ nhầm HSK 1 (買/賣, 太/大, 午/牛…) • Mở sau 30 từ",
+      "bg": "content/core/assets/maps/huyetmac.webp",
+      "fxPreset": "crimson_embers",
+      "walkBounds": {
+        "minX": 24,
+        "maxX": 76,
+        "minY": 44,
+        "maxY": 66
+      },
+      "topicWeights": {
+        "idiom_abyss": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "macvien",
+          "label": "← Về Mặc Viên Cổ Tự",
+          "x": 12,
+          "y": 76
+        },
+        {
+          "targetMap": "congvien",
+          "label": "🏛️ Sang Cống Viện Khảo Thí →",
+          "x": 88,
+          "y": 76
+        }
+      ],
+      "requiresMinWords": 30,
+      "lockedMessage": "⚔️ Phó bản Đấu Trường Song Sinh Ma Vương mở khóa sau khi bạn học qua 30 từ HSK 1 để tránh bị rối chữ nhé!"
+    }
+  },
+  "title": "🗺️ Bản Đồ Thế Giới Ngũ Linh Thú"
+}

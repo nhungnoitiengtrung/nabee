@@ -1,0 +1,807 @@
+{
+  "fileId": "w4_nhantam",
+  "topic": "w4_nhantam",
+  "examTag": "HSK4",
+  "items": [
+    {
+      "id": "w4_nt_01",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "醫療",
+      "simp": "医疗",
+      "pinyin": "yīliáo",
+      "zhuyin": "ㄧ ㄌㄧㄠˊ",
+      "meaning": "Y tế, chữa trị y khoa",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "面對網路上的醫療傳言，應該先向正規醫院查證。",
+        "simp": "面对网络上的医疗传言，应该先向正规医院查证。",
+        "pinyin": "Miànduì wǎnglù shàng de yīliáo chuányán, yīnggāi xiān xiàng zhèngguī yīyuàn cházhèng.",
+        "meaning": "Trước tin đồn y tế trên mạng, nên kiểm chứng tại bệnh viện chính quy trước."
+      }
+    },
+    {
+      "id": "w4_nt_02",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "醫師",
+      "simp": "医师",
+      "pinyin": "yīshī",
+      "zhuyin": "ㄧ ㄕ",
+      "meaning": "Bác sĩ (cách gọi trang trọng/Đài Loan)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "生病時應該遵照醫師的指示，千萬別自己亂買藥。",
+        "simp": "生病时应该遵照医师的指示，千万别自己乱买药。",
+        "pinyin": "Shēngbìng shí yīnggāi zūnzhào yīshī de zhǐshì, qiānwàn bié zìjǐ luàn mǎiyào.",
+        "meaning": "Khi ốm nên tuân theo chỉ dẫn của bác sĩ, tuyệt đối đừng tự mua thuốc bừa bãi."
+      }
+    },
+    {
+      "id": "w4_nt_03",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "藥師",
+      "simp": "药师",
+      "pinyin": "yàoshī",
+      "zhuyin": "ㄧㄠˋ ㄕ",
+      "meaning": "Dược sĩ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "有任何用藥疑問，都可以隨時諮詢門診藥師。",
+        "simp": "有任何用药疑问，都可以随时咨询门诊药师。",
+        "pinyin": "Yǒu rènhé yòngyào yíwèn, dōu kěyǐ suíshí zīxún ménzhěn yàoshī.",
+        "meaning": "Có bất kỳ thắc mắc nào về dùng thuốc đều có thể hỏi dược sĩ phòng khám."
+      }
+    },
+    {
+      "id": "w4_nt_04",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "護理",
+      "simp": "护理",
+      "pinyin": "hùlǐ",
+      "zhuyin": "ㄏㄨˋ ㄌㄧˇ",
+      "meaning": "Điều dưỡng, chăm sóc y tế",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "周雅護理長親切地教導病人如何在家妥善護理。",
+        "simp": "周雅护理长亲切地教导病人如何在家妥善护理。",
+        "pinyin": "Zhōu Yǎ hùlǐzhǎng qīnqiè de jiàodǎo bìngrén rúhé zàijiā tuǒshàn hùlǐ.",
+        "meaning": "Điều dưỡng trưởng Chu Nhã ân cần hướng dẫn bệnh nhân chăm sóc đúng cách tại nhà."
+      }
+    },
+    {
+      "id": "w4_nt_05",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "症狀",
+      "simp": "症状",
+      "pinyin": "zhèngzhuàng",
+      "zhuyin": "ㄓㄥˋ ㄓㄨㄤˋ",
+      "meaning": "Triệu chứng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "如果發燒與咳嗽的症狀持續三天，應該立刻就醫。",
+        "simp": "如果发烧与咳嗽的症状持续三天，应该立刻就医。",
+        "pinyin": "Rúguǒ fāshāo yǔ késou de zhèngzhuàng chíxù sān tiān, yīnggāi lìkè jiùyī.",
+        "meaning": "Nếu triệu chứng sốt và ho kéo dài ba ngày, nên đi khám ngay lập tức."
+      }
+    },
+    {
+      "id": "w4_nt_06",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "診斷",
+      "simp": "诊断",
+      "pinyin": "zhěnduàn",
+      "zhuyin": "ㄓㄣˇ ㄉㄨㄢˋ",
+      "meaning": "Chẩn đoán",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "謝醫師經過詳細檢查後，給出了明確的診斷結果。",
+        "simp": "谢医师经过详细检查后，给出了明确的诊断结果。",
+        "pinyin": "Xiè yīshī jīngguò xiángxì jiǎnchá hòu, gěichūle míngquè de zhěnduàn jiéguǒ.",
+        "meaning": "Sau khi khám kỹ lưỡng, bác sĩ Tạ đã đưa ra kết quả chẩn đoán rõ ràng."
+      }
+    },
+    {
+      "id": "w4_nt_07",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "治療",
+      "simp": "治疗",
+      "pinyin": "zhìliáo",
+      "zhuyin": "ㄓˋ ㄌㄧㄠˊ",
+      "meaning": "Điều trị, chữa trị",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "千萬別輕信偏方，否則很容易錯過最佳治療時機。",
+        "simp": "千万别轻信偏方，否则很容易错过最佳治疗时机。",
+        "pinyin": "Qiānwàn bié qīngxìn piānfāng, fǒuzé hěn róngyì cuòguò zuìjiā zhìliáo shíjī.",
+        "meaning": "Tuyệt đối đừng tin bài thuốc truyền miệng, nếu không dễ lỡ thời điểm điều trị tốt nhất."
+      }
+    },
+    {
+      "id": "w4_nt_08",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "處方",
+      "simp": "处方",
+      "pinyin": "chǔfāng",
+      "zhuyin": "ㄔㄨˇ ㄈㄤ",
+      "meaning": "Đơn thuốc, toa thuốc kê đơn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "處方藥必須憑醫師開立的處方箋才能領取。",
+        "simp": "处方药必须凭医师开立的处方笺才能领取。",
+        "pinyin": "Chǔfāngyào bìxū píng yīshī kāilì de chǔfāngjiān cái néng lǐngqǔ.",
+        "meaning": "Thuốc kê đơn bắt buộc phải có toa thuốc của bác sĩ mới được lĩnh."
+      }
+    },
+    {
+      "id": "w4_nt_09",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "劑量",
+      "simp": "剂量",
+      "pinyin": "jìliàng",
+      "zhuyin": "ㄐㄧˋ ㄌㄧㄤˋ",
+      "meaning": "Liều lượng (thuốc)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "服藥前務必核對正確劑量，千萬別自行加倍服用。",
+        "simp": "服药前务必核对正确剂量，千万别自行加倍服用。",
+        "pinyin": "Fúyào qián wùbì héduì zhèngquè jìliàng, qiānwàn bié zìxíng jiābèi fúyòng.",
+        "meaning": "Trước khi uống thuốc nhất định kiểm tra đúng liều lượng, đừng tự ý uống gấp đôi."
+      }
+    },
+    {
+      "id": "w4_nt_10",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "服藥",
+      "simp": "服药",
+      "pinyin": "fúyào",
+      "zhuyin": "ㄈㄨˊ ㄧㄠˋ",
+      "meaning": "Uống thuốc",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "按時服藥並搭配溫開水，才能讓藥品發揮最佳療效。",
+        "simp": "按时服药并搭配温开水，才能让药品发挥最佳疗效。",
+        "pinyin": "Ànshí fúyào bìng dāpèi wēnkāishuǐ, cái néng ràng yàopǐn fāhuī zuìjiā liáoxiào.",
+        "meaning": "Uống thuốc đúng giờ cùng nước ấm mới giúp thuốc phát huy tác dụng tốt nhất."
+      }
+    },
+    {
+      "id": "w4_nt_11",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "偏方",
+      "simp": "偏方",
+      "pinyin": "piānfāng",
+      "zhuyin": "ㄆㄧㄢ ㄈㄤ",
+      "meaning": "Bài thuốc truyền miệng, mẹo dân gian chưa kiểm chứng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "網路上流傳的神效偏方往往缺乏科學根據。",
+        "simp": "网络上流传的神效偏方往往缺乏科学根据。",
+        "pinyin": "Wǎnglù shàng liúchuán de shénxiào piānfāng wǎngwǎng quēfá kēxué gēnjù.",
+        "meaning": "Các bài thuốc thần hiệu truyền miệng trên mạng thường thiếu căn cứ khoa học."
+      }
+    },
+    {
+      "id": "w4_nt_12",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "草藥",
+      "simp": "草药",
+      "pinyin": "cǎoyào",
+      "zhuyin": "ㄘㄠˇ ㄧㄠˋ",
+      "meaning": "Thảo dược",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "千萬別把來路不明的草藥與西藥混在一起吃。",
+        "simp": "千万别把来路不明的草药与西药混在一起吃。",
+        "pinyin": "Qiānwàn bié bǎ láilù bùmíng de cǎoyào yǔ xīyào hùn zài yìqǐ chī.",
+        "meaning": "Tuyệt đối đừng uống lẫn thảo dược không rõ nguồn gốc với thuốc tây."
+      }
+    },
+    {
+      "id": "w4_nt_13",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "副作用",
+      "simp": "副作用",
+      "pinyin": "fùzuòyòng",
+      "zhuyin": "ㄈㄨˋ ㄗㄨㄛˋ ㄩㄥˋ",
+      "meaning": "Tác dụng phụ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "藥袋上清楚標明了這種藥可能出現的輕微副作用。",
+        "simp": "药袋上清楚标明了这种药可能出现的轻微副作用。",
+        "pinyin": "Yàodài shàng qīngchu biāomíngle zhè zhǒng yào kěnéng chūxiàn de qīngwēi fùzuòyòng.",
+        "meaning": "Trên túi thuốc ghi rõ các tác dụng phụ nhẹ có thể xảy ra của loại thuốc này."
+      }
+    },
+    {
+      "id": "w4_nt_14",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "發炎",
+      "simp": "发炎",
+      "pinyin": "fāyán",
+      "zhuyin": "ㄈㄚ ㄧㄢˊ",
+      "meaning": "Viêm, bị viêm",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "喉嚨發炎期間應該少吃辛辣食物，多喝溫水。",
+        "simp": "喉咙发炎期间应该少吃辛辣食物，多喝温水。",
+        "pinyin": "Hóulóng fāyán qījiān yīnggāi shǎo chī xīnlà shíwù, duō hē wēnshuǐ.",
+        "meaning": "Khi viêm họng nên ăn ít đồ cay nóng và uống nhiều nước ấm."
+      }
+    },
+    {
+      "id": "w4_nt_15",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "感染",
+      "simp": "感染",
+      "pinyin": "gǎnrǎn",
+      "zhuyin": "ㄍㄢˇ ㄖㄢˇ",
+      "meaning": "Nhiễm trùng, lây nhiễm",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "勤洗手能大幅降低季節性病毒感染的風險。",
+        "simp": "勤洗手能大幅降低季节性病毒感染的风险。",
+        "pinyin": "Qín xǐshǒu néng dàfú jiàngdī jìjiéxìng bìngdú gǎnrǎn de fēngxiǎn.",
+        "meaning": "Rửa tay thường xuyên giúp giảm mạnh nguy cơ nhiễm virus theo mùa."
+      }
+    },
+    {
+      "id": "w4_nt_16",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "傳染",
+      "simp": "传染",
+      "pinyin": "chuánrǎn",
+      "zhuyin": "ㄔㄨㄢˊ ㄖㄢˇ",
+      "meaning": "Lây lan, truyền nhiễm",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "感冒咳嗽時戴好口罩，可以避免把病菌傳染給家人。",
+        "simp": "感冒咳嗽时戴好口罩，可以避免把病菌传染给家人。",
+        "pinyin": "Gǎnmào késou shí dàihǎo kǒuzhào, kěyǐ bìmiǎn bǎ bìngjūn chuánrǎn gěi jiārén.",
+        "meaning": "Đeo khẩu trang khi cảm ho giúp tránh lây vi khuẩn sang người thân."
+      }
+    },
+    {
+      "id": "w4_nt_17",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "疫苗",
+      "simp": "疫苗",
+      "pinyin": "yìmiáo",
+      "zhuyin": "ㄧˋ ㄇㄧㄠˊ",
+      "meaning": "Vắc-xin",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "每年秋天接種流感疫苗，是保護長輩的好方法。",
+        "simp": "每年秋天接种流感疫苗，是保护长辈的好方法。",
+        "pinyin": "Měinián qiūtiān jiēzhòng liúgǎn yìmiáo, shì bǎohù zhǎngbèi de hǎo fāngfǎ.",
+        "meaning": "Tiêm vắc-xin cúm mỗi mùa thu là cách hay để bảo vệ người lớn tuổi."
+      }
+    },
+    {
+      "id": "w4_nt_18",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "預防",
+      "simp": "预防",
+      "pinyin": "yùfáng",
+      "zhuyin": "ㄩˋ ㄈㄤˊ",
+      "meaning": "Phòng ngừa, dự phòng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "保持良好衛生習慣，永遠是最有效的疾病預防方式。",
+        "simp": "保持良好卫生习惯，永远是最有效的疾病预防方式。",
+        "pinyin": "Bǎochí liánghǎo wèishēng xíguàn, yǒngyuǎn shì zuì yǒuxiào de jíbìng yùfáng fāngshì.",
+        "meaning": "Giữ thói quen vệ sinh tốt luôn là cách phòng bệnh hiệu quả nhất."
+      }
+    },
+    {
+      "id": "w4_nt_19",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "免疫力",
+      "simp": "免疫力",
+      "pinyin": "miǎnyìlì",
+      "zhuyin": "ㄇㄧㄢˇ ㄧˋ ㄌㄧˋ",
+      "meaning": "Sức đề kháng, hệ miễn dịch",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "均衡飲食與充足睡眠能讓身體的免疫力維持在高峰。",
+        "simp": "均衡饮食与充足睡眠能让身体的免疫力维持在高峰。",
+        "pinyin": "Jūnhéng yǐnshí yǔ chōngzú shuìmián néng ràng shēntǐ de miǎnyìlì wéichí zài gāofēng.",
+        "meaning": "Ăn uống cân bằng và ngủ đủ giấc giúp sức đề kháng luôn ở mức cao."
+      }
+    },
+    {
+      "id": "w4_nt_20",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "體溫",
+      "simp": "体温",
+      "pinyin": "tǐwēn",
+      "zhuyin": "ㄊㄧˇ ㄨㄣ",
+      "meaning": "Thân nhiệt",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "護理師先替病人量了體溫，確認已經順利退燒。",
+        "simp": "护理师先替病人量了体温，确认已经顺利退烧。",
+        "pinyin": "Hùlǐshī xiān tì bìngrén liángle tǐwēn, quèrèn yǐjīng shùnlì tuìshāo.",
+        "meaning": "Điều dưỡng đo thân nhiệt cho bệnh nhân trước và xác nhận đã hạ sốt."
+      }
+    },
+    {
+      "id": "w4_nt_21",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "血壓",
+      "simp": "血压",
+      "pinyin": "xuèyā",
+      "zhuyin": "ㄒㄩㄝˋ ㄧㄚ",
+      "meaning": "Huyết áp",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "醫生建議爸爸每天早上定時測量並記錄血壓。",
+        "simp": "医生建议爸爸每天早上定时测量并记录血压。",
+        "pinyin": "Yīshēng jiànyì bàba měitiān zǎoshang dìngshí cèliáng bìng jìlù xuèyā.",
+        "meaning": "Bác sĩ khuyên bố mỗi sáng đều đo và ghi lại huyết áp đúng giờ."
+      }
+    },
+    {
+      "id": "w4_nt_22",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "心跳",
+      "simp": "心跳",
+      "pinyin": "xīntiào",
+      "zhuyin": "ㄒㄧㄣ ㄊㄧㄠˋ",
+      "meaning": "Nhịp tim",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "深呼吸幾次之後，他原本急促的心跳慢慢平穩下來。",
+        "simp": "深呼吸几次之后，他原本急促的心跳慢慢平稳下来。",
+        "pinyin": "Shēn hūxī jǐ cì zhīhòu, tā yuánběn jícù de xīntiào mànmàn píngwěn xiàlái.",
+        "meaning": "Sau vài hơi thở sâu, nhịp tim dồn dập của anh ấy dần ổn định lại."
+      }
+    },
+    {
+      "id": "w4_nt_23",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "呼吸",
+      "simp": "呼吸",
+      "pinyin": "hūxī",
+      "zhuyin": "ㄏㄨ ㄒㄧ",
+      "meaning": "Hô hấp, hít thở",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "在醫院的綠意花園裡慢慢散步，連呼吸都覺得舒暢。",
+        "simp": "在医院的绿意花园里慢慢散步，连呼吸都觉得舒畅。",
+        "pinyin": "Zài yīyuàn de lǜyì huāyuán lǐ mànmàn sànbù, lián hūxī dōu juéde shūchàng.",
+        "meaning": "Đi dạo chậm rãi trong khu vườn xanh của bệnh viện, đến cả hơi thở cũng thấy dễ chịu."
+      }
+    },
+    {
+      "id": "w4_nt_24",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "消化",
+      "simp": "消化",
+      "pinyin": "xiāohuà",
+      "zhuyin": "ㄒㄧㄠ ㄏㄨㄚˋ",
+      "meaning": "Tiêu hóa",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "飯後應該稍微走動一下幫助消化，千萬別馬上躺下。",
+        "simp": "饭后应该稍微走动一下帮助消化，千万别马上躺下。",
+        "pinyin": "Fànhòu yīnggāi shāowēi zǒudòng yíxià bāngzhù xiāohuà, qiānwàn bié mǎshàng tǎngxià.",
+        "meaning": "Sau bữa ăn nên đi lại nhẹ giúp tiêu hóa, tuyệt đối đừng nằm ngay."
+      }
+    },
+    {
+      "id": "w4_nt_25",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "營養",
+      "simp": "营养",
+      "pinyin": "yíngyǎng",
+      "zhuyin": "ㄧㄥˊ ㄧㄤˇ",
+      "meaning": "Dinh dưỡng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "三餐攝取足夠的蔬果與蛋白質，營養才會均衡。",
+        "simp": "三餐摄取足够的蔬果与蛋白质，营养才会均衡。",
+        "pinyin": "Sāncān shèqǔ zúgòu de shūguǒ yǔ dànbáizhì, yíngyǎng cái huì jūnhéng.",
+        "meaning": "Ba bữa nạp đủ rau củ quả và đạm thì dinh dưỡng mới cân đối."
+      }
+    },
+    {
+      "id": "w4_nt_26",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "水分",
+      "simp": "水分",
+      "pinyin": "shuǐfèn",
+      "zhuyin": "ㄕㄨㄟˇ ㄈㄣˋ",
+      "meaning": "Nước, lượng nước (trong cơ thể)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "發燒時更應該適度補充水分，否則容易脫水。",
+        "simp": "发烧时更应该适度补充水分，否则容易脱水。",
+        "pinyin": "Fāshāo shí gèng yīnggāi shìdù bǔchōng shuǐfèn, fǒuzé róngyì tuōshuǐ.",
+        "meaning": "Khi sốt càng nên bổ sung đủ nước, nếu không rất dễ bị mất nước."
+      }
+    },
+    {
+      "id": "w4_nt_27",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "作息",
+      "simp": "作息",
+      "pinyin": "zuòxī",
+      "zhuyin": "ㄗㄨㄛˋ ㄒㄧˊ",
+      "meaning": "Lịch sinh hoạt (ngủ nghỉ)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "調整回規律的作息之後，她白天精神好多了。",
+        "simp": "调整回规律的作息之后，她白天精神好多了。",
+        "pinyin": "Tiáozhěng huí guīlǜ de zuòxī zhīhòu, tā báitiān jīngshén hǎo duō le.",
+        "meaning": "Sau khi điều chỉnh lại nếp sinh hoạt đều đặn, ban ngày cô ấy tỉnh táo hơn hẳn."
+      }
+    },
+    {
+      "id": "w4_nt_28",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "失眠",
+      "simp": "失眠",
+      "pinyin": "shīmián",
+      "zhuyin": "ㄕ ㄇㄧㄢˊ",
+      "meaning": "Mất ngủ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "睡前少滑手機並泡泡溫水腳，能有效改善失眠。",
+        "simp": "睡前少滑手机并泡泡温水脚，能有效改善失眠。",
+        "pinyin": "Shuìqián shǎo huá shǒujī bìng pàopao wēnshuǐ jiǎo, néng yǒuxiào gǎishàn shīmián.",
+        "meaning": "Trước khi ngủ bớt lướt điện thoại và ngâm chân nước ấm giúp cải thiện mất ngủ."
+      }
+    },
+    {
+      "id": "w4_nt_29",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "疲勞",
+      "simp": "疲劳",
+      "pinyin": "píláo",
+      "zhuyin": "ㄆㄧˊ ㄌㄠˊ",
+      "meaning": "Mệt mỏi, kiệt sức",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "長時間盯著螢幕容易造成眼睛疲勞，記得每小時休息。",
+        "simp": "长时间盯着屏幕容易造成眼睛疲劳，记得每小时休息。",
+        "pinyin": "Chángshíjiān dīngzhe yíngmù róngyì zàochéng yǎnjīng píláo, jìde měi xiǎoshí xiūxi.",
+        "meaning": "Nhìn màn hình lâu dễ gây mỏi mắt, nhớ nghỉ ngơi mỗi giờ."
+      }
+    },
+    {
+      "id": "w4_nt_30",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "舒緩",
+      "simp": "舒缓",
+      "pinyin": "shūhuǎn",
+      "zhuyin": "ㄕㄨ ㄏㄨㄢˇ",
+      "meaning": "Làm dịu, giảm nhẹ (căng thẳng/đau)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "聽聽輕柔的音樂並做伸展操，可以舒緩肩頸壓力。",
+        "simp": "听听轻柔的音乐并做伸展操，可以舒缓肩颈压力。",
+        "pinyin": "Tīngting qīngróu de yīnyuè bìng zuò shēnzhǎncāo, kěyǐ shūhuǎn jiānjǐng yālì.",
+        "meaning": "Nghe nhạc dịu nhẹ và tập giãn cơ giúp làm dịu căng mỏi vai gáy."
+      }
+    },
+    {
+      "id": "w4_nt_31",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "痊癒",
+      "simp": "痊愈",
+      "pinyin": "quányù",
+      "zhuyin": "ㄑㄩㄢˊ ㄩˋ",
+      "meaning": "Khỏi hẳn, bình phục hoàn toàn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "只要按時服藥並好好休養，一週內就能完全痊癒。",
+        "simp": "只要按时服药并好好休养，一周内就能完全痊愈。",
+        "pinyin": "Zhǐyào ànshí fúyào bìng hǎohǎo xiūyǎng, yì zhōu nèi jiù néng wánquán quányù.",
+        "meaning": "Chỉ cần uống thuốc đúng giờ và nghỉ ngơi tốt, trong một tuần sẽ khỏi hẳn."
+      }
+    },
+    {
+      "id": "w4_nt_32",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "康復",
+      "simp": "康复",
+      "pinyin": "kāngfù",
+      "zhuyin": "ㄎㄤ ㄈㄨˋ",
+      "meaning": "Hồi phục sức khỏe",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "經過細心的復健與照護，爺爺已經順利康復出院。",
+        "simp": "经过细心的复健与照护，爷爷已经顺利康复出院。",
+        "pinyin": "Jīngguò xìxīn de fùjiàn yǔ zhàohù, yéye yǐjīng shùnlì kāngfù chūyuàn.",
+        "meaning": "Nhờ phục hồi chức năng và chăm sóc tận tình, ông nội đã khỏe mạnh xuất viện."
+      }
+    },
+    {
+      "id": "w4_nt_33",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "門診",
+      "simp": "门诊",
+      "pinyin": "ménzhěn",
+      "zhuyin": "ㄇㄣˊ ㄓㄣˇ",
+      "meaning": "Khoa khám ngoại trú, phòng khám",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "仁心醫院的家庭醫學科門診每天上午八點半開診。",
+        "simp": "仁心医院的家庭医学科门诊每天上午八点半开诊。",
+        "pinyin": "Rénxīn Yīyuàn de jiātíng yīxuékē ménzhěn měitiān shàngwǔ bā diǎn bàn kāizhěn.",
+        "meaning": "Phòng khám y học gia đình Nhân Tâm Y Viện mở cửa lúc 8 giờ 30 mỗi sáng."
+      }
+    },
+    {
+      "id": "w4_nt_34",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "急診",
+      "simp": "急诊",
+      "pinyin": "jízhěn",
+      "zhuyin": "ㄐㄧˊ ㄓㄣˇ",
+      "meaning": "Cấp cứu",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "如果出現胸痛或呼吸困難，應該立即前往醫院急診。",
+        "simp": "如果出现胸痛或呼吸困难，应该立即前往医院急诊。",
+        "pinyin": "Rúguǒ chūxiàn xiōngtòng huò hūxī kùnnán, yīnggāi lìjí qiánwǎng yīyuàn jízhěn.",
+        "meaning": "Nếu xuất hiện đau ngực hoặc khó thở, nên tới phòng cấp cứu bệnh viện ngay."
+      }
+    },
+    {
+      "id": "w4_nt_35",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "健檢",
+      "simp": "健检",
+      "pinyin": "jiànjiǎn",
+      "zhuyin": "ㄐㄧㄢˋ ㄐㄧㄢˇ",
+      "meaning": "Khám sức khỏe định kỳ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "定期做年度健檢，能幫助我們及早發現身體警訊。",
+        "simp": "定期做年度健检，能帮助我们及早发现身体警讯。",
+        "pinyin": "Dìngqī zuò niándù jiànjiǎn, néng bāngzhù wǒmen jízǎo fāxiàn shēntǐ jǐngxùn.",
+        "meaning": "Khám sức khỏe định kỳ hằng năm giúp phát hiện sớm các dấu hiệu cảnh báo."
+      }
+    },
+    {
+      "id": "w4_nt_36",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "檢驗",
+      "simp": "检验",
+      "pinyin": "jiǎnyàn",
+      "zhuyin": "ㄐㄧㄢˇ ㄧㄢˋ",
+      "meaning": "Xét nghiệm, kiểm định",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "千萬別購買未經官方檢驗合格的保健食品。",
+        "simp": "千万别购买未经官方检验合格的保健食品。",
+        "pinyin": "Qiānwàn bié gòumǎi wèijīng guānfāng jiǎnyàn hégé de bǎojiàn shípǐn.",
+        "meaning": "Tuyệt đối đừng mua thực phẩm chức năng chưa qua kiểm định chính thức."
+      }
+    },
+    {
+      "id": "w4_nt_37",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "療效",
+      "simp": "疗效",
+      "pinyin": "liáoxiào",
+      "zhuyin": "ㄌㄧㄠˊ ㄒㄧㄠˋ",
+      "meaning": "Hiệu quả điều trị, công hiệu",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "宣稱「一喝見效」的誇張療效幾乎都是假廣告。",
+        "simp": "宣称「一喝见效」的夸张疗效几乎都是假广告。",
+        "pinyin": "Xuānchēng \"yì hē jiànxiào\" de kuāzhāng liáoxiào jīhū dōu shì jiǎ guǎnggào.",
+        "meaning": "Những công hiệu phóng đại kiểu 'uống một lần khỏi ngay' hầu như đều là quảng cáo giả."
+      }
+    },
+    {
+      "id": "w4_nt_38",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "負擔",
+      "simp": "负担",
+      "pinyin": "fùdān",
+      "zhuyin": "ㄈㄨˋ ㄉㄢ",
+      "meaning": "Gánh nặng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "亂吃不明草藥不但無效，還可能造成肝腎沉重負擔。",
+        "simp": "乱吃不明草药不但无效，还可能造成肝肾沉重负担。",
+        "pinyin": "Luànchī bùmíng cǎoyào búdàn wúxiào, hái kěnéng zàochéng gānshèn chénzhòng fùdān.",
+        "meaning": "Uống bừa thảo dược không rõ nguồn không chỉ vô ích mà còn gây gánh nặng cho gan thận."
+      }
+    },
+    {
+      "id": "w4_nt_39",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "諮詢",
+      "simp": "咨询",
+      "pinyin": "zīxún",
+      "zhuyin": "ㄗ ㄒㄩㄣˊ",
+      "meaning": "Tư vấn, hỏi ý kiến chuyên gia",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "林清荷藥師在藥局窗口提供免費的專業用藥諮詢。",
+        "simp": "林清荷药师在药局窗口提供免费的专业用药咨询。",
+        "pinyin": "Lín Qīnghé yàoshī zài yàojú chuāngkǒu tígōng miǎnfèi de zhuānyè yòngyào zīxún.",
+        "meaning": "Dược sĩ Lâm Thanh Hà tư vấn dùng thuốc chuyên môn miễn phí ngay tại quầy dược."
+      }
+    },
+    {
+      "id": "w4_nt_40",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "消毒",
+      "simp": "消毒",
+      "pinyin": "xiāodú",
+      "zhuyin": "ㄒㄧㄠ ㄉㄨˊ",
+      "meaning": "Khử trùng, sát khuẩn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "進出醫院前後記得用酒精消毒雙手，保護自己也保護他人。",
+        "simp": "进出医院前后记得用酒精消毒双手，保护自己也保护他人。",
+        "pinyin": "Jìnchū yīyuàn qiánhòu jìde yòng jiǔjīng xiāodú shuāngshǒu, bǎohù zìjǐ yě bǎohù tārén.",
+        "meaning": "Trước và sau khi ra vào bệnh viện nhớ sát khuẩn tay để bảo vệ mình và mọi người."
+      }
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "bosses": [
+    {
+      "id": "boss_w3_quyenthu",
+      "name": "Khảo Hạch Quyển Thủ Đình (Mở Đầu Sơn Hà Họa Quyển)",
+      "hanziName": "卷首亭敘事試",
+      "rankLabel": "Thử Thách Map 1 Thế Giới III • HSK 3 / TOCFL B1",
+      "description": "Du Hành Gia Từ Hà Khách mở thử thách 12 câu tổng ôn từ vựng Kể chuyện quá khứ & trình tự (以前 · 後來 · 當時 · 了). Đạt ≥ 70% để nhận Huy hiệu W3-QT, +250 EXP & Hào Quang Thủy Mặc!",
+      "mapId": "w3_quyenthu",
+      "guardianNpcId": "w3_tuhakhach",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w3_quyenthu"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_quyenthu",
+          "count": 15
+        }
+      ],
+      "rewardExp": 250,
+      "certificateCode": "W3-QT",
+      "crest": "📜",
+      "grantsFlags": [
+        "w3_boss_1_cleared"
+      ],
+      "grantsCosmetics": [
+        "w3_aura_thuymac"
+      ]
+    },
+    {
+      "id": "boss_w3_giangnam",
+      "name": "Khảo Hạch Giang Nam Thủy Hương (Phương Vị & Câu Chữ 把)",
+      "hanziName": "江南水鄉舟行試",
+      "rankLabel": "Thử Thách Map 2 Thế Giới III • HSK 3 / TOCFL B1",
+      "description": "Thuyền Nương A Liên mở thử thách 12 câu tổng ôn phương vị từ & câu chữ 把 (對面 · 沿著 · 穿過 · 把…停/掛/搬/收). Đạt ≥ 70% để nhận Huy hiệu W3-GN, +280 EXP & Hào Quang Thủy Hương!",
+      "mapId": "w3_giangnam",
+      "guardianNpcId": "w3_thuyennuong",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w3_giangnam"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_giangnam",
+          "count": 20
+        }
+      ],
+      "rewardExp": 280,
+      "certificateCode": "W3-GN",
+      "crest": "🚣",
+      "grantsFlags": [
+        "boss_w3_giangnam_cleared"
+      ],
+      "grantsCosmetics": [
+        "w3_aura_thuyhuong"
+      ]
+    },
+    {
+      "id": "boss_w3_dichtram",
+      "name": "Hội Kể Chuyện Giang Nam (Boss 1 Thế Giới III)",
+      "hanziName": "江南說書會",
+      "rankLabel": "Boss 1 Thế Giới III • Chương 39 • HSK 3 / TOCFL B1",
+      "description": "Dịch Thừa Trạm Bưu mở Hội Kể Chuyện Giang Nam (15 câu tổng ôn Quyển Thủ Đình · Giang Nam · Dịch Trạm — 以前/後來, phương vị từ, 把, 被, 給). Đạt ≥ 70% để mở Chương 39, nhận +350 EXP & Huy Hiệu W3-BOSS1!",
+      "mapId": "w3_dichtram",
+      "guardianNpcId": "w3_dichthua",
+      "questionCount": 15,
+      "passPercent": 70,
+      "maxMistakes": 4,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w3_dichtram"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_dichtram",
+          "count": 20
+        }
+      ],
+      "rewardExp": 350,
+      "certificateCode": "W3-BOSS1",
+      "crest": "📮",
+      "grantsFlags": [
+        "boss_w3_dichtram_cleared"
+      ],
+      "grantsCosmetics": [
+        "w3_aura_buudien"
+      ]
+    },
+    {
+      "id": "boss_w3_bianhdai",
+      "name": "Khảo Hạch Bì Ảnh Hí Đài (的時候 & 一…就…)",
+      "hanziName": "皮影戲台燈影試",
+      "rankLabel": "Thử Thách Map 4 Thế Giới III • HSK 3 / TOCFL B1",
+      "description": "Lão Nghệ Nhân Bì Ảnh mở thử thách 12 câu tổng ôn cấu trúc 的時候 · 一…就… và từ vựng sân khấu rối bóng. Đạt ≥ 70% để nhận Huy hiệu W3-BA, +300 EXP & Hào Quang Ánh Đèn Bì Ảnh!",
+      "mapId": "w3_bianhdai",
+      "guardianNpcId": "w3_nghenhan_ba",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w3_bianhdai"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_bianhdai",
+          "count": 20
+        }
+      ],
+      "rewardExp": 300,
+      "certificateCode": "W3-BA",
+      "crest": "🎭",
+      "grantsFlags": [
+        "boss_w3_bianhdai_cleared"
+      ],
+      "grantsCosmetics": [
+        "w3_aura_bianh"
+      ]
+    },
+    {
+      "id": "boss_w3_trason",
+      "name": "Khảo Hạch Trà Sơn Thê Điền (先…然後…最後)",
+      "hanziName": "茶山梯田製茶試",
+      "rankLabel": "Thử Thách Map 5 Thế Giới III • HSK 3 / TOCFL B1",
+      "description": "Bác Nông Trà Lão Lục mở thử thách 12 câu tổng ôn chuỗi hành động 先…然後…最後 và từ vựng đồi trà. Đạt ≥ 70% để nhận Huy hiệu W3-TS, +300 EXP & Hào Quang Sương Mai Trà Sơn!",
+      "mapId": "w3_trason",
+      "guardianNpcId": "w3_nongtra_bac",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w3_trason"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_trason",
+          "count": 20
+        }
+      ],
+      "rewardExp": 300,
+      "certificateCode": "W3-TS",
+      "crest": "🍃",
+      "grantsFlags": [
+        "boss_w3_trason_cleared"
+      ],
+      "grantsCosmetics": [
+        "w3_aura_trason"
+      ]
+    },
+    {
+      "id": "boss_w3_tilothi",
+      "name": "Khảo Hạch Ti Lộ Thị Tập (越來越 & 跟…一樣)",
+      "hanziName": "絲路市集品鑑試",
+      "rankLabel": "Thử Thách Map 6 Thế Giới III • HSK 3 / TOCFL B1",
+      "description": "Bà Chủ Tiệm Lụa Cẩm Nương mở thử thách 12 câu tổng ôn cấu trúc 越來越 · 跟…一樣 và từ vựng giao thương tơ lụa. Đạt ≥ 70% để nhận Huy hiệu W3-TL, +300 EXP & Hào Quang Gấm Vóc Ti Lộ!",
+      "mapId": "w3_tilothi",
+      "guardianNpcId": "w3_chutiem_lua",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w3_tilothi"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_tilothi",
+          "count": 20
+        }
+      ],
+      "rewardExp": 300,
+      "certificateCode": "W3-TL",
+      "crest": "🧵",
+      "grantsFlags": [
+        "boss_w3_tilothi_cleared"
+      ],
+      "grantsCosmetics": [
+        "w3_aura_tilo"
+      ]
+    },
+    {
+      "id": "boss_w3_thuvien",
+      "name": "Khảo Hạch Thư Viện Dạ Độc (打算 & 為了)",
+      "hanziName": "書院夜讀策論試",
+      "rankLabel": "Thử Thách Map 7 Thế Giới III • HSK 3 / TOCFL B1",
+      "description": "Sơn Trưởng Tống Tiên Sinh mở thử thách 12 câu tổng ôn cấu trúc 打算 · 為了 và từ vựng học thuật sách cổ. Đạt ≥ 70% để nhận Huy hiệu W3-TV, +300 EXP & Hào Quang Nguyệt Ảnh Thư Viện!",
+      "mapId": "w3_thuvien",
+      "guardianNpcId": "w3_son_truong",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w3_thuvien"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_thuvien",
+          "count": 20
+        }
+      ],
+      "rewardExp": 300,
+      "certificateCode": "W3-TV",
+      "crest": "📚",
+      "grantsFlags": [
+        "boss_w3_thuvien_cleared"
+      ],
+      "grantsCosmetics": [
+        "w3_aura_thuvien"
+      ]
+    },
+    {
+      "id": "boss_w3_tieucuc",
+      "name": "Đại Hội Hộ Tiêu Sơn Đạo (Boss 2 Thế Giới III)",
+      "hanziName": "鏢局山道護鏢大考",
+      "rankLabel": "Boss 2 Thế Giới III • Tổng Ôn Map 4–8 (HSK 3 / TOCFL B1)",
+      "description": "Tổng Tiêu Đầu Triệu Thiết Sơn mở đại khảo 15 câu tổng ôn chặng giữa Sơn Hà Họa Quyển (Bì Ảnh Hí Đài → Trà Sơn → Ti Lộ → Thư Viện → Tiêu Cục). Đạt ≥ 70% để nhận Huy hiệu W3-BOSS2, +450 EXP & Hào Quang Cờ Tiêu!",
+      "mapId": "w3_tieucuc",
+      "guardianNpcId": "w3_tieudau_tc",
+      "questionCount": 15,
+      "passPercent": 70,
+      "maxMistakes": 4,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w3_tieucuc"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_tieucuc",
+          "count": 20
+        }
+      ],
+      "rewardExp": 450,
+      "certificateCode": "W3-BOSS2",
+      "crest": "🚩",
+      "grantsFlags": [
+        "boss_w3_tieucuc_cleared",
+        "w3_boss2_cleared"
+      ],
+      "grantsCosmetics": [
+        "w3_aura_tieucuc"
+      ]
+    },
+    {
+      "id": "boss_w3_danghoi",
+      "name": "Khảo Hạch Đăng Hội Cổ Thành (除了…以外 & 不但…而且)",
+      "hanziName": "燈會古城花燈雅試",
+      "rankLabel": "Thử Thách Map 9 Thế Giới III • HSK 3 / TOCFL B1",
+      "description": "Nghệ Nhân Lục Minh Hoa mở thử thách 12 câu tổng ôn cấu trúc 除了…以外 · 不但…而且 và từ vựng lễ hội hoa đăng cổ thành. Đạt ≥ 70% để nhận Huy hiệu W3-DH, +300 EXP & Hào Quang Ánh Hoa Đăng!",
+      "mapId": "w3_danghoi",
+      "guardianNpcId": "w3_nghenhan_den",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w3_danghoi"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_danghoi",
+          "count": 20
+        }
+      ],
+      "rewardExp": 300,
+      "certificateCode": "W3-DH",
+      "crest": "🏮",
+      "grantsFlags": [
+        "boss_w3_danghoi_cleared"
+      ],
+      "grantsCosmetics": [
+        "w3_aura_danghoi"
+      ]
+    },
+    {
+      "id": "boss_w3_quyenvi",
+      "name": "Đại Khảo Quyển Vĩ (Boss 3 — Chung Kết Thế Giới III)",
+      "hanziName": "卷尾閣山河大考",
+      "rankLabel": "Boss Chung Kết Thế Giới III • Tổng Ôn 400 Từ HSK 3 / TOCFL B1",
+      "description": "Các Chủ Trình Mặc Uyên mở kỳ đại khảo tối cao 25 câu tổng hợp toàn diện 400 mục từ & ngữ pháp HSK 3 / TOCFL B1 của Sơn Hà Họa Quyển. Đạt ≥ 70% để vượt Thế Giới III, nhận Chứng Chỉ W3-FINAL, +650 EXP, Danh hiệu 👑 Họa Thánh Sơn Hà & Hào Quang 🌅 Kim Quang Quyển Vĩ!",
+      "mapId": "w3_quyenvi",
+      "guardianNpcId": "w3_cacchu_qv",
+      "questionCount": 25,
+      "passPercent": 70,
+      "maxMistakes": 7,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w3_quyenvi"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_quyenvi",
+          "count": 20
+        }
+      ],
+      "rewardExp": 650,
+      "certificateCode": "W3-FINAL",
+      "crest": "👑",
+      "grantsFlags": [
+        "boss_w3_quyenvi_cleared",
+        "w3_boss3_cleared",
+        "world3_cleared"
+      ],
+      "grantsCosmetics": [
+        "w3_title_hoathanh_sonha",
+        "w3_aura_quyenvi"
+      ]
+    }
+  ]
+}

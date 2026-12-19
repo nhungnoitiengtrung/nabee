@@ -1,0 +1,531 @@
+{
+  "fileId": "hsk1_p09_truclam",
+  "topic": "w1_truclam",
+  "examTag": "HSK1",
+  "items": [
+    {
+      "id": "w_hsk1_qu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "去",
+      "simp": "去",
+      "pinyin": "qù",
+      "zhuyin": "ㄑㄩˋ",
+      "meaning": "Đi",
+      "hint": "Đối nghĩa với Đến (來)",
+      "example": {
+        "trad": "我去學校",
+        "simp": "我去学校",
+        "pinyin": "wǒ qù xuéxiào",
+        "meaning": "Tôi đi đến trường"
+      }
+    },
+    {
+      "id": "w_hsk1_lai",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "來",
+      "simp": "来",
+      "pinyin": "lái",
+      "zhuyin": "ㄌㄞˊ",
+      "meaning": "Đến / Tới",
+      "hint": "Bông lúa chín mang về, dùng để chỉ hướng đi tới gần",
+      "example": {
+        "trad": "歡迎來到這裡",
+        "simp": "欢迎来到这里",
+        "pinyin": "huānyíng lái dào zhèlǐ",
+        "meaning": "Chào mừng đến đây"
+      }
+    },
+    {
+      "id": "w_hsk1_hui_ret",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "回",
+      "simp": "回",
+      "pinyin": "huí",
+      "zhuyin": "ㄏㄨㄟˊ",
+      "meaning": "Quay về / Trở lại",
+      "hint": "Hai hình vuông lồng nhau như đường vòng về",
+      "example": {
+        "trad": "回家",
+        "simp": "回家",
+        "pinyin": "huí jiā",
+        "meaning": "Về nhà"
+      }
+    },
+    {
+      "id": "w_hsk1_zou",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "走",
+      "simp": "走",
+      "pinyin": "zǒu",
+      "zhuyin": "ㄗㄡˇ",
+      "meaning": "Đi bộ / Rời đi",
+      "example": {
+        "trad": "我們一起走回家吧",
+        "simp": "我们一起走回家吧",
+        "pinyin": "wǒmen yìqǐ zǒu huíjiā ba",
+        "meaning": "Chúng ta cùng đi bộ về nhà nhé"
+      }
+    },
+    {
+      "id": "w_hsk1_pao",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "跑",
+      "simp": "跑",
+      "pinyin": "pǎo",
+      "zhuyin": "ㄆㄠˇ",
+      "meaning": "Chạy",
+      "example": {
+        "trad": "小狗在公園裡跑",
+        "simp": "小狗在公园里跑",
+        "pinyin": "xiǎogǒu zài gōngyuán lǐ pǎo",
+        "meaning": "Chó con đang chạy trong công viên"
+      }
+    },
+    {
+      "id": "w_hsk1_jin",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "進",
+      "simp": "进",
+      "pinyin": "jìn",
+      "zhuyin": "ㄐㄧㄣˋ",
+      "meaning": "Đi vào",
+      "example": {
+        "trad": "請進，歡迎來我家",
+        "simp": "请进，欢迎来我家",
+        "pinyin": "qǐng jìn, huānyíng lái wǒ jiā",
+        "meaning": "Mời vào, chào mừng đến nhà tôi"
+      }
+    },
+    {
+      "id": "w_hsk1_chu",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "出",
+      "simp": "出",
+      "pinyin": "chū",
+      "zhuyin": "ㄔㄨ",
+      "meaning": "Đi ra",
+      "example": {
+        "trad": "太陽出來了",
+        "simp": "太阳出来了",
+        "pinyin": "tàiyáng chūlái le",
+        "meaning": "Mặt trời mọc rồi"
+      }
+    },
+    {
+      "id": "w_hsk1_dao",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "到",
+      "simp": "到",
+      "pinyin": "dào",
+      "zhuyin": "ㄉㄠˋ",
+      "meaning": "Đến / Tới",
+      "example": {
+        "trad": "我已經到學校了",
+        "simp": "我已经到学校了",
+        "pinyin": "wǒ yǐjīng dào xuéxiào le",
+        "meaning": "Tôi đã đến trường rồi"
+      }
+    },
+    {
+      "id": "w_hsk1_guo_pass",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "過",
+      "simp": "过",
+      "pinyin": "guò",
+      "zhuyin": "ㄍㄨㄛˋ",
+      "meaning": "Qua / Đã từng",
+      "example": {
+        "trad": "我吃過台灣牛肉麵",
+        "simp": "我吃过台湾牛肉面",
+        "pinyin": "wǒ chīguò Táiwān niúròumiàn",
+        "meaning": "Tôi từng ăn mì bò Đài Loan rồi"
+      }
+    },
+    {
+      "id": "w_hsk1_zhao",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "找",
+      "simp": "找",
+      "pinyin": "zhǎo",
+      "zhuyin": "ㄓㄠˇ",
+      "meaning": "Tìm kiếm",
+      "example": {
+        "trad": "我在找我的鑰匙",
+        "simp": "我在找我的钥匙",
+        "pinyin": "wǒ zài zhǎo wǒ de yàoshi",
+        "meaning": "Tôi đang tìm chìa khóa của mình"
+      }
+    },
+    {
+      "id": "w_hsk1_deng",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "等",
+      "simp": "等",
+      "pinyin": "děng",
+      "zhuyin": "ㄉㄥˇ",
+      "meaning": "Đợi / Chờ",
+      "example": {
+        "trad": "請等我五分鐘",
+        "simp": "请等我五分钟",
+        "pinyin": "qǐng děng wǒ wǔ fēnzhōng",
+        "meaning": "Xin đợi tôi năm phút"
+      }
+    },
+    {
+      "id": "w_hsk1_zuo_do",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "做",
+      "simp": "做",
+      "pinyin": "zuò",
+      "zhuyin": "ㄗㄨㄛˋ",
+      "meaning": "Làm",
+      "hint": "Bộ Nhân (亻): con người làm việc",
+      "example": {
+        "trad": "做飯",
+        "simp": "做饭",
+        "pinyin": "zuò fàn",
+        "meaning": "Nấu cơm"
+      }
+    },
+    {
+      "id": "w_hsk1_gongzuo",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "工作",
+      "simp": "工作",
+      "pinyin": "gōngzuò",
+      "zhuyin": "ㄍㄨㄥ ㄗㄨㄛˋ",
+      "meaning": "Làm việc / Công việc",
+      "hint": "Công (工) + Tác (作)",
+      "example": {
+        "trad": "爸爸去工作",
+        "simp": "爸爸去工作",
+        "pinyin": "bàba qù gōngzuò",
+        "meaning": "Bố đi làm"
+      }
+    },
+    {
+      "id": "w_hsk1_shangban",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "上班",
+      "simp": "上班",
+      "pinyin": "shàngbān",
+      "zhuyin": "ㄕㄤˋ ㄅㄢ",
+      "meaning": "Đi làm",
+      "example": {
+        "trad": "爸爸每天八點上班",
+        "simp": "爸爸每天八点上班",
+        "pinyin": "bàba měitiān bā diǎn shàngbān",
+        "meaning": "Bố mỗi ngày đi làm lúc 8 giờ"
+      }
+    },
+    {
+      "id": "w_hsk1_xiaban",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "下班",
+      "simp": "下班",
+      "pinyin": "xiàbān",
+      "zhuyin": "ㄒㄧㄚˋ ㄅㄢ",
+      "meaning": "Tan làm",
+      "example": {
+        "trad": "我六點下班回家",
+        "simp": "我六点下班回家",
+        "pinyin": "wǒ liù diǎn xiàbān huíjiā",
+        "meaning": "Tôi tan làm về nhà lúc 6 giờ"
+      }
+    },
+    {
+      "id": "w_hsk1_shuijiao",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "睡覺",
+      "simp": "睡觉",
+      "pinyin": "shuìjiào",
+      "zhuyin": "ㄕㄨㄟˋ ㄐㄧㄠˋ",
+      "meaning": "Đi ngủ",
+      "hint": "Bộ Mục (目 - mắt) nhắm lại ngủ",
+      "example": {
+        "trad": "我要睡覺了",
+        "simp": "我要睡觉了",
+        "pinyin": "wǒ yào shuìjiào le",
+        "meaning": "Tôi sắp đi ngủ rồi"
+      }
+    },
+    {
+      "id": "w_hsk1_wan",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "玩",
+      "simp": "玩",
+      "pinyin": "wán",
+      "zhuyin": "ㄨㄢˊ",
+      "meaning": "Chơi",
+      "example": {
+        "trad": "我們去公園玩吧",
+        "simp": "我们去公园玩吧",
+        "pinyin": "wǒmen qù gōngyuán wán ba",
+        "meaning": "Chúng ta ra công viên chơi nhé"
+      }
+    },
+    {
+      "id": "w_hsk1_changge",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "唱歌",
+      "simp": "唱歌",
+      "pinyin": "chànggē",
+      "zhuyin": "ㄔㄤˋ ㄍㄜ",
+      "meaning": "Hát",
+      "example": {
+        "trad": "她唱歌非常好聽",
+        "simp": "她唱歌非常好听",
+        "pinyin": "tā chànggē fēicháng hǎotīng",
+        "meaning": "Cô ấy hát cực kỳ hay"
+      }
+    },
+    {
+      "id": "w_hsk1_tiaowu",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "跳舞",
+      "simp": "跳舞",
+      "pinyin": "tiàowǔ",
+      "zhuyin": "ㄊㄧㄠˋ ㄨˇ",
+      "meaning": "Nhảy múa",
+      "example": {
+        "trad": "妹妹喜歡聽音樂跳舞",
+        "simp": "妹妹喜欢听音乐跳舞",
+        "pinyin": "mèimei xǐhuān tīng yīnyuè tiàowǔ",
+        "meaning": "Em gái thích nghe nhạc và nhảy múa"
+      }
+    },
+    {
+      "id": "w_hsk1_yundong",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "運動",
+      "simp": "运动",
+      "pinyin": "yùndòng",
+      "zhuyin": "ㄩㄣˋ ㄉㄨㄥˋ",
+      "meaning": "Vận động / Thể thao",
+      "example": {
+        "trad": "多運動身體會更健康",
+        "simp": "多运动身体会更健康",
+        "pinyin": "duō yùndòng shēntǐ huì gèng jiànkāng",
+        "meaning": "Tập thể thao nhiều cơ thể sẽ khỏe hơn"
+      }
+    },
+    {
+      "id": "w_hsk1_youyong",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "游泳",
+      "simp": "游泳",
+      "pinyin": "yóuyǒng",
+      "zhuyin": "ㄧㄡˊ ㄩㄥˇ",
+      "meaning": "Bơi lội",
+      "example": {
+        "trad": "夏天我常去游泳",
+        "simp": "夏天我常去游泳",
+        "pinyin": "xiàtiān wǒ cháng qù yóuyǒng",
+        "meaning": "Mùa hè tôi hay đi bơi"
+      }
+    },
+    {
+      "id": "w_hsk1_ci",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "次",
+      "simp": "次",
+      "pinyin": "cì",
+      "zhuyin": "ㄘˋ",
+      "meaning": "Lần / Lượt",
+      "example": {
+        "trad": "請你再說一次",
+        "simp": "请你再说一次",
+        "pinyin": "qǐng nǐ zài shuō yí cì",
+        "meaning": "Xin bạn hãy nói lại một lần nữa"
+      }
+    },
+    {
+      "id": "w_hsk1_sen",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "森",
+      "simp": "森",
+      "pinyin": "sēn",
+      "zhuyin": "ㄙㄣ",
+      "meaning": "Rừng rậm",
+      "hint": "Ba chữ Mộc (木) tạo thành rừng rậm",
+      "example": {
+        "trad": "森林",
+        "simp": "森林",
+        "pinyin": "sēnlín",
+        "meaning": "Rừng rậm"
+      }
+    },
+    {
+      "id": "w_hsk1_jian",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "見",
+      "simp": "见",
+      "pinyin": "jiàn",
+      "zhuyin": "ㄐㄧㄢˋ",
+      "meaning": "Thấy / Gặp",
+      "hint": "Đôi mắt (目) đặt trên đôi chân người (儿): đi gặp mặt",
+      "example": {
+        "trad": "再見",
+        "simp": "再见",
+        "pinyin": "zàijiàn",
+        "meaning": "Tạm biệt (Hẹn gặp lại)"
+      }
+    },
+    {
+      "id": "w_hsk1_ma",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "馬",
+      "simp": "马",
+      "pinyin": "mǎ",
+      "zhuyin": "ㄇㄚˇ",
+      "meaning": "Con ngựa",
+      "hint": "Tượng hình bờm ngựa và bốn chân phi nước đại",
+      "example": {
+        "trad": "馬上",
+        "simp": "马上",
+        "pinyin": "mǎshàng",
+        "meaning": "Lập tức / Ngay bây giờ"
+      }
+    },
+    {
+      "id": "w_hsk1_che",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "車",
+      "simp": "车",
+      "pinyin": "chē",
+      "zhuyin": "ㄔㄜ",
+      "meaning": "Xe cộ",
+      "hint": "Tượng hình chiếc xe cổ nhìn từ trên xuống có trục và bánh xe",
+      "example": {
+        "trad": "火車",
+        "simp": "火车",
+        "pinyin": "huǒchē",
+        "meaning": "Tàu hỏa"
+      }
+    },
+    {
+      "id": "w_hsk1_shi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "時",
+      "simp": "时",
+      "pinyin": "shí",
+      "zhuyin": "ㄕˊ",
+      "meaning": "Thời gian / Giờ",
+      "hint": "Bộ Nhật (日 - mặt trời) đo bước chuyển của thời gian",
+      "example": {
+        "trad": "時間",
+        "simp": "时间",
+        "pinyin": "shíjiān",
+        "meaning": "Thời gian"
+      }
+    },
+    {
+      "id": "w_hsk1_ling",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "零",
+      "simp": "零",
+      "pinyin": "líng",
+      "zhuyin": "ㄌㄧㄥˊ",
+      "meaning": "Số 0",
+      "hint": "Bộ Vũ (雨) phía trên, đọc líng",
+      "example": {
+        "trad": "二零二六年",
+        "simp": "二零二六年",
+        "pinyin": "èr líng èr liù nián",
+        "meaning": "Năm 2026"
+      }
+    }
+  ]
+}

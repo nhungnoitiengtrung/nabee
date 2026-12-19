@@ -1,0 +1,973 @@
+{
+  "npcs": [
+    {
+      "id": "w3_tuhakhach",
+      "name": "Du Hành Gia Từ Hà Khách",
+      "hanziTitle": "明代大旅行家 · 徐霞客",
+      "role": "Người Dẫn Đường & Thầy Viết Nhật Ký Hành Trình",
+      "gender": "male",
+      "mapId": "w3_quyenthu",
+      "x": 23,
+      "y": 84,
+      "sprite": "content/world3/assets/npcs/w3_tuhakhach.webp",
+      "portrait": "content/world3/assets/npcs/w3_tuhakhach.webp",
+      "greeting": "Chào vị bạn trẻ hữu duyên! Ta là Từ Hà Khách — cả đời đi khắp núi sông viết du ký. Cuộn Sơn Hà Họa Quyển này đang bị Phai Mực xóa mất ký ức hôm qua, hãy cùng ta dùng tiếng Trung HSK 3 kể lại cho trọn vẹn nhé!",
+      "tips": [
+        "Màu sắc của Quyển Thủ Đình sẽ tự động hồi phục từ tranh đen trắng sang rực rỡ theo % số từ bạn học vững (từ 3 sao trở lên)!",
+        "Mẹo kể chuyện HSK 3 cực chuẩn: mở bằng 從前 / 以前 (trước kia), nối diễn biến bằng 後來 (sau đó) và 當時 (lúc ấy), chốt kết quả bằng 了!",
+        "Học vững 28/40 từ tại đây rồi bấm nút 📜 Nhật Ký Kể Lại để sắp xếp câu chuyện bị Phai Mực và lưu trang Nhật Ký Hành Trình đầu tiên!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_tuhakhach_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn trẻ hữu duyên! Ta là Từ Hà Khách. Cuộn Sơn Hà Họa Quyển đang bị Phai Mực xóa màu, hãy cùng ta học vững từ vựng và viết Nhật Ký Hành Trình để tô lại sắc màu cho bức tranh nhé!"
+        },
+        {
+          "id": "studio_w3_tuhakhach_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎來到卷首亭！我是徐霞客，一起用中文記錄經歷，把褪色的山河畫卷恢復原來的色彩吧！",
+          "pinyin": "Huānyíng láidào Juànshǒutíng! Wǒ shì Xú Xiákè, yìqǐ yòng Zhōngwén jìlù jīnglì, bǎ tuìsè de Shānhé Huàjuàn huīfù yuánlái de sècǎi ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_hoasu",
+      "name": "Họa Sư Vô Danh",
+      "hanziTitle": "山河畫卷創作者 · 無名畫師",
+      "role": "Người Vẽ Cuộn Tranh Đang Mất Trí Nhớ",
+      "gender": "male",
+      "mapId": "w3_quyenthu",
+      "x": 77,
+      "y": 84,
+      "sprite": "content/world3/assets/npcs/w3_hoasu.webp",
+      "portrait": "content/world3/assets/npcs/w3_hoasu.webp",
+      "greeting": "Lạ thật… ta nhớ mình đã vẽ cuộn tranh này, nhưng Phai Mực khiến ta quên sạch cả tên mình lẫn chuyện hôm qua. Chỉ khi ngươi kể lại đúng trình tự câu chuyện, từng nét màu và ký ức của ta mới dần hiện về…",
+      "tips": [
+        "Ở Thế Giới III, phiên âm Pinyin chỉ hiện trên thẻ từ mới — khi ôn lại hãy đọc thẳng chữ Hán hoặc nghe giọng Đài Loan để luyện phản xạ B1 thật!",
+        "Phân biệt nhanh: 記得 (còn nhớ một việc gì đó) vs 回憶 (hồi ức / hồi tưởng lại kỷ niệm cũ).",
+        "Đừng quên thử sức ở kỳ Khảo Hạch Quyển Thủ Đình (12 câu) để giúp ta khôi phục mảnh ký ức đầu tiên nhé!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_hoasu_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Ta là người vẽ bức tranh này, nhưng Phai Mực đã xóa mất ký ức ngày hôm qua. Xin hãy giúp ta sắp xếp lại câu chuyện để màu sắc và trí nhớ dần quay trở về."
+        },
+        {
+          "id": "studio_w3_hoasu_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "褪墨擦掉了我的記憶，只剩下模糊的片段。只要你把故事重新講述出來，畫卷就會漸漸恢復色彩。",
+          "pinyin": "Tuìmò cādiào le wǒ de jìyì, zhǐ shèngxià móhu de piànduàn. Zhǐyào nǐ bǎ gùshi chóngxīn jiǎngshù chūlái, huàjuàn jiù huì jiànjiàn huīfù sècǎi."
+        }
+      ]
+    },
+    {
+      "id": "w3_nabee_scroll",
+      "name": "Cô Nhung (Hồi Ức Họa Quyển)",
+      "hanziTitle": "畫卷引路人 · 絨老師",
+      "role": "Người Kết Nối Thiên Thư Bảy Trang",
+      "gender": "female",
+      "mapId": "w3_quyenthu",
+      "x": 42,
+      "y": 82,
+      "sprite": "content/core/assets/npcs/npc_nabee.webp",
+      "portrait": "content/core/assets/npcs/npc_nabee.webp",
+      "greeting": "Chào mừng học trò đã bước vào Sơn Hà Họa Quyển! Bí mật lớn nhất của Thiên Thư đã mở ra: có tới 7 trang tất cả, và Trang thứ ba 敘 (Kể) đang nằm sâu trong cuộn tranh này đó!",
+      "tips": [
+        "Từ Mùa 3, Pinyin chỉ hiện khi gặp từ mới để mắt bạn làm quen mặt chữ HSK 3 / B1 — quên thì bấm Đèn Lồng hoặc nghe lại Audio nhé!",
+        "Mỗi map hoàn thành đều lưu một trang vào album Nhật Ký Hành Trình — sau này đọc lại sẽ thấy tiếng Trung của mình tiến bộ bất ngờ luôn!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_nabee_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Hế lô học trò cưng! Chào mừng tới Quyển Thủ Đình của Sơn Hà Họa Quyển! Hãy học vững từ vựng để tô màu cho cuộn tranh đen trắng và viết trang Nhật Ký Hành Trình đầu tiên nha!"
+        },
+        {
+          "id": "studio_w3_nabee_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎來到山河畫卷！跟著絨老師和徐霞客一起練習敘述故事，找回天書第三頁吧！",
+          "pinyin": "Huānyíng láidào Shānhé Huàjuàn! Gēnzhe Róng lǎoshī hé Xú Xiákè yìqǐ liànxí xùshù gùshi, zhǎohuí Tiānshū dì sān yè ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_thuyennuong",
+      "name": "Thuyền Nương A Liên",
+      "hanziTitle": "江南船娘 · 阿蓮",
+      "role": "Người Lái Đò Giang Nam & Người Giữ Thử Thách Bến Thuyền",
+      "gender": "female",
+      "mapId": "w3_giangnam",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_thuyennuong.webp",
+      "portrait": "content/world3/assets/npcs/w3_thuyennuong.webp",
+      "greeting": "Chào lữ khách! Mình là Thuyền Nương A Liên. Phai Mực làm cả thị trấn chỉ nhớ hiện tại, quên mất hôm qua đã neo thuyền bên cầu đá nào hay cất mái chèo ở đâu. Bạn giúp mình tìm lại sắc màu cho bến nước này nhé!",
+      "tips": [
+        "Dùng phương vị từ (對面 đối diện, 附近 gần đây, 東邊/西邊 phía đông/tây, 樓上/樓下 trên/dưới lầu) để tả rõ vị trí trong thị trấn sông nước!",
+        "Cấu trúc chữ 把 cơ bản: 把 + đồ vật + động từ + vị trí/kết quả — ví dụ: 把小船停在石橋旁邊 (neo thuyền nhỏ cạnh cầu đá)!",
+        "Học vững 28/40 từ tại Giang Nam Thủy Hương rồi mở 📜 Nhật Ký Kể Lại để giúp dân làng nhớ lại chuyện hôm qua!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_thuyennuong_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào lữ khách! Mình là Thuyền Nương A Liên. Lạ thật đấy, hôm nay mình chỉ nhớ hiện tại, còn hôm qua đã neo thuyền bên cầu đá nào hay cất mái chèo ở đâu thì cứ mờ dần đi. Bạn giúp mình tìm lại sắc màu cho bến nước này nhé!"
+        },
+        {
+          "id": "studio_w3_thuyennuong_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎來到江南水鄉！我是船娘阿蓮。不知道為什麼，我忘了昨天把小船停在石橋的哪一邊了。請幫我把這段畫卷的顏色找回來吧！",
+          "pinyin": "Huānyíng láidào Jiāngnán Shuǐxiāng! Wǒ shì chuánniáng Ālián. Bù zhīdào wèishénme, wǒ wàng le zuótiān bǎ xiǎochuán tíng zài shíqiáo de nǎ yì biān le. Qǐng bāng wǒ bǎ zhè duàn huàjuàn de yánsè zhǎo huílái ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_dichthua",
+      "name": "Dịch Thừa Trạm Bưu",
+      "hanziTitle": "古道驛站 · 驛丞",
+      "role": "Người Coi Giữ Dịch Trạm & Chủ Trì Hội Kể Chuyện Giang Nam",
+      "gender": "male",
+      "mapId": "w3_dichtram",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_dichthua.webp",
+      "portrait": "content/world3/assets/npcs/w3_dichthua.webp",
+      "greeting": "Chào lữ khách! Ta là Dịch Thừa coi giữ trạm bưu cổ đạo. Sổ bưu kiện và tên người gửi trên lá thư gửi tới Họa Sư vừa bị Phai Mực xóa mất! Bạn giúp ta dùng cấu trúc 被 và 給 rà lại manh mối nhé!",
+      "tips": [
+        "Câu bị động 被: [Đối tượng] + 被 + [Tác nhân] + Động từ + kết quả — ví dụ: 信封上的名字被褪墨擦掉了 (Tên trên phong bì bị Phai Mực xóa mất rồi)!",
+        "Cụm động từ đi với 給 cực hay dùng ở HSK 3: 交給 (giao cho), 送給 (tặng cho), 借給 (cho mượn), 還給 (trả lại cho), 傳達給 (truyền đạt cho).",
+        "Khôi phục Dịch Trạm (28/40 từ đạt 3 sao+) sẽ mở Chương 38 và Boss 1 Thế Giới III — Hội Kể Chuyện Giang Nam (Chương 39)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_dichthua_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào lữ khách! Ta là Dịch Thừa coi giữ trạm bưu này. Nguy to rồi, sổ ghi bưu kiện và tên người gửi trên lá thư quan trọng vừa bị Phai Mực xóa mất! Bạn giúp ta rà lại lịch trình gửi thư để tìm ra chủ nhân bức thư nhé!"
+        },
+        {
+          "id": "studio_w3_dichthua_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎來到古道驛站！我是這裡的驛丞。那封重要的信被褪墨擦掉了寄件人的名字，請你幫我一起查明線索，把信交給真正的主人吧！",
+          "pinyin": "Huānyíng láidào Gǔdào Yìzhàn! Wǒ shì zhèlǐ de yìchéng. Nà fēng zhòngyào de xìn bèi Tuìmò cādiào le jìjiànrén de míngzi, qǐng nǐ bāng wǒ yìqǐ chámíng xiànsuǒ, bǎ xìn jiāogěi zhēnzhèng de zhǔrén ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_chuquan_tra",
+      "name": "Chủ Quán Trà Lão Thẩm",
+      "hanziTitle": "河畔茶館 · 沈掌櫃",
+      "role": "Chủ Quán Trà Ven Sông & Người Thông Thạo Địa Danh Giang Nam",
+      "gender": "male",
+      "mapId": "w3_giangnam",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world3/assets/npcs/w3_chuquan_tra.webp",
+      "portrait": "content/world3/assets/npcs/w3_chuquan_tra.webp",
+      "greeting": "Mời lữ khách ghé quán trà ven sông! Ta là Lão Thẩm, chủ quán trà đối diện cây cầu đá. Ngồi nhấp ngụm trà nóng rồi thử tả phương vị đông tây nam bắc của Giang Nam xem sao nhé!",
+      "tips": [
+        "Động từ di chuyển HSK 3 hay gặp khi đi dạo Giang Nam: 沿著 (dọc theo), 穿過 (đi xuyên qua), 轉彎 (rẽ), 到達 (đến nơi), 停留 (dừng chân).",
+        "Chỉ vị trí chuẩn người bản xứ: 茶館在石橋的對面 (Quán trà ở đối diện cầu đá), 附近很安靜 (Gần đây rất yên tĩnh)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_chuquantra_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Mời lữ khách ghé quán trà ven sông! Ta là Lão Thẩm, chủ quán trà đối diện cây cầu đá. Ngồi xuống nhấp ngụm trà nóng rồi thử tả phương vị đông tây nam bắc của Giang Nam xem sao nhé!"
+        },
+        {
+          "id": "studio_w3_chuquantra_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "客官請進！我是河畔茶館的沈掌櫃。茶館就在石橋對面，快坐下來喝杯熱茶，聽聽江南水鄉的故事吧！",
+          "pinyin": "Kèguān qǐng jìn! Wǒ shì hépàn cháguǎn de Shěn zhǎngguì. Cháguǎn jiù zài shíqiáo duìmiàn, kuài zuò xiàlái hē bēi rèchá, tīngting Jiāngnán shuǐxiāng de gùshi ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_tieu_nhi_gn",
+      "name": "Tiểu Nhị Khách Điếm A Minh",
+      "hanziTitle": "水鄉客棧 · 小二阿明",
+      "role": "Tiểu Nhị Khách Điếm & Hướng Dẫn Câu Chữ 把",
+      "gender": "male",
+      "mapId": "w3_giangnam",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_tieu_nhi_gn.webp",
+      "portrait": "content/world3/assets/npcs/w3_tieu_nhi_gn.webp",
+      "greeting": "Chào quý khách đến với Thủy Hương Khách Điếm! Mình là Tiểu Nhị A Minh. Trời sắp tối rồi, bạn giúp mình treo đèn lồng trước cửa rồi chuyển hành lý lên lầu bằng câu chữ 把 nhé!",
+      "tips": [
+        "Nhớ 7 động từ vàng đi cùng 把 tại Map 2: 停 (neo/đỗ), 掛 (treo), 帶 (mang), 搬 (chuyển), 擺 (bày), 收 (cất), 留 (để lại).",
+        "Hoàn thành Nhật Ký Hành Trình #2 sẽ mở Chương 37 và hé lộ lá thư không tên người gửi dẫn tới Dịch Trạm Cổ Đạo (Map 3)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_tieunhi_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào quý khách đến với Thủy Hương Khách Điếm! Mình là Tiểu Nhị A Minh. Trời sắp tối rồi, bạn giúp mình treo đèn lồng trước cửa rồi chuyển hành lý lên lầu bằng câu chữ Bả nhé!"
+        },
+        {
+          "id": "studio_w3_tieunhi_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎光臨水鄉客棧！我是小二阿明。天快黑了，我先把紅燈籠掛在門前，再幫您把行李搬到樓上喔！",
+          "pinyin": "Huānyíng guānglín Shuǐxiāng Kèzhàn! Wǒ shì xiǎo'èr Āmíng. Tiān kuài hēi le, wǒ xiān bǎ hóng dēnglóng guà zài ménqián, zài bāng nín bǎ xínglǐ bāndào lóushàng o!"
+        }
+      ]
+    },
+    {
+      "id": "w3_kysu_thu",
+      "name": "Kỵ Sĩ Chuyển Thư A Phong",
+      "hanziTitle": "快馬信使 · 阿風",
+      "role": "Sứ Giả Hỏa Tốc Cổ Đạo",
+      "gender": "male",
+      "mapId": "w3_dichtram",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world3/assets/npcs/w3_kysu_thu.webp",
+      "portrait": "content/world3/assets/npcs/w3_kysu_thu.webp",
+      "greeting": "Chào bạn! Mình là Kỵ Sĩ Chuyển Thư A Phong, chuyên phi ngựa hỏa tốc khắp cổ đạo. Nhớ kiểm tra địa chỉ thật kỹ kẻo bưu kiện bị gửi nhầm, còn giờ thì xuất phát thôi, chắc chắn vẫn còn kịp!",
+      "tips": [
+        "Cặp từ đối lập cực hay thi HSK 3: 來得及 (còn kịp) ↔ 來不及 (không kịp nữa), 按時 (đúng hẹn) ↔ 遲到 (trễ hẹn).",
+        "Khi kể sự cố bất ngờ trên đường đi, nhớ dùng cấu trúc 被: 郵袋差點被弄丟了 (Túi thư suýt nữa bị làm mất)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_kysu_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là Kỵ Sĩ Chuyển Thư A Phong, chuyên phi ngựa hỏa tốc khắp cổ đạo. Nhớ kiểm tra địa chỉ thật kỹ kẻo bưu kiện bị gửi nhầm, còn giờ thì xuất phát thôi, chắc chắn vẫn còn kịp!"
+        },
+        {
+          "id": "studio_w3_kysu_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好！我是快馬信使阿風。只要把地址寫清楚，不管距離多遠，我都能按時把包裹送達，一定還來得及！",
+          "pinyin": "Nǐ hǎo! Wǒ shì kuàimǎ xìnshǐ Āfēng. Zhǐyào bǎ dìzhǐ xiě qīngchu, bùguǎn jùlí duō yuǎn, wǒ dōu néng ànshí bǎ bāoguǒ sòngdá, yídìng hái láidejí!"
+        }
+      ]
+    },
+    {
+      "id": "w3_co_giai_thu",
+      "name": "Cô Nương Đóng Dấu Tiểu Mai",
+      "hanziTitle": "印章書記 · 小梅",
+      "role": "Thư Ký Đóng Dấu & Tra Cứu Sổ Bưu Kiện",
+      "gender": "female",
+      "mapId": "w3_dichtram",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_co_giai_thu.webp",
+      "portrait": "content/world3/assets/npcs/w3_co_giai_thu.webp",
+      "greeting": "Chào lữ khách! Mình là Tiểu Mai, phụ trách đóng dấu và giữ sổ bưu kiện ở Dịch Trạm. Mình vừa kiểm tra kỹ con dấu đỏ trên phong bì bị Phai Mực rồi — cùng đối chiếu sổ cũ tìm chủ nhân lá thư nhé!",
+      "tips": [
+        "Nhớ các từ vựng hồ sơ & đóng dấu HSK 3: 印章 (con dấu), 紀錄 (sổ ghi chép), 簽名 (ký tên), 確認 (xác nhận), 仔細 (tỉ mỉ).",
+        "Đánh bại Boss 1 Hội Kể Chuyện Giang Nam sẽ giải mã trọn vẹn lá thư bí ẩn và mở lối tới Bì Ảnh Hí Đài (Map 4)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_tieumai_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào lữ khách! Mình là Tiểu Mai, phụ trách đóng dấu và giữ sổ bưu kiện ở Dịch Trạm. Mình vừa kiểm tra kỹ con dấu đỏ trên phong bì bị Phai Mực rồi — cùng đối chiếu sổ cũ tìm chủ nhân lá thư nhé!"
+        },
+        {
+          "id": "studio_w3_tieumai_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，我是驛站的書記小梅。我剛才仔細檢查了舊紀錄和紅色印章，我們一定能把這封信的秘密解決！",
+          "pinyin": "Nǐ hǎo, wǒ shì yìzhàn de shūjì Xiǎoméi. Wǒ gāngcái zǐxì jiǎnchá le jiù jìlù hé hóngsè yìnzhāng, wǒmen yídìng néng bǎ zhè fēng xìn de mìmì jiějué!"
+        }
+      ]
+    },
+    {
+      "id": "w3_nghenhan_ba",
+      "name": "Lão Nghệ Nhân Bì Ảnh",
+      "hanziTitle": "皮影戲台 · 老藝人",
+      "role": "Chủ Gánh Rối Bóng & Tác Giả Kịch Bản",
+      "gender": "male",
+      "mapId": "w3_bianhdai",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_nghenhan_ba.webp",
+      "portrait": "content/world3/assets/npcs/w3_nghenhan_ba.webp",
+      "greeting": "Chào lữ khách phương xa! Ta là Lão Nghệ Nhân giữ gánh Bì Ảnh Hí Đài. Vở rối bóng tâm huyết nhất của ta vừa bị Phai Mực xóa mất đoạn kết — hễ đèn sáng lên là con rối lại đứng yên! Bạn giúp ta gom từ vựng 的時候 và 一…就… để viết tiếp hồi kết nhé!",
+      "tips": [
+        "Cấu trúc thời điểm …的時候 (lúc…): [Hành động/Thời gian] + 的時候 — ví dụ: 傍晚的時候 (lúc chiều tà), 演出的時候 (lúc biểu diễn).",
+        "Cấu trúc phản xạ tức thì 一…就… (vừa… liền… / hễ… là…): 燈光一亮起來，皮影就開始跳舞了 (Đèn vừa sáng lên, rối bóng liền bắt đầu múa)!",
+        "Khôi phục Bì Ảnh Hí Đài (28/40 từ đạt 3 sao+) sẽ mở Chương 40 — Vở Rối Bóng Mất Đoạn Kết & lưu Nhật Ký #4!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_nghenhan_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào lữ khách phương xa! Ta là Lão Nghệ Nhân giữ gánh Bì Ảnh Hí Đài này. Ngươi nhận được lá thư từ Dịch Trạm rồi phải không? Vở rối bóng tâm huyết nhất của ta vừa bị Phai Mực xóa mất đoạn kết. Hễ ánh đèn bật lên là các con rối lại đứng yên bất động. Ngươi hãy giúp ta gom đủ từ vựng thời gian và phản xạ để viết tiếp hồi kết cho vở diễn nhé!"
+        },
+        {
+          "id": "studio_w3_nghenhan_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "遠道而來的旅人，歡迎來到皮影戲台！我是這裡的老藝人。這齣戲的結局被褪墨擦掉了，燈光一亮起來，皮影就停在原地不動。請你幫我們找回時間與節奏的詞彙，讓這場皮影戲重新演下去吧！",
+          "pinyin": "Yuǎndào érlái de lǚrén, huānyíng láidào Píyǐng Xìtái! Wǒ shì zhèlǐ de lǎo yìrén. Zhè chū xì de jiéjú bèi Tuìmò cādiào le, dēngguāng yí liàng qǐlái, píyǐng jiù tíng zài yuándì búdòng. Qǐng nǐ bāng wǒmen zhǎohuí shíjiān yǔ jiézòu de cíhuì, ràng zhè chǎng píyǐng xì chóngxīn yǎn xiàqù ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_nhaccong_ba",
+      "name": "Nhạc Công Nhị Hồ A Huyền",
+      "hanziTitle": "二胡樂師 · 阿弦",
+      "role": "Nhạc Công Nhị Hồ & Giữ Nhịp Hí Đài",
+      "gender": "male",
+      "mapId": "w3_bianhdai",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world3/assets/npcs/w3_nhaccong_ba.webp",
+      "portrait": "content/world3/assets/npcs/w3_nhaccong_ba.webp",
+      "greeting": "Chào bạn! Mình là A Huyền, nhạc công kéo nhị hồ ở Bì Ảnh Hí Đài. Hễ tiếng đàn vừa vang lên là ánh sáng và chiếc bóng phải khớp nhịp ngay — cùng luyện nhịp câu 的時候 và 一…就… để đánh thức cả sân khấu nhé!",
+      "tips": [
+        "Các phó từ thời gian đi cùng 一…就… rất tự nhiên trong HSK 3: 立刻 (lập tức), 馬上 (ngay lập tức), 瞬間 (trong chớp mắt), 同時 (đồng thời).",
+        "Ghi nhớ bộ từ âm nhạc & sân khấu: 樂器 (nhạc cụ), 二胡 (đàn nhị hồ), 旋律 (giai điệu), 節奏 (tiết tấu), 配合 (phối hợp)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_nhaccong_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là A Huyền, nhạc công kéo nhị hồ ở Bì Ảnh Hí Đài. Khi diễn rối bóng, hễ tiếng đàn vừa vang lên là ánh sáng và chiếc bóng phải khớp nhịp ngay lập tức. Hãy luyện thật vững mẫu câu lúc làm gì và hễ làm gì là chuyện gì xảy ra, để tiếng đàn của chúng ta đánh thức lại cả sân khấu nhé!"
+        },
+        {
+          "id": "studio_w3_nhaccong_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好！我是皮影戲台的二胡樂師阿弦。演出的時候，琴聲一響起來，燈光和影子就必須完美配合。讓我們一起練習這些句子，用音樂喚醒舞台的色彩吧！",
+          "pinyin": "Nǐ hǎo! Wǒ shì Píyǐng Xìtái de èrhú yuèshī Āxián. Yǎnchū de shíhou, qínshēng yì xiǎng qǐlái, dēngguāng hé yǐngzi jiù bìxū wánměi pèihé. Ràng wǒmen yìqǐ liànxí zhèxiē jùzi, yòng yīnyuè huànxǐng wǔtái de sècǎi ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_co_chieuden",
+      "name": "Cô Bé Châm Đèn Tiểu Oanh",
+      "hanziTitle": "點燈少女 · 小鶯",
+      "role": "Người Giữ Đèn Dầu & Phông Màn Rối Bóng",
+      "gender": "female",
+      "mapId": "w3_bianhdai",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_co_chieuden.webp",
+      "portrait": "content/world3/assets/npcs/w3_co_chieuden.webp",
+      "greeting": "Chào lữ khách! Mình là Tiểu Oanh, người giữ đèn dầu và màn vải cho Bì Ảnh Hí Đài. Cứ lúc màn đêm buông xuống, mình vừa châm đèn là các bóng rối lại nhảy múa rực rỡ. Cùng mình thắp sáng lại cả hí đài nhé!",
+      "tips": [
+        "Phân biệt 剛才 (vừa nãy — danh từ thời gian, đứng trước hoặc sau chủ ngữ) với 立刻 / 馬上 (lập tức — phó từ, đứng trước động từ).",
+        "Hoàn thành Kể Lại tại Bì Ảnh Hí Đài để lưu Nhật Ký #4 và mở manh mối tới Trà Sơn Thê Điền (Map 5)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_tieuoanh_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào lữ khách! Mình là Tiểu Oanh, người giữ đèn dầu và phông màn cho Bì Ảnh Hí Đài. Cứ mỗi lúc màn đêm buông xuống, mình vừa châm sáng ngọn đèn là những bóng rối nhỏ lại nhảy múa rực rỡ sau tấm vải. Cùng mình thắp lại ánh đèn để cả hí đài rực rỡ sắc màu nhé!"
+        },
+        {
+          "id": "studio_w3_tieuoanh_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，旅人！我是負責點燈的小鶯。夜幕降臨的時候，我一點亮油燈，皮影就會在布幕後面翩翩起舞。快跟我一起點亮舞台，找回這場戲最美的結局吧！",
+          "pinyin": "Nǐ hǎo, lǚrén! Wǒ shì fùzé diǎndēng de Xiǎoyīng. Yèmù jiànglín de shíhou, wǒ yì diǎnliàng yóudēng, píyǐng jiù huì zài bùmù hòumiàn piānpiān qǐwǔ. Kuài gēn wǒ yìqǐ diǎnliàng wǔtái, zhǎohuí zhè chǎng xì zuìměi de jiéjú ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_nongtra_bac",
+      "name": "Bác Nông Trà Lão Lục",
+      "hanziTitle": "茶山梯田 · 老茶農老陸",
+      "role": "Bậc Thầy Trồng & Sao Trà Cổ Thụ",
+      "gender": "male",
+      "mapId": "w3_trason",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_nongtra_bac.webp",
+      "portrait": "content/world3/assets/npcs/w3_nongtra_bac.webp",
+      "greeting": "Chào lữ khách leo núi! Ta là Lão Lục, người trồng và sao trà trên đồi bậc thang này. Phai Mực vừa làm đảo lộn hết trình tự sao trà cổ truyền — bạn giúp ta sắp lại đúng chuỗi 先…然後…最後 để cứu cả đồi trà nhé!",
+      "tips": [
+        "Chuỗi trình tự chuẩn HSK 3: 先…，然後…，最後… (Trước tiên…, sau đó…, cuối cùng…) — cực kỳ hữu ích khi kể quy trình hoặc trải nghiệm!",
+        "Có thể thay đổi linh hoạt bằng: 首先 (đầu tiên) → 其次 / 接著 (tiếp theo) → 最後 (cuối cùng).",
+        "Khôi phục Trà Sơn Thê Điền (28/40 từ đạt 3 sao+) sẽ mở Chương 41 & lưu Nhật Ký Hành Trình #5!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_laoluc_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào lữ khách leo núi! Ta là Lão Lục, người trồng và sao trà trên đồi bậc thang này. Phai Mực vừa làm đảo lộn hết các bước làm trà cổ truyền, khiến lá trà xanh ngắt cũng bạc màu theo! Bạn giúp ta sắp lại đúng trình tự trước tiên, sau đó và cuối cùng để giữ trọn hương trà núi cao nhé!"
+        },
+        {
+          "id": "studio_w3_laoluc_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "遠道而來的旅人，歡迎來到茶山梯田！我是這裡的老茶農老陸。褪墨把製茶的步驟全都弄亂了，連翠綠的茶葉也失去了香氣。請你幫我們用先、然後、最後整理好順序，救回整片茶山吧！",
+          "pinyin": "Yuǎndào érlái de lǚrén, huānyíng láidào Cháshān Tītián! Wǒ shì zhèlǐ de lǎo chánóng Lǎo Lù. Tuìmò bǎ zhìchá de bùzhòu quándōu nòngluàn le, lián cuìlǜ de cháyè yě shīqù le xiāngqì. Qǐng nǐ bāng wǒmen yòng xiān, ránhòu, zuìhòu zhěnglǐhǎo shùnxù, jiùhuí zhěng piàn cháshān ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_co_haitra",
+      "name": "Cô Gái Hái Trà Thanh Loan",
+      "hanziTitle": "採茶姑娘 · 青鸞",
+      "role": "Người Hái Búp Trà Sương Sớm",
+      "gender": "female",
+      "mapId": "w3_trason",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world3/assets/npcs/w3_co_haitra.webp",
+      "portrait": "content/world3/assets/npcs/w3_co_haitra.webp",
+      "greeting": "Chào bạn! Mình là Thanh Loan, sáng nào cũng lên đồi hái những búp trà non còn đọng sương sớm. Làm trà phải đúng từng bước: 先採茶 → 然後曬乾 → 最後炒香 — cùng mình gom từ vựng đánh thức màu xanh đồi trà nhé!",
+      "tips": [
+        "Bộ từ thiên nhiên đồi trà cực thơ: 梯田 (ruộng bậc thang), 嫩芽 (búp non), 露水 (sương sớm), 清晨 (sáng sớm), 微風 (gió nhẹ), 翠綠 (xanh mướt).",
+        "Khi dùng 先…然後…最後, nhớ đặt chủ ngữ đứng trước 先 nếu cùng một người làm cả 3 bước: 我先採茶，然後曬乾，最後炒茶。"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_thanhloan_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là Thanh Loan, sáng nào cũng lên đồi hái những búp trà non còn đọng sương sớm. Làm trà cũng giống như kể chuyện vậy: trước tiên phải hái đúng búp non, sau đó phơi nắng nhẹ, cuối cùng mới đem vào chảo sao thơm. Cùng mình gom đủ từ vựng để đồi trà xanh mướt trở lại nhé!"
+        },
+        {
+          "id": "studio_w3_thanhloan_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好！我是採茶姑娘青鸞，每天清晨都會上山採摘帶著露水的嫩茶芽。製茶要先採茶、然後曬乾、最後再炒香，一步都不能錯喔！快來跟我一起練習吧！",
+          "pinyin": "Nǐ hǎo! Wǒ shì cǎichá gūniang Qīngluán, měitiān qīngchén dōu huì shàngshān cǎizhāi dàizhe lùshuǐ de nèn cháyá. Zhìchá yào xiān cǎichá, ránhòu shàigān, zuìhòu zài chǎoxiāng, yí bù dōu bùnéng cuò o! Kuài lái gēn wǒ yìqǐ liànxí ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_thay_phatra",
+      "name": "Trà Nghệ Sư Vân Hiên",
+      "hanziTitle": "茶藝師 · 雲軒",
+      "role": "Chủ Trà Đình Sườn Núi",
+      "gender": "male",
+      "mapId": "w3_trason",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_thay_phatra.webp",
+      "portrait": "content/world3/assets/npcs/w3_thay_phatra.webp",
+      "greeting": "Chào lữ khách! Mình là Vân Hiên, trông coi trà đình bên sườn núi. Pha trà ngon phải chuẩn từng bước: 先溫壺 → 然後沖泡 → 最後品嚐. Khôi phục sắc xanh Trà Sơn sẽ hé lộ manh mối dải lụa tới Ti Lộ Thị Tập đấy!",
+      "tips": [
+        "Nhớ các động từ & danh từ trà đạo HSK 3: 茶壺 (ấm trà), 茶杯 (chén trà), 沖泡 (pha trà), 開水 (nước sôi), 溫度 (nhiệt độ), 品嚐 (thưởng thức), 招待 (tiếp đãi).",
+        "Hoàn thành Kể Lại tại Trà Sơn Thê Điền để lưu Nhật Ký #5 & mở Chương 41!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_vanhien_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào lữ khách! Mình là Vân Hiên, trà nghệ sư trông coi trà đình bên sườn núi. Để pha ra một ấm trà thanh thơm ngọt hậu, nhất định phải giữ đúng từng bước: trước tiên tráng ấm làm nóng chén, sau đó mới chế nước sôi đúng nhiệt độ, cuối cùng lặng lẽ thưởng thức dư vị. Hãy cùng mình khôi phục hương trà và tìm manh mối dải lụa bí ẩn nhé!"
+        },
+        {
+          "id": "studio_w3_vanhien_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，旅人！我是茶藝師雲軒。泡一壺好茶講究步驟：先溫壺洗杯，然後用合適溫度的開水沖泡，最後慢慢聞香品嚐。讓我們一起找回茶山的清香與色彩吧！",
+          "pinyin": "Nǐ hǎo, lǚrén! Wǒ shì cháyìshī Yúnxuān. Pào yì hú hǎochá jiǎngjiu bùzhòu: xiān wēnhú xǐbēi, ránhòu yòng héshì wēndù de kāishuǐ chōngpào, zuìhòu mànmàn wénxiāng pǐncháng. Ràng wǒmen yìqǐ zhǎohuí cháshān de qīngxiāng yǔ sècǎi ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_chutiem_lua",
+      "name": "Bà Chủ Tiệm Lụa Cẩm Nương",
+      "hanziTitle": "絲綢坊主 · 錦娘",
+      "role": "Bậc Thầy Dệt Gấm & Thêu Tơ Lụa",
+      "gender": "female",
+      "mapId": "w3_tilothi",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_chutiem_lua.webp",
+      "portrait": "content/world3/assets/npcs/w3_chutiem_lua.webp",
+      "greeting": "Chào lữ khách! Ta là Cẩm Nương, chủ tiệm tơ lụa giữa Ti Lộ Thị Tập. Dải lụa bạn nhặt trên Trà Sơn chính là mẫu gấm bị Phai Mực làm bạc màu! Cùng ta luyện 越來越 và 跟…一樣 để khôi phục sắc màu khu chợ nhé!",
+      "tips": [
+        "Cấu trúc biến đổi tăng tiến 越來越 + Tính từ / Động từ tâm lý (ngày càng…): 市集越來越繁華 (Khu chợ ngày càng phồn hoa) — nhớ KHÔNG thêm 很 sau 越來越!",
+        "Cấu trúc so sánh bằng 跟…一樣 (+ Tính từ): 絲綢跟雲朵一樣柔軟 (Tơ lụa mềm mại y hệt đám mây)!",
+        "Khôi phục Ti Lộ Thị Tập (28/40 từ đạt 3 sao+) sẽ mở Chương 42 & lưu Nhật Ký Hành Trình #6!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_camnuong_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào lữ khách! Ta là Cẩm Nương, chủ tiệm tơ lụa giữa Ti Lộ Thị Tập này. Dải lụa bạn nhặt được trên Trà Sơn chính là mẫu gấm bị Phai Mực làm bạc màu đêm qua! Hãy cùng ta dùng cấu trúc ngày càng và giống hệt để so sánh chất lụa, khôi phục sắc màu rực rỡ cho cả khu chợ nhé!"
+        },
+        {
+          "id": "studio_w3_camnuong_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎來到絲路市集！我是絲綢坊的錦娘。你在茶山撿到的絲帶，正是昨晚被褪墨奪走光彩的錦緞！快跟我一起用越來越和跟一樣來比較布料，讓市集重新煥發色彩吧！",
+          "pinyin": "Huānyíng láidào Sīlù Shìjí! Wǒ shì sīchóufǎng de Jǐnniáng. Nǐ zài Cháshān jiǎndào de sīdài, zhèng shì zuówǎn bèi Tuìmò duózǒu guāngcǎi de jǐnduàn! Kuài gēn wǒ yìqǐ yòng yuèláiyuè hé gēn yíyàng lái bǐjiào bùliào, ràng shìjí chóngxīn huànfā sècǎi ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_thuongnhan_tl",
+      "name": "Thương Nhân Lạc Đà A Lý",
+      "hanziTitle": "絲路商旅 · 阿里",
+      "role": "Chủ Đoàn Buôn Viễn Xứ & Hương Liệu",
+      "gender": "male",
+      "mapId": "w3_tilothi",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world3/assets/npcs/w3_thuongnhan_tl.webp",
+      "portrait": "content/world3/assets/npcs/w3_thuongnhan_tl.webp",
+      "greeting": "Xin chào bạn mới! Mình là A Lý, chủ đoàn thương buôn lạc đà. Chợ phiên ngày càng nhộn nhịp, lụa mềm như mây còn hương liệu thì thơm y hệt nắng gió phương xa! Cùng mình trao đổi hàng hóa nhé!",
+      "tips": [
+        "Nhóm từ so sánh & chênh lệch cực hay thi HSK 3: 相同 (giống nhau), 不同 (khác nhau), 差別 (sự khác biệt), 差不多 (xấp xỉ), 超過 (vượt quá), 更加 (càng thêm).",
+        "Bộ từ giao thương: 商品 (hàng hóa), 交易 (giao dịch), 交換 (trao đổi), 公平 (công bằng), 信任 (tin tưởng), 交流 (giao lưu)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_aly_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Xin chào bạn mới! Mình là A Lý, thương nhân dẫn đoàn lạc đà đi khắp con đường tơ lụa. Chợ phiên ở đây ngày càng nhộn nhịp, lụa mềm mịn như mây còn hương liệu thì thơm y hệt nắng gió phương xa! Cùng mình trao đổi hàng hóa và luyện thật chuẩn mẫu câu so sánh nhé!"
+        },
+        {
+          "id": "studio_w3_aly_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，遠道而來的朋友！我是絲路商旅阿里。這裡的市集越來越熱鬧，絲綢跟雲朵一樣柔軟，香料也跟陽光一樣溫暖！快來跟我一起交流商品，練習比較句吧！",
+          "pinyin": "Nǐ hǎo, yuǎndào érlái de péngyou! Wǒ shì sīlù shānglǚ Ālǐ. Zhèlǐ de shìjí yuèláiyuè rènào, sīchóu gēn yúnduǒ yíyàng róuruǎn, xiāngliào yě gēn yángguāng yíyàng wēnnuǎn! Kuài lái gēn wǒ yìqǐ jiāoliú shāngpǐn, liànxí bǐjiàojù ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_thogom_tl",
+      "name": "Thợ Gốm Sứ Thanh Hoa Lão Trịnh",
+      "hanziTitle": "青花陶匠 · 鄭師傅",
+      "role": "Nghệ Nhân Gốm Sứ Thanh Hoa",
+      "gender": "male",
+      "mapId": "w3_tilothi",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_thogom_tl.webp",
+      "portrait": "content/world3/assets/npcs/w3_thogom_tl.webp",
+      "greeting": "Chào lữ khách! Ta là Lão Trịnh, thợ vẽ gốm sứ Thanh Hoa. Hoa văn gốm ở đây tinh xảo y hệt cổ thư, tay nghề thợ trẻ cũng ngày càng tiến bộ. Khôi phục sắc màu khu chợ để mở dấu ấn thư viện trên gấu gấm nhé!",
+      "tips": [
+        "Phân biệt tính từ miêu tả chất liệu HSK 3: 柔軟 (mềm mại — vải, lụa), 光滑 (mịn bóng — sứ, lụa), 鮮豔 (rực rỡ — màu sắc), 精緻 (tinh xảo — đồ thủ công).",
+        "Hoàn thành Kể Lại tại Ti Lộ Thị Tập để lưu Nhật Ký #6 và mở lối tới Thư Viện Dạ Độc (Map 7)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_laotrinh_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào lữ khách! Ta là Lão Trịnh, thợ vẽ gốm sứ Thanh Hoa ở góc chợ này. Ngươi xem bình gốm này đi, hoa văn xanh trắng tinh xảo y hệt nét vẽ trong cổ thư, mà tay nghề các thợ trẻ ở đây cũng ngày càng tiến bộ! Giúp ta khôi phục sắc màu khu chợ để tìm ra dấu ấn thư viện ẩn trên gấu tấm gấm nhé!"
+        },
+        {
+          "id": "studio_w3_laotrinh_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎光臨！我是做青花瓷的鄭師傅。你看這件瓷器，青花紋樣跟古書裡畫的一樣精緻，年輕匠人的手藝也越來越出色。快幫我們找回市集的色彩，揭開錦緞上的書院印記吧！",
+          "pinyin": "Huānyíng guānglín! Wǒ shì zuò qīnghuácí de Zhèng shīfu. Nǐ kàn zhè jiàn cíqì, qīnghuā wényàng gēn gǔshū lǐ huà de yíyàng jīngzhì, niánqīng jiàngrén de shǒuyì yě yuèláiyuè chūsè. Kuài bāng wǒmen zhǎohuí shìjí de sècǎi, jiēkāi jǐnduàn shàng de shūyuàn yìnjì ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_son_truong",
+      "name": "Sơn Trưởng Tống Tiên Sinh",
+      "hanziTitle": "書院山長 · 宋先生",
+      "role": "Viện Trưởng & Người Giữ Cổ Thư",
+      "gender": "male",
+      "mapId": "w3_thuvien",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_son_truong.webp",
+      "portrait": "content/world3/assets/npcs/w3_son_truong.webp",
+      "greeting": "Chào mừng lữ khách ghé thăm Thư Viện Dạ Độc! Ta là Tống Tiên Sinh. Để tìm ra căn nguyên của Phai Mực, ta dự định phục chế lại bản thảo cổ — hãy luyện vững 打算 và 為了 cùng ta nhé!",
+      "tips": [
+        "Cấu trúc mục đích 為了 + [Mục đích], [Hành động]: 為了查明褪墨的起源，我們打算研究這本古籍 (Để tra rõ nguồn gốc Phai Mực, chúng tôi dự định nghiên cứu cuốn sách cổ này).",
+        "Cấu trúc kế hoạch 打算 + [Động từ] (dự định làm gì): 我打算今晚把這個章節讀完 (Tôi dự định tối nay đọc xong chương này).",
+        "Khôi phục Thư Viện Dạ Độc (28/40 từ đạt 3 sao+) sẽ mở Chương 43 & lưu Nhật Ký Hành Trình #7!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_tongtiensinh_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào mừng lữ khách ghé thăm Thư Viện Dạ Độc! Ta là Tống Tiên Sinh, sơn trưởng coi giữ cổ thư nơi này. Để tìm ra căn nguyên của Phai Mực, ta dự định mở lại bộ bản thảo cổ vừa bị mờ nét chữ. Hãy luyện vững mẫu câu dự định và vì mục đích gì để cùng ta giải mã trang sách đêm nay nhé!"
+        },
+        {
+          "id": "studio_w3_tongtiensinh_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎來到夜讀書院！我是這裡的山長宋先生。為了查明褪墨的由來，我打算重新修復這本古籍手稿。請你用打算和為了跟我們一起整理線索，解開畫卷的秘密吧！",
+          "pinyin": "Huānyíng láidào Yèdú Shūyuàn! Wǒ shì zhèlǐ de shānzhǎng Sòng xiānsheng. Wèile chámíng Tuìmò de yóulái, wǒ dǎsuàn chóngxīn xiūfù zhè běn gǔjí shǒugǎo. Qǐng nǐ yòng dǎsuàn hé wèile gēn wǒmen yìqǐ zhěnglǐ xiànsuǒ, jiěkāi huàjuàn de mìmì ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_thukho_tv",
+      "name": "Cô Nương Thủ Khố Sách Thư Dao",
+      "hanziTitle": "藏書女官 · 書瑤",
+      "role": "Người Phân Loại & Tu Bổ Cổ Tịch",
+      "gender": "female",
+      "mapId": "w3_thuvien",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world3/assets/npcs/w3_thukho_tv.webp",
+      "portrait": "content/world3/assets/npcs/w3_thukho_tv.webp",
+      "greeting": "Chào bạn! Mình là Thư Dao, phụ trách tu bổ kho cổ thư. Vì muốn bảo vệ trang sử quý khỏi Phai Mực, đêm nào chúng mình cũng thắp đèn tra cứu mục lục và ghi chép cẩn thận!",
+      "tips": [
+        "Bộ động từ học thuật HSK 3 siêu hữu ích: 研究 (nghiên cứu), 思考 (suy nghĩ), 分析 (phân tích), 證明 (chứng minh), 查閱 (tra cứu), 總結 (tổng kết).",
+        "Nhớ phân biệt 為了 (vì mục đích — hướng tới tương lai) với 因為 (vì nguyên nhân — giải thích lý do đã/đang xảy ra)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_thudao_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là Thư Dao, người trông coi và tu bổ kho cổ thư của thư viện. Vì muốn bảo vệ những trang sử quý giá khỏi bị Phai Mực xóa nhòa, đêm nào chúng mình cũng thắp đèn ghi chép lại thật cẩn thận. Cùng mình tra cứu thư mục và ôn tập từ vựng học thuật nhé!"
+        },
+        {
+          "id": "studio_w3_thudao_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好！我是藏書閣的書瑤。為了保護珍貴的古籍不被褪墨抹去，我們每天晚上都點燈整理目錄與筆記。快來跟我一起查閱古書，找回失落的段落吧！",
+          "pinyin": "Nǐ hǎo! Wǒ shì Cángshūgé de Shūyáo. Wèile bǎohù zhēnguì de gǔjí búbèi Tuìmò mǒqù, wǒmen měitiān wǎnshang dōu diǎndēng zhěnglǐ mùlù yǔ bǐjì. Kuài lái gēn wǒ yìqǐ cháyuè gǔshū, zhǎohuí shīluò de duànluò ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_thudong_tv",
+      "name": "Thư Đồng Mài Mực Tiểu Mặc",
+      "hanziTitle": "磨墨書童 · 小墨",
+      "role": "Tiểu Đồng Chăm Đèn & Mài Mực Đêm",
+      "gender": "male",
+      "mapId": "w3_thuvien",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_thudong_tv.webp",
+      "portrait": "content/world3/assets/npcs/w3_thudong_tv.webp",
+      "greeting": "Chào lữ khách! Mình là Tiểu Mặc, thư đồng mài mực đêm của thư viện. Tối nay mình dự định mài đầy một nghiên mực đen bóng để chép lại bản thảo cổ — cùng học thật chăm nhé!",
+      "tips": [
+        "Bộ văn phòng tứ bảo & sách cổ: 毛筆 (bút lông), 硯台 (nghiên mực), 宣紙 (giấy tuyên), 抄寫 (chép lại), 修復 (phục chế), 保存 (lưu giữ).",
+        "Hoàn thành Kể Lại tại Thư Viện Dạ Độc để mở Chương 43 và manh mối tới Tiêu Cục Sơn Đạo (Map 8 — Boss 2)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_tieumac_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào lữ khách! Mình là Tiểu Mặc, thư đồng chuyên mài mực và chăm đèn cho thư viện vào ban đêm. Vì muốn giúp Tống Tiên Sinh chép lại trang cổ thư bị mờ, tối nay mình dự định mài sẵn một nghiên mực thật đen bóng! Cùng mình học thật chăm để ánh đèn thư viện sáng rực nhé!"
+        },
+        {
+          "id": "studio_w3_tieumac_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，旅人！我是幫書院磨墨點燈的書童小墨。為了幫宋先生抄寫古書，我今晚打算磨好滿滿一硯台濃墨。快跟我一起專心夜讀，找回書頁上的秘密吧！",
+          "pinyin": "Nǐ hǎo, lǚrén! Wǒ shì bāng shūyuàn mómò diǎndēng de shūtóng Xiǎomò. Wèile bāng Sòng xiānsheng chāoxiě gǔshū, wǒ jīnwǎn dǎsuàn móhǎo mǎnmǎn yí yàntái nóngmò. Kuài gēn wǒ yìqǐ zhuānxīn yèdú, zhǎohuí shūyè shàng de mìmì ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_tieudau_tc",
+      "name": "Tổng Tiêu Đầu Triệu Thiết Sơn",
+      "hanziTitle": "總鏢頭 · 趙鐵山",
+      "role": "Thủ Lĩnh Tiêu Cục & Chủ Trì Boss 2 Thế Giới III",
+      "gender": "male",
+      "mapId": "w3_tieucuc",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_tieudau_tc.webp",
+      "portrait": "content/world3/assets/npcs/w3_tieudau_tc.webp",
+      "greeting": "Chào lữ khách dũng cảm! Ta là Triệu Thiết Sơn, Tổng Tiêu Đầu coi giữ Tiêu Cục Sơn Đạo. Sương mù Phai Mực làm mờ hết biển chỉ đường, đoàn tiêu đành phải dừng lại! Hãy luyện vững 結果 và 只好 để cùng ta vượt đèo & chinh phục Boss 2 Thế Giới III!",
+      "tips": [
+        "Cấu trúc bất đắc dĩ 只好 + [Động từ] (đành phải…): 前方山路被濃霧擋住了，我們只好暫時改道 (Đường núi phía trước bị sương chắn, chúng tôi đành phải tạm đổi đường).",
+        "Liên từ 結果 (kết quả là…) nối tình huống và kết quả bất ngờ hoặc chốt hạ: 大家團結合作，結果順利克服了所有困難!",
+        "Khôi phục Tiêu Cục Sơn Đạo (28/40 từ đạt 3 sao+) sẽ mở Chương 44 & Boss 2 Thế Giới III — Đại Hội Hộ Tiêu Sơn Đạo (W3-BOSS2)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_thietson_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào lữ khách dũng cảm! Ta là Triệu Thiết Sơn, tổng tiêu đầu coi giữ Tiêu Cục Sơn Đạo này. Sương mù Phai Mực bất ngờ tràn xuống đèo, kết quả là biển chỉ đường mờ hết, đoàn xe tiêu đành phải dừng lại giữa trạm. Bạn giúp ta luyện vững cấu trúc kết quả là và đành phải để hộ tống an toàn rương khoáng sắc vượt núi nhé!"
+        },
+        {
+          "id": "studio_w3_thietson_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "勇敢的旅人，歡迎來到鏢局山道！我是總鏢頭趙鐵山。山路突然遇上褪墨濃霧，結果路標全看不清，我們只好先在哨站停下來。快用結果和只好跟我們一起突破難關，把顏料箱平安護送過山吧！",
+          "pinyin": "Yǒnggǎn de lǚrén, huānyíng láidào Biāojú Shāndào! Wǒ shì zǒngbiāotóu Zhào Tiěshān. Shānlù tūrán yùshàng Tuìmò nóngwù, jiéguǒ lùbiāo quán kànbùqīng, wǒmen zhǐhǎo xiān zài shàozhàn tíng xiàlái. Kuài yòng jiéguǒ hé zhǐhǎo gēn wǒmen yìqǐ tūpò nánguān, bǎ yánliàoxiāng píng'ān hùsòng guòshān ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_nu_tieusu",
+      "name": "Nữ Tiêu Sư Tần Hồng Anh",
+      "hanziTitle": "女鏢師 · 秦紅英",
+      "role": "Đội Trưởng Hộ Tống & Trinh Sát Sơn Đạo",
+      "gender": "female",
+      "mapId": "w3_tieucuc",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world3/assets/npcs/w3_nu_tieusu.webp",
+      "portrait": "content/world3/assets/npcs/w3_nu_tieusu.webp",
+      "greeting": "Chào bạn! Mình là Tần Hồng Anh, nữ tiêu sư trinh sát sơn đạo. Đường đèo gặp đá lở nên cả đội đành phải rẽ sang lối thông, kết quả lại phát hiện dấu vết Phai Mực — cùng mình vượt thử thách nhé!",
+      "tips": [
+        "Bộ động từ vượt khó HSK 3 cực mạnh: 克服 (khắc phục), 面對 (đối mặt), 守護 (gìn giữ), 護送 (hộ tống), 團結 (đoàn kết), 合作 (hợp tác), 突破 (đột phá).",
+        "Ghi nhớ bộ từ dã ngoại & định hướng: 濃霧 (sương dày), 路標 (biển chỉ đường), 指南針 (la bàn), 改道 (đổi đường), 抵達 (tới đích)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_honganh_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là Tần Hồng Anh, nữ tiêu sư trinh sát sơn đạo. Đường đèo gặp sạt lở bất ngờ nên đội tiêu đành phải đổi sang lối tắt bên vách thông, kết quả lại phát hiện dấu vết của Phai Mực! Cùng mình vượt qua thử thách sơn đạo để bảo vệ rương màu quý nhé!"
+        },
+        {
+          "id": "studio_w3_honganh_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好！我是女鏢師秦紅英。前方山道突然遇上落石，我們只好改走松林小路，結果意外發現了褪墨的痕跡！快跟我一起克服困難，守護這箱珍貴的礦石顏料吧！",
+          "pinyin": "Nǐ hǎo! Wǒ shì nǚ biāoshī Qín Hóngyīng. Qiánfāng shāndào tūrán yùshàng luòshí, wǒmen zhǐhǎo gǎizǒu sōnglín xiǎolù, jiéguǒ yìwài fāxiàn le Tuìmò de hénjì! Kuài gēn wǒ yìqǐ kèfú kùnnan, shǒuhù zhè xiāng zhēnguì de kuàngshí yánliào ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_xaphu_tc",
+      "name": "Xa Phu Tiêu Xa A Hổ",
+      "hanziTitle": "鏢車車夫 · 阿虎",
+      "role": "Người Coi Giữ Rương Khoáng Sắc & Xe Tiêu",
+      "gender": "male",
+      "mapId": "w3_tieucuc",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_xaphu_tc.webp",
+      "portrait": "content/world3/assets/npcs/w3_xaphu_tc.webp",
+      "greeting": "Chào lữ khách! Mình là A Hổ, xa phu coi giữ xe tiêu. May mà mình buộc dây thừng kiểm tra kỹ từng thùng gỗ nên rương khoáng sắc vẫn nguyên vẹn! Thắng Boss 2 Sơn Đạo là thẳng tiến Đăng Hội Cổ Thành luôn!",
+      "tips": [
+        "Nhớ phân biệt 意外 (bất ngờ / sự cố ngoài ý muốn) và 狀況 (tình trạng / tình huống), kết hợp cùng 冷靜 (bình tĩnh) và 確保 (đảm bảo).",
+        "Đánh bại Boss 2 Thế Giới III (W3-BOSS2) tại Tiêu Cục Sơn Đạo để mở đường sang Đăng Hội Cổ Thành (Map 9)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_aho_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào lữ khách! Mình là A Hổ, xa phu coi giữ xe tiêu và rương khoáng sắc quý. Bánh xe bị kẹt giữa sương mù nên mình đành phải buộc chặt dây thừng kiểm tra lại từng thùng hàng, kết quả là vẫn giữ được hộp màu nguyên vẹn! Cố lên nhé, đánh thắng Boss 2 Sơn Đạo là chúng ta thẳng tiến Đăng Hội Cổ Thành luôn!"
+        },
+        {
+          "id": "studio_w3_aho_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，旅人！我是負責看守鏢車的車夫阿虎。剛才山霧太濃，我只好用繩子把木箱重新綁緊，結果顏料箱一點也沒有受損！只要通過鏢局大考，我們就能順利前往燈會古城了！",
+          "pinyin": "Nǐ hǎo, lǚrén! Wǒ shì fùzé kānshǒu biāochē de chēfū Āhǔ. Gāngcái shānwù tài nóng, wǒ zhǐhǎo yòng shéngzi bǎ mùxiāng chóngxīn bǎngjǐn, jiéguǒ yánliàoxiāng yìdiǎn yě méiyǒu shòusǔn! Zhǐyào tōngguò biāojú dàkǎo, wǒmen jiù néng shùnlì qiánwǎng Dēnghuì Gǔchéng le!"
+        }
+      ]
+    },
+    {
+      "id": "w3_nghenhan_den",
+      "name": "Nghệ Nhân Làm Đèn Lục Minh Hoa",
+      "hanziTitle": "花燈匠 · 陸明華",
+      "role": "Bậc Thầy Chế Tác Hoa Đăng & Chủ Trì Khảo Hạch Cổ Thành",
+      "gender": "male",
+      "mapId": "w3_danghoi",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_nghenhan_den.webp",
+      "portrait": "content/world3/assets/npcs/w3_nghenhan_den.webp",
+      "greeting": "Chào lữ khách! Ta là Lục Minh Hoa, nghệ nhân làm hoa đăng của cổ thành. Đêm nay ngoài những chiếc đèn cung đình tinh xảo ra, ta còn dùng rương khoáng sắc mới đưa tới để tô lại cả biển đèn ngũ sắc!",
+      "tips": [
+        "Cấu trúc mở rộng: 除了…以外，還/也… (Ngoài … ra, còn/cũng …) giúp liệt kê thêm chi tiết rất tự nhiên trong HSK 3.",
+        "Cấu trúc tăng tiến: 不但…而且… (Không những … mà còn …) kết hợp với 並且 / 另外 để miêu tả lễ hội thêm sinh động!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_minhhoa_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào lữ khách! Ta là Lục Minh Hoa, nghệ nhân làm hoa đăng của cổ thành này. Đêm nay ngoài những chiếc đèn cung đình tinh xảo ra, ta còn chuẩn bị rương màu khoáng sắc rực rỡ nữa. Hoa đăng ở đây không những sáng rực mà còn mang lời chúc cát tường cho mọi người. Hãy cùng nhau thắp sáng lại cả bức tranh Đăng Hội Cổ Thành nhé!"
+        },
+        {
+          "id": "studio_w3_minhhoa_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，旅人！我是古城的花燈匠陸明華。今晚除了精美的宮燈以外，我還用礦石顏料畫了五彩繽紛的花燈。這裡的花燈不但照亮了古街和拱橋，而且帶來滿滿的吉祥與歡樂！快一起點亮燈會古城吧！",
+          "pinyin": "Nǐ hǎo, lǚrén! Wǒ shì gǔchéng de huādēngjiàng Lù Mínghuá. Jīnwǎn chúle jīngměi de gōngdēng yǐwài, wǒ hái yòng kuàngshí yánliào huàle wǔcǎi bīnfēn de huādēng. Zhèlǐ de huādēng búdàn zhàoliàng le gǔjiē hé gǒngqiáo, érqiě dàilái mǎnmǎn de jíxiáng yǔ huānlè! Kuài yìqǐ diǎnliàng Dēnghuì Gǔchéng ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_co_dochu",
+      "name": "Cô Nương Đố Đèn Tống Thanh Lan",
+      "hanziTitle": "猜燈姑娘 · 宋青蘭",
+      "role": "Chủ Lều Đố Đèn & Người Giữ Mật Thư Quyển Vĩ",
+      "gender": "female",
+      "mapId": "w3_danghoi",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world3/assets/npcs/w3_co_dochu.webp",
+      "portrait": "content/world3/assets/npcs/w3_co_dochu.webp",
+      "greeting": "Xin chào! Mình là Tống Thanh Lan, cô nương trông coi lều đố đèn ở quảng trường cổ thành. Ngoài ngắm hoa đăng và thưởng thức đồ ăn vặt chợ đêm ra, hãy thử giải những câu đố đèn lồng ẩn chứa manh mối Quyển Vĩ Các nhé!",
+      "tips": [
+        "Phân biệt 燈謎 (câu đố đèn lồng), 猜謎 (đoán đố) và 謎底 (đáp án câu đố) — bộ ba từ đắt giá của đêm hội Nguyên Tiêu!",
+        "Đừng quên kiểm tra Nhật Ký #9 sau khi khôi phục 100% sắc màu để nhận phần thưởng Hào Quang Ánh Hoa Đăng."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_thanhlan_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Xin chào! Mình là Tống Thanh Lan, cô nương trông coi lều đố đèn ở quảng trường cổ thành. Đến hội hoa đăng, ngoài ngắm đèn lồng và ăn vặt chợ đêm ra, bạn nhất định phải thử đoán câu đố đèn lồng nhé! Các câu đố của mình không những vui nhộn mà còn giúp bạn ghi nhớ ngữ pháp mở rộng thật nhanh đấy!"
+        },
+        {
+          "id": "studio_w3_thanhlan_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "嗨，歡迎來到燈會古城！我是猜燈姑娘宋青蘭。來逛燈會，除了欣賞五彩花燈和夜市小吃以外，大家最喜歡的就是猜燈謎了！我的燈謎不但充滿驚喜，而且藏著前往卷尾閣的最後線索喔！",
+          "pinyin": "Hāi, huānyíng láidào Dēnghuì Gǔchéng! Wǒ shì cāidēng gūniang Sòng Qīnglán. Lái guàng dēnghuì, chúle xīnshǎng wǔcǎi huādēng hé yèshì xiǎochī yǐwài, dàjiā zuì xǐhuan de jiùshì cāi dēngmí le! Wǒ de dēngmí búdàn chōngmǎn jīngxǐ, érqiě cángzhe qiánwǎng Juànwěigé de zuìhòu xiànsuǒ o!"
+        }
+      ]
+    },
+    {
+      "id": "w3_cau_thoidich",
+      "name": "Nhạc Sư Thổi Sáo Đêm Hội Lâm Vân Khê",
+      "hanziTitle": "夜市笛師 · 林雲溪",
+      "role": "Nhạc Sư Thổi Sáo Cầu Vòm & Người Dẫn Đường Quyển Vĩ",
+      "gender": "male",
+      "mapId": "w3_danghoi",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_cau_thoidich.webp",
+      "portrait": "content/world3/assets/npcs/w3_cau_thoidich.webp",
+      "greeting": "Chào người bạn phương xa! Mình là Lâm Vân Khê, nhạc sư thổi sáo bên cầu vòm cổ thành. Đêm hội không những có ánh đèn soi bóng xuống mặt sông, mà tiếng sáo du dương còn dẫn lối bạn tiến về chặng cuối Quyển Vĩ Các!",
+      "tips": [
+        "Nhớ cụm miêu tả cảnh đẹp & âm nhạc: 拱橋 (cầu vòm), 倒影 (bóng phản chiếu), 笛聲悠揚 (tiếng sáo du dương), 氣氛 (bầu không khí).",
+        "Hoàn thành Đăng Hội Cổ Thành (Map 9) là bạn chỉ còn 1 bước cuối cùng tới Quyển Vĩ Các — Đại Khảo Thế Giới III!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_vankhe_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào người bạn phương xa! Mình là Lâm Vân Khê, nhạc sư thổi sáo bên cầu vòm cổ thành. Đêm hội năm nay không những có đèn hoa rực rỡ soi bóng xuống mặt sông, mà tiếng sáo trúc du dương cũng hòa cùng niềm vui đoàn viên của mọi người. Ngoài luyện từ vựng mới ra, bạn đừng quên lắng nghe giai điệu đêm hội để mở lối tới Quyển Vĩ Các nhé!"
+        },
+        {
+          "id": "studio_w3_vankhe_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，遠道而來的朋友！我是拱橋邊的夜市笛師林雲溪。今晚的古城不但有燦爛的燈光倒影，而且處處聽得到悠揚的笛聲與歡樂的笑聲。除了欣賞美景以外，別忘了用心記下這份感動，卷尾閣就在前方等著你！",
+          "pinyin": "Nǐ hǎo, yuǎndào érlái de péngyou! Wǒ shì gǒngqiáo biān de yèshì díshī Lín Yúnxī. Jīnwǎn de gǔchéng búdàn yǒu cànlàn de dēngguāng dàoyǐng, érqiě chùchù tīngdedào yōuyáng de díshēng yǔ huānlè de xiàoshēng. Chúle xīnshǎng měijǐng yǐwài, bié wàngle yòngxīn jìxià zhè fèn gǎndòng, Juànwěigé jiù zài qiánfāng děngzhe nǐ!"
+        }
+      ]
+    },
+    {
+      "id": "w3_cacchu_qv",
+      "name": "Các Chủ Quyển Vĩ Trình Mặc Uyên",
+      "hanziTitle": "卷尾閣主 · 程墨淵",
+      "role": "Đại Chủ Khảo Quyển Vĩ & Người Trấn Giữ Nét Bút Cuối Cùng",
+      "gender": "male",
+      "mapId": "w3_quyenvi",
+      "x": 24,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_cacchu_qv.webp",
+      "portrait": "content/world3/assets/npcs/w3_cacchu_qv.webp",
+      "greeting": "Chào mừng lữ khách đã bước lên đỉnh Quyển Vĩ Các! Ta là Trình Mặc Uyên, Các chủ trấn giữ nét bút cuối cùng của Sơn Hà Họa Quyển. Hãy chinh phục 40 từ cuối và Đại Khảo Quyển Vĩ (Boss 3) để khép lại trọn vẹn Thế Giới III!",
+      "tips": [
+        "Map 10 tổng hợp tinh hoa toàn bộ ngữ pháp HSK 3 Thế Giới III: 了 · 把 · 被 · 的時候 · 先…然後…最後 · 越來越 · 打算/為了 · 結果/只好 · 除了…以外 · 不但…而且.",
+        "Đậu Đại Khảo Quyển Vĩ (Boss 3 — 25 câu, ≥ 70%) để nhận Chứng Chỉ W3-FINAL, Danh hiệu 👑 Họa Thánh Sơn Hà & mở Chương 48 Đại Kết Cục!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_macuyen_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào mừng lữ khách đã bước lên đỉnh Quyển Vĩ Các! Ta là Trình Mặc Uyên, Các chủ trấn giữ nét bút cuối cùng của Sơn Hà Họa Quyển. Từ Quyển Thủ Đình cho tới Đăng Hội Cổ Thành, chín bức họa đã rực sáng trở lại nhờ nghị lực và trí tuệ của con. Hãy đón nhận Đại Khảo Quyển Vĩ — thử thách tối cao của Thế Giới Ba — để hạ bút đề tên và khép lại trọn vẹn bức tranh sơn hà nhé!"
+        },
+        {
+          "id": "studio_w3_macuyen_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎你登上卷尾閣，勇敢的旅人！我是程墨淵。從卷首亭一路走到燈會古城，你不但克服了所有考驗，而且讓九幅山河畫卷重新綻放光彩。現在，請接受卷尾大考，親手為這段旅程寫下最圓滿的落款吧！",
+          "pinyin": "Huānyíng nǐ dēngshàng Juànwěigé, yǒnggǎn de lǚrén! Wǒ shì Chéng Mòyuān. Cóng Juànshǒutíng yílù zǒudào Dēnghuì Gǔchéng, nǐ búdàn kèfú le suǒyǒu kǎoyàn, érqiě ràng jiǔ fú Shānhé Huàjuàn chóngxīn zhànfàng guāngcǎi. Xiànzài, qǐng jiēshòu Juànwěi Dàkǎo, qīnshǒu wèi zhè duàn lǚchéng xiěxià zuì yuánmǎn de luòkuǎn ba!"
+        }
+      ]
+    },
+    {
+      "id": "w3_nu_trienkhac",
+      "name": "Nữ Triện Khắc Sư Chu Cẩm Dao",
+      "hanziTitle": "篆刻女師 · 周錦瑤",
+      "role": "Bậc Thầy Khắc Ấn Ngọc & Chủ Trì Nghi Thức Lạc Khoản",
+      "gender": "female",
+      "mapId": "w3_quyenvi",
+      "x": 50,
+      "y": 84,
+      "sprite": "content/world3/assets/npcs/w3_nu_trienkhac.webp",
+      "portrait": "content/world3/assets/npcs/w3_nu_trienkhac.webp",
+      "greeting": "Xin chào người họa sĩ trẻ! Ta là Chu Cẩm Dao, nữ triện khắc sư của Quyển Vĩ Các. Ta đã khắc sẵn con dấu ngọc đỏ thắm, chỉ chờ con hoàn tất Nhật Ký #10 và Đại Khảo Quyển Vĩ để đóng ấn vinh quang lên Sơn Hà Họa Quyển!",
+      "tips": [
+        "Nhớ bộ từ nghệ thuật & thành tựu đỉnh cao: 落款 (đề tên), 丹青 (hội họa truyền thống), 圓滿 (viên mãn), 榮譽 (vinh dự), 傳承 (kế thừa).",
+        "Hoàn thành Nhật Ký Hành Trình #10 để mở Chương 46–47 và nhận Hào Quang 🌅 Kim Quang Quyển Vĩ!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_camdao_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Xin chào người họa sĩ trẻ! Ta là Chu Cẩm Dao, nữ triện khắc sư của Quyển Vĩ Các. Mỗi bức danh họa sau khi hoàn thành đều cần một dấu ấn triện đỏ thắm để lưu danh muôn đời. Ta đã khắc sẵn con dấu ngọc cho con, chỉ chờ con hoàn tất Nhật Ký thứ mười và vượt qua Đại Khảo Quyển Vĩ để đóng dấu vinh quang lên Sơn Hà Họa Quyển thôi!"
+        },
+        {
+          "id": "studio_w3_camdao_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，年輕的旅人！我是卷尾閣的篆刻女師周錦瑤。一幅完美的丹青畫卷，除了最後的筆墨落款以外，更少不了一枚代表榮譽的朱紅印章。只要通過卷尾大考，我就親手為你的山河畫卷蓋上圓滿之印！",
+          "pinyin": "Nǐ hǎo, niánqīng de lǚrén! Wǒ shì Juànwěigé de zhuànkè nǚshī Zhōu Jǐnyáo. Yì fú wánměi de dānqīng huàjuàn, chúle zuìhòu de bǐmò luòkuǎn yǐwài, gèng shǎobuliǎo yì méi dàibiǎo róngyù de zhūhóng yìnzhāng. Zhǐyào tōngguò Juànwěi Dàkǎo, wǒ jiù qīnshǒu wèi nǐ de Shānhé Huàjuàn gàishàng yuánmǎn zhī yìn!"
+        }
+      ]
+    },
+    {
+      "id": "w3_thu_dong_qv",
+      "name": "Tiểu Thư Đồng Thủ Quyển Tề Tinh Thần",
+      "hanziTitle": "守卷童子 · 齊星辰",
+      "role": "Người Lưu Giữ Toàn Tập 400 Từ & 10 Trang Nhật Ký Sơn Hà",
+      "gender": "male",
+      "mapId": "w3_quyenvi",
+      "x": 76,
+      "y": 85,
+      "sprite": "content/world3/assets/npcs/w3_thu_dong_qv.webp",
+      "portrait": "content/world3/assets/npcs/w3_thu_dong_qv.webp",
+      "greeting": "Hoan hô! Mình là Tề Tinh Thần, tiểu thư đồng trông giữ trục lụa vàng của Quyển Vĩ Các! Trên tay mình là bản toàn tập Sơn Hà Họa Quyển ghi trọn 400 từ vựng và 10 trang nhật ký của bạn đấy!",
+      "tips": [
+        "Nhớ các từ truyền cảm hứng cho chặng đường mới: 毅力 (nghị lực), 信念 (niềm tin), 展望 (hướng tới tương lai), 序幕 (khúc dạo đầu), 夥伴 (bạn đồng hành).",
+        "Vượt Boss 3 Đại Khảo Quyển Vĩ sẽ đánh dấu hoàn thành 100% Thế Giới III — Sơn Hà Họa Quyển!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w3_tinhthan_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Hoan hô! Mình là Tề Tinh Thần, tiểu thư đồng trông giữ trục lụa vàng của Quyển Vĩ Các! Trên tay mình chính là bản toàn tập Sơn Hà Họa Quyển ghi lại cả bốn trăm từ vựng và mười trang nhật ký hành trình của bạn đấy! Chỉ cần vượt qua Đại Khảo Quyển Vĩ nữa thôi là tên của bạn sẽ tỏa sáng khắp bầu trời mây vàng!"
+        },
+        {
+          "id": "studio_w3_tinhthan_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "太棒了！我是守卷童子齊星辰！我手裡抱著的，正是記錄你這一路足跡與四百個詞彙的整幅山河畫卷！只要通過最後的卷尾大考，就能完成整個第三世界的輝煌篇章，加油喔！",
+          "pinyin": "Tài bàng le! Wǒ shì shǒujuàn tóngzǐ Qí Xīngchén! Wǒ shǒulǐ bàozhe de, zhèng shì jìlù nǐ zhè yílù zújì yǔ sìbǎi ge cíhuì de zhěng fú Shānhé Huàjuàn! Zhǐyào tōngguò zuìhòu de Juànwěi Dàkǎo, jiù néng wánchéng zhěnggè dì-sān shìjiè de huīhuáng piānzhāng, jiāyóu o!"
+        }
+      ]
+    }
+  ]
+}

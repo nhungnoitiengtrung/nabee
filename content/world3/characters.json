@@ -1,0 +1,71 @@
+{
+  "prologue": {
+    "badge": "📜 Chương 35 • Trang Thiên Thư 敘 (Kể)",
+    "title": "Sơn Hà Họa Quyển",
+    "hanziTitle": "山河畫卷 · HSK 3 / TOCFL B1",
+    "backdrop": "content/world3/assets/maps/w3_quyenthu.webp",
+    "ctaText": "🎨 Chọn Linh Thú Họa Quyển →",
+    "introLines": [
+      "Khi chín ngọn Hải Đăng Quần Đảo Vân Hải cùng tỏa sáng, luồng ánh sáng hội tụ rọi lên bầu trời và mở ra một cuộn tranh sơn thủy dài vô tận — Sơn Hà Họa Quyển (HSK 3 / TOCFL B1), nơi ẩn giấu Trang thứ ba của Thiên Thư: Trang 敘 (Kể).",
+      "Thế nhưng Phai Mực (褪墨) đang xóa dần màu sắc và làm người trong tranh quên mất chuyện ngày hôm qua! Để tô lại sắc màu cho từng đoạn tranh, bạn cần làm chủ 以前, 後來, 了, 過, sắp xếp lại diễn biến và viết nên cuốn Nhật Ký Hành Trình của riêng mình.",
+      "Năm Linh Thú Họa Quyển đang chờ bạn ngay tại Quyển Thủ Đình — hãy chọn bạn đồng hành đầu tiên để bước vào cuộn tranh!"
+    ]
+  },
+  "characters": [
+    {
+      "id": "w3_chidientuoc",
+      "name": "Chỉ Diên Tước",
+      "hanziName": "紙鳶雀",
+      "title": "Chim Sẻ Diều Giấy • Sở trường Đi Lại & Phương Hướng (+20% EXP Map 1)",
+      "avatar": "content/world3/assets/sprites/w3_chidientuoc/lv1.webp",
+      "motto": "「乘風啟程，萬里無阻！」— Đón gió khởi hành, vạn dặm không ngại!",
+      "originStory": "Sinh ra từ cánh diều giấy vẽ tay bay qua mái Quyển Thủ Đình, Chỉ Diên Tước cực kỳ nhanh nhẹn và luôn dẫn đường cho chủ nhân tìm lại từng mảnh ký ức bị Phai Mực.",
+      "storyFlag": "w3_pet_chidientuoc",
+      "welcomeLine": "Chíu chíu! Chỉ Diên Tước đã căng cánh rồi! Mình cùng tô lại sắc màu cho Quyển Thủ Đình nhé!"
+    },
+    {
+      "id": "w3_macly",
+      "name": "Mặc Lý",
+      "hanziName": "墨鯉",
+      "title": "Cá Chép Mực • Sở trường Thay Đổi, Quá Trình & Học Tập",
+      "avatar": "content/world3/assets/sprites/w3_macly/lv1.webp",
+      "motto": "「點滴積累，躍過龍門！」— Tích lũy từng giọt mực, vượt sóng hóa Kim Lý!",
+      "originStory": "Chú cá chép thủy mặc bơi lượn ngay giữa trang giấy tuyên, yêu thích ghi chép quá trình trưởng thành và những đổi thay qua năm tháng.",
+      "storyFlag": "w3_pet_macly",
+      "welcomeLine": "Mặc Lý xin chào! Mình cùng viết trang Nhật Ký Hành Trình đầu tiên nhé!"
+    },
+    {
+      "id": "w3_tiloda",
+      "name": "Ti Lộ Đà",
+      "hanziName": "絲路駝",
+      "title": "Lạc Đà Con Cuộn Tranh • Sở trường Buôn Bán & Chuyện Đường Xa",
+      "avatar": "content/world3/assets/sprites/w3_tiloda/lv1.webp",
+      "motto": "「鈴聲響處，故事流傳！」— Tiếng chuông vang lên, câu chuyện đường xa mở lối!",
+      "originStory": "Chú lạc đà nhỏ bền bỉ đeo chuông đồng chở đầy cuộn tranh cổ, luôn kiên nhẫn đồng hành cùng du khách qua vạn dặm sơn hà.",
+      "storyFlag": "w3_pet_tiloda",
+      "welcomeLine": "Leng keng! Ti Lộ Đà đã buộc chặt hành lý, sẵn sàng lên đường cùng chủ nhân!"
+    },
+    {
+      "id": "w3_bianhhau",
+      "name": "Bì Ảnh Hầu",
+      "hanziName": "皮影猴",
+      "title": "Khỉ Con Rối Bóng • Sở trường Kể Chuyện, Cảm Xúc & Sân Khấu",
+      "avatar": "content/world3/assets/sprites/w3_bianhhau/lv1.webp",
+      "motto": "「光影之間，重現前塵！」— Ánh đèn bật sáng, chuyện xưa sống lại!",
+      "originStory": "Chú khỉ nhỏ bước ra từ sân khấu rối bóng cổ, cực kỳ giỏi diễn tả cảm xúc và sắp xếp mạch truyện lôi cuốn.",
+      "storyFlag": "w3_pet_bianhhau",
+      "welcomeLine": "Khì khì! Đèn rối bóng sáng rồi, cùng mình kể lại câu chuyện bị Phai Mực nào!"
+    },
+    {
+      "id": "w3_trasonloc",
+      "name": "Trà Sơn Lộc",
+      "hanziName": "茶山鹿",
+      "title": "Nai Con Đồi Trà • Sở trường Thiên Nhiên, Mùa Vụ & Làng Quê",
+      "avatar": "content/world3/assets/sprites/w3_trasonloc/lv1.webp",
+      "motto": "「清茶一盞，細品往事！」— Chén trà sương sớm, chậm rãi nhớ chuyện xưa!",
+      "originStory": "Chú nai con mang chồi trà xanh trên đầu, sinh ra giữa sương sớm đồi trà và có khả năng cảm nhận những mảnh ký ức bị lãng quên.",
+      "storyFlag": "w3_pet_trasonloc",
+      "welcomeLine": "Sương núi mát quá! Trà Sơn Lộc sẽ cùng chủ nhân khôi phục từng sắc xanh cho bức tranh nhé!"
+    }
+  ]
+}

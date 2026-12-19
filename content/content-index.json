@@ -1,0 +1,614 @@
+{
+  "packs": [
+    {
+      "packId": "core",
+      "world": 1,
+      "name": "Nabee Core — Khởi Nguyên Hán Tự",
+      "version": "1.1.0",
+      "topics": [
+        "maclong",
+        "w1_thuvien",
+        "w1_chodem",
+        "w1_ngocthien",
+        "w1_hoadang",
+        "w1_nguyethoa",
+        "w1_loban",
+        "w1_thienco",
+        "w1_truclam",
+        "w1_bichphuong",
+        "idiom_abyss"
+      ],
+      "dir": "content/core",
+      "path": "content/core/pack.json",
+      "hash": "45ceade509",
+      "itemFiles": [
+        {
+          "fileId": "hsk1_p01",
+          "topic": "maclong",
+          "examTag": "HSK1",
+          "count": 24,
+          "path": "content/core/items/hsk1_p01.json",
+          "hash": "adb58f671a"
+        },
+        {
+          "fileId": "hsk1_p02",
+          "topic": "w1_thuvien",
+          "examTag": "HSK1",
+          "count": 31,
+          "path": "content/core/items/hsk1_p02.json",
+          "hash": "ee7f0fb3a3"
+        },
+        {
+          "fileId": "hsk1_p03",
+          "topic": "w1_chodem",
+          "examTag": "HSK1",
+          "count": 32,
+          "path": "content/core/items/hsk1_p03.json",
+          "hash": "a77e7f4806"
+        },
+        {
+          "fileId": "hsk1_p04",
+          "topic": "w1_ngocthien",
+          "examTag": "HSK1",
+          "count": 32,
+          "path": "content/core/items/hsk1_p04.json",
+          "hash": "88ccc63351"
+        },
+        {
+          "fileId": "hsk1_p05",
+          "topic": "w1_hoadang",
+          "examTag": "HSK1",
+          "count": 41,
+          "path": "content/core/items/hsk1_p05.json",
+          "hash": "be861e584d"
+        },
+        {
+          "fileId": "hsk1_p06",
+          "topic": "w1_nguyethoa",
+          "examTag": "HSK1",
+          "count": 31,
+          "path": "content/core/items/hsk1_p06.json",
+          "hash": "90ac437400"
+        },
+        {
+          "fileId": "hsk1_p07_core_plus",
+          "topic": "w1_loban",
+          "examTag": "HSK1",
+          "count": 33,
+          "path": "content/core/items/hsk1_p07_core_plus.json",
+          "hash": "a3163a645e"
+        },
+        {
+          "fileId": "hsk1_p08_thienco",
+          "topic": "w1_thienco",
+          "examTag": "HSK1",
+          "count": 42,
+          "path": "content/core/items/hsk1_p08_thienco.json",
+          "hash": "083b9d60e0"
+        },
+        {
+          "fileId": "hsk1_p09_truclam",
+          "topic": "w1_truclam",
+          "examTag": "HSK1",
+          "count": 28,
+          "path": "content/core/items/hsk1_p09_truclam.json",
+          "hash": "d79f8500f6"
+        },
+        {
+          "fileId": "hsk1_p10_bichphuong",
+          "topic": "w1_bichphuong",
+          "examTag": "HSK1",
+          "count": 28,
+          "path": "content/core/items/hsk1_p10_bichphuong.json",
+          "hash": "2625d63572"
+        },
+        {
+          "fileId": "idioms_hard",
+          "topic": "idiom_abyss",
+          "examTag": "HSK1",
+          "count": 25,
+          "path": "content/core/items/idioms_hard.json",
+          "hash": "fddf4d9cc6"
+        }
+      ]
+    },
+    {
+      "packId": "world2",
+      "world": 2,
+      "name": "Nabee Thế Giới II — Quần Đảo Vân Hải",
+      "version": "2.0.0-alpha",
+      "topics": [
+        "w2_giaothong",
+        "w2_muasam",
+        "w2_amthuc"
+      ],
+      "dir": "content/world2",
+      "path": "content/world2/pack.json",
+      "hash": "90bacdaccb",
+      "itemFiles": [
+        {
+          "fileId": "w2_giaothong",
+          "topic": "w2_giaothong",
+          "examTag": "HSK2",
+          "count": 40,
+          "path": "content/world2/items/w2_giaothong.json",
+          "hash": "db7d2059cd"
+        },
+        {
+          "fileId": "w2_muasam",
+          "topic": "w2_muasam",
+          "examTag": "HSK2",
+          "count": 40,
+          "path": "content/world2/items/w2_muasam.json",
+          "hash": "7bf8f351ea"
+        },
+        {
+          "fileId": "w2_amthuc",
+          "topic": "w2_amthuc",
+          "examTag": "HSK2",
+          "count": 40,
+          "path": "content/world2/items/w2_amthuc.json",
+          "hash": "32325de097"
+        },
+        {
+          "fileId": "w2_thoitiet",
+          "topic": "w2_thoitiet",
+          "examTag": "HSK2",
+          "count": 40,
+          "path": "content/world2/items/w2_thoitiet.json",
+          "hash": "44392e1ca3"
+        },
+        {
+          "fileId": "w2_suckhoe",
+          "topic": "w2_suckhoe",
+          "examTag": null,
+          "count": 40,
+          "path": "content/world2/items/w2_suckhoe.json",
+          "hash": "749568a4ba"
+        },
+        {
+          "fileId": "w2_thethao",
+          "topic": "w2_thethao",
+          "examTag": null,
+          "count": 40,
+          "path": "content/world2/items/w2_thethao.json",
+          "hash": "cc9b5f8dc2"
+        },
+        {
+          "fileId": "w2_lehoi",
+          "topic": "w2_lehoi",
+          "examTag": null,
+          "count": 40,
+          "path": "content/world2/items/w2_lehoi.json",
+          "hash": "99bb8b27c0"
+        },
+        {
+          "fileId": "w2_congviec",
+          "topic": "w2_congviec",
+          "examTag": null,
+          "count": 40,
+          "path": "content/world2/items/w2_congviec.json",
+          "hash": "e87f5af003"
+        },
+        {
+          "fileId": "w2_dulich",
+          "topic": "w2_dulich",
+          "examTag": null,
+          "count": 40,
+          "path": "content/world2/items/w2_dulich.json",
+          "hash": "f6c0f24090"
+        },
+        {
+          "fileId": "w2_daikhao",
+          "topic": "w2_daikhao",
+          "examTag": null,
+          "count": 40,
+          "path": "content/world2/items/w2_daikhao.json",
+          "hash": "290b79b98b"
+        }
+      ],
+      "title": "☁️ Bản Đồ Quần Đảo Vân Hải",
+      "pets": [
+        "w2_tranchaumieu",
+        "w2_tieukinhmay",
+        "w2_ngoctho",
+        "w2_phongkhuyen",
+        "w2_haita"
+      ],
+      "unlock": [
+        {
+          "type": "has_flag",
+          "flag": "world1_cleared"
+        }
+      ],
+      "card": {
+        "name": "☁️ Quần Đảo Vân Hải (Thế Giới II)",
+        "subtitle": "HSK 2 / TOCFL A2 • Ga Tàu Mây Vân Kiều & 5 Linh Thú Mới",
+        "bg": "content/world2/assets/maps/w2_vankieu.webp",
+        "lockedText": "Đậu Đại Khảo Vượt Thế Giới I (35 câu, ≥ 70%) tại Cô Nhung (Nabee) để mở Cánh Cổng Phá Giới!"
+      },
+      "rules": {
+        "itemPrefix": "w2_",
+        "phoneticPolicy": "fade",
+        "allowedQuestionTypes": [
+          "meaning_choice",
+          "hanzi_from_meaning",
+          "grammar_fill",
+          "listen_pick_hanzi"
+        ],
+        "petExpMode": "since_entry",
+        "hintCostCoins": 10
+      }
+    },
+    {
+      "packId": "world3",
+      "world": 3,
+      "name": "Nabee Thế Giới III — Sơn Hà Họa Quyển",
+      "version": "3.0.0",
+      "topics": [
+        "w3_quyenthu",
+        "w3_giangnam",
+        "w3_dichtram",
+        "w3_bianhdai",
+        "w3_trason",
+        "w3_tilothi",
+        "w3_thuvien",
+        "w3_tieucuc",
+        "w3_danghoi",
+        "w3_quyenvi"
+      ],
+      "dir": "content/world3",
+      "path": "content/world3/pack.json",
+      "hash": "85fe4fad68",
+      "itemFiles": [
+        {
+          "fileId": "w3_quyenthu",
+          "topic": "w3_quyenthu",
+          "examTag": "HSK3",
+          "count": 40,
+          "path": "content/world3/items/w3_quyenthu.json",
+          "hash": "f84e1eb14f"
+        },
+        {
+          "fileId": "w3_giangnam",
+          "topic": "w3_giangnam",
+          "examTag": "HSK3",
+          "count": 40,
+          "path": "content/world3/items/w3_giangnam.json",
+          "hash": "fbc055ceee"
+        },
+        {
+          "fileId": "w3_dichtram",
+          "topic": "w3_dichtram",
+          "examTag": "HSK3",
+          "count": 40,
+          "path": "content/world3/items/w3_dichtram.json",
+          "hash": "eb22013478"
+        },
+        {
+          "fileId": "w3_bianhdai",
+          "topic": "w3_bianhdai",
+          "examTag": "HSK3",
+          "count": 40,
+          "path": "content/world3/items/w3_bianhdai.json",
+          "hash": "a9062ac916"
+        },
+        {
+          "fileId": "w3_trason",
+          "topic": "w3_trason",
+          "examTag": "HSK3",
+          "count": 40,
+          "path": "content/world3/items/w3_trason.json",
+          "hash": "5a64d0fb16"
+        },
+        {
+          "fileId": "w3_tilothi",
+          "topic": "w3_tilothi",
+          "examTag": "HSK3",
+          "count": 40,
+          "path": "content/world3/items/w3_tilothi.json",
+          "hash": "419b12a263"
+        },
+        {
+          "fileId": "w3_thuvien",
+          "topic": "w3_thuvien",
+          "examTag": "HSK3",
+          "count": 40,
+          "path": "content/world3/items/w3_thuvien.json",
+          "hash": "12a4f144a0"
+        },
+        {
+          "fileId": "w3_tieucuc",
+          "topic": "w3_tieucuc",
+          "examTag": "HSK3",
+          "count": 40,
+          "path": "content/world3/items/w3_tieucuc.json",
+          "hash": "ff8f433b65"
+        },
+        {
+          "fileId": "w3_danghoi",
+          "topic": "w3_danghoi",
+          "examTag": "HSK3",
+          "count": 40,
+          "path": "content/world3/items/w3_danghoi.json",
+          "hash": "9b7ed290ec"
+        },
+        {
+          "fileId": "w3_quyenvi",
+          "topic": "w3_quyenvi",
+          "examTag": "HSK3",
+          "count": 40,
+          "path": "content/world3/items/w3_quyenvi.json",
+          "hash": "3bc99f028c"
+        }
+      ],
+      "title": "📜 Bản Đồ Sơn Hà Họa Quyển",
+      "pets": [
+        "w3_chidientuoc",
+        "w3_macly",
+        "w3_tiloda",
+        "w3_bianhhau",
+        "w3_trasonloc"
+      ],
+      "unlock": [
+        {
+          "type": "has_flag",
+          "flag": "world2_cleared"
+        }
+      ],
+      "card": {
+        "name": "📜 Sơn Hà Họa Quyển (Thế Giới III)",
+        "subtitle": "HSK 3 / TOCFL B1 • Trang Thiên Thư 敘 (Kể) · Chống Phai Mực 褪墨",
+        "bg": "content/world3/assets/maps/w3_quyenthu.webp",
+        "lockedText": "Đậu Thiên Cung Đại Khảo Vân Hải (Thế Giới II, ≥ 70%) để ánh Hải Đăng hội tụ mở ra Sơn Hà Họa Quyển!"
+      },
+      "rules": {
+        "itemPrefix": "w3_",
+        "phoneticPolicy": "new_only",
+        "allowedQuestionTypes": [
+          "meaning_choice",
+          "hanzi_from_meaning",
+          "grammar_fill",
+          "listen_pick_hanzi"
+        ],
+        "petExpMode": "since_entry",
+        "hintCostCoins": 12
+      }
+    },
+    {
+      "packId": "world4",
+      "world": 4,
+      "name": "Nabee Thế Giới IV — Vạn Thanh Thành",
+      "version": "4.0.0",
+      "topics": [
+        "w4_vanthanhtram"
+      ],
+      "dir": "content/world4",
+      "path": "content/world4/pack.json",
+      "hash": "bd73ded2f9",
+      "itemFiles": [
+        {
+          "fileId": "w4_vanthanhtram",
+          "topic": "w4_vanthanhtram",
+          "examTag": "HSK4",
+          "count": 40,
+          "path": "content/world4/items/w4_vanthanhtram.json",
+          "hash": "9ec20db8a4"
+        },
+        {
+          "fileId": "w4_thanbao",
+          "topic": "w4_thanbao",
+          "examTag": "HSK4",
+          "count": 40,
+          "path": "content/world4/items/w4_thanbao.json",
+          "hash": "493099ef4c"
+        },
+        {
+          "fileId": "w4_trabien",
+          "topic": "w4_trabien",
+          "examTag": "HSK4",
+          "count": 40,
+          "path": "content/world4/items/w4_trabien.json",
+          "hash": "fc4ee5358d"
+        },
+        {
+          "fileId": "w4_daihoc",
+          "topic": "w4_daihoc",
+          "examTag": "HSK4",
+          "count": 40,
+          "path": "content/world4/items/w4_daihoc.json",
+          "hash": "db1211dd63"
+        },
+        {
+          "fileId": "w4_vandoan",
+          "topic": "w4_vandoan",
+          "examTag": "HSK4",
+          "count": 40,
+          "path": "content/world4/items/w4_vandoan.json",
+          "hash": "9dc77aa2be"
+        },
+        {
+          "fileId": "w4_nhantam",
+          "topic": "w4_nhantam",
+          "examTag": "HSK4",
+          "count": 40,
+          "path": "content/world4/items/w4_nhantam.json",
+          "hash": "d31c6dcd53"
+        },
+        {
+          "fileId": "w4_lucdinh",
+          "topic": "w4_lucdinh",
+          "examTag": "HSK4",
+          "count": 40,
+          "path": "content/world4/items/w4_lucdinh.json",
+          "hash": "383ad9114c"
+        },
+        {
+          "fileId": "w4_quangcao",
+          "topic": "w4_quangcao",
+          "examTag": "HSK4",
+          "count": 40,
+          "path": "content/world4/items/w4_quangcao.json",
+          "hash": "b44db830c5"
+        },
+        {
+          "fileId": "w4_quangbathap",
+          "topic": "w4_quangbathap",
+          "examTag": "HSK4",
+          "count": 40,
+          "path": "content/world4/items/w4_quangbathap.json",
+          "hash": "2ac71b00c8"
+        },
+        {
+          "fileId": "w4_congnghi",
+          "topic": "w4_congnghi",
+          "examTag": "HSK4",
+          "count": 40,
+          "path": "content/world4/items/w4_congnghi.json",
+          "hash": "39a380cc45"
+        }
+      ],
+      "title": "📻 Bản Đồ Vạn Thanh Thành",
+      "pets": [
+        "w4_diendaiho",
+        "w4_dahockieu",
+        "w4_chihac",
+        "w4_nghehongmac",
+        "w4_tungthu"
+      ],
+      "unlock": [
+        {
+          "type": "has_flag",
+          "flag": "world3_cleared"
+        }
+      ],
+      "card": {
+        "name": "📻 Vạn Thanh Thành (Thế Giới IV)",
+        "subtitle": "HSK 4 / TOCFL B2 • Trang Thiên Thư 論 (Luận) · Nabee FM & Chống Hư Ngôn",
+        "bg": "content/world4/assets/maps/w4_vanthanhtram.webp",
+        "lockedText": "Đậu Đại Khảo Quyển Vĩ (Thế Giới III, ≥ 70%) để khép Sơn Hà Họa Quyển và bắt sóng Vạn Thanh Thành!"
+      },
+      "rules": {
+        "itemPrefix": "w4_",
+        "phoneticPolicy": "hidden",
+        "allowedQuestionTypes": [
+          "meaning_choice",
+          "hanzi_from_meaning",
+          "grammar_fill",
+          "listen_pick_hanzi"
+        ],
+        "petExpMode": "since_entry",
+        "hintCostCoins": 24
+      }
+    },
+    {
+      "packId": "world5",
+      "world": 5,
+      "name": "Nabee Thế Giới V — Bách Gia Thư Hải",
+      "version": "5.0.0",
+      "topics": [
+        "w5_dothu",
+        "w5_thidao",
+        "w5_sudao",
+        "w5_bachgia",
+        "w5_loidai",
+        "w5_hikhuc",
+        "w5_khoapho"
+      ],
+      "dir": "content/world5",
+      "path": "content/world5/pack.json",
+      "hash": "c81d103a53",
+      "itemFiles": [
+        {
+          "fileId": "w5_dothu",
+          "topic": "w5_dothu",
+          "examTag": "HSK5",
+          "count": 40,
+          "path": "content/world5/items/w5_dothu.json",
+          "hash": "4744543db7"
+        },
+        {
+          "fileId": "w5_thidao",
+          "topic": "w5_thidao",
+          "examTag": "HSK5",
+          "count": 40,
+          "path": "content/world5/items/w5_thidao.json",
+          "hash": "c7db4f4c5e"
+        },
+        {
+          "fileId": "w5_sudao",
+          "topic": "w5_sudao",
+          "examTag": "HSK5",
+          "count": 40,
+          "path": "content/world5/items/w5_sudao.json",
+          "hash": "395ffdcd98"
+        },
+        {
+          "fileId": "w5_bachgia",
+          "topic": "w5_bachgia",
+          "examTag": "HSK5",
+          "count": 40,
+          "path": "content/world5/items/w5_bachgia.json",
+          "hash": "0a40169e01"
+        },
+        {
+          "fileId": "w5_loidai",
+          "topic": "w5_loidai",
+          "examTag": "HSK5",
+          "count": 40,
+          "path": "content/world5/items/w5_loidai.json",
+          "hash": "dcbb047d54"
+        },
+        {
+          "fileId": "w5_hikhuc",
+          "topic": "w5_hikhuc",
+          "examTag": "HSK5",
+          "count": 40,
+          "path": "content/world5/items/w5_hikhuc.json",
+          "hash": "58d9bd51e7"
+        },
+        {
+          "fileId": "w5_khoapho",
+          "topic": "w5_khoapho",
+          "examTag": "HSK5",
+          "count": 40,
+          "path": "content/world5/items/w5_khoapho.json",
+          "hash": "cb6daec474"
+        }
+      ],
+      "title": "📚 Bản Đồ Bách Gia Thư Hải",
+      "pets": [
+        "w5_bachtrach",
+        "w5_con",
+        "w5_kylan",
+        "w5_giaitrai",
+        "w5_tinhve"
+      ],
+      "unlock": [
+        {
+          "type": "has_flag",
+          "flag": "world4_cleared"
+        }
+      ],
+      "card": {
+        "name": "📚 Bách Gia Thư Hải (Thế Giới V)",
+        "subtitle": "HSK 5 / TOCFL C1 • Trang Thiên Thư 文 (Văn) · Gợi Ý Hán-Việt & Văn Phong 書面語",
+        "bg": "content/world5/assets/maps/w5_dothu.webp",
+        "lockedText": "Đậu Đại Khảo Công Nghị (Thế Giới IV, ≥ 70%) để khép Vạn Thanh Thành và dong buồm ra Bách Gia Thư Hải!"
+      },
+      "rules": {
+        "itemPrefix": "w5_",
+        "phoneticPolicy": "hidden",
+        "allowedQuestionTypes": [
+          "meaning_choice",
+          "hanzi_from_meaning",
+          "grammar_fill",
+          "listen_pick_hanzi"
+        ],
+        "petExpMode": "since_entry",
+        "hintCostCoins": 28
+      }
+    }
+  ],
+  "totalItems": 1827
+}

@@ -1,0 +1,1047 @@
+{
+  "fileId": "w5_sudao",
+  "topic": "w5_sudao",
+  "examTag": "HSK5",
+  "items": [
+    {
+      "id": "w5_sd_01",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "史記",
+      "simp": "史记",
+      "pinyin": "Shǐjì",
+      "zhuyin": "ㄕˇ ㄐㄧˋ",
+      "meaning": "bộ Sử Ký (tác phẩm của Tư Mã Thiên)",
+      "hint": "Hán-Việt: Sử Ký • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Sử Ký",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "司馬遷歷經艱辛，終於完成不朽巨著《史記》。",
+        "simp": "司马迁历经艰辛，终于完成不朽巨著《史记》。",
+        "pinyin": "Sīmǎ Qiān lìjīng jiānxīn, zhōngyú wánchéng bùxiǔ jùzhù 《Shǐjì》.",
+        "meaning": "Tư Mã Thiên trải qua muôn vàn gian khổ, cuối cùng hoàn thành kiệt tác bất hủ Sử Ký."
+      }
+    },
+    {
+      "id": "w5_sd_02",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "史料",
+      "simp": "史料",
+      "pinyin": "shǐliào",
+      "zhuyin": "ㄕˇ ㄌㄧㄠˋ",
+      "meaning": "tư liệu lịch sử",
+      "hint": "Hán-Việt: Sử liệu • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Sử liệu",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "考證歷史事件前，必須廣泛蒐集原始史料。",
+        "simp": "考证历史事件前，必须广泛搜集原始史料。",
+        "pinyin": "Kǎozhèng lìshǐ shìjiàn qián, bìxū guǎngfàn sōují yuánshǐ shǐliào.",
+        "meaning": "Trước khi khảo chứng sự kiện lịch sử, phải thu thập rộng rãi sử liệu gốc."
+      }
+    },
+    {
+      "id": "w5_sd_03",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "史實",
+      "simp": "史实",
+      "pinyin": "shǐshí",
+      "zhuyin": "ㄕˇ ㄕˊ",
+      "meaning": "sự thật lịch sử, sự kiện có thật",
+      "hint": "Hán-Việt: Sử thực • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Sử thực",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "我們應將確鑿的史實與後人的評論清楚區分。",
+        "simp": "我们应将确凿的史实与后人的评论清楚区分。",
+        "pinyin": "Wǒmen yīng jiāng quèzáo de shǐshí yǔ hòurén de pínglùn qīngchu qūfēn.",
+        "meaning": "Chúng ta nên phân biệt rành mạch giữa sử thực xác đáng và lời bình của người đời sau."
+      }
+    },
+    {
+      "id": "w5_sd_04",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "編年",
+      "simp": "编年",
+      "pinyin": "biānnián",
+      "zhuyin": "ㄅㄧㄢ ㄋㄧㄢˊ",
+      "meaning": "ghi chép theo thứ tự năm tháng",
+      "hint": "Hán-Việt: Biên niên • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Biên niên",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "編年體史書依照時間順序詳盡記錄大事。",
+        "simp": "编年体史书依照时间顺序详尽记录大事。",
+        "pinyin": "Biānniántǐ shǐshū yīzhào shíjiān shùnxù xiángjìn jìlù dàshì.",
+        "meaning": "Sử biên niên ghi chép tường tận các sự kiện lớn theo trình tự thời gian."
+      }
+    },
+    {
+      "id": "w5_sd_05",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "紀傳",
+      "simp": "纪传",
+      "pinyin": "jìzhuàn",
+      "zhuyin": "ㄐㄧˋ ㄓㄨㄢˋ",
+      "meaning": "thể kỷ truyện (lấy nhân vật làm trung tâm)",
+      "hint": "Hán-Việt: Kỷ truyện • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Kỷ truyện",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "《史記》開創了以人物為核心的紀傳體例。",
+        "simp": "《史记》开创了以人物为核心的纪传体例。",
+        "pinyin": "《Shǐjì》 kāichuàng le yǐ rénwù wéi héxīn de jìzhuàn tǐlì.",
+        "meaning": "Sử Ký khai sáng thể lệ kỷ truyện lấy nhân vật làm trung tâm."
+      }
+    },
+    {
+      "id": "w5_sd_06",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "竹簡",
+      "simp": "竹简",
+      "pinyin": "zhújiǎn",
+      "zhuyin": "ㄓㄨˊ ㄐㄧㄢˇ",
+      "meaning": "thẻ tre dùng viết sách thời cổ",
+      "hint": "Hán-Việt: Trúc giản • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Trúc giản",
+        "register": "中性",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "漢代史官用麻繩把寫好字的竹簡串聯成冊。",
+        "simp": "汉代史官用麻绳把写好字的竹简串联成册。",
+        "pinyin": "Hàndài shǐguān yòng máshéng bǎ xiěhǎo zì de zhújiǎn chuànlián chéng cè.",
+        "meaning": "Sử quan đời Hán dùng dây gai xâu các thẻ tre đã viết chữ thành quyển."
+      }
+    },
+    {
+      "id": "w5_sd_07",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "碑文",
+      "simp": "碑文",
+      "pinyin": "bēiwén",
+      "zhuyin": "ㄅㄟ ㄨㄣˊ",
+      "meaning": "văn khắc trên bia đá",
+      "hint": "Hán-Việt: Bi văn • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bi văn",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "這塊石碑上的碑文為當年戰役提供了珍貴佐證。",
+        "simp": "这块石碑上的碑文为当年战役提供了珍贵佐证。",
+        "pinyin": "Zhè kuài shíbēi shàng de bēiwén wèi dāngnián zhànyì tígōng le zhēnguì zuǒzhèng.",
+        "meaning": "Văn khắc trên tấm bia đá này cung cấp bằng chứng quý giá cho chiến dịch năm xưa."
+      }
+    },
+    {
+      "id": "w5_sd_08",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "考證",
+      "simp": "考证",
+      "pinyin": "kǎozhèng",
+      "zhuyin": "ㄎㄠˇ ㄓㄥˋ",
+      "meaning": "khảo cứu kiểm chứng bằng tài liệu",
+      "hint": "Hán-Việt: Khảo chứng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khảo chứng",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "經過多年嚴謹考證，學者終於釐清這段歷史疑點。",
+        "simp": "经过多年严谨考证，学者终于厘清这段历史疑点。",
+        "pinyin": "Jīngguò duōnián yánjǐn kǎozhèng, xuézhě zhōngyú líqīng zhè duàn lìshǐ yídiǎn.",
+        "meaning": "Sau nhiều năm khảo chứng nghiêm ngặt, học giả đã làm rõ điểm nghi vấn lịch sử này."
+      }
+    },
+    {
+      "id": "w5_sd_09",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "記載",
+      "simp": "记载",
+      "pinyin": "jìzǎi",
+      "zhuyin": "ㄐㄧˋ ㄗㄞˇ",
+      "meaning": "ghi chép lại trong sách sử",
+      "hint": "Hán-Việt: Ký tải • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ký tải",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "這本古籍翔實記載了絲綢之路的貿易往來。",
+        "simp": "这本古籍翔实记载了丝绸之路的贸易往来。",
+        "pinyin": "Zhè běn gǔjí xiángshí jìzǎi le Sīchóu zhī Lù de màoyì wǎnglái.",
+        "meaning": "Cuốn cổ tịch này ghi chép tường tận hoạt động giao thương trên Con Đường Tơ Lụa."
+      }
+    },
+    {
+      "id": "w5_sd_10",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "記述",
+      "simp": "记述",
+      "pinyin": "jìshù",
+      "zhuyin": "ㄐㄧˋ ㄕㄨˋ",
+      "meaning": "tường thuật lại sự việc bằng văn bản",
+      "hint": "Hán-Việt: Ký thuật • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ký thuật",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "作者以冷靜克制的筆調記述了整場變故。",
+        "simp": "作者以冷静克制的笔调记述了整场变故。",
+        "pinyin": "Zuòzhě yǐ lěngjìng kèzhì de bǐdiào jìshù le zhěng chǎng biàngù.",
+        "meaning": "Tác giả tường thuật lại toàn bộ biến cố bằng giọng văn bình tĩnh chừng mực."
+      }
+    },
+    {
+      "id": "w5_sd_11",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "撰寫",
+      "simp": "撰写",
+      "pinyin": "zhuànxiě",
+      "zhuyin": "ㄓㄨㄢˋ ㄒㄧㄝˇ",
+      "meaning": "biên soạn, chấp bút viết tác phẩm lớn",
+      "hint": "Hán-Việt: Soạn tả • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Soạn tả",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "他耗費十餘載光陰撰寫這部通史。",
+        "simp": "他耗费十余载光阴撰写这部通史。",
+        "pinyin": "Tā hàofèi shíyú zǎi guāngyīn zhuànxiě zhè bù tōngshǐ.",
+        "meaning": "Ông dành hơn mười năm trời để biên soạn bộ thông sử này."
+      }
+    },
+    {
+      "id": "w5_sd_12",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "刪改",
+      "simp": "删改",
+      "pinyin": "shāngǎi",
+      "zhuyin": "ㄕㄢ ㄍㄞˇ",
+      "meaning": "cắt xén và sửa đổi văn bản",
+      "hint": "Hán-Việt: San cải • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "San cải",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "未經考證便隨意刪改原稿，極易導致史料失真。",
+        "simp": "未经考证便随意删改原稿，极易导致史料失真。",
+        "pinyin": "Wèijīng kǎozhèng biàn suíyì shāngǎi yuángǎo, jíyì dǎozhì shǐliào shīzhēn.",
+        "meaning": "Tự ý cắt sửa bản gốc mà không khảo chứng rất dễ làm sử liệu sai lệch."
+      }
+    },
+    {
+      "id": "w5_sd_13",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "篡改",
+      "simp": "篡改",
+      "pinyin": "cuàngǎi",
+      "zhuyin": "ㄘㄨㄢˋ ㄍㄞˇ",
+      "meaning": "bóp méo, sửa đổi xuyên tạc sự thật",
+      "hint": "Hán-Việt: Soán cải • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Soán cải",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "書蟲企圖篡改竹簡上的年代與人名。",
+        "simp": "书虫企图篡改竹简上的年代与人名。",
+        "pinyin": "Shūchóng qìtú cuàngǎi zhújiǎn shàng de niándài yǔ rénmíng.",
+        "meaning": "Bầy mọt sách mưu toan xuyên tạc niên đại và tên người trên thẻ tre."
+      }
+    },
+    {
+      "id": "w5_sd_14",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "臆測",
+      "simp": "臆测",
+      "pinyin": "yìcè",
+      "zhuyin": "ㄧˋ ㄘㄜˋ",
+      "meaning": "suy đoán vô căn cứ, đoán mò chủ quan",
+      "hint": "Hán-Việt: Ức trắc • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ức trắc",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "缺乏證據的臆測絕不能當作歷史事實。",
+        "simp": "缺乏证据的臆测绝不能当作历史事实。",
+        "pinyin": "Quēfá zhèngjù de yìcè jué bùnéng dàngzuò lìshǐ shìshí.",
+        "meaning": "Những suy đoán chủ quan thiếu chứng cứ tuyệt đối không thể coi là sự thật lịch sử."
+      }
+    },
+    {
+      "id": "w5_sd_15",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "杜撰",
+      "simp": "杜撰",
+      "pinyin": "dùzhuàn",
+      "zhuyin": "ㄉㄨˋ ㄓㄨㄢˋ",
+      "meaning": "bịa đặt, hư cấu không có thật",
+      "hint": "Hán-Việt: Đỗ soạn • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đỗ soạn",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "這段離奇傳聞顯然是後人憑空杜撰的。",
+        "simp": "这段离奇传闻显然是后人凭空杜撰的。",
+        "pinyin": "Zhè duàn líqí chuánwén xiǎnrán shì hòurén píngkōng dùzhuàn de.",
+        "meaning": "Lời đồn kỳ lạ này rõ ràng là do người đời sau bịa đặt vô căn cứ."
+      }
+    },
+    {
+      "id": "w5_sd_16",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "偏頗",
+      "simp": "偏颇",
+      "pinyin": "piānpō",
+      "zhuyin": "ㄆㄧㄢ ㄆㄛ",
+      "meaning": "thiên lệch, thiếu công tâm",
+      "hint": "Hán-Việt: Thiên pha • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thiên pha",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "這篇評論立場過於偏頗，忽略了反面證據。",
+        "simp": "这篇评论立场过于偏颇，忽略了反面证据。",
+        "pinyin": "Zhè piān pínglùn lìchǎng guòyú piānpō, hūlüè le fǎnmiàn zhèngjù.",
+        "meaning": "Bài bình luận này lập trường quá thiên lệch, bỏ qua bằng chứng trái chiều."
+      }
+    },
+    {
+      "id": "w5_sd_17",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "褒貶",
+      "simp": "褒贬",
+      "pinyin": "bāobiǎn",
+      "zhuyin": "ㄅㄠ ㄅㄧㄢˇ",
+      "meaning": "khen chê, đánh giá công tội",
+      "hint": "Hán-Việt: Bao biếm • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bao biếm",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "史家對歷史人物的褒貶應建立在充分史實之上。",
+        "simp": "史家对历史人物的褒贬应建立在充分史实之上。",
+        "pinyin": "Shǐjiā duì lìshǐ rénwù de bāobiǎn yīng jiànlì zài chōngfèn shǐshí zhīshàng.",
+        "meaning": "Lời khen chê của sử gia với nhân vật lịch sử phải dựa trên sử thực đầy đủ."
+      }
+    },
+    {
+      "id": "w5_sd_18",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "評述",
+      "simp": "评述",
+      "pinyin": "píngshù",
+      "zhuyin": "ㄆㄧㄥˊ ㄕㄨˋ",
+      "meaning": "bình luận và nhận xét",
+      "hint": "Hán-Việt: Bình thuật • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bình thuật",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "太史公常在篇末附上一段精闢的評述。",
+        "simp": "太史公常在篇末附上一段精辟的评述。",
+        "pinyin": "Tàishǐgōng cháng zài piānmò fùshàng yí duàn jīngpì de píngshù.",
+        "meaning": "Thái Sử Công thường đặt một đoạn bình thuật sắc sảo ở cuối thiên."
+      }
+    },
+    {
+      "id": "w5_sd_19",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "論斷",
+      "simp": "论断",
+      "pinyin": "lùnduàn",
+      "zhuyin": "ㄌㄨㄣˋ ㄉㄨㄢˋ",
+      "meaning": "kết luận phán đoán mang tính nhận định",
+      "hint": "Hán-Việt: Luận đoán • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Luận đoán",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "在所有史料出土前，切勿輕易下論斷。",
+        "simp": "在所有史料出土前，切勿轻易下论断。",
+        "pinyin": "Zài suǒyǒu shǐliào chūtǔ qián, qièwù qīngyì xià lùnduàn.",
+        "meaning": "Trước khi mọi sử liệu được khai quật, chớ vội đưa ra luận đoán."
+      }
+    },
+    {
+      "id": "w5_sd_20",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "定論",
+      "simp": "定论",
+      "pinyin": "dìnglùn",
+      "zhuyin": "ㄉㄧㄥˋ ㄌㄨㄣˋ",
+      "meaning": "kết luận cuối cùng đã ngã ngũ",
+      "hint": "Hán-Việt: Định luận • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Định luận",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "關於這座古城的確切位置，學界至今尚無定論。",
+        "simp": "关于这座古城的确切位置，学界至今尚无定论。",
+        "pinyin": "Guānyú zhè zuò gǔchéng de quèqiè wèizhì, xuéjiè zhìjīn shàngwú dìnglùn.",
+        "meaning": "Về vị trí chính xác của tòa cổ thành này, giới học thuật đến nay vẫn chưa có định luận."
+      }
+    },
+    {
+      "id": "w5_sd_21",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "爭議",
+      "simp": "争议",
+      "pinyin": "zhēngyì",
+      "zhuyin": "ㄓㄥ ㄧˋ",
+      "meaning": "tranh cãi, vấn đề còn nhiều ý kiến khác nhau",
+      "hint": "Hán-Việt: Tranh nghị • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tranh nghị",
+        "register": "中性",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "這段歷史記載因說法不一而引發長期爭議。",
+        "simp": "这段历史记载因说法不一而引发长期争议。",
+        "pinyin": "Zhè duàn lìshǐ jìzǎi yīn shuōfǎ bùyī ér yǐnfā chángqī zhēngyì.",
+        "meaning": "Đoạn ghi chép lịch sử này gây tranh cãi lâu dài vì các nguồn nói khác nhau."
+      }
+    },
+    {
+      "id": "w5_sd_22",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "疑點",
+      "simp": "疑点",
+      "pinyin": "yídiǎn",
+      "zhuyin": "ㄧˊ ㄉㄧㄢˇ",
+      "meaning": "điểm đáng nghi, chỗ chưa hợp lý",
+      "hint": "Hán-Việt: Nghi điểm • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Nghi điểm",
+        "register": "中性",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "班明月仔細比對年表，立刻發現了三處疑點。",
+        "simp": "班明月仔细比对年表，立刻发现了三处疑点。",
+        "pinyin": "Bān Míngyuè zǐxì bǐduì niánbiǎo, lìkè fāxiàn le sān chù yídiǎn.",
+        "meaning": "Ban Minh Nguyệt đối chiếu kỹ niên biểu và lập tức phát hiện ba điểm nghi vấn."
+      }
+    },
+    {
+      "id": "w5_sd_23",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "佐證",
+      "simp": "佐证",
+      "pinyin": "zuǒzhèng",
+      "zhuyin": "ㄗㄨㄛˇ ㄓㄥˋ",
+      "meaning": "chứng cứ phụ trợ, bằng chứng củng cố",
+      "hint": "Hán-Việt: Tá chứng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tá chứng",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "新出土的竹簡成為印證該戰役的重要佐證。",
+        "simp": "新出土的竹简成为印证该战役的重要佐证。",
+        "pinyin": "Xīn chūtǔ de zhújiǎn chéngwéi yìnzhèng gāi zhànyì de zhòngyào zuǒzhèng.",
+        "meaning": "Thẻ tre mới khai quật trở thành bằng chứng quan trọng xác nhận trận chiến đó."
+      }
+    },
+    {
+      "id": "w5_sd_24",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "印證",
+      "simp": "印证",
+      "pinyin": "yìnzhèng",
+      "zhuyin": "ㄧㄣˋ ㄓㄥˋ",
+      "meaning": "đối chiếu kiểm chứng để xác thực",
+      "hint": "Hán-Việt: Ấn chứng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ấn chứng",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "多方史料相互印證，才能大幅提高可信度。",
+        "simp": "多方史料相互印证，才能大幅提高可信度。",
+        "pinyin": "Duōfāng shǐliào xiānghù yìnzhèng, cáinéng dàfú tígāo kěxìndù.",
+        "meaning": "Nhiều nguồn sử liệu đối chiếu xác thực lẫn nhau mới nâng cao độ tin cậy."
+      }
+    },
+    {
+      "id": "w5_sd_25",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "核實",
+      "simp": "核实",
+      "pinyin": "héshí",
+      "zhuyin": "ㄏㄜˊ ㄕˊ",
+      "meaning": "kiểm tra xác minh lại cho chính xác",
+      "hint": "Hán-Việt: Hạch thực • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hạch thực",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "這份名單上的年份還需要再次核實。",
+        "simp": "这份名单上的年份还需要再次核实。",
+        "pinyin": "Zhè fèn míngdān shàng de niánfèn hái xūyào zàicì héshí.",
+        "meaning": "Các mốc năm trên danh sách này vẫn cần được xác minh lại lần nữa."
+      }
+    },
+    {
+      "id": "w5_sd_26",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "還原",
+      "simp": "还原",
+      "pinyin": "huányuán",
+      "zhuyin": "ㄏㄨㄢˊ ㄩㄢˊ",
+      "meaning": "khôi phục lại nguyên trạng ban đầu",
+      "hint": "Hán-Việt: Hoàn nguyên • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hoàn nguyên",
+        "register": "中性",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "歷史研究的目的在於盡可能還原事件真相。",
+        "simp": "历史研究的目的在于尽可能还原事件真相。",
+        "pinyin": "Lìshǐ yánjiū de mùdì zàiyú jìnkěnéng huányuán shìjiàn zhēnxiàng.",
+        "meaning": "Mục đích của nghiên cứu lịch sử là khôi phục chân tướng sự việc sát thực nhất."
+      }
+    },
+    {
+      "id": "w5_sd_27",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "追溯",
+      "simp": "追溯",
+      "pinyin": "zhuīsù",
+      "zhuyin": "ㄓㄨㄟ ㄙㄨˋ",
+      "meaning": "lần ngược lại nguồn gốc trong quá khứ",
+      "hint": "Hán-Việt: Truy tố • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Truy tố",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "這項傳統節慶的起源可以追溯至兩千年前。",
+        "simp": "这项传统节庆的起源可以追溯至两千年前。",
+        "pinyin": "Zhè xiàng chuántǒng jiéqìng de qǐyuán kěyǐ zhuīsù zhì liǎngqiān nián qián.",
+        "meaning": "Nguồn gốc lễ hội truyền thống này có thể truy ngược về hai nghìn năm trước."
+      }
+    },
+    {
+      "id": "w5_sd_28",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "演變",
+      "simp": "演变",
+      "pinyin": "yǎnbiàn",
+      "zhuyin": "ㄧㄢˇ ㄅㄧㄢˋ",
+      "meaning": "diễn biến, chuyển hóa dần theo thời gian",
+      "hint": "Hán-Việt: Diễn biến • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Diễn biến",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "透過編年史可以清楚看見制度的長期演變。",
+        "simp": "透过编年史可以清楚看见制度的长期演变。",
+        "pinyin": "Tòuguò biānniánshǐ kěyǐ qīngchu kànjiàn zhìdù de chángqī yǎnbiàn.",
+        "meaning": "Qua sử biên niên có thể thấy rõ sự diễn biến lâu dài của thể chế."
+      }
+    },
+    {
+      "id": "w5_sd_29",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "興衰",
+      "simp": "兴衰",
+      "pinyin": "xīngshuāi",
+      "zhuyin": "ㄒㄧㄥ ㄕㄨㄞ",
+      "meaning": "sự hưng thịnh và suy tàn",
+      "hint": "Hán-Việt: Hưng suy • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hưng suy",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "史書如鏡，照見無數王朝的興衰更迭。",
+        "simp": "史书如镜，照见无数王朝的兴衰更迭。",
+        "pinyin": "Shǐshū rú jìng, zhàojiàn wúshù wángcháo de xīngshuāi gēngdié.",
+        "meaning": "Sách sử như tấm gương soi rõ sự hưng suy thay đổi của bao triều đại."
+      }
+    },
+    {
+      "id": "w5_sd_30",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "更迭",
+      "simp": "更迭",
+      "pinyin": "gēngdié",
+      "zhuyin": "ㄍㄥ ㄉㄧㄝˊ",
+      "meaning": "thay thế kế tiếp nhau (triều đại, mùa)",
+      "hint": "Hán-Việt: Canh điệt • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Canh điệt",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "儘管朝代不斷更迭，文化精神依然薪火相傳。",
+        "simp": "尽管朝代不断更迭，文化精神依然薪火相传。",
+        "pinyin": "Jǐnguǎn cháodài búduàn gēngdié, wénhuà jīngshén yīrán xīnhuǒ xiāngchuán.",
+        "meaning": "Dù triều đại không ngừng thay đổi, tinh thần văn hóa vẫn tiếp nối truyền đời."
+      }
+    },
+    {
+      "id": "w5_sd_31",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "朝代",
+      "simp": "朝代",
+      "pinyin": "cháodài",
+      "zhuyin": "ㄔㄠˊ ㄉㄞˋ",
+      "meaning": "triều đại lịch sử",
+      "hint": "Hán-Việt: Triều đại • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Triều đại",
+        "register": "中性",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "每個朝代都有其獨特的服飾與建築風格。",
+        "simp": "每个朝代都有其独特的服饰与建筑风格。",
+        "pinyin": "Měi gè cháodài dōu yǒu qí dútè de fúshì yǔ jiànzhù fēnggé.",
+        "meaning": "Mỗi triều đại đều có phong cách trang phục và kiến trúc độc đáo riêng."
+      }
+    },
+    {
+      "id": "w5_sd_32",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "功過",
+      "simp": "功过",
+      "pinyin": "gōngguò",
+      "zhuyin": "ㄍㄨㄥ ㄍㄨㄛˋ",
+      "meaning": "công lao và tội lỗi, mặt được và mất",
+      "hint": "Hán-Việt: Công quá • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Công quá",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "後人評價君王時，應全面衡量其一生功過。",
+        "simp": "后人评价君王时，应全面衡量其一生功过。",
+        "pinyin": "Hòurén píngjià jūnwáng shí, yīng quánmiàn héngliáng qí yìshēng gōngguò.",
+        "meaning": "Khi đánh giá bậc quân vương, người đời sau nên cân nhắc toàn diện công tội cả đời."
+      }
+    },
+    {
+      "id": "w5_sd_33",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "借鏡",
+      "simp": "借镜",
+      "pinyin": "jièjìng",
+      "zhuyin": "ㄐㄧㄝˋ ㄐㄧㄥˋ",
+      "meaning": "lấy làm gương soi, rút kinh nghiệm từ lịch sử",
+      "hint": "Hán-Việt: Tá kính • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tá kính",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "以史為鑒，前人的成敗值得我們深思借鏡。",
+        "simp": "以史为鉴，前人的成败值得我们深思借镜。",
+        "pinyin": "Yǐ shǐ wéi jiàn, qiánrén de chéngbài zhídé wǒmen shēnsī jièjìng.",
+        "meaning": "Lấy sử làm gương, thành bại của người xưa đáng để ta suy ngẫm học hỏi."
+      }
+    },
+    {
+      "id": "w5_sd_34",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "據傳",
+      "simp": "据传",
+      "pinyin": "jùchuán",
+      "zhuyin": "ㄐㄩˋ ㄔㄨㄢˊ",
+      "meaning": "theo lời truyền lại (chưa chắc chắn 100%)",
+      "hint": "Hán-Việt: Cứ truyền • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Cứ truyền",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "據傳這卷秘史曾藏於深山石室之中。",
+        "simp": "据传这卷秘史曾藏于深山石室之中。",
+        "pinyin": "Jùchuán zhè juǎn mìshǐ céng cáng yú shēnshān shíshì zhīzhōng.",
+        "meaning": "Theo lời truyền lại, cuộn bí sử này từng được cất trong hang đá giữa núi sâu."
+      }
+    },
+    {
+      "id": "w5_sd_35",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "史載",
+      "simp": "史载",
+      "pinyin": "shǐzǎi",
+      "zhuyin": "ㄕˇ ㄗㄞˇ",
+      "meaning": "sử sách có ghi chép lại",
+      "hint": "Hán-Việt: Sử tải • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Sử tải",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "史載西漢時期張騫兩度出使西域。",
+        "simp": "史载西汉时期张骞两度出使西域。",
+        "pinyin": "Shǐzǎi Xīhàn shíqī Zhāng Qiān liǎngdù chūshǐ Xīyù.",
+        "meaning": "Sử sách ghi lại thời Tây Hán, Trương Khiên hai lần đi sứ Tây Vực."
+      }
+    },
+    {
+      "id": "w5_sd_36",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "顯然",
+      "simp": "显然",
+      "pinyin": "xiǎnrán",
+      "zhuyin": "ㄒㄧㄢˇ ㄖㄢˊ",
+      "meaning": "rõ ràng là (dấu hiệu câu suy đoán/bình luận)",
+      "hint": "Hán-Việt: Hiển nhiên • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hiển nhiên",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "文中出現「顯然」一詞，往往代表作者的主觀推斷。",
+        "simp": "文中出现「显然」一词，往往代表作者的主观推断。",
+        "pinyin": "Wénzhōng chūxiàn 「xiǎnrán」 yì cí, wǎngwǎng dàibiǎo zuòzhě de zhǔguān tuīduàn.",
+        "meaning": "Trong bài xuất hiện từ 'hiển nhiên' thường là dấu hiệu nhận định chủ quan của tác giả."
+      }
+    },
+    {
+      "id": "w5_sd_37",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "敘事",
+      "simp": "叙事",
+      "pinyin": "xùshì",
+      "zhuyin": "ㄒㄩˋ ㄕˋ",
+      "meaning": "kể chuyện, lối hành văn tường thuật sự việc",
+      "hint": "Hán-Việt: Tự sự • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tự sự",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "歷史敘事重視時間順序與因果脈絡。",
+        "simp": "历史叙事重视时间顺序与因果脉络。",
+        "pinyin": "Lìshǐ xùshì zhòngshì shíjiān shùnxù yǔ yīnguǒ màiluò.",
+        "meaning": "Văn tự sự lịch sử coi trọng trình tự thời gian và mạch nhân quả."
+      }
+    },
+    {
+      "id": "w5_sd_38",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "時序",
+      "simp": "时序",
+      "pinyin": "shíxù",
+      "zhuyin": "ㄕˊ ㄒㄩˋ",
+      "meaning": "trình tự thời gian, thứ tự trước sau",
+      "hint": "Hán-Việt: Thời tự • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thời tự",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "書蟲弄亂了竹簡的時序，我們必須重新排列。",
+        "simp": "书虫弄乱了竹简的时序，我们必须重新排列。",
+        "pinyin": "Shūchóng nòngluàn le zhújiǎn de shíxù, wǒmen bìxū chóngxīn páiliè.",
+        "meaning": "Bầy mọt sách làm rối thứ tự thời gian của thẻ tre, ta phải xếp lại."
+      }
+    },
+    {
+      "id": "w5_sd_39",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "翔實",
+      "simp": "翔实",
+      "pinyin": "xiángshí",
+      "zhuyin": "ㄒㄧㄤˊ ㄕˊ",
+      "meaning": "chi tiết và xác thực, đầy đủ tin cậy",
+      "hint": "Hán-Việt: Tường thực • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tường thực",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "這份考證報告資料翔實，邏輯無懈可擊。",
+        "simp": "这份考证报告资料翔实，逻辑无懈可击。",
+        "pinyin": "Zhè fèn kǎozhèng bàogào zīliào xiángshí, luójí wúxiè kějī.",
+        "meaning": "Bản báo cáo khảo chứng này tư liệu tường thực, lập luận không chê vào đâu được."
+      }
+    },
+    {
+      "id": "w5_sd_40",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "確鑿",
+      "simp": "确凿",
+      "pinyin": "quèzáo",
+      "zhuyin": "ㄑㄩㄝˋ ㄗㄠˊ",
+      "meaning": "chắc chắn, xác đáng không thể chối cãi",
+      "hint": "Hán-Việt: Xác tạc • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Xác tạc",
+        "register": "書面語",
+        "topic": "w5_sudao"
+      },
+      "example": {
+        "trad": "唯有掌握確鑿證據，才能推翻舊有說法。",
+        "simp": "唯有掌握确凿证据，才能推翻旧有说法。",
+        "pinyin": "Wéiyǒu zhǎngwò quèzáo zhèngjù, cáinéng tuīfān jiùyǒu shuōfǎ.",
+        "meaning": "Chỉ khi nắm bằng chứng xác đáng mới có thể bác bỏ cách nói cũ."
+      }
+    }
+  ]
+}

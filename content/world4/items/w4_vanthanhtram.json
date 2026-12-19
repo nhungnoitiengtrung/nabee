@@ -1,0 +1,807 @@
+{
+  "fileId": "w4_vanthanhtram",
+  "topic": "w4_vanthanhtram",
+  "examTag": "HSK4",
+  "items": [
+    {
+      "id": "w4_vt_01",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "既然",
+      "simp": "既然",
+      "pinyin": "jìrán",
+      "zhuyin": "ㄐㄧˋ ㄖㄢˊ",
+      "meaning": "Đã… (thì…), vì đã",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "既然你已經來到萬聲站，我們就先去聽傍晚的交通快報吧。",
+        "simp": "既然你已经来到万声站，我们就先去听傍晚的交通快报吧。",
+        "pinyin": "Jìrán nǐ yǐjīng láidào Wànshēngzhàn, wǒmen jiù xiān qù tīng bàngwǎn de jiāotōng kuàibào ba.",
+        "meaning": "Đã tới Vạn Thanh Trạm rồi, chúng ta cùng nghe bản tin giao thông buổi chiều trước nhé."
+      }
+    },
+    {
+      "id": "w4_vt_02",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "都市",
+      "simp": "都市",
+      "pinyin": "dūshì",
+      "zhuyin": "ㄉㄨ ㄕˋ",
+      "meaning": "Đô thị, thành phố lớn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "萬聲城是一座充滿現代感與聲音的多層次都市。",
+        "simp": "万声城是一座充满现代感与声音的多层次都市。",
+        "pinyin": "Wànshēngchéng shì yí zuò chōngmǎn xiàndàigǎn yǔ shēngyīn de duōcéngcì dūshì.",
+        "meaning": "Vạn Thanh Thành là một đô thị đa tầng đầy hơi thở hiện đại và âm thanh."
+      }
+    },
+    {
+      "id": "w4_vt_03",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "現代化",
+      "simp": "现代化",
+      "pinyin": "xiàndàihuà",
+      "zhuyin": "ㄒㄧㄢˋ ㄉㄞˋ ㄏㄨㄚˋ",
+      "meaning": "Hiện đại hóa",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這座車站結合了傳統木構美學與現代化的交通設施。",
+        "simp": "这座车站结合了传统木构美学与现代化的交通设施。",
+        "pinyin": "Zhè zuò chēzhàn jiéhé le chuántǒng mùgòu měixué yǔ xiàndàihuà de jiāotōng shèshī.",
+        "meaning": "Nhà ga này kết hợp mỹ học kiến trúc gỗ truyền thống với hạ tầng giao thông hiện đại hóa."
+      }
+    },
+    {
+      "id": "w4_vt_04",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "交通",
+      "simp": "交通",
+      "pinyin": "jiāotōng",
+      "zhuyin": "ㄐㄧㄠ ㄊㄨㄥ",
+      "meaning": "Giao thông",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "只要查看站內的電子看板，就能掌握全城最新的交通狀況。",
+        "simp": "只要查看站内的电子看板，就能掌握全城最新的交通状况。",
+        "pinyin": "Zhǐyào chákàn zhànnèi de diànzǐ kànbǎn, jiù néng zhǎngwò quánchéng zuìxīn de jiāotōng zhuàngkuàng.",
+        "meaning": "Chỉ cần xem bảng điện tử trong ga là nắm được ngay tình hình giao thông mới nhất toàn thành phố."
+      }
+    },
+    {
+      "id": "w4_vt_05",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "輕軌",
+      "simp": "轻轨",
+      "pinyin": "qīngguǐ",
+      "zhuyin": "ㄑㄧㄥ ㄍㄨㄟˇ",
+      "meaning": "Tàu điện nhẹ trên cao (LRT)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "傍晚六點起，開往晨報社方向的二號輕軌每五分鐘就有一班。",
+        "simp": "傍晚六点起，开往晨报社方向的二号轻轨每五分钟就有一班。",
+        "pinyin": "Bàngwǎn liùdiǎn qǐ, kāiwǎng Chénbàoshè fāngxiàng de èrhào qīngguǐ měi wǔ fēnzhōng jiù yǒu yì bān.",
+        "meaning": "Từ sáu giờ chiều, tuyến tàu điện nhẹ số 2 đi Thần Báo Xã cứ năm phút lại có một chuyến."
+      }
+    },
+    {
+      "id": "w4_vt_06",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "高架橋",
+      "simp": "高架桥",
+      "pinyin": "gāojiàqiáo",
+      "zhuyin": "ㄍㄠ ㄐㄧㄚˋ ㄑㄧㄠˊ",
+      "meaning": "Cầu vượt trên cao",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "網路上傳言高架橋將全面封閉，其實只有西側出口暫時施工。",
+        "simp": "网上传言高架桥将全面封闭，其实只有西侧出口暂时施工。",
+        "pinyin": "Wǎnglù shàng chuányán gāojiàqiáo jiāng quánmiàn fēngbì, qíshí zhǐyǒu xīcè chūkǒu zànshí shīgōng.",
+        "meaning": "Trên mạng đồn cầu vượt sẽ đóng hoàn toàn, thực ra chỉ lối ra phía Tây tạm thi công."
+      }
+    },
+    {
+      "id": "w4_vt_07",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "路線",
+      "simp": "路线",
+      "pinyin": "lùxiàn",
+      "zhuyin": "ㄌㄨˋ ㄒㄧㄢˋ",
+      "meaning": "Tuyến đường, lộ trình",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "既然前方路線暢通無阻，我們就不必多花時間繞路了。",
+        "simp": "既然前方路线畅通无阻，我们就不必多花时间绕路了。",
+        "pinyin": "Jìrán qiánfāng lùxiàn chàngtōng wúzǔ, wǒmen jiù búbì duō huā shíjiān ràolù le.",
+        "meaning": "Đã thấy tuyến đường phía trước thông suốt thì chúng ta không cần tốn thêm thời gian đi vòng nữa."
+      }
+    },
+    {
+      "id": "w4_vt_08",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "班次",
+      "simp": "班次",
+      "pinyin": "bāncì",
+      "zhuyin": "ㄅㄢ ㄘˋ",
+      "meaning": "Chuyến xe / tần suất chuyến",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "因為廣場舉辦文化市集，車站特別增加了輕軌班次。",
+        "simp": "因为广场举办文化市集，车站特别增加了轻轨班次。",
+        "pinyin": "Yīnwèi guǎngchǎng jǔbàn wénhuà shìjí, chēzhàn tèbié zēngjiā le qīngguǐ bāncì.",
+        "meaning": "Vì quảng trường tổ chức hội chợ văn hóa, nhà ga đặc biệt tăng thêm chuyến tàu điện."
+      }
+    },
+    {
+      "id": "w4_vt_09",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "延誤",
+      "simp": "延误",
+      "pinyin": "yánwù",
+      "zhuyin": "ㄧㄢˊ ㄨˋ",
+      "meaning": "Trì hoãn, chậm trễ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "聽到列車延誤的假消息後，許多旅客差點改搭計程車。",
+        "simp": "听到列车延误的假消息后，许多旅客差点改搭出租车。",
+        "pinyin": "Tīngdào lièchē yánwù de jiǎ xiāoxi hòu, xǔduō lǚkè chàdiǎn gǎidā jìchéngchē.",
+        "meaning": "Nghe tin giả tàu bị trễ chuyến, nhiều hành khách suýt nữa đổi sang đi taxi."
+      }
+    },
+    {
+      "id": "w4_vt_10",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "塞車",
+      "simp": "塞车",
+      "pinyin": "sāichē",
+      "zhuyin": "ㄙㄞ ㄔㄜ",
+      "meaning": "Tắc đường, kẹt xe",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "下班尖峰時段容易塞車，搭乘輕軌反而更省時。",
+        "simp": "下班高峰时段容易堵车，搭乘轻轨反而更省时。",
+        "pinyin": "Xiàbān jiānfēng shíduàn róngyì sāichē, dāchéng qīngguǐ fǎn'ér gèng shěngshí.",
+        "meaning": "Giờ cao điểm tan tầm dễ kẹt xe, đi tàu điện nhẹ ngược lại tiết kiệm thời gian hơn."
+      }
+    },
+    {
+      "id": "w4_vt_11",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "通勤",
+      "simp": "通勤",
+      "pinyin": "tōngqín",
+      "zhuyin": "ㄊㄨㄥ ㄑㄧㄣˊ",
+      "meaning": "Đi làm / đi học hằng ngày",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "每天早上都有上萬名通勤族在萬聲站轉乘不同路線。",
+        "simp": "每天早上都有上万名通勤族在万声站转乘不同路线。",
+        "pinyin": "Měitiān zǎoshang dōu yǒu shàngwàn míng tōngqínzú zài Wànshēngzhàn zhuǎnchéng bùtóng lùxiàn.",
+        "meaning": "Mỗi sáng có hàng vạn người đi làm chuyển tuyến tại Vạn Thanh Trạm."
+      }
+    },
+    {
+      "id": "w4_vt_12",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "乘客",
+      "simp": "乘客",
+      "pinyin": "chéngkè",
+      "zhuyin": "ㄔㄥˊ ㄎㄜˋ",
+      "meaning": "Hành khách (đi xe/tàu)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "廣播機器人頻音總是親切地提醒乘客注意月台安全。",
+        "simp": "广播机器人频音总是亲切地提醒乘客注意站台安全。",
+        "pinyin": "Guǎngbō jīqìrén Pínyīn zǒngshì qīnqiè de tíxǐng chéngkè zhùyì yuètái ānquán.",
+        "meaning": "Robot phát thanh Tần Âm luôn thân thiện nhắc nhở hành khách chú ý an toàn sân ga."
+      }
+    },
+    {
+      "id": "w4_vt_13",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "旅客",
+      "simp": "旅客",
+      "pinyin": "lǚkè",
+      "zhuyin": "ㄌㄩˇ ㄎㄜˋ",
+      "meaning": "Du khách, hành khách đi xa",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "站內服務台為第一次到訪的旅客準備了詳細的導覽手冊。",
+        "simp": "站内服务台为第一次到访的旅客准备了详细的导览手册。",
+        "pinyin": "Zhànnèi fúwùtái wèi dì-yī cì dàofǎng de lǚkè zhǔnbèi le xiángxì de dǎolǎn shǒucè.",
+        "meaning": "Quầy dịch vụ trong ga chuẩn bị sổ tay hướng dẫn chi tiết cho du khách lần đầu ghé thăm."
+      }
+    },
+    {
+      "id": "w4_vt_14",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "看板",
+      "simp": "看板",
+      "pinyin": "kànbǎn",
+      "zhuyin": "ㄎㄢˋ ㄅㄢˇ",
+      "meaning": "Bảng thông báo, biển hiển thị",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "只要抬頭看月台上的電子看板，就能確認下一班車幾分鐘到。",
+        "simp": "只要抬头看站台上的电子看板，就能确认下一班车几分钟到。",
+        "pinyin": "Zhǐyào táitóu kàn yuètái shàng de diànzǐ kànbǎn, jiù néng quèrèn xià yì bān chē jǐ fēnzhōng dào.",
+        "meaning": "Chỉ cần ngước nhìn bảng điện tử trên sân ga là xác nhận được mấy phút nữa chuyến tiếp theo tới."
+      }
+    },
+    {
+      "id": "w4_vt_15",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "即時",
+      "simp": "即时",
+      "pinyin": "jíshí",
+      "zhuyin": "ㄐㄧˊ ㄕˊ",
+      "meaning": "Tức thời, theo thời gian thực",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "Nabee FM 每小時都會更新即時路況，幫助市民避開謠言。",
+        "simp": "Nabee FM 每小时都会更新实时路况，帮助市民避开谣言。",
+        "pinyin": "Nabee FM měi xiǎoshí dōu huì gēngxīn jíshí lùkuàng, bāngzhù shìmín bìkāi yáoyán.",
+        "meaning": "Đài Nabee FM cập nhật tình hình đường sá tức thời mỗi giờ giúp người dân tránh tin đồn."
+      }
+    },
+    {
+      "id": "w4_vt_16",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "廣播",
+      "simp": "广播",
+      "pinyin": "guǎngbō",
+      "zhuyin": "ㄍㄨㄤˇ ㄅㄛ",
+      "meaning": "Phát thanh, truyền thanh",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "傍晚的廣場響起清晰的廣播聲，那是絨老師熟悉的主持嗓音。",
+        "simp": "傍晚的广场响起清晰的广播声，那是绒老师熟悉的主持嗓音。",
+        "pinyin": "Bàngwǎn de guǎngchǎng xiǎngqǐ qīngxī de guǎngbōshēng, nà shì Róng lǎoshī shúxī de zhǔchí sǎngyīn.",
+        "meaning": "Quảng trường buổi chiều vang lên tiếng phát thanh rõ ràng, chính là giọng dẫn quen thuộc của Cô Nhung."
+      }
+    },
+    {
+      "id": "w4_vt_17",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "電台",
+      "simp": "电台",
+      "pinyin": "diàntái",
+      "zhuyin": "ㄉㄧㄢˋ ㄊㄞˊ",
+      "meaning": "Đài phát thanh",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這家電台專門播報經過嚴格查證的新聞，深受居民信賴。",
+        "simp": "这家电台专门播报经过严格查证的新闻，深受居民信赖。",
+        "pinyin": "Zhè jiā diàntái zhuānmén bōbào jīngguò yángé cházhèng de xīnwén, shēnshòu jūmín xìnlài.",
+        "meaning": "Đài phát thanh này chuyên đưa tin đã qua kiểm chứng nghiêm ngặt nên rất được cư dân tin tưởng."
+      }
+    },
+    {
+      "id": "w4_vt_18",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "頻道",
+      "simp": "频道",
+      "pinyin": "píndào",
+      "zhuyin": "ㄆㄧㄣˊ ㄉㄠˋ",
+      "meaning": "Kênh phát sóng, tần số",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "電台狐豎起天線耳朵，立刻幫我們調到最清楚的廣播頻道。",
+        "simp": "电台狐竖起天线耳朵，立刻帮我们调到最清楚的广播频道。",
+        "pinyin": "Diàntáihú shùqǐ tiānxiàn ěrduo, lìkè bāng wǒmen tiáodào zuì qīngchu de guǎngbō píndào.",
+        "meaning": "Điện Đài Hồ dựng đôi tai ăng-ten lên, lập tức dò giúp chúng tôi sang kênh phát sóng rõ nhất."
+      }
+    },
+    {
+      "id": "w4_vt_19",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "訊號",
+      "simp": "信号",
+      "pinyin": "xùnhào",
+      "zhuyin": "ㄒㄩㄣˋ ㄏㄠˋ",
+      "meaning": "Tín hiệu",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "只要清除周圍的虛言，高塔發出的訊號就會恢復百分百穩定。",
+        "simp": "只要清除周围的虚言，高塔发出的信号就会恢复百分百稳定。",
+        "pinyin": "Zhǐyào qīngchú zhōuwéi de Xūyán, gāotǎ fāchū de xùnhào jiù huì huīfù bǎifēnzhībǎi wěndìng.",
+        "meaning": "Chỉ cần quét sạch Hư Ngôn xung quanh, tín hiệu phát từ tháp cao sẽ ổn định trở lại 100%."
+      }
+    },
+    {
+      "id": "w4_vt_20",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "雜訊",
+      "simp": "杂讯",
+      "pinyin": "záxùn",
+      "zhuyin": "ㄗㄚˊ ㄒㄩㄣˋ",
+      "meaning": "Tạp âm, nhiễu sóng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這段錄音裡原本充滿雜訊，修復後終於聽清楚原話了。",
+        "simp": "这段录音里原本充满杂讯，修复后终于听清楚原话了。",
+        "pinyin": "Zhè duàn lùyīn lǐ yuánběn chōngmǎn záxùn, xiūfù hòu zhōngyú tīng qīngchu yuánhuà le.",
+        "meaning": "Đoạn ghi âm này vốn đầy tạp âm, sau khi khôi phục cuối cùng đã nghe rõ lời gốc."
+      }
+    },
+    {
+      "id": "w4_vt_21",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "干擾",
+      "simp": "干扰",
+      "pinyin": "gānrǎo",
+      "zhuyin": "ㄍㄢ ㄖㄠˇ",
+      "meaning": "Gây nhiễu, quấy rầy",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "虛言故意干擾車站廣播，讓大家分不清哪班車正常行駛。",
+        "simp": "虚言故意干扰车站广播，让大家分不清哪班车正常行驶。",
+        "pinyin": "Xūyán gùyì gānrǎo chēzhàn guǎngbō, ràng dàjiā fēnbuqīng nǎ bān chē zhèngcháng xíngshǐ.",
+        "meaning": "Hư Ngôn cố tình gây nhiễu loa phát thanh nhà ga khiến mọi người không phân biệt được chuyến nào chạy bình thường."
+      }
+    },
+    {
+      "id": "w4_vt_22",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "收聽",
+      "simp": "收听",
+      "pinyin": "shōutīng",
+      "zhuyin": "ㄕㄡ ㄊㄧㄥ",
+      "meaning": "Đón nghe (đài phát thanh)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "許多上班族習慣在通勤路上戴著耳機收聽晨間新聞。",
+        "simp": "许多上班族习惯在通勤路上戴着耳机收听晨间新闻。",
+        "pinyin": "Xǔduō shàngbānzú xíguàn zài tōngqín lùshàng dàizhe ěrjī shōutīng chénjiān xīnwén.",
+        "meaning": "Nhiều nhân viên văn phòng quen đeo tai nghe đón nghe tin buổi sáng trên đường đi làm."
+      }
+    },
+    {
+      "id": "w4_vt_23",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "播放",
+      "simp": "播放",
+      "pinyin": "bōfàng",
+      "zhuyin": "ㄅㄛ ㄈㄤˋ",
+      "meaning": "Phát (âm thanh, video)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "廣場大螢幕正在重複播放文化亭的展覽介紹短片。",
+        "simp": "广场大屏幕正在重复播放文化亭的展览介绍短片。",
+        "pinyin": "Guǎngchǎng dà yíngmù zhèngzài chóngfù bōfàng Wénhuàtíng de zhǎnlǎn jièshào duǎnpiàn.",
+        "meaning": "Màn hình lớn ở quảng trường đang phát lặp lại đoạn phim giới thiệu triển lãm Văn Hóa Đình."
+      }
+    },
+    {
+      "id": "w4_vt_24",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "快報",
+      "simp": "快报",
+      "pinyin": "kuàibào",
+      "zhuyin": "ㄎㄨㄞˋ ㄅㄠˋ",
+      "meaning": "Tin nhanh, bản tin nóng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這則即時快報說明了高架橋僅局部施工，請大家放心。",
+        "simp": "这则即时快报说明了高架桥仅局部施工，请大家放心。",
+        "pinyin": "Zhè zé jíshí kuàibào shuōmíng le gāojiàqiáo jǐn júbù shīgōng, qǐng dàjiā fàngxīn.",
+        "meaning": "Bản tin nhanh tức thời này giải thích cầu vượt chỉ thi công cục bộ, mong mọi người yên tâm."
+      }
+    },
+    {
+      "id": "w4_vt_25",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "流傳",
+      "simp": "流传",
+      "pinyin": "liúchuán",
+      "zhuyin": "ㄌㄧㄡˊ ㄔㄨㄢˊ",
+      "meaning": "Lan truyền, lưu truyền",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "未經證實的消息在網路上流傳得特別快，我們要保持警覺。",
+        "simp": "未经证实的消息在网上流传得特别快，我们要保持警觉。",
+        "pinyin": "Wèijīng zhèngshí de xiāoxi zài wǎnglù shàng liúchuán de tèbié kuài, wǒmen yào bǎochí jǐngjué.",
+        "meaning": "Tin tức chưa được xác thực lan truyền trên mạng rất nhanh, chúng ta cần giữ cảnh giác."
+      }
+    },
+    {
+      "id": "w4_vt_26",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "謠言",
+      "simp": "谣言",
+      "pinyin": "yáoyán",
+      "zhuyin": "ㄧㄠˊ ㄧㄢˊ",
+      "meaning": "Tin đồn thất thiệt",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "只要每個人都先查證再轉發，謠言就沒有機會繼續擴散。",
+        "simp": "只要每个人都先查证再转发，谣言就没有机会继续扩散。",
+        "pinyin": "Zhǐyào měi ge rén dōu xiān cházhèng zài zhuǎnfā, yáoyán jiù méiyǒu jīhuì jìxù kuòsàn.",
+        "meaning": "Chỉ cần mỗi người kiểm chứng trước khi chia sẻ, tin đồn sẽ không có cơ hội lan rộng thêm."
+      }
+    },
+    {
+      "id": "w4_vt_27",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "虛假",
+      "simp": "虚假",
+      "pinyin": "xūjiǎ",
+      "zhuyin": "ㄒㄩ ㄐㄧㄚˇ",
+      "meaning": "Giả dối, sai sự thật",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "霓虹貘一口吞掉了那則虛假標題，車站螢幕立刻恢復正常。",
+        "simp": "霓虹貘一口吞掉了那则虚假标题，车站屏幕立刻恢复正常。",
+        "pinyin": "Níhóngmò yìkǒu tūndiào le nà zé xūjiǎ biāotí, chēzhàn yíngmù lìkè huīfù zhèngcháng.",
+        "meaning": "Nghê Hồng Mạc nuốt chửng ngay tiêu đề giả dối ấy, màn hình nhà ga lập tức trở lại bình thường."
+      }
+    },
+    {
+      "id": "w4_vt_28",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "真實",
+      "simp": "真实",
+      "pinyin": "zhēnshí",
+      "zhuyin": "ㄓㄣ ㄕˊ",
+      "meaning": "Chân thực, đúng sự thật",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "身為記者，夏宇認為報導真實情況比搶快更重要。",
+        "simp": "身为记者，夏宇认为报道真实情况比抢快更重要。",
+        "pinyin": "Shēnwéi jìzhě, Xià Yǔ rènwéi bàodǎo zhēnshí qíngkuàng bǐ qiǎngkuài gèng zhòngyào.",
+        "meaning": "Là một phóng viên, Hạ Vũ cho rằng đưa tin đúng sự thật quan trọng hơn việc chạy đua nhanh."
+      }
+    },
+    {
+      "id": "w4_vt_29",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "屬實",
+      "simp": "属实",
+      "pinyin": "shǔshí",
+      "zhuyin": "ㄕㄨˇ ㄕˊ",
+      "meaning": "Đúng sự thật, xác thực",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "經過記者實地查訪，關於二號輕軌加密班次的通知完全屬實。",
+        "simp": "经过记者实地查访，关于二号轻轨加密班次的通知完全属实。",
+        "pinyin": "Jīngguò jìzhě shídì cháfǎng, guānyú èrhào qīngguǐ jiāmì bāncì de tōngzhī wánquán shǔshí.",
+        "meaning": "Qua phóng viên xác minh thực địa, thông báo tăng chuyến tàu điện số 2 là hoàn toàn đúng sự thật."
+      }
+    },
+    {
+      "id": "w4_vt_30",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "查證",
+      "simp": "查证",
+      "pinyin": "cházhèng",
+      "zhuyin": "ㄔㄚˊ ㄓㄥˋ",
+      "meaning": "Kiểm chứng, xác minh",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "既然你懷疑這張圖片被修改過，我們就應該找原始來源查證。",
+        "simp": "既然你怀疑这张图片被修改过，我们就应该找原始来源查证。",
+        "pinyin": "Jìrán nǐ huáiyí zhè zhāng túpiàn bèi xiūgǎi guo, wǒmen jiù yīnggāi zhǎo yuánshǐ láiyuán cházhèng.",
+        "meaning": "Đã nghi ngờ bức ảnh này bị chỉnh sửa thì chúng ta nên tìm nguồn gốc ban đầu để kiểm chứng."
+      }
+    },
+    {
+      "id": "w4_vt_31",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "根據",
+      "simp": "根据",
+      "pinyin": "gēnjù",
+      "zhuyin": "ㄍㄣ ㄐㄩˋ",
+      "meaning": "Căn cứ vào, dựa theo",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "根據車站官方公告，西側出口將在兩小時後重新開放。",
+        "simp": "根据车站官方公告，西侧出口将在两小时后重新开放。",
+        "pinyin": "Gēnjù chēzhàn guānfāng gōnggào, xīcè chūkǒu jiāng zài liǎng xiǎoshí hòu chóngxīn kāifàng.",
+        "meaning": "Căn cứ theo thông báo chính thức của nhà ga, lối ra phía Tây sẽ mở lại sau hai giờ nữa."
+      }
+    },
+    {
+      "id": "w4_vt_32",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "證據",
+      "simp": "证据",
+      "pinyin": "zhèngjù",
+      "zhuyin": "ㄓㄥˋ ㄐㄩˋ",
+      "meaning": "Bằng chứng, chứng cứ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "如果沒有足夠的證據支持，我們就不能輕易下結論。",
+        "simp": "如果没有足够的证据支持，我们就不能轻易下结论。",
+        "pinyin": "Rúguǒ méiyǒu zúgòu de zhèngjù zhīchí, wǒmen jiù bùnéng qīngyì xià jiélùn.",
+        "meaning": "Nếu không có đủ bằng chứng hậu thuẫn, chúng ta không thể dễ dàng đưa ra kết luận."
+      }
+    },
+    {
+      "id": "w4_vt_33",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "來源",
+      "simp": "来源",
+      "pinyin": "láiyuán",
+      "zhuyin": "ㄌㄞˊ ㄩㄢˊ",
+      "meaning": "Nguồn gốc, nguồn tin",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "判斷新聞可信度的第一步，就是先確認消息來源是否可靠。",
+        "simp": "判断新闻可信度的第一步，就是先确认消息来源是否可靠。",
+        "pinyin": "Pànduàn xīnwén kěxìndù de dì-yī bù, jiùshì xiān quèrèn xiāoxi láiyuán shìfǒu kěkào.",
+        "meaning": "Bước đầu tiên đánh giá độ tin cậy của bản tin là xác nhận xem nguồn tin có đáng tin hay không."
+      }
+    },
+    {
+      "id": "w4_vt_34",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "可靠",
+      "simp": "可靠",
+      "pinyin": "kěkào",
+      "zhuyin": "ㄎㄜˇ ㄎㄠˋ",
+      "meaning": "Đáng tin cậy",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "Nabee FM 是萬聲城最可靠的資訊管道之一。",
+        "simp": "Nabee FM 是万声城最可靠的信息渠道之一。",
+        "pinyin": "Nabee FM shì Wànshēngchéng zuì kěkào de zīxùn guǎndào zhī yī.",
+        "meaning": "Đài Nabee FM là một trong những kênh thông tin đáng tin cậy nhất tại Vạn Thanh Thành."
+      }
+    },
+    {
+      "id": "w4_vt_35",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "判斷",
+      "simp": "判断",
+      "pinyin": "pànduàn",
+      "zhuyin": "ㄆㄢˋ ㄉㄨㄢˋ",
+      "meaning": "Phán đoán, đánh giá",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "面對大量訊息時，冷靜思考能幫助我們做出正確判斷。",
+        "simp": "面对大量信息时，冷静思考能帮助我们做出正确判断。",
+        "pinyin": "Miànduì dàliàng xùnxī shí, lěngjìng sīkǎo néng bāngzhù wǒmen zuòchū zhèngquè pànduàn.",
+        "meaning": "Khi đối diện lượng thông tin lớn, suy nghĩ bình tĩnh giúp chúng ta đưa ra phán đoán chính xác."
+      }
+    },
+    {
+      "id": "w4_vt_36",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "澄清",
+      "simp": "澄清",
+      "pinyin": "chéngqīng",
+      "zhuyin": "ㄔㄥˊ ㄑㄧㄥ",
+      "meaning": "Đính chính, làm sáng tỏ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "夏宇立刻連線電台澄清誤會，避免了車站人群的恐慌。",
+        "simp": "夏宇立刻连线电台澄清误会，避免了车站人群的恐慌。",
+        "pinyin": "Xià Yǔ lìkè liánxiàn diàntái chéngqīng wùhuì, bìmiǎn le chēzhàn rénqún de kǒnghuāng.",
+        "meaning": "Hạ Vũ lập tức nối sóng đài phát thanh đính chính hiểu lầm, tránh gây hoang mang cho đám đông ở nhà ga."
+      }
+    },
+    {
+      "id": "w4_vt_37",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "記者",
+      "simp": "记者",
+      "pinyin": "jìzhě",
+      "zhuyin": "ㄐㄧˋ ㄓㄜˇ",
+      "meaning": "Phóng viên, nhà báo",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "那位拿著麥克風的年輕記者正在廣場採訪當地居民。",
+        "simp": "那位拿着麦克风的年轻记者正在广场采访当地居民。",
+        "pinyin": "Nà wèi názhe màikèfēng de niánqīng jìzhě zhèngzài guǎngchǎng cǎifǎng dāngdì jūmín.",
+        "meaning": "Vị phóng viên trẻ cầm micro ấy đang phỏng vấn cư dân địa phương tại quảng trường."
+      }
+    },
+    {
+      "id": "w4_vt_38",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "真相",
+      "simp": "真相",
+      "pinyin": "zhēnxiàng",
+      "zhuyin": "ㄓㄣ ㄒㄧㄤˋ",
+      "meaning": "Sự thật, chân tướng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "只要保持好奇與理性，我們一定能一步步查出真相。",
+        "simp": "只要保持好奇与理性，我们一定能一步步查出真相。",
+        "pinyin": "Zhǐyào bǎochí hàoqí yǔ lǐxìng, wǒmen yídìng néng yíbùbù cháchū zhēnxiàng.",
+        "meaning": "Chỉ cần giữ sự tò mò và lý trí, chúng ta nhất định sẽ từng bước tìm ra sự thật."
+      }
+    },
+    {
+      "id": "w4_vt_39",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "稱呼",
+      "simp": "称呼",
+      "pinyin": "chēnghu",
+      "zhuyin": "ㄔㄥ ㄏㄨ",
+      "meaning": "Cách xưng hô, gọi tên",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "阿交告訴我們，在華語職場用「您」來稱呼長輩顯得特別有禮貌。",
+        "simp": "阿交告诉我们，在华语职场用「您」来称呼长辈显得特别有礼貌。",
+        "pinyin": "Ājiāo gàosu wǒmen, zài Huáyǔ zhíchǎng yòng 'nín' lái chēnghu zhǎngbèi xiǎnde tèbié yǒu lǐmào.",
+        "meaning": "A Giao bảo rằng nơi công sở tiếng Hoa dùng chữ '您' xưng hô với bậc trên rất lịch sự."
+      }
+    },
+    {
+      "id": "w4_vt_40",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "姓氏",
+      "simp": "姓氏",
+      "pinyin": "xìngshì",
+      "zhuyin": "ㄒㄧㄥˋ ㄕˋ",
+      "meaning": "Họ (trong họ tên)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "越南常見的姓氏像阮、陳、黎，在文化亭裡都能找到對應的漢字。",
+        "simp": "越南常见的姓氏像阮、陈、黎，在文化亭里都能找到对应的汉字。",
+        "pinyin": "Yuènán chángjiàn de xìngshì xiàng Ruǎn, Chén, Lí, zài Wénhuàtíng lǐ dōu néng zhǎodào duìyìng de Hànzì.",
+        "meaning": "Các họ phổ biến của người Việt như Nguyễn, Trần, Lê đều có thể tìm thấy chữ Hán tương ứng ở Văn Hóa Đình."
+      }
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "bosses": [
+    {
+      "id": "boss_w5_dothu",
+      "name": "Khảo Hạch Độ Thư Cảng (Đọc Lướt & Văn Phong 書面語)",
+      "hanziName": "渡書港啟航大考",
+      "rankLabel": "Thử Thách Map 1 Thế Giới V • HSK 5 / TOCFL C1",
+      "description": "Thuyền Trưởng Hải Văn Uyên mở thử thách 12 câu tổng ôn 40 từ vựng HSK 5 đọc lướt, đọc tìm & phân biệt văn phong 書面語 (ẩn phiên âm hoàn toàn). Đạt ≥ 70% để nhận Huy hiệu W5-DT & +450 EXP!",
+      "mapId": "w5_dothu",
+      "guardianNpcId": "w5_thuyentruong",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_dothu"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_dothu",
+          "count": 20
+        }
+      ],
+      "rewardExp": 450,
+      "certificateCode": "W5-DT",
+      "crest": "⚓",
+      "grantsFlags": [
+        "boss_w5_dothu_cleared"
+      ],
+      "grantsCosmetics": [
+        "w5_aura_thuhai"
+      ]
+    },
+    {
+      "id": "boss_w5_thidao",
+      "name": "Khảo Hạch Thi Đảo (Thơ Đường & Ý Ngoài Lời)",
+      "hanziName": "詩島復韻大考",
+      "rankLabel": "Thử Thách Map 2 Thế Giới V • HSK 5 / TOCFL C1",
+      "description": "Thi Tiên Lý Bạch mở thử thách 12 câu tổng ôn 40 từ vựng HSK 5 về thi ca, ý tượng, vần điệu và cảm thụ văn học (ẩn phiên âm hoàn toàn). Đạt ≥ 70% để nhận Huy hiệu W5-TD & +480 EXP!",
+      "mapId": "w5_thidao",
+      "guardianNpcId": "w5_lybach",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_thidao"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_thidao",
+          "count": 20
+        }
+      ],
+      "rewardExp": 480,
+      "certificateCode": "W5-TD",
+      "crest": "🏮",
+      "grantsFlags": [
+        "boss_w5_thidao_cleared"
+      ],
+      "grantsCosmetics": [
+        "w5_aura_tranganh"
+      ]
+    },
+    {
+      "id": "boss_w5_sudao",
+      "name": "Khảo Hạch Sử Đảo (Sử Thực & Khảo Chứng)",
+      "hanziName": "史島考證大考",
+      "rankLabel": "Thử Thách Map 3 Thế Giới V • HSK 5 / TOCFL C1",
+      "description": "Thái Sử Công Tư Mã Thiên mở thử thách 12 câu tổng ôn 40 từ vựng HSK 5 về văn tự sự lịch sử, khảo chứng sử liệu và phân biệt sự kiện thật với lời bình (ẩn phiên âm hoàn toàn). Đạt ≥ 70% để nhận Huy hiệu W5-SD & +500 EXP!",
+      "mapId": "w5_sudao",
+      "guardianNpcId": "w5_tumathien",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_sudao"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_sudao",
+          "count": 20
+        }
+      ],
+      "rewardExp": 500,
+      "certificateCode": "W5-SD",
+      "crest": "📜",
+      "grantsFlags": [
+        "boss_w5_sudao_cleared"
+      ],
+      "grantsCosmetics": [
+        "w5_aura_trucgian"
+      ]
+    },
+    {
+      "id": "boss_w5_bachgia",
+      "name": "Khảo Hạch Bách Gia Đảo (Ẩn Dụ & Tư Biện)",
+      "hanziName": "百家島思辨大考",
+      "rankLabel": "Thử Thách Map 4 Thế Giới V • HSK 5 / TOCFL C1",
+      "description": "Triết gia Trang Tử mở thử thách 12 câu tổng ôn 40 từ vựng HSK 5 về ngụ ngôn, ẩn dụ, triết học Chư Tử Bách Gia và tư duy phản biện (ẩn phiên âm hoàn toàn). Đạt ≥ 70% để nhận Huy hiệu W5-BG & +520 EXP!",
+      "mapId": "w5_bachgia",
+      "guardianNpcId": "w5_trangtu",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_bachgia"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_bachgia",
+          "count": 20
+        }
+      ],
+      "rewardExp": 520,
+      "certificateCode": "W5-BG",
+      "crest": "🏛️",
+      "grantsFlags": [
+        "boss_w5_bachgia_cleared"
+      ],
+      "grantsCosmetics": [
+        "w5_aura_hodiep"
+      ]
+    },
+    {
+      "id": "boss_w5_loidai",
+      "name": "🏆 Boss 1: Đấu Trường Nối Thành Ngữ (Ma Tôn Thành Ngữ)",
+      "hanziName": "成語接龍大擂台",
+      "rankLabel": "Boss 1 Thế Giới V • HSK 5 / TOCFL C1 (chengyu_chain)",
+      "description": "Ma Tôn Thành Ngữ hoàn lương trực tiếp ra đề 15 câu cao tốc tổng ôn 40 thành ngữ HSK 5 và kỹ năng Nối Thành Ngữ (chengyu_chain, ẩn phiên âm hoàn toàn). Đạt ≥ 70% để nhận Huy hiệu Boss 1 W5-B1, Hào Quang Long Hổ Nối Chữ & +650 EXP!",
+      "mapId": "w5_loidai",
+      "guardianNpcId": "w5_maton",
+      "questionCount": 15,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 20,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_loidai"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_loidai",
+          "count": 20
+        }
+      ],
+      "rewardExp": 650,
+      "certificateCode": "W5-B1",
+      "crest": "⚔️",
+      "grantsFlags": [
+        "boss_w5_loidai_cleared",
+        "w5_boss1_cleared"
+      ],
+      "grantsCosmetics": [
+        "w5_aura_loidai"
+      ]
+    },
+    {
+      "id": "boss_w5_hikhuc",
+      "name": "Khảo Hạch Hí Khúc Đảo (Thoại Kịch & Ngữ Khí)",
+      "hanziName": "戲曲島台詞大考",
+      "rankLabel": "Thử Thách Map 6 Thế Giới V • HSK 5 / TOCFL C1",
+      "description": "Ban Chủ Quan Hán Khanh mở thử thách 12 câu tổng ôn 40 từ vựng HSK 5 về nghệ thuật sân khấu, thoại kịch, tiềm đài từ và phân tích ngữ khí nhân vật (ẩn phiên âm hoàn toàn). Đạt ≥ 70% để nhận Huy hiệu W5-HK & +540 EXP!",
+      "mapId": "w5_hikhuc",
+      "guardianNpcId": "w5_banzhu",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_hikhuc"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_hikhuc",
+          "count": 20
+        }
+      ],
+      "rewardExp": 540,
+      "certificateCode": "W5-HK",
+      "crest": "🎭",
+      "grantsFlags": [
+        "boss_w5_hikhuc_cleared"
+      ],
+      "grantsCosmetics": [
+        "w5_aura_thuy_tu"
+      ]
+    },
+    {
+      "id": "boss_w5_khoapho",
+      "name": "Khảo Hạch Khoa Phổ Đảo (Số Liệu & Thực Chứng)",
+      "hanziName": "科普島實證大考",
+      "rankLabel": "Thử Thách Map 7 Thế Giới V • HSK 5 / TOCFL C1",
+      "description": "Đại Học Sĩ Thẩm Quát mở thử thách 12 câu tổng ôn 40 thuật ngữ HSK 5 về khoa học phổ thông, biểu đồ số liệu và tách nhân quả khỏi tương quan (ẩn phiên âm hoàn toàn). Đạt ≥ 70% để nhận Huy hiệu W5-KP & +560 EXP!",
+      "mapId": "w5_khoapho",
+      "guardianNpcId": "w5_thamquat",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_khoapho"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_khoapho",
+          "count": 20
+        }
+      ],
+      "rewardExp": 560,
+      "certificateCode": "W5-KP",
+      "crest": "🔬",
+      "grantsFlags": [
+        "boss_w5_khoapho_cleared"
+      ],
+      "grantsCosmetics": [
+        "w5_aura_tinh_ban"
+      ]
+    }
+  ]
+}

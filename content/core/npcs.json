@@ -1,0 +1,541 @@
+{
+  "npcs": [
+    {
+      "id": "nabee",
+      "name": "Cô Nhung (Nabee)",
+      "hanziTitle": "娜比院長",
+      "role": "Chủ Học Viện Nabee",
+      "mapId": "macvien",
+      "x": 20,
+      "y": 68,
+      "sprite": "content/core/assets/npcs/npc_nabee.webp",
+      "portrait": "content/core/assets/npcs/npc_nabee.webp",
+      "greeting": "Hế lô bạn yêu! Chào mừng bạn đến với Học Viện Ngũ Linh Thú của Nhung Nói Tiếng Trung nha! Đây là thế giới cổ phong kỳ ảo nơi mỗi chữ Hán đều mang linh khí giúp bé Linh Thú lớn lên qua 6 cấp tiến hóa siêu dễ thương. Bạn chỉ cần dạo chơi qua 12 vùng đất, chạm viên chữ để học và ôn lên 5 sao nhớ lâu, đấu đố vui với các nhân vật quen thuộc, làm nhiệm vụ mặc đồ đẹp cho bé, rồi vượt qua các ải Boss để mở cổng sang Thế Giới II!",
+      "tips": [
+        "Viên màu vàng là chữ cần ôn lại để tăng lên 5 sao nhớ lâu — chạm liền tay nhé!",
+        "Bấm nút nghe chậm 0.8x hoặc đổi Phồn thể kèm 注音 (Chú âm Đài Loan) ngay trên thanh cài đặt cho dễ đọc.",
+        "Ghé nói chuyện với 16 NPC trên bản đồ để đấu thử thách văn hóa Trung – Đài, hoặc mở nút 🎁 chơi Nối Cặp 60 giây kiếm Xu Mực & Rương Báu nha!"
+      ],
+      "gender": "female",
+      "voiceLines": [
+        {
+          "id": "studio_npc_nabee",
+          "lang": "vi",
+          "studio": true,
+          "text": "Hế lô bạn yêu! Chào mừng bạn đến với Học Viện Ngũ Linh Thú của Nhung Nói Tiếng Trung nha! Đây là thế giới cổ phong kỳ ảo nơi mỗi chữ Hán đều mang linh khí giúp bé Linh Thú lớn lên qua 6 cấp tiến hóa siêu dễ thương. Bạn chỉ cần dạo chơi qua 12 vùng đất, chạm viên chữ để học và ôn lên 5 sao nhớ lâu, đấu đố vui với các nhân vật quen thuộc, làm nhiệm vụ mặc đồ đẹp cho bé, rồi vượt qua các ải Boss để mở cổng sang Thế Giới II!"
+        },
+        {
+          "id": "studio_npc_nabee_bi_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Học trò cưng ơi! Học đều mỗi ngày 10 chữ thôi là mai mốt đi chợ đêm Đài Loan gọi trà sữa nửa đường ít đá mượt như bản xứ luôn đó!"
+        },
+        {
+          "id": "studio_npc_nabee_bi_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "寶貝學生！每天只要學十個字，以後去台灣夜市點半糖少冰的珍珠奶茶，就能跟當地人一樣流利喔！",
+          "pinyin": "Bǎobèi xuéshēng! Měitiān zhǐyào xué shí gè zì, yǐhòu qù Táiwān yèshì diǎn bàntáng shǎobīng de zhēnzhū nǎichá, jiù néng gēn dāngdìrén yíyàng liúlì o!"
+        }
+      ]
+    },
+    {
+      "id": "truong_lao",
+      "name": "Trưởng Lão Nghiên Mực",
+      "hanziTitle": "墨硯長老",
+      "role": "Người Giữ Thư Viện Cổ",
+      "mapId": "macvien",
+      "x": 76,
+      "y": 54,
+      "sprite": "content/core/assets/npcs/npc_truong_lao.webp",
+      "portrait": "content/core/assets/npcs/portrait_truong_lao.webp",
+      "greeting": "Này cháu trẻ! Chữ Hán phải ôn mỗi ngày, đừng có học xong quên luôn giống lão phu sáng nào cũng đi tìm cặp kính đang đeo trên trán nha!",
+      "tips": [
+        "Đừng sợ trả lời sai — hệ thống sẽ đưa chữ đó về Box 1 để bạn gặp lại ngay cho tới khi thuộc.",
+        "Lên tới Box 3, chữ sẽ kiểm tra nghe phát âm hoặc chọn Pinyin để bạn nhớ cả âm lẫn nghĩa."
+      ],
+      "gender": "male",
+      "voiceLines": [
+        {
+          "id": "studio_npc_truong_lao_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Này cháu trẻ! Chữ Hán phải ôn mỗi ngày, đừng có học xong quên luôn giống lão phu sáng nào cũng đi tìm cặp kính đang đeo trên trán nha!"
+        },
+        {
+          "id": "studio_npc_truong_lao_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "年輕人啊！漢字要天天複習，別像老夫一樣，每天早上都在找戴在額頭上的眼鏡喔！",
+          "pinyin": "Niánqīngrén a! Hànzì yào tiāntiān fùxí, bié xiàng lǎofū yíyàng, měitiān zǎoshang dōu zài zhǎo dài zài étóu shàng de yǎnjìng o!"
+        }
+      ]
+    },
+    {
+      "id": "dao_hoa",
+      "name": "Đào Hoa Tiên Tử",
+      "hanziTitle": "桃花仙子",
+      "role": "Tứ Đại Mỹ Nhân • Mặc Viên",
+      "mapId": "macvien",
+      "x": 38,
+      "y": 46,
+      "sprite": "content/core/assets/npcs/npc_dao_hoa.webp",
+      "portrait": "content/core/assets/npcs/portrait_dao_hoa.webp",
+      "greeting": "Hoa đào Mặc Viên nở rộ rồi nè! Bạn học chăm thế này, đến cánh hoa cũng muốn vỗ tay thả tim cho bạn luôn á — tiện tay gom thêm 5 chữ để mặc hào quang xinh nha!",
+      "tips": [
+        "Mẹo hay: Bật nút 0.8x Chậm khi mới làm quen thanh 3 và thanh 4.",
+        "Gặp đủ 30 từ và tích đủ EXP là Linh Thú của bạn sẽ tiến hóa lên Lv.2 đó!"
+      ],
+      "gender": "female",
+      "voiceLines": [
+        {
+          "id": "studio_npc_dao_hoa_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Hoa đào Mặc Viên nở rộ rồi nè! Bạn học chăm thế này, đến cánh hoa cũng muốn vỗ tay thả tim cho bạn luôn á — tiện tay gom thêm 5 chữ để mặc hào quang xinh nha!"
+        },
+        {
+          "id": "studio_npc_dao_hoa_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "墨園的桃花都盛開啦！你這麼認真學習，連花瓣都想為你鼓掌按讚呢，順手多收五個字就能換上漂亮光環喔！",
+          "pinyin": "Mòyuán de táohuā dōu shèngkāi la! Nǐ zhème rènzhēn xuéxí, lián huābàn dōu xiǎng wèi nǐ gǔzhǎng ànzàn ne, shùnshǒu duō shōu wǔ gè zì jiù néng huànshàng piàoliang guānghuán o!"
+        }
+      ]
+    },
+    {
+      "id": "ly_bach",
+      "name": "Thi Tiên Lý Bạch",
+      "hanziTitle": "詩仙李白",
+      "role": "Thi Sĩ Vân Đỉnh",
+      "mapId": "vandinh",
+      "x": 24,
+      "y": 64,
+      "sprite": "content/core/assets/npcs/npc_ly_bach.webp",
+      "portrait": "content/core/assets/npcs/portrait_ly_bach.webp",
+      "greeting": "Ha ha! Lên tới Vân Đỉnh rồi mà chưa làm vài chữ Hán là uổng cảnh đẹp lắm nha! Học thêm 5 chữ nữa đi, ta đãi bạn một bài thơ siêu đỉnh!",
+      "tips": [
+        "Trên mây gió mát, ôn lại những chữ đã học sẽ nhận thêm điểm thưởng ôn tập SRS!",
+        "Đọc thơ Đường bằng chữ Hán gốc sẽ thấy vần điệu hay gấp bội."
+      ],
+      "song": {
+        "songId": "ly_bach_tinh_da_tu",
+        "title": "Tĩnh Dạ Tư (靜夜思)",
+        "lyricsSnippet": "床前明月光，疑是地上霜。舉頭望明月，低頭思故鄉。",
+        "missingFallback": "Khụ khụ... Ta uống lố mất ba chén rượu trăng nên quên mang đĩa nhạc MP3 rồi! Cô Nhung up file ly_bach_tinh_da_tu.mp3 lên là ta hát vang Vân Đỉnh ngay!"
+      },
+      "gender": "male",
+      "voiceLines": [
+        {
+          "id": "studio_npc_ly_bach_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Ha ha! Lên tới Vân Đỉnh rồi mà chưa làm vài chữ Hán là uổng cảnh đẹp lắm nha! Học thêm 5 chữ nữa đi, ta đãi bạn một bài thơ siêu đỉnh!"
+        },
+        {
+          "id": "studio_npc_ly_bach_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "哈哈！都上到雲頂了，不學幾個漢字就太可惜這片美景啦！再多學五個字，我請你聽一首超厲害的詩喔！",
+          "pinyin": "Hāhā! Dōu shàng dào Yúndǐng le, bù xué jǐ gè Hànzì jiù tài kěxī zhè piàn měijǐng la! Zài duō xué wǔ gè zì, wǒ qǐng nǐ tīng yì shǒu chāo lìhài de shī o!"
+        }
+      ]
+    },
+    {
+      "id": "ba_nha",
+      "name": "Cầm Thánh Bá Nha",
+      "hanziTitle": "琴聖伯牙",
+      "role": "Nghệ Sĩ Cổ Cầm",
+      "mapId": "vandinh",
+      "x": 76,
+      "y": 62,
+      "sprite": "content/core/assets/npcs/npc_ba_nha.webp",
+      "portrait": "content/core/assets/npcs/portrait_ba_nha.webp",
+      "greeting": "Đàn hay cần tri âm, chữ Hán cần người chăm! Bạn đọc chuẩn 4 thanh điệu nghe còn du dương hơn cả tiếng cổ cầm của ta luôn đó!",
+      "tips": [
+        "Mỗi chuỗi ngày học liên tiếp (Streak) giúp bạn giữ thói quen cực kỳ bền vững.",
+        "Chạm vào cổng dịch chuyển bên trái bất cứ lúc nào để quay về Mặc Viên."
+      ],
+      "song": {
+        "songId": "ba_nha_cao_son",
+        "title": "Cao Sơn Lưu Thủy (高山流水)",
+        "lyricsSnippet": "巍巍乎志在高山，洋洋乎志在流水。",
+        "missingFallback": "Ấy chết, dây đàn cổ cầm vừa đứt mất một sợi! Đợi cô Nhung gửi bản thu ba_nha_cao_son.mp3 vào kho nhạc là ta tấu ngay một khúc tặng bạn!"
+      },
+      "gender": "male",
+      "voiceLines": [
+        {
+          "id": "studio_npc_ba_nha_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Đàn hay cần tri âm, chữ Hán cần người chăm! Bạn đọc chuẩn 4 thanh điệu nghe còn du dương hơn cả tiếng cổ cầm của ta luôn đó!"
+        },
+        {
+          "id": "studio_npc_ba_nha_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "好琴需要知音，漢字需要勤學的人！你把四個聲調唸得這麼標準，聽起來比我的古琴聲還動聽呢！",
+          "pinyin": "Hǎo qín xūyào zhīyīn, Hànzì xūyào qínxué de rén! Nǐ bǎ sì gè shēngdiào niàn de zhème biāozhǔn, tīng qǐlái bǐ wǒ de gǔqín shēng hái dòngtīng ne!"
+        }
+      ]
+    },
+    {
+      "id": "mac_huong",
+      "name": "Mặc Hương Quận Chúa",
+      "hanziTitle": "墨香郡主",
+      "role": "Tứ Đại Mỹ Nhân • Vân Đỉnh",
+      "mapId": "vandinh",
+      "x": 52,
+      "y": 46,
+      "sprite": "content/core/assets/npcs/npc_mac_huong.webp",
+      "portrait": "content/core/assets/npcs/portrait_mac_huong.webp",
+      "greeting": "Chà chà, Linh Thú của bạn càng ngày càng có khí chất thần thú rồi nha! Chăm ôn thêm chút nữa là cả thư viện Vân Đỉnh phải gọi bạn bằng sư phụ luôn đó!",
+      "tips": [
+        "Mỗi khi khám phá bản đồ mới hoặc Linh Thú tiến hóa, hãy mở Sổ Cốt Truyện để đọc chương mới nhé.",
+        "Đăng nhập Google (☁️ Đã lưu mây) để đồng bộ tiến độ tự động giữa điện thoại và máy tính."
+      ],
+      "gender": "female",
+      "voiceLines": [
+        {
+          "id": "studio_npc_mac_huong_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chà chà, Linh Thú của bạn càng ngày càng có khí chất thần thú rồi nha! Chăm ôn thêm chút nữa là cả thư viện Vân Đỉnh phải gọi bạn bằng sư phụ luôn đó!"
+        },
+        {
+          "id": "studio_npc_mac_huong_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "哇，你的靈獸越來越有神獸的氣質了呢！再多複習一點，整個雲頂書院都要叫你一聲師父啦！",
+          "pinyin": "Wa, nǐ de língshòu yuèláiyuè yǒu shénshòu de qìzhì le ne! Zài duō fùxí yìdiǎn, zhěnggè Yúndǐng Shūyuàn dōu yào jiào nǐ yì shēng shīfu la!"
+        }
+      ]
+    },
+    {
+      "id": "a_tran",
+      "name": "A Trân Trà Sữa",
+      "hanziTitle": "阿珍奶茶娘",
+      "role": "Chủ Quán Chợ Đêm Đài Loan",
+      "mapId": "chodem",
+      "x": 52,
+      "y": 58,
+      "sprite": "content/core/assets/npcs/npc_a_tran.webp",
+      "portrait": "content/core/assets/npcs/portrait_a_tran.webp",
+      "greeting": "Bạn yêu ơi! Đọc đúng 3 chữ Hán đi, A Trân tặng ngay ly trà sữa trân châu nửa đường ít đá — uống xong học chữ mượt như hút trân châu luôn nha!",
+      "tips": [
+        "Đi chợ đêm Đài Loan nhớ 3 từ vàng: 半糖 (bàn táng - nửa đường), 少冰 (shǎo bīng - ít đá), 珍珠 (zhēnzhū - trân châu)!",
+        "Học từ vựng gắn với đồ ăn thức uống giúp Linh Thú của bạn tăng hứng thú và nhớ siêu dai."
+      ],
+      "gender": "female",
+      "voiceLines": [
+        {
+          "id": "studio_npc_a_tran_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Bạn yêu ơi! Đọc đúng 3 chữ Hán đi, A Trân tặng ngay ly trà sữa trân châu nửa đường ít đá — uống xong học chữ mượt như hút trân châu luôn nha!"
+        },
+        {
+          "id": "studio_npc_a_tran_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "親愛的！唸對三個漢字，阿珍馬上送你一杯半糖少冰的珍珠奶茶，喝完學中文就像吸珍珠一樣順喔！",
+          "pinyin": "Qīn'ài de! Niàn duì sān gè Hànzì, Āzhēn mǎshàng sòng nǐ yì bēi bàntáng shǎobīng de zhēnzhū nǎichá, hē wán xué Zhōngwén jiù xiàng xī zhēnzhū yíyàng shùn o!"
+        }
+      ]
+    },
+    {
+      "id": "to_dong_pha",
+      "name": "Tô Đông Pha",
+      "hanziTitle": "蘇東坡",
+      "role": "Đại Học Sĩ Mê Ẩm Thực",
+      "mapId": "ngocthien",
+      "x": 48,
+      "y": 58,
+      "sprite": "content/core/assets/npcs/npc_to_dong_pha.webp",
+      "portrait": "content/core/assets/npcs/portrait_to_dong_pha.webp",
+      "greeting": "Haha! Nồi thịt kho Đông Pha vừa sôi thơm lừng rồi nè! Bạn học thêm 5 chữ Hán nữa đi, ta gắp miếng ngon nhất cho cả bạn lẫn bé Linh Thú luôn!",
+      "tips": [
+        "Gặp món ngon cứ mạnh dạn nói 很好吃 (hěn hǎochī - rất ngon) hoặc 太香了 (tài xiāng le - thơm quá)!",
+        "Mỗi ngày học một ít như thưởng thức từng miếng ngon — ăn từ từ mới thấm sâu!"
+      ],
+      "gender": "male",
+      "voiceLines": [
+        {
+          "id": "studio_npc_to_dong_pha_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Haha! Nồi thịt kho Đông Pha vừa sôi thơm lừng rồi nè! Bạn học thêm 5 chữ Hán nữa đi, ta gắp miếng ngon nhất cho cả bạn lẫn bé Linh Thú luôn!"
+        },
+        {
+          "id": "studio_npc_to_dong_pha_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "哈哈！這鍋東坡肉剛煮好香噴噴的！你再多學五個漢字，我就把最香的那一塊夾給你跟靈獸吃喔！",
+          "pinyin": "Hāhā! Zhè guō Dōngpōròu gāng zhǔ hǎo xiāngpēnpēn de! Nǐ zài duō xué wǔ gè Hànzì, wǒ jiù bǎ zuì xiāng de nà yí kuài jiá gěi nǐ gēn língshòu chī o!"
+        }
+      ]
+    },
+    {
+      "id": "a_minh",
+      "name": "Nghệ Nhân A Minh",
+      "hanziTitle": "花燈匠阿明",
+      "role": "Thợ Vẽ Đèn Lồng Phố Cổ",
+      "mapId": "hoadang",
+      "x": 54,
+      "y": 58,
+      "sprite": "content/core/assets/npcs/npc_a_minh.webp",
+      "portrait": "content/core/assets/npcs/portrait_a_minh.webp",
+      "greeting": "Chào bạn nha! Đèn lồng phố cổ sáng rực rồi mà sao mặt bạn còn rạng rỡ hơn cả đèn vậy? Học chữ vui quá trời luôn đúng không!",
+      "tips": [
+        "Thanh 4 đọc dứt khoát như đang thả viên đá xuống, còn thanh 1 giữ đều cao như kéo dây đàn.",
+        "Lên Box 3 câu hỏi sẽ kiểm tra nghe phát âm — chịu khó bấm loa nghe kỹ giọng mẫu nhé!"
+      ],
+      "gender": "male",
+      "voiceLines": [
+        {
+          "id": "studio_npc_a_minh_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn nha! Đèn lồng phố cổ sáng rực rồi mà sao mặt bạn còn rạng rỡ hơn cả đèn vậy? Học chữ vui quá trời luôn đúng không!"
+        },
+        {
+          "id": "studio_npc_a_minh_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "哈囉！古街的燈籠都亮起來了，怎麼你的笑容比燈籠還要閃耀啊？學漢字是不是超級好玩呢！",
+          "pinyin": "Hālóu! Gǔjiē de dēnglóng dōu liàng qǐlái le, zěnme nǐ de xiàoróng bǐ dēnglóng hái yào shǎnyào a? Xué Hànzì shì bú shì chāojí hǎowán ne!"
+        }
+      ]
+    },
+    {
+      "id": "nguyet_anh",
+      "name": "Nguyệt Ảnh Tiên Tử",
+      "hanziTitle": "月影仙子",
+      "role": "Chủ Nhân Nguyệt Hoa Đình",
+      "mapId": "nguyethoa",
+      "x": 50,
+      "y": 56,
+      "sprite": "content/core/assets/npcs/npc_nguyet_anh.webp",
+      "portrait": "content/core/assets/npcs/portrait_nguyet_anh.webp",
+      "greeting": "Ánh trăng đêm nay đẹp ghê, mà người thức khuya ôn chữ Hán còn đáng yêu hơn cả chị Hằng nữa đó! Nhớ học vừa đủ rồi ngủ sớm cho xinh nha!",
+      "tips": [
+        "Thấy chữ nào có bộ 月 (Nguyệt) thì ngoài mặt trăng ra còn hay liên quan đến cơ thể người (như 朋, 明, 臉)!",
+        "Ôn lại các viên chữ màu vàng đúng hạn SRS giúp từ nhanh lên Box 4 vững chắc."
+      ],
+      "gender": "female",
+      "voiceLines": [
+        {
+          "id": "studio_npc_nguyet_anh_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Ánh trăng đêm nay đẹp ghê, mà người thức khuya ôn chữ Hán còn đáng yêu hơn cả chị Hằng nữa đó! Nhớ học vừa đủ rồi ngủ sớm cho xinh nha!"
+        },
+        {
+          "id": "studio_npc_nguyet_anh_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "今晚的月光好美呀，不過還在複習漢字的你比嫦娥還要可愛呢！記得學夠了就早點睡，才會變更漂亮喔！",
+          "pinyin": "Jīnwǎn de yuèguāng hǎo měi ya, búguò hái zài fùxí Hànzì de nǐ bǐ Cháng'é hái yào kě'ài ne! Jìde xué gòu le jiù zǎodiǎn shuì, cái huì biàn gèng piàoliang o!"
+        }
+      ]
+    },
+    {
+      "id": "lo_ban",
+      "name": "Đại Sư Lỗ Ban",
+      "hanziTitle": "魯班大師",
+      "role": "Bậc Thầy Cơ Quan & Bộ Thủ",
+      "mapId": "xuongloban",
+      "x": 50,
+      "y": 58,
+      "sprite": "content/core/assets/npcs/npc_lo_ban.webp",
+      "portrait": "content/core/assets/npcs/portrait_lo_ban.webp",
+      "greeting": "Chữ Hán cũng giống hệt đồ chơi lắp ráp của ta vậy đó! Biết bộ thủ rồi là ghép cái rụp ra cả chục chữ mới — dễ ợt như vặn ốc vít luôn!",
+      "tips": [
+        "Đừng học vẹt từng nét rời rạc — hãy tách chữ Hán thành 2–3 bộ thủ quen thuộc để nhớ gấp 3 lần.",
+        "Cấu trúc chữ Hán càng lên cấp cao càng có quy luật rõ ràng, cứ kiên trì cùng Linh Thú nhé!"
+      ],
+      "gender": "male",
+      "voiceLines": [
+        {
+          "id": "studio_npc_lo_ban_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chữ Hán cũng giống hệt đồ chơi lắp ráp của ta vậy đó! Biết bộ thủ rồi là ghép cái rụp ra cả chục chữ mới — dễ ợt như vặn ốc vít luôn!"
+        },
+        {
+          "id": "studio_npc_lo_ban_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "漢字就跟我做的機關積木一模一樣！只要認得部首，喀嚓一下就能拼出幾十個新字，跟鎖螺絲一樣簡單啦！",
+          "pinyin": "Hànzì jiù gēn wǒ zuò de jīguān jīmù yìmó yíyàng! Zhǐyào rènde bùshǒu, kāchā yíxià jiù néng pīn chū jǐshí gè xīn zì, gēn suǒ luósī yíyàng jiǎndān la!"
+        }
+      ]
+    },
+    {
+      "id": "thien_co",
+      "name": "Quân Sư Thiên Cơ",
+      "hanziTitle": "天機軍師",
+      "role": "Mưu Sĩ Ngữ Pháp Tinh Đồ",
+      "mapId": "thienco",
+      "x": 50,
+      "y": 56,
+      "sprite": "content/core/assets/npcs/npc_thien_co.webp",
+      "portrait": "content/core/assets/npcs/portrait_thien_co.webp",
+      "greeting": "Ta vừa bấm quẻ nhìn sao rồi nè! Hôm nay bạn có vận học siêu đỏ — hễ bấm đáp án là trúng phóc, ngữ pháp khó mấy cũng hóa dễ ợt luôn!",
+      "tips": [
+        "Công thức vàng tiếng Trung: Chủ ngữ + Thời gian + Địa điểm + Động từ (khác tiếng Việt đặt nơi chốn sau động từ!).",
+        "Nắm chắc các từ nối cơ bản như 是, 的, 在, 很, 了 là bạn đã ghép được hàng trăm câu giao tiếp chuẩn."
+      ],
+      "gender": "male",
+      "voiceLines": [
+        {
+          "id": "studio_npc_thien_co_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Ta vừa bấm quẻ nhìn sao rồi nè! Hôm nay bạn có vận học siêu đỏ — hễ bấm đáp án là trúng phóc, ngữ pháp khó mấy cũng hóa dễ ợt luôn!"
+        },
+        {
+          "id": "studio_npc_thien_co_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "我剛剛夜觀星象幫你算了一卦！今天你的學習運勢超旺，不管點哪個答案都能一猜就中，再難的文法都變超簡單喔！",
+          "pinyin": "Wǒ gānggāng yèguān xīngxiàng bāng nǐ suàn le yí guà! Jīntiān nǐ de xuéxí yùnshì chāo wàng, bùguǎn diǎn nǎge dá'àn dōu néng yì cāi jiù zhòng, zài nán de wénfǎ dōu biàn chāo jiǎndān o!"
+        }
+      ]
+    },
+    {
+      "id": "ke_khang",
+      "name": "Cầm Sư Kê Khang",
+      "hanziTitle": "竹林嵇康",
+      "role": "Rockstar Cổ Cầm Rừng Trúc",
+      "mapId": "truclam",
+      "x": 50,
+      "y": 58,
+      "sprite": "content/core/assets/npcs/npc_ke_khang.webp",
+      "portrait": "content/core/assets/npcs/portrait_ke_khang.webp",
+      "greeting": "Ê đồng môn! Rừng trúc hôm nay mát rượi, làm một chuỗi combo lửa cực cháy rồi ta gảy khúc cổ cầm cực sung cổ vũ cho bạn quẩy hết kho chữ luôn nha!",
+      "tips": [
+        "Đọc tiếng Trung có nhịp điệu ngắt nghỉ giống đánh đàn sẽ nghe tự nhiên như người bản xứ.",
+        "Mỗi khi thấy nản, cứ bật loa đọc to thành tiếng cùng Linh Thú — năng lượng sẽ quay lại ngay!"
+      ],
+      "song": {
+        "songId": "ke_khang_quang_lang_tan",
+        "title": "Quảng Lăng Tán (廣陵散)",
+        "lyricsSnippet": "竹林風起琴聲揚，一曲廣陵震四方。",
+        "missingFallback": "Ớ… ta quẩy sung quá đứt phăng 3 dây đàn cổ cầm rồi! Đợi cô Nhung gửi file ke_khang_quang_lang_tan.mp3 vào kho nhạc là ta solo cháy rừng trúc cho bạn nghe ngay!"
+      },
+      "gender": "male",
+      "voiceLines": [
+        {
+          "id": "studio_npc_ke_khang_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Ê đồng môn! Rừng trúc hôm nay mát rượi, làm một chuỗi combo lửa cực cháy rồi ta gảy khúc cổ cầm cực sung cổ vũ cho bạn quẩy hết kho chữ luôn nha!"
+        },
+        {
+          "id": "studio_npc_ke_khang_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "嘿，同門！今天竹林超涼爽的，快衝一波超燃的連擊，我立刻彈一首超嗨的古琴幫你加油，把字庫全收服吧！",
+          "pinyin": "Hēi, tóngmén! Jīntiān zhúlín chāo liángshuǎng de, kuài chōng yì bō chāo rán de liánjí, wǒ lìkè tán yì shǒu chāo hāi de gǔqín bāng nǐ jiāyóu, bǎ zìkù quán shōufú ba!"
+        }
+      ]
+    },
+    {
+      "id": "thanh_loan",
+      "name": "Thanh Loan Tiên Quân",
+      "hanziTitle": "青鸞仙君",
+      "role": "Sứ Giả Tốt Nghiệp Ngũ Linh Thú",
+      "mapId": "bichphuong",
+      "x": 50,
+      "y": 56,
+      "sprite": "content/core/assets/npcs/npc_thanh_loan.webp",
+      "portrait": "content/core/assets/npcs/portrait_thanh_loan.webp",
+      "greeting": "Chào mừng bạn bay tới Bích Phượng Tiên Cảnh! Bé Linh Thú nhà bạn sắp lột xác thành thần thú rồi đó — cố thêm vài chữ nữa là cả tiên giới phải trầm trồ vỗ tay luôn nha!",
+      "tips": [
+        "Mùa 1 chinh phục trọn 1.000 từ cốt lõi tương ứng HSK 3 mới và TOCFL Level 2.",
+        "Đừng quên thử sức tại Đấu Boss (⚔️) để nhận chứng nhận điện tử từ Nhung nói tiếng Trung!"
+      ],
+      "gender": "male",
+      "voiceLines": [
+        {
+          "id": "studio_npc_thanh_loan_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào mừng bạn bay tới Bích Phượng Tiên Cảnh! Bé Linh Thú nhà bạn sắp lột xác thành thần thú rồi đó — cố thêm vài chữ nữa là cả tiên giới phải trầm trồ vỗ tay luôn nha!"
+        },
+        {
+          "id": "studio_npc_thanh_loan_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎飛到碧鳳仙境！你家的靈獸就快蛻變成神獸啦，再加把勁多學幾個字，整個仙界都會為你驚呼鼓掌喔！",
+          "pinyin": "Huānyíng fēi dào Bìfèng Xiānjìng! Nǐ jiā de língshòu jiù kuài tuìbiàn chéng shénshòu la, zài jiābǎjìn duō xué jǐ gè zì, zhěnggè xiānjiè dōu huì wèi nǐ jīnghū gǔzhǎng o!"
+        }
+      ]
+    },
+    {
+      "id": "ma_ton",
+      "name": "Ma Tôn Thành Ngữ",
+      "hanziTitle": "成語魔尊",
+      "role": "Chúa Tể Huyết Mặc Ma Vực (x3 EXP)",
+      "mapId": "huyetmac",
+      "x": 52,
+      "y": 46,
+      "sprite": "content/core/assets/npcs/npc_ma_ton.webp",
+      "portrait": "content/core/assets/npcs/portrait_ma_ton.webp",
+      "greeting": "Khà khà khà! Gan to thật đấy, dám dắt Linh Thú xông vào Huyết Mặc Ma Vực của bản tôn! Đỡ nổi thành ngữ thì nhận x3 EXP, còn sai 3 câu liên tiếp thì ngoan ngoãn ngồi thiền 15 phút cho tỉnh táo nhé!",
+      "tips": [
+        "Thành ngữ 4 chữ (成語) là tinh hoa tiếng Trung cao cấp — chinh phục hết 25 câu ở đây EXP tăng vùn vụt!",
+        "Đừng nóng vội 拔苗助長 (nhổ mạ cho mau lớn): đọc kỹ 4 chữ Hán rồi hẵng chọn đáp án kẻo dính phạt 3 câu sai liên tiếp!"
+      ],
+      "gender": "male",
+      "voiceLines": [
+        {
+          "id": "studio_npc_ma_ton_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Khà khà khà! Gan to thật đấy, dám dắt Linh Thú xông vào Huyết Mặc Ma Vực của bản tôn! Đỡ nổi thành ngữ thì nhận x3 EXP, còn sai 3 câu liên tiếp thì ngoan ngoãn ngồi thiền 15 phút cho tỉnh táo nhé!"
+        },
+        {
+          "id": "studio_npc_ma_ton_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "哈哈哈！膽子真大，竟敢帶靈獸闖進本尊的血墨魔域！接得住成語就賞你三倍經驗，要是連錯三題，就乖乖面壁思過十五分鐘清醒一下吧！",
+          "pinyin": "Hāhāhā! Dǎnzi zhēn dà, jìng gǎn dài língshòu chuǎngjìn běnzūn de Xuèmò Móyù! Jiē de zhù chéngyǔ jiù shǎng nǐ sānbèi jīngyàn, yàoshi lián cuò sān tí, jiù guāiguāi miànbì sīguò shíwǔ fēnzhōng qīngxǐng yíxià ba!"
+        }
+      ]
+    },
+    {
+      "id": "chu_khao",
+      "name": "Chủ Khảo Đại Nhân",
+      "hanziTitle": "主考大人",
+      "role": "Quan Chủ Khảo Cống Viện",
+      "mapId": "congvien",
+      "x": 50,
+      "y": 46,
+      "sprite": "content/core/assets/npcs/npc_chu_khao.webp",
+      "portrait": "content/core/assets/npcs/portrait_chu_khao.webp",
+      "greeting": "Tĩnh lặng! Trước mặt bản quan cấm quay cóp, cấm mở Google Dịch! Đậu kỳ thi 20 câu này, bản quan sẽ tự tay phê bút chu sa ban tên riêng cực oách cho Linh Thú của ngươi!",
+      "tips": [
+        "Kỳ Thi Cống Viện bốc ngẫu nhiên 20 câu từ ngân hàng 100 câu HSK 1/A1 (15 giây/câu, tối đa sai 4 câu). Đậu một lần là mở khóa đặt & đổi tên Linh Thú vĩnh viễn!",
+        "Hãy bấm nút ⚔️ Khiêu chiến ngay dưới hộp thoại này để vào phòng thi trực tiếp."
+      ],
+      "gender": "male",
+      "voiceLines": [
+        {
+          "id": "studio_npc_chu_khao_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Tĩnh lặng! Trước mặt bản quan cấm quay cóp, cấm mở Google Dịch! Đậu kỳ thi 20 câu này, bản quan sẽ tự tay phê bút chu sa ban tên riêng cực oách cho Linh Thú của ngươi!"
+        },
+        {
+          "id": "studio_npc_chu_khao_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "肅靜！在本官面前禁止偷看，也不准偷開翻譯軟體！只要考過這二十題，本官就親手用硃砂筆，為你的靈獸賜一個超帥的專屬名字！",
+          "pinyin": "Sùjìng! Zài běnguān miànqián jìnzhǐ tōukàn, yě bùzhǔn tōukāi fānyì ruǎntǐ! Zhǐyào kǎoguò zhè èrshí tí, běnguān jiù qīnshǒu yòng zhūshābǐ, wèi nǐ de língshòu cì yígè chāo shuài de zhuānshǔ míngzi!"
+        }
+      ]
+    }
+  ]
+}

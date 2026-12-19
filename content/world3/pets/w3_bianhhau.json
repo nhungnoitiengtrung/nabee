@@ -1,0 +1,98 @@
+{
+  "id": "w3_bianhhau",
+  "name": "Bì Ảnh Hầu",
+  "hanziName": "皮影猴",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w3_bianhdai",
+    "w3_danghoi"
+  ],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w3_bianhhau_vi",
+      "lang": "vi-VN",
+      "text": "Khì khì! Đèn rối bóng bật lên rồi! Mau sắp xếp lại câu chuyện bị Phai Mực để mình diễn cho xem nha!"
+    },
+    {
+      "id": "studio_pet_w3_bianhhau_zh",
+      "lang": "zh-TW",
+      "text": "燈籠亮起來啦！快把故事的順序排好，好戲要開場囉！",
+      "pinyin": "Dēnglóng liàng qǐlái la! Kuài bǎ gùshi de shùnxù páihǎo, hǎoxì yào kāichǎng luo!"
+    }
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Khỉ Con Rối Bóng",
+      "hanziName": "皮影小猴",
+      "rank": "Mùa 3 · Khởi Đầu",
+      "sprite": "content/world3/assets/sprites/w3_bianhhau/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Tiểu Hầu Đèn Giấy",
+      "hanziName": "紙燈小猴",
+      "rank": "Mùa 3 · Nhập Môn",
+      "sprite": "content/world3/assets/sprites/w3_bianhhau/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 150,
+      "minSeen": 15,
+      "minBox4": 0
+    },
+    {
+      "lv": 3,
+      "name": "Hí Đài Linh Hầu",
+      "hanziName": "戲台靈猴",
+      "rank": "Mùa 3 · Du Ký",
+      "sprite": "content/world3/assets/sprites/w3_bianhhau/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 500,
+      "minSeen": 60,
+      "minBox4": 0
+    },
+    {
+      "lv": 4,
+      "name": "Bì Ảnh Kể Chuyện",
+      "hanziName": "說書影猴",
+      "rank": "HSK 3 · TOCFL B1",
+      "sprite": "content/world3/assets/sprites/w3_bianhhau/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 1300,
+      "minSeen": 140,
+      "minBox4": 0
+    },
+    {
+      "lv": 5,
+      "name": "Quang Ảnh Họa Hầu",
+      "hanziName": "光影畫猴",
+      "rank": "Họa Quyển Tinh Thông",
+      "sprite": "content/world3/assets/sprites/w3_bianhhau/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 2400,
+      "minSeen": 230,
+      "minBox4": 0
+    },
+    {
+      "lv": 6,
+      "name": "Thiên Ảnh Hí Hầu",
+      "hanziName": "千影戲猴",
+      "rank": "Thần Thú Sơn Hà",
+      "sprite": "content/world3/assets/sprites/w3_bianhhau/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 3800,
+      "minSeen": 320,
+      "minBox4": 0
+    }
+  ],
+  "skins": []
+}

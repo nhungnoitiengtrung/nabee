@@ -1,0 +1,79 @@
+{
+  "prologue": {
+    "badge": "🚄 Chương Mở Đầu Mùa 2 • Cánh Cổng Phá Giới",
+    "title": "Quần Đảo Vân Hải",
+    "hanziTitle": "雲海群島 · HSK 2 / TOCFL A2",
+    "backdrop": "content/world2/assets/maps/w2_vankieu.webp",
+    "ctaText": "🧋 Gặp Linh Thú Vân Hải →",
+    "introLines": [
+      "Sau chiến thắng vang dội tại Cống Viện Khảo Thí, Cánh Cổng Phá Giới bừng sáng rực rỡ! Tiếng còi tàu hơi nước vang vọng giữa biển mây, đưa bạn rời Mặc Viên Cổ Tự tiến vào Quần Đảo Vân Hải — mười hòn đảo lơ lửng nơi tiếng Trung HSK 2 / TOCFL A2 sống động trong từng nhịp đời thường.",
+      "Nhưng một màn Sương Mù Quên Lãng kỳ lạ đang bao phủ các hòn đảo, làm mờ dần những dòng Pinyin quen thuộc! Muốn xua tan sương mù, bạn phải tự mình đọc chữ Hán thật, hỏi đường, mặc cả, gọi món, và thắp sáng chín ngọn Hải Đăng cổ bằng chính vốn từ của mình.",
+      "Năm Linh Thú Vân Hải đang ngủ say trong biển sương mù — ngay tại Ga Tàu Mây Vân Kiều, bé Trân Châu Miêu vừa thức giấc đầu tiên để đón bạn, còn 4 bé khác sẽ lần lượt thức tỉnh khi bạn thắp sáng Hải Đăng #1, #3, #5 và #7!"
+    ]
+  },
+  "characters": [
+    {
+      "id": "w2_tranchaumieu",
+      "name": "Trân Châu Miêu",
+      "hanziName": "珍珠貓",
+      "title": "Linh Thú Trà Sữa Đường Đen",
+      "avatar": "content/world2/assets/avatars/w2_tranchaumieu.webp",
+      "motto": "「半糖少冰！」— Nửa đường ít đá, học chữ hết ga!",
+      "originStory": "Sinh ra từ làn hương trà sữa mật đường trên Chín Tầng Mây, Trân Châu Miêu cực kỳ lí lắc, mê chu du trên những chuyến tàu hơi nước và luôn cổ vũ chủ nhân đọc chữ Hán không cần Pinyin!",
+      "storyFlag": "w2_pet_tranchaumieu",
+      "welcomeLine": "Meo meo! Chủ nhân tới rồi nè! Nửa đường ít đá, mình cùng lên Tàu Mây Vân Kiều thắp sáng Hải Đăng #1 nhé!"
+    },
+    {
+      "id": "w2_tieukinhmay",
+      "name": "Tiểu Kình Mây",
+      "hanziName": "雲鯨寶寶",
+      "title": "Linh Thú Biển Mây & Săn Sale (+20% EXP Map 2 & Map 4)",
+      "avatar": "content/world2/assets/avatars/w2_tieukinhmay.webp",
+      "motto": "「便宜一點！」— Đeo ba lô lướt mây, mặc cả siêu hay!",
+      "originStory": "Thức giấc từ biển mây hoàng hôn khi bạn đặt chân tới Phố Cẩm Tú, Tiểu Kình Mây cực thích đeo ba lô nhỏ đi khắp phố thương hội và tiến hóa thành Thiên Hà Thần Kình rực rỡ!",
+      "storyFlag": "w2_pet_tieukinhmay",
+      "welcomeLine": "Ú òa! Tiểu Kình Mây đã đeo sẵn ba lô — mình cùng lướt Phố Thương Hội Cẩm Tú săn từ HSK 2 nhé!",
+      "unlockFlag": "w2_lh_1",
+      "unlockHint": "🔒 Thức tỉnh khi thắp sáng Hải Đăng #1 (Ga Vân Kiều)"
+    },
+    {
+      "id": "w2_ngoctho",
+      "name": "Ngọc Thỏ Suối Nóng",
+      "hanziName": "溫泉玉兔",
+      "title": "Linh Thú Trà Mây & Suối Khoáng (Bí ẩn • Sắp mở)",
+      "avatar": "content/world2/assets/avatars/w2_ngoctho.webp",
+      "motto": "「喝杯熱茶，慢慢學！」— Uống chén trà ấm, học chữ thấm sâu!",
+      "originStory": "Ngủ say trong làn khói suối khoáng và hương trà ô long trên Quán Trà Mây Chín Tầng. Bé sẽ thức tỉnh khi Hải Đăng #3 được thắp sáng!",
+      "storyFlag": "w2_pet_ngoctho",
+      "welcomeLine": "Ấm quá đi thôi! Ngọc Thỏ Suối Nóng đã pha sẵn trà thảo mộc cho chủ nhân học tiếng Trung rồi nè!",
+      "unlockFlag": "w2_lh_3",
+      "unlockHint": "🔒 Thức tỉnh khi thắp sáng Hải Đăng #3 (Quán Trà Mây)"
+    },
+    {
+      "id": "w2_phongkhuyen",
+      "name": "Phong Khuyển Đưa Thư",
+      "hanziName": "風信柴犬",
+      "title": "Linh Thú Tốc Hành & Bưu Chính (Bí ẩn • Sắp mở)",
+      "avatar": "content/world2/assets/avatars/w2_phongkhuyen.webp",
+      "motto": "「風雨無阻！」— Bất chấp gió mây, gửi chữ tận tay!",
+      "originStory": "Chú Shiba đưa thư dũng cảm lướt qua những cơn giông trên Quần Đảo Vân Hải. Bé sẽ thức tỉnh khi Hải Đăng #5 được thắp sáng!",
+      "storyFlag": "w2_pet_phongkhuyen",
+      "welcomeLine": "Gâu gâu! Phong Khuyển Đưa Thư đã buộc chặt băng đô đỏ, sẵn sàng cùng chủ nhân chinh phục HSK 2!",
+      "unlockFlag": "w2_lh_5",
+      "unlockHint": "🔒 Thức tỉnh khi thắp sáng Hải Đăng #5 (Trạm Bưu Chính)"
+    },
+    {
+      "id": "w2_haita",
+      "name": "Hải Thát Hải Đăng",
+      "hanziName": "燈塔海獺",
+      "title": "Linh Thú Biển Sao & Hải Đăng (Bí ẩn • Sắp mở)",
+      "avatar": "content/world2/assets/avatars/w2_haita.webp",
+      "motto": "「點亮星海！」— Thắp sáng biển sao, xua tan sương mù!",
+      "originStory": "Người giữ ngọn đèn bão huyền thoại ở Vịnh Tinh Hải, mang trong mình sức mạnh của 9 ngọn Hải Đăng cổ. Bé sẽ thức tỉnh khi Hải Đăng #7 được thắp sáng!",
+      "storyFlag": "w2_pet_haita",
+      "welcomeLine": "Tách tách! Hải Thát Hải Đăng sẽ soi sáng mọi chữ Hán khó cho chủ nhân nè!",
+      "unlockFlag": "w2_lh_7",
+      "unlockHint": "🔒 Thức tỉnh khi thắp sáng Hải Đăng #7 (Vịnh Tinh Hải)"
+    }
+  ]
+}

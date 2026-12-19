@@ -1,0 +1,382 @@
+{
+  "chapters": [
+    {
+      "id": "w4_ch49",
+      "order": 49,
+      "title": "Chương 49: Tiếng Ồn Từ Cuối Cuộn Tranh",
+      "speakerNpcId": "w4_havu",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w4_vanthanhtram"
+        }
+      ],
+      "rewardNote": "Đặt chân vào Vạn Thanh Thành (HSK 4 / TOCFL B2) & gặp Phóng Viên Hạ Vũ.",
+      "lines": [
+        {
+          "speaker": "Phóng Viên Hạ Vũ",
+          "text": "Cẩn thận! Cậu vừa rơi thẳng từ cuộn tranh sơn thủy xuống giữa quảng trường **Vạn Thanh Trạm** đấy à?"
+        },
+        {
+          "speaker": "Phát Thanh Viên Robot Tần Âm",
+          "text": "*Bíp bíp!* Phát hiện tần số lạ! Ở Vạn Thanh Thành không thiếu lời nói, mà là quá thừa — **Hư Ngôn (虛言)** đang bóp méo mọi bản tin giao thông!"
+        },
+        {
+          "speaker": "Giọng Cô Nhung (Đài Nabee FM)",
+          "text": "*Rè… tách!* Alo, bạn nghe thấy cô chứ? Ở Thế Giới IV, cô chỉ có thể dẫn đường qua sóng **Đài Nabee FM**! Phiên âm sẽ ẩn hoàn toàn — hãy lắng nghe thật kỹ và kiểm chứng mọi tin đồn nhé!"
+        }
+      ]
+    },
+    {
+      "id": "w4_ch50",
+      "order": 50,
+      "title": "Chương 50: Đài Nabee FM — Quét Sạch Tin Đồn Vạn Thanh Trạm",
+      "speakerNpcId": "w4_agiao",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_1"
+        }
+      ],
+      "rewardNote": "Khôi phục 100% tín hiệu Nabee FM tại Vạn Thanh Trạm & mở manh mối tới Thần Báo Xã (Map 2).",
+      "lines": [
+        {
+          "speaker": "Phát Thanh Viên Robot Tần Âm",
+          "text": "Tín hiệu FM 98.4 MHz đã đạt **100% trong sạch**! Toàn bộ bảng điện tử Vạn Thanh Trạm đã hiển thị đúng lộ trình tàu điện số 2!"
+        },
+        {
+          "speaker": "Lữ Khách Văn Hóa A Giao",
+          "text": "Xuất sắc lắm! Ngoài tin giao thông ra, bạn cũng đã làm quen với Văn Hóa Đình nơi đây. Hãy nhớ phép lịch sự công sở và cách kiểm chứng nguồn tin nhé!"
+        },
+        {
+          "speaker": "Phóng Viên Hạ Vũ",
+          "text": "Nhưng nhìn bảng tin điện tử kìa — các tiêu đề ở **Thần Báo Xã (Map 2)** đang tự động biến dạng mỗi giờ! Tín hiệu Hư Ngôn đang mạnh nhất ở tòa soạn, chúng ta chuẩn bị lên tuyến tàu điện số 2 thôi!"
+        }
+      ]
+    },
+    {
+      "id": "w4_ch51",
+      "order": 51,
+      "title": "Chương 51: Tòa Soạn Sáng Sớm — Bóc Trần Tiêu Đề Giả",
+      "speakerNpcId": "w4_tongbientap",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_2"
+        }
+      ],
+      "rewardNote": "Khôi phục trang nhất Thần Báo Xã & mở dấu vết Hư Ngôn hướng về Trà Quán Biện Phường (Map 3).",
+      "lines": [
+        {
+          "speaker": "Chú Sắp Chữ Lão Tấn",
+          "text": "*Cạch! Cạch!* Khung chữ chì trang nhất đã vào khớp! Tiêu đề giả **「晨報社即將停刊」** biến mất hoàn toàn, thay bằng bản đính chính rõ ràng!"
+        },
+        {
+          "speaker": "Phóng Viên Ảnh Tiểu Lộ",
+          "text": "Tuyệt quá! Mình vừa chụp được bóng đen của **Hư Ngôn** lướt qua sạp báo — hắn để lại mảnh giấy ghi địa chỉ **Trà Quán Biện Phường (茶館辯坊)**!"
+        },
+        {
+          "speaker": "Tổng Biên Tập Trần Mặc",
+          "text": "Làm tốt lắm! Đọc lướt tìm ý chính và giữ thái độ khách quan chính là vũ khí sắc bén nhất trước tin giả. Hành trình tiếp theo ở **Trà Quán Biện Phường** sẽ là cuộc tranh biện thật sự đấy!"
+        }
+      ]
+    },
+    {
+      "id": "w4_ch52",
+      "order": 52,
+      "title": "Chương 52: Hương Trà & Cuộc Tranh Biện Không Lối Thoát",
+      "speakerNpcId": "w4_chutra",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w4_trabien"
+        }
+      ],
+      "rewardNote": "Đặt chân vào Trà Quán Biện Phường & nhận thử thách từ Biện Sĩ Bạch Yến.",
+      "lines": [
+        {
+          "speaker": "Chủ Trà Quán Bạch Khê",
+          "text": "Hư Ngôn vừa lén thổi làn khói xám vào giữa phòng trà — khách đang tranh luận về giờ mở cửa thư viện bỗng trở nên nóng nảy, chẳng ai chịu lắng nghe ai!"
+        },
+        {
+          "speaker": "Lão Trà Khách Chu Đạo",
+          "text": "Khi con người mất đi sự điềm tĩnh và chỉ nhìn mọi việc một cách **phiến diện (片面)**, đó chính là lúc Hư Ngôn mạnh nhất."
+        },
+        {
+          "speaker": "Biện Sĩ Bạch Yến",
+          "text": "Để phá tan làn khói ấy, cậu phải nắm vững nghệ thuật **我認為 (Tôi cho rằng)** và **儘管…還是… (Mặc dù… nhưng vẫn…)** — rồi đấu với tôi một trận **Biện Luận Trà Quán** thực thụ!"
+        }
+      ]
+    },
+    {
+      "id": "w4_ch53",
+      "order": 53,
+      "title": "Chương 53: Biện Luận Trà Quán — Ánh Sáng Của Lý Trí",
+      "speakerNpcId": "w4_bienthu",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_3"
+        }
+      ],
+      "rewardNote": "Khôi phục không khí tranh biện văn minh tại Trà Quán Biện Phường & mở đường tới Đại Học Thành (Map 4).",
+      "lines": [
+        {
+          "speaker": "Biện Sĩ Bạch Yến",
+          "text": "*Khép quạt tre, mỉm cười* Quá xuất sắc! Lập luận của cậu vừa sắc bén về **lô-gíc (邏輯)** vừa giữ trọn **phong độ (風度)** — tôi tâm phục khẩu phục!"
+        },
+        {
+          "speaker": "Chủ Trà Quán Bạch Khê",
+          "text": "Nhìn kìa, làn khói nhiễu của Hư Ngôn đã tan sạch theo hương trà! Hai bên đã bắt tay nhau đạt **đồng thuận dung hòa (折衷共識)** rồi!"
+        },
+        {
+          "speaker": "Phóng Viên Hạ Vũ",
+          "text": "Sóng Nabee FM vừa bắt được tín hiệu tiếp theo của Hư Ngôn — hắn đang tiến thẳng vào **Đại Học Thành (大學城 · Map 4)** để làm nhiễu các bài luận nghiên cứu!"
+        }
+      ]
+    },
+    {
+      "id": "w4_ch54",
+      "order": 54,
+      "title": "Chương 54: Thư Phòng Đại Học Thành — Truy Vết Trích Dẫn Giả",
+      "speakerNpcId": "w4_giaosu",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_4"
+        }
+      ],
+      "rewardNote": "Làm sạch kho trích dẫn Thư Phòng & phát hiện dấu vết Hư Ngôn trong email tại Vân Đoan Chức Trường (Map 5).",
+      "lines": [
+        {
+          "speaker": "Thủ Thư Kỷ Bình",
+          "text": "Toàn bộ danh mục **tài liệu tham khảo (參考書目)** đã được đối chiếu khớp 100%! Các trích dẫn giả do Hư Ngôn cài vào đã bị gỡ sạch!"
+        },
+        {
+          "speaker": "Nghiên Cứu Sinh Tô Hân",
+          "text": "Tuyệt vời quá! Các bạn sinh viên cũng vừa nghe **Đài Nabee FM #4** và biết hạn chót học bổng chỉ dời sớm một tuần chứ không hề giảm suất!"
+        },
+        {
+          "speaker": "Giáo Sư Lâm Học Văn",
+          "text": "Đối với người học mà nói, sự nghiêm cẩn không chỉ giúp bảo vệ luận văn, mà còn bảo vệ cả cộng đồng. Dấu vết tiếp theo của Hư Ngôn đang hướng về khu văn phòng **Vân Đoan Chức Trường (雲端職場 · Map 5)**!"
+        }
+      ]
+    },
+    {
+      "id": "w4_ch55",
+      "order": 55,
+      "title": "Chương 55: Mây Mù Nơi Công Sở — Lọc Sạch Email Giả Mạo",
+      "speakerNpcId": "w4_quanlyduan",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_5"
+        }
+      ],
+      "rewardNote": "Chạm mốc 50% Thế Giới IV (200/400 từ HSK 4) & mở manh mối Hư Ngôn tới Nhân Tâm Y Viện (Map 6).",
+      "lines": [
+        {
+          "speaker": "Kỹ Sư Đám Mây Trình Hạo",
+          "text": "Xong rồi! Tường lửa email đám mây đã chặn sạch toàn bộ **thư giả mạo (釣魚信件)** của Hư Ngôn — không một đồng nghiệp nào bấm nhầm link lạ nữa!"
+        },
+        {
+          "speaker": "Chuyên Viên Nhân Sự Hứa Nghi",
+          "text": "Cảm ơn cậu nhiều lắm! Chế độ **làm việc linh hoạt (彈性工時)** đã được xác nhận minh bạch, mọi phòng ban đều họp nhóm đồng bộ rất nhịp nhàng!"
+        },
+        {
+          "speaker": "Quản Lý Dự Án Thẩm Du",
+          "text": "Chúc mừng cậu đã đi trọn **nửa chặng đường Vạn Thanh Thành**! Nhưng sóng cảnh báo vừa reo lên từ khu y tế — Hư Ngôn đang tung tin đồn thất thiệt về thuốc men ở **Nhân Tâm Y Viện (仁心醫院 · Map 6)**!"
+        }
+      ]
+    },
+    {
+      "id": "w4_ch56",
+      "order": 56,
+      "title": "Chương 56: Sân Vườn Nhân Tâm — Đập Tan Tin Đồn Thần Dược",
+      "speakerNpcId": "w4_bacsi",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_6"
+        }
+      ],
+      "rewardNote": "Dập tắt tin đồn thuốc giả tại Nhân Tâm Y Viện & lần theo dấu vết Hư Ngôn tới Lục Đỉnh Hoa Viên (Map 7).",
+      "lines": [
+        {
+          "speaker": "Dược Sĩ Lâm Thanh Hà",
+          "text": "Nhờ bản tin **Đài Nabee FM #6**, bà con đã mang trả sạch những gói thảo dược trôi nổi và quay lại hỏi tư vấn dược sĩ đúng quy trình!"
+        },
+        {
+          "speaker": "Điều Dưỡng Trưởng Chu Nhã",
+          "text": "Nhìn khu vườn chữa lành lại rộn tiếng cười bình yên kìa! Tin đồn y tế là thứ nguy hiểm nhất, thật may cậu đã ngăn chặn kịp thời!"
+        },
+        {
+          "speaker": "Bác Sĩ Tạ Minh An",
+          "text": "Cảm ơn cậu rất nhiều! Hư Ngôn vừa rút khỏi bệnh viện, hướng về công viên sinh thái trên mái **Lục Đỉnh Hoa Viên (綠頂花園 · Map 7)** — nơi hắn định gieo tin giả về môi trường và năng lượng xanh!"
+        }
+      ]
+    },
+    {
+      "id": "w4_ch57",
+      "order": 57,
+      "title": "Chương 57: Gió Xanh Trên Mái — Giải Mã Tin Đồn Năng Lượng",
+      "speakerNpcId": "w4_vienlin",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_7"
+        }
+      ],
+      "rewardNote": "Phá tan tin giả về pin mặt trời tại Lục Đỉnh Hoa Viên & lần theo tín hiệu Hư Ngôn về phía Dạ Thị Quảng Cáo Nhai (Map 8).",
+      "lines": [
+        {
+          "speaker": "Kỹ Sư Lục Gia Hào",
+          "text": "Tuyệt vời! Biểu đồ đo nhiệt độ và sản lượng điện sạch phát sóng trên **Đài Nabee FM #7** đã thuyết phục hoàn toàn cư dân — không còn ai tin lời đồn pin mặt trời làm nóng mái vườn nữa!"
+        },
+        {
+          "speaker": "Tình Nguyện Viên Diệp Tiểu Lục",
+          "text": "Hôm nay có thêm hơn năm mươi bạn trẻ đăng ký làm tình nguyện viên phân loại rác và chăm sóc hồ sen nước mưa đó!"
+        },
+        {
+          "speaker": "Viên Lâm Sư Hà Thanh Mộc",
+          "text": "Cảm ơn cậu đã bảo vệ mảng xanh trên cao! Tín hiệu của Hư Ngôn vừa trôi xuống khu phố đèn neon **Dạ Thị Quảng Cáo Nhai (夜市廣告街 · Map 8)** — nơi những biển quảng cáo phóng đại đang chờ cậu bóc tách sự thật!"
+        }
+      ]
+    },
+    {
+      "id": "w4_ch58",
+      "order": 58,
+      "title": "Chương 58: Ánh Đèn Neon Sự Thật — Lật Tẩy Biển Hiệu Phóng Đại",
+      "speakerNpcId": "w4_kiemdinh",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_8"
+        }
+      ],
+      "rewardNote": "Bóc trần chiến dịch quảng cáo giá ảo tại Dạ Thị Quảng Cáo Nhai & truy vết Hư Ngôn tiến thẳng tới Quảng Bá Tháp (Map 9 — Boss 2).",
+      "lines": [
+        {
+          "speaker": "Nhà Thiết Kế Hứa Mạn Ni",
+          "text": "Chuẩn không cần chỉnh! Sau bản tin **Đài Nabee FM #8**, toàn bộ hộp đèn rao bán 'vòng năng lượng giảm 93%' đã bị gỡ bỏ, trả lại ánh sáng trung thực cho con phố!"
+        },
+        {
+          "speaker": "Chủ Tiệm Đêm A Hào",
+          "text": "Khách đêm nay quay lại ủng hộ mấy tiệm niêm yết giá rõ ràng đông hẳn lên! Đúng là chữ tín luôn thắng chiêu trò!"
+        },
+        {
+          "speaker": "Chuyên Viên Phương Minh Triết",
+          "text": "Nhưng hãy cẩn trọng — Hư Ngôn đang rút toàn bộ sóng nhiễu về **Quảng Bá Tháp (廣播塔 · Map 9)** để chuẩn bị tung ra **Cơn Bão Tin Đồn (Boss 2)** phủ sóng toàn thành! Cậu đã sẵn sàng đối đầu chưa?"
+        }
+      ]
+    },
+    {
+      "id": "w4_ch59",
+      "order": 59,
+      "title": "Chương 59: Sóng Khẩn Trên Đỉnh Tháp — Khóa Chặt Phòng Tuyến Tin Giả",
+      "speakerNpcId": "w4_daodienamthanh",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_9"
+        }
+      ],
+      "rewardNote": "Khôi phục băng tần sạch trên Đài Nabee FM #9 & mở khóa đường tiếp cận trung tâm Cơn Bão Tin Đồn (Boss 2).",
+      "lines": [
+        {
+          "speaker": "Đạo Diễn Tống Nhã Lâm",
+          "text": "Sóng chính đã trong trở lại! Bản tin khẩn **Đài Nabee FM #9** vừa phủ sóng toàn thành, kịp thời chặn đứng hàng nghìn cú bấm vào link lừa đảo!"
+        },
+        {
+          "speaker": "Chuyên Gia Kỷ An Nhiên",
+          "text": "Tường lửa đã mã hóa xong toàn bộ kênh tiếp sóng! Nhưng lõi sóng nhiễu lớn nhất của Hư Ngôn vẫn đang xoáy mạnh trên đỉnh ăng-ten..."
+        },
+        {
+          "speaker": "Tháp Trưởng Trình Khải Minh",
+          "text": "Đó chính là **Boss 2 — Cơn Bão Tin Đồn**! Hãy dùng toàn bộ vốn từ vựng truyền thông và mẫu câu **據說 · 其實 · 並不** để đánh tan nó ngay bây giờ!"
+        }
+      ]
+    },
+    {
+      "id": "w4_ch60",
+      "order": 60,
+      "title": "Chương 60: Tan Bão Trên Quảng Bá Tháp — Cánh Cửa Công Nghị Sảnh",
+      "speakerNpcId": "w4_thaptruong",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "boss_w4_quangbathap_cleared"
+        }
+      ],
+      "rewardNote": "Đánh bại Boss 2 Cơn Bão Tin Đồn (W4-B2) & mở đường tiến vào chương kết Thế Giới IV tại Công Nghị Sảnh (Map 10).",
+      "lines": [
+        {
+          "speaker": "Tháp Trưởng Trình Khải Minh",
+          "text": "Bầu trời trên **Quảng Bá Tháp** đã quang đãng trở lại! Cơn Bão Tin Đồn tan biến hoàn toàn trước lập luận sắc bén của cậu!"
+        },
+        {
+          "speaker": "Chuyên Gia Kỷ An Nhiên",
+          "text": "Hư Ngôn không còn khả năng chiếm sóng đại chúng nữa — hắn đã rút về thành lũy cuối cùng là **Công Nghị Sảnh (公議廳 · Map 10)**!"
+        },
+        {
+          "speaker": "Đạo Diễn Tống Nhã Lâm",
+          "text": "Toàn bộ 9 ngọn hải đăng âm thanh đều đã sáng rực! Chặng cuối **Đại Khảo Công Nghị (Boss 3)** đang chờ cậu khép lại trọn vẹn hành trình Vạn Thanh Thành!"
+        }
+      ]
+    },
+    {
+      "id": "w4_ch61",
+      "order": 61,
+      "title": "Chương 61: Ngọn Hải Đăng Thứ Mười — Phiên Công Nghị Lịch Sử",
+      "speakerNpcId": "w4_daibieucudan",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_10"
+        }
+      ],
+      "rewardNote": "Thắp sáng cả 10 Ngọn Hải Đăng Vạn Thanh Thành & mở màn trận chung kết Boss 3: Đại Khảo Công Nghị.",
+      "lines": [
+        {
+          "speaker": "Đại Biểu Tô Minh Nguyệt",
+          "text": "Bản tin **Đài Nabee FM #10** vừa vang lên giữa mái vòm vàng! Cả hội trường đồng thanh bác bỏ tin giả cuối cùng của Hư Ngôn!"
+        },
+        {
+          "speaker": "Thư Ký Tạ Vấn Khê",
+          "text": "Cả 10 Ngọn Hải Đăng âm thanh của Vạn Thanh Thành đã cộng hưởng rực sáng! **Trang 論 (Luận)** chỉ còn cách khoảnh khắc phục hồi hoàn toàn đúng một kỳ khảo hạch cuối cùng!"
+        },
+        {
+          "speaker": "Nghị Trưởng Thẩm Chính Ngôn",
+          "text": "Búa vàng đã sẵn sàng! Hãy bước vào **🏆 Boss 3 — Đại Khảo Công Nghị (`W4-FINAL`)** để tổng hợp toàn bộ 400 từ HSK 4 và chính thức khép lại Thế Giới IV!"
+        }
+      ]
+    },
+    {
+      "id": "w4_ch62",
+      "order": 62,
+      "title": "Chương 62 (Vĩ Thanh Thế Giới IV): Chân Ngôn Vạn Thanh — Trang 論 Tỏa Sáng",
+      "speakerNpcId": "w4_nghitruong",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "world4_cleared"
+        }
+      ],
+      "rewardNote": "Hoàn tất 100% Thế Giới IV (400/400 từ HSK 4), khôi phục Trang 論 (Luận), nhận Chứng Chỉ W4-FINAL & mở khóa cờ world4_cleared sẵn sàng cho Thế Giới V!",
+      "lines": [
+        {
+          "speaker": "Nghị Trưởng Thẩm Chính Ngôn",
+          "text": "Chúc mừng cậu đã vượt qua **Đại Khảo Công Nghị (`W4-FINAL`)**! Hư Ngôn đã hoàn toàn tan biến trước ánh sáng của sự thật, lý trí và đối thoại minh bạch!"
+        },
+        {
+          "speaker": "Thư Ký Tạ Vấn Khê",
+          "text": "**Trang 論 (Luận)** trong *Bách Chương Thiên Thư* đã tỏa hào quang vàng rực rỡ — ghi trọn 400 từ vựng HSK 4 / TOCFL B2 cùng 10 tập Đài Nabee FM của Vạn Thanh Thành!"
+        },
+        {
+          "speaker": "Đại Biểu Tô Minh Nguyệt",
+          "text": "Từ hôm nay, danh hiệu **🏛️ Bách Ngôn Sứ** thuộc về cậu! Hãy nghỉ ngơi một chút, vì chân trời **Thế Giới V (HSK 5 / C1)** đang dần hé mở phía trước!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,807 @@
+{
+  "fileId": "w4_thanbao",
+  "topic": "w4_thanbao",
+  "examTag": "HSK4",
+  "items": [
+    {
+      "id": "w4_tb_01",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "報社",
+      "simp": "报社",
+      "pinyin": "bàoshè",
+      "zhuyin": "ㄅㄠˋ ㄕㄜˋ",
+      "meaning": "Tòa soạn báo",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "晨報社每天早上六點就開始發送早報。",
+        "simp": "晨报社每天早上六点就开始发送早报。",
+        "pinyin": "Chénbàoshè měitiān zǎoshang liù diǎn jiù kāishǐ fāsòng zǎobào.",
+        "meaning": "Tòa soạn Thần Báo bắt đầu phát báo sáng từ sáu giờ mỗi ngày."
+      }
+    },
+    {
+      "id": "w4_tb_02",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "編輯",
+      "simp": "编辑",
+      "pinyin": "biānjí",
+      "zhuyin": "ㄅㄧㄢ ㄐㄧˊ",
+      "meaning": "Biên tập viên; biên tập",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "總編輯正在仔細檢查今天的頭版新聞。",
+        "simp": "总编辑正在仔细检查今天的头版新闻。",
+        "pinyin": "Zǒngbiānjí zhèngzài zǐxì jiǎnchá jīntiān de tóubǎn xīnwén.",
+        "meaning": "Tổng biên tập đang kiểm tra kỹ bản tin trang nhất hôm nay."
+      }
+    },
+    {
+      "id": "w4_tb_03",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "標題",
+      "simp": "标题",
+      "pinyin": "biāotí",
+      "zhuyin": "ㄅㄧㄠ ㄊㄧˊ",
+      "meaning": "Tiêu đề, nhan đề",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這篇報導的標題太誇張了，跟內文不符。",
+        "simp": "这篇报道的标题太夸张了，跟内文不符。",
+        "pinyin": "Zhè piān bàodǎo de biāotí tài kuāzhāng le, gēn nèiwén bùfú.",
+        "meaning": "Tiêu đề bài báo này quá phóng đại, không khớp với nội dung."
+      }
+    },
+    {
+      "id": "w4_tb_04",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "內文",
+      "simp": "内文",
+      "pinyin": "nèiwén",
+      "zhuyin": "ㄋㄟˋ ㄨㄣˊ",
+      "meaning": "Chính văn, nội dung bài viết",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "我們必須先看清楚內文，再判斷真假。",
+        "simp": "我们必须先看清楚内文，再判断真假。",
+        "pinyin": "Wǒmen bìxū xiān kàn qīngchu nèiwén, zài pànduàn zhēnjiǎ.",
+        "meaning": "Chúng ta phải xem rõ nội dung bài viết trước rồi mới phán đoán thật giả."
+      }
+    },
+    {
+      "id": "w4_tb_05",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "要點",
+      "simp": "要点",
+      "pinyin": "yàodiǎn",
+      "zhuyin": "ㄧㄠˋ ㄉㄧㄢˇ",
+      "meaning": "Điểm cốt lõi, yếu điểm",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "快速瀏覽文章時，要學會抓出每段的要點。",
+        "simp": "快速浏览文章时，要学会抓出每段的要点。",
+        "pinyin": "Kuàisù liúlǎn wénzhāng shí, yào xuéhuì zhuāchū měi duàn de yàodiǎn.",
+        "meaning": "Khi đọc lướt bài viết, cần học cách nắm bắt điểm cốt lõi từng đoạn."
+      }
+    },
+    {
+      "id": "w4_tb_06",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "瀏覽",
+      "simp": "浏览",
+      "pinyin": "liúlǎn",
+      "zhuyin": "ㄌㄧㄡˊ ㄌㄢˇ",
+      "meaning": "Đọc lướt, duyệt xem",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "他每天上班前都會瀏覽一遍晨間新聞。",
+        "simp": "他每天上班前都会浏览一遍晨间新闻。",
+        "pinyin": "Tā měitiān shàngbān qián dōu huì liúlǎn yí biàn chénjiān xīnwén.",
+        "meaning": "Mỗi ngày trước khi đi làm anh ấy đều đọc lướt tin buổi sáng."
+      }
+    },
+    {
+      "id": "w4_tb_07",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "依據",
+      "simp": "依据",
+      "pinyin": "yījù",
+      "zhuyin": "ㄧ ㄐㄩˋ",
+      "meaning": "Căn cứ, dựa theo",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "依據報社的正式公告，今天報紙照常發行。",
+        "simp": "依据报社的正式公告，今天报纸照常发行。",
+        "pinyin": "Yījù bàoshè de zhèngshì gōnggào, jīntiān bàozhǐ zhàocháng fāxíng.",
+        "meaning": "Căn cứ thông báo chính thức của tòa soạn, báo hôm nay phát hành bình thường."
+      }
+    },
+    {
+      "id": "w4_tb_08",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "實際上",
+      "simp": "实际上",
+      "pinyin": "shíjìshàng",
+      "zhuyin": "ㄕˊ ㄐㄧˋ ㄕㄤˋ",
+      "meaning": "Trên thực tế, thực chất",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這則消息聽起來很嚇人，實際上只是誤會一場。",
+        "simp": "这则消息听起来很吓人，实际上只是误会一场。",
+        "pinyin": "Zhè zé xiāoxi tīngqǐlái hěn xiàrén, shíjìshàng zhǐshì wùhuì yì chǎng.",
+        "meaning": "Tin này nghe có vẻ đáng sợ, thực chất chỉ là một sự hiểu lầm."
+      }
+    },
+    {
+      "id": "w4_tb_09",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "誇張",
+      "simp": "夸张",
+      "pinyin": "kuāzhāng",
+      "zhuyin": "ㄎㄨㄚ ㄓㄤ",
+      "meaning": "Phóng đại, giật gân",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "虛言總是用誇張的字眼來吸引大家點擊。",
+        "simp": "虚言总是用夸张的字眼来吸引大家点击。",
+        "pinyin": "Xūyán zǒngshì yòng kuāzhāng de zìyǎn lái xīyǐn dàjiā diǎnjī.",
+        "meaning": "Hư Ngôn luôn dùng từ ngữ giật gân để câu mọi người bấm vào."
+      }
+    },
+    {
+      "id": "w4_tb_10",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "確切",
+      "simp": "确切",
+      "pinyin": "quèqiè",
+      "zhuyin": "ㄑㄩㄝˋ ㄑㄧㄝˋ",
+      "meaning": "Chính xác, xác thực",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "好記者只寫經過查證的確切消息。",
+        "simp": "好记者只写经过查证的确切消息。",
+        "pinyin": "Hǎo jìzhě zhǐ xiě jīngguò cházhèng de quèqiè xiāoxi.",
+        "meaning": "Phóng viên giỏi chỉ viết những thông tin xác thực đã qua kiểm chứng."
+      }
+    },
+    {
+      "id": "w4_tb_11",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "偽造",
+      "simp": "伪造",
+      "pinyin": "wěizào",
+      "zhuyin": "ㄨㄟˇ ㄗㄠˋ",
+      "meaning": "Ngụy tạo, làm giả",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "不要輕易轉發來路不明的偽造標題。",
+        "simp": "不要轻易转发来路不明的伪造标题。",
+        "pinyin": "Búyào qīngyì zhuǎnfā láilù bùmíng de wěizào biāotí.",
+        "meaning": "Đừng dễ dàng chia sẻ lại các tiêu đề ngụy tạo không rõ nguồn gốc."
+      }
+    },
+    {
+      "id": "w4_tb_12",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "採訪",
+      "simp": "采访",
+      "pinyin": "cǎifǎng",
+      "zhuyin": "ㄘㄞˇ ㄈㄤˇ",
+      "meaning": "Phỏng vấn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "小露剛從車站廣場採訪完市民回來。",
+        "simp": "小露刚从车站广场采访完市民回来。",
+        "pinyin": "Xiǎo Lù gāng cóng chēzhàn guǎngchǎng cǎifǎng wán shìmín huílái.",
+        "meaning": "Tiểu Lộ vừa phỏng vấn người dân ở quảng trường nhà ga trở về."
+      }
+    },
+    {
+      "id": "w4_tb_13",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "攝影",
+      "simp": "摄影",
+      "pinyin": "shèyǐng",
+      "zhuyin": "ㄕㄜˋ ㄧㄥˇ",
+      "meaning": "Nhiếp ảnh, chụp ảnh",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這張現場攝影作品記錄了最動人的瞬間。",
+        "simp": "这张现场摄影作品记录了最动人的瞬间。",
+        "pinyin": "Zhè zhāng xiànchǎng shèyǐng zuòpǐn jìlùle zuì dòngrén de shùnjiān.",
+        "meaning": "Tác phẩm nhiếp ảnh hiện trường này ghi lại khoảnh khắc xúc động nhất."
+      }
+    },
+    {
+      "id": "w4_tb_14",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "印刷",
+      "simp": "印刷",
+      "pinyin": "yìnshuā",
+      "zhuyin": "ㄧㄣˋ ㄕㄨㄚ",
+      "meaning": "In ấn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "雖然印刷機短暫停機，但報紙依然如期送達。",
+        "simp": "虽然印刷机短暂停机，但报纸依然如期送达。",
+        "pinyin": "Suīrán yìnshuājī duǎnzàn tíngjī, dàn bàozhǐ yīrán rúqī sòngdá.",
+        "meaning": "Tuy máy in tạm dừng trong chốc lát nhưng báo vẫn giao đúng kỳ hạn."
+      }
+    },
+    {
+      "id": "w4_tb_15",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "校對",
+      "simp": "校对",
+      "pinyin": "jiàoduì",
+      "zhuyin": "ㄐㄧㄠˋ ㄉㄨㄟˋ",
+      "meaning": "Hiệu đính, soát lỗi in",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "老晉師傅正拿著放大鏡校對每一行鉛字。",
+        "simp": "老晋师傅正拿着放大镜校对每一行铅字。",
+        "pinyin": "Lǎo Jìn shīfù zhèng názhe fàngdàjìng jiàoduì měi yì háng qiānzì.",
+        "meaning": "Chú Lão Tấn đang cầm kính lúp soát lỗi từng dòng chữ chì."
+      }
+    },
+    {
+      "id": "w4_tb_16",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "修改",
+      "simp": "修改",
+      "pinyin": "xiūgǎi",
+      "zhuyin": "ㄒㄧㄡ ㄍㄞˇ",
+      "meaning": "Chỉnh sửa, sửa đổi",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "發現錯誤之後，編輯部立刻修改了標題。",
+        "simp": "发现错误之后，编辑部立刻修改了标题。",
+        "pinyin": "Fāxiàn cuòwù zhīhòu, biānjíbù lìkè xiūgǎile biāotí.",
+        "meaning": "Sau khi phát hiện lỗi sai, ban biên tập lập tức sửa lại tiêu đề."
+      }
+    },
+    {
+      "id": "w4_tb_17",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "發布",
+      "simp": "发布",
+      "pinyin": "fābù",
+      "zhuyin": "ㄈㄚ ㄅㄨˋ",
+      "meaning": "Công bố, phát hành",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "官方網站剛剛發布了最新的更正聲明。",
+        "simp": "官方网站刚刚发布了最新的更正声明。",
+        "pinyin": "Guānfāng wǎngzhàn gānggāng fābùle zuìxīn de gēngzhèng shēngmíng.",
+        "meaning": "Trang chính thức vừa công bố tuyên bố đính chính mới nhất."
+      }
+    },
+    {
+      "id": "w4_tb_18",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "更正",
+      "simp": "更正",
+      "pinyin": "gēngzhèng",
+      "zhuyin": "ㄍㄥ ㄓㄥˋ",
+      "meaning": "Đính chính, sửa lại cho đúng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "報社在頭版刊登了更正啟事，消除大家疑慮。",
+        "simp": "报社在头版刊登了更正启事，消除大家疑虑。",
+        "pinyin": "Bàoshè zài tóubǎn kāndēngle gēngzhèng qǐshì, xiāochú dàjiā yílǜ.",
+        "meaning": "Tòa soạn đăng thông báo đính chính ở trang nhất để xóa tan lo lắng."
+      }
+    },
+    {
+      "id": "w4_tb_19",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "出處",
+      "simp": "出处",
+      "pinyin": "chūchù",
+      "zhuyin": "ㄔㄨ ㄔㄨˋ",
+      "meaning": "Xuất xứ, nguồn trích dẫn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "閱讀新聞時一定要先確認消息出處是否可信。",
+        "simp": "阅读新闻时一定要先确认消息出处是否可信。",
+        "pinyin": "Yuèdú xīnwén shí yídìng yào xiān quèrèn xiāoxi chūchù shìfǒu kěxìn.",
+        "meaning": "Khi đọc tin tức nhất định phải xác nhận nguồn trích dẫn có đáng tin không."
+      }
+    },
+    {
+      "id": "w4_tb_20",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "可信",
+      "simp": "可信",
+      "pinyin": "kěxìn",
+      "zhuyin": "ㄎㄜˇ ㄒㄧㄣˋ",
+      "meaning": "Đáng tin, có độ tin cậy",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這份數據來自可信的調查報告，非常準確。",
+        "simp": "这份数据来自可信的调查报告，非常准确。",
+        "pinyin": "Zhè fèn shùjù láizì kěxìn de diàochá bàogào, fēicháng zhǔnquè.",
+        "meaning": "Số liệu này đến từ báo cáo điều tra đáng tin cậy, rất chính xác."
+      }
+    },
+    {
+      "id": "w4_tb_21",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "讀者",
+      "simp": "读者",
+      "pinyin": "dúzhě",
+      "zhuyin": "ㄉㄨˊ ㄓㄜˇ",
+      "meaning": "Độc giả, người đọc",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "報社最重視的永遠是讀者的信任。",
+        "simp": "报社最重视的永远是读者的信任。",
+        "pinyin": "Bàoshè zuì zhòngshì de yǒngyuǎn shì dúzhě de xìnrèn.",
+        "meaning": "Điều tòa soạn coi trọng nhất mãi luôn là niềm tin của độc giả."
+      }
+    },
+    {
+      "id": "w4_tb_22",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "頭版",
+      "simp": "头版",
+      "pinyin": "tóubǎn",
+      "zhuyin": "ㄊㄡˊ ㄅㄢˇ",
+      "meaning": "Trang nhất",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "今天的頭版報導了萬聲站文化市集的盛況。",
+        "simp": "今天的头版报道了万声站文化市集的盛况。",
+        "pinyin": "Jīntiān de tóubǎn bàodǎole Wànshēngzhàn wénhuà shìjí de shèngkuàng.",
+        "meaning": "Trang nhất hôm nay đưa tin về không khí sôi nổi của hội chợ Vạn Thanh Trạm."
+      }
+    },
+    {
+      "id": "w4_tb_23",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "專欄",
+      "simp": "专栏",
+      "pinyin": "zhuānlán",
+      "zhuyin": "ㄓㄨㄢ ㄌㄢˊ",
+      "meaning": "Chuyên mục, chuyên trang",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "我每個週末都會讀陳默總編寫的時事專欄。",
+        "simp": "我每个周末都会读陈默总编写的时事专栏。",
+        "pinyin": "Wǒ měi gè zhōumò dōu huì dú Chén Mò zǒngbiān xiě de shíshì zhuānlán.",
+        "meaning": "Cuối tuần nào tôi cũng đọc chuyên mục thời sự của Tổng biên tập Trần Mặc."
+      }
+    },
+    {
+      "id": "w4_tb_24",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "摘要",
+      "simp": "摘要",
+      "pinyin": "zhāiyào",
+      "zhuyin": "ㄓㄞ ㄧㄠˋ",
+      "meaning": "Tóm tắt, bản lược trích",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "先看文章開頭的摘要，就能快速掌握大意。",
+        "simp": "先看文章开头的摘要，就能快速掌握大意。",
+        "pinyin": "Xiān kàn wénzhāng kāitóu de zhāiyào, jiù néng kuàisù zhǎngwò dàyì.",
+        "meaning": "Xem phần tóm tắt đầu bài trước sẽ nắm nhanh được đại ý."
+      }
+    },
+    {
+      "id": "w4_tb_25",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "大意",
+      "simp": "大意",
+      "pinyin": "dàyì",
+      "zhuyin": "ㄉㄚˋ ㄧˋ",
+      "meaning": "Đại ý, ý chính",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "即使有幾個生詞，你還是能看懂這段的大意。",
+        "simp": "即使有几个生词，你还是能看懂这段的大意。",
+        "pinyin": "Jíshǐ yǒu jǐ gè shēngcí, nǐ háishì néng kàndǒng zhè duàn de dàyì.",
+        "meaning": "Dù có vài từ mới, bạn vẫn có thể hiểu được đại ý đoạn này."
+      }
+    },
+    {
+      "id": "w4_tb_26",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "細節",
+      "simp": "细节",
+      "pinyin": "xìjié",
+      "zhuyin": "ㄒㄧˋ ㄐㄧㄝˊ",
+      "meaning": "Chi tiết",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "真相藏在細節裡，核對時間和地點非常重要。",
+        "simp": "真相藏在细节里，核对时间和地点非常重要。",
+        "pinyin": "Zhēnxiàng cáng zài xìjié lǐ, héduì shíjiān hé dìdiǎn fēicháng zhòngyào.",
+        "meaning": "Sự thật nằm ở chi tiết, đối chiếu thời gian và địa điểm rất quan trọng."
+      }
+    },
+    {
+      "id": "w4_tb_27",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "原本",
+      "simp": "原本",
+      "pinyin": "yuánběn",
+      "zhuyin": "ㄩㄢˊ ㄅㄣˇ",
+      "meaning": "Vốn dĩ, ban đầu",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這篇報導原本寫得很客觀，卻被虛言篡改了。",
+        "simp": "这篇报道原本写得很客观，却被虚言篡改了。",
+        "pinyin": "Zhè piān bàodǎo yuánběn xiě de hěn kèguān, què bèi Xūyán cuàngǎile.",
+        "meaning": "Bài báo này vốn dĩ viết rất khách quan, nhưng đã bị Hư Ngôn sửa méo."
+      }
+    },
+    {
+      "id": "w4_tb_28",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "客觀",
+      "simp": "客观",
+      "pinyin": "kèguān",
+      "zhuyin": "ㄎㄜˋ ㄍㄨㄢ",
+      "meaning": "Khách quan",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "新聞評論應該保持客觀與冷靜的態度。",
+        "simp": "新闻评论应该保持客观与冷静的态度。",
+        "pinyin": "Xīnwén pínglùn yīnggāi bǎochí kèguān yǔ lěngjìng de tàidù.",
+        "meaning": "Bình luận báo chí nên giữ thái độ khách quan và bình tĩnh."
+      }
+    },
+    {
+      "id": "w4_tb_29",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "偏見",
+      "simp": "偏见",
+      "pinyin": "piānjiàn",
+      "zhuyin": "ㄆㄧㄢ ㄐㄧㄢˋ",
+      "meaning": "Thiên kiến, định kiến",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "放下個人偏見，才能看見事情的全貌。",
+        "simp": "放下个人偏见，才能看见事情的全貌。",
+        "pinyin": "Fàngxià gèrén piānjiàn, cái néng kànjiàn shìqíng de quánmào.",
+        "meaning": "Gạt bỏ thiên kiến cá nhân mới có thể thấy toàn cảnh sự việc."
+      }
+    },
+    {
+      "id": "w4_tb_30",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "誤導",
+      "simp": "误导",
+      "pinyin": "wùdǎo",
+      "zhuyin": "ㄨˋ ㄉㄠˇ",
+      "meaning": "Gây hiểu lầm, dẫn sai hướng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "斷章取義的標題最容易誤導忙碌的讀者。",
+        "simp": "断章取义的标题最容易误导忙碌的读者。",
+        "pinyin": "Duànzhāng-qǔyì de biāotí zuì róngyì wùdǎo mánglù de dúzhě.",
+        "meaning": "Tiêu đề cắt xén ngữ cảnh dễ gây hiểu lầm cho độc giả bận rộn nhất."
+      }
+    },
+    {
+      "id": "w4_tb_31",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "竟然",
+      "simp": "竟然",
+      "pinyin": "jìngrán",
+      "zhuyin": "ㄐㄧㄥˋ ㄖㄢˊ",
+      "meaning": "Không ngờ, lại dám",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "一張舊照片竟然被拿來當成今天的新聞配圖。",
+        "simp": "一张旧照片竟然被拿来当成今天的新闻配图。",
+        "pinyin": "Yì zhāng jiù zhàopiàn jìngrán bèi nálái dàngchéng jīntiān de xīnwén pèitú.",
+        "meaning": "Một tấm ảnh cũ không ngờ lại bị lấy làm ảnh minh họa tin hôm nay."
+      }
+    },
+    {
+      "id": "w4_tb_32",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "反而",
+      "simp": "反而",
+      "pinyin": "fǎn'ér",
+      "zhuyin": "ㄈㄢˇ ㄦˊ",
+      "meaning": "Trái lại, ngược lại",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "越是急著下結論，反而越容易掉進假消息的陷阱。",
+        "simp": "越是急着下结论，反而越容易掉进假消息的陷阱。",
+        "pinyin": "Yuè shì jízhe xià jiélùn, fǎn'ér yuè róngyì diàojìn jiǎ xiāoxi de xiànjǐng.",
+        "meaning": "Càng vội vàng kết luận, trái lại càng dễ rơi vào bẫy tin giả."
+      }
+    },
+    {
+      "id": "w4_tb_33",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "畢竟",
+      "simp": "毕竟",
+      "pinyin": "bìjìng",
+      "zhuyin": "ㄅㄧˋ ㄐㄧㄥˋ",
+      "meaning": "Suy cho cùng, rốt cuộc",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "多花十秒鐘查證吧，畢竟真相值得等待。",
+        "simp": "多花十秒钟查证吧，毕竟真相值得等待。",
+        "pinyin": "Duō huā shí miǎozhōng cházhèng ba, bìjìng zhēnxiàng zhídé děngdài.",
+        "meaning": "Hãy bỏ thêm mười giây kiểm chứng, suy cho cùng sự thật xứng đáng chờ đợi."
+      }
+    },
+    {
+      "id": "w4_tb_34",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "難怪",
+      "simp": "难怪",
+      "pinyin": "nánguài",
+      "zhuyin": "ㄋㄢˊ ㄍㄨㄞˋ",
+      "meaning": "Thảo nào, hèn chi",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "原來是印刷廠換新墨水，難怪早報這麼清香。",
+        "simp": "原来是印刷厂换新墨水，难怪早报这么清香。",
+        "pinyin": "Yuánlái shì yìnshuāchǎng huàn xīn mòshuǐ, nánguài zǎobào zhème qīngxiāng.",
+        "meaning": "Hóa ra xưởng in đổi mực mới, thảo nào báo sáng thơm mát thế."
+      }
+    },
+    {
+      "id": "w4_tb_35",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "如期",
+      "simp": "如期",
+      "pinyin": "rúqī",
+      "zhuyin": "ㄖㄨˊ ㄑㄧˊ",
+      "meaning": "Đúng kỳ hạn, như dự định",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "今天所有書報攤都如期收到了最新一期晨報。",
+        "simp": "今天所有书报摊都如期收到了最新一期晨报。",
+        "pinyin": "Jīntiān suǒyǒu shūbàotān dōu rúqī shōudàole zuìxīn yì qī Chénbào.",
+        "meaning": "Hôm nay mọi sạp báo đều nhận đúng kỳ hạn số Thần Báo mới nhất."
+      }
+    },
+    {
+      "id": "w4_tb_36",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "缺貨",
+      "simp": "缺货",
+      "pinyin": "quēhuò",
+      "zhuyin": "ㄑㄩㄝ ㄏㄨㄛˋ",
+      "meaning": "Hết hàng, thiếu hàng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "書報攤堆滿了報紙，完全沒有缺貨的情形。",
+        "simp": "书报摊堆满了报纸，完全没有缺货的情形。",
+        "pinyin": "Shūbàotān duīmǎnle bàozhǐ, wánquán méiyǒu quēhuò de qíngxíng.",
+        "meaning": "Sạp báo chất đầy báo mới, hoàn toàn không có tình trạng thiếu hàng."
+      }
+    },
+    {
+      "id": "w4_tb_37",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "停刊",
+      "simp": "停刊",
+      "pinyin": "tíngkān",
+      "zhuyin": "ㄊㄧㄥˊ ㄎㄢ",
+      "meaning": "Đình bản, ngừng phát hành",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "「晨報社即將停刊」根本是一則惡意謠言。",
+        "simp": "「晨报社即将停刊」根本是一则恶意谣言。",
+        "pinyin": "\"Chénbàoshè jíjiāng tíngkān\" gēnběn shì yì zé èyì yáoyán.",
+        "meaning": "Tin 'Thần Báo Xã sắp đình bản' hoàn toàn là lời đồn ác ý."
+      }
+    },
+    {
+      "id": "w4_tb_38",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "說服力",
+      "simp": "说服力",
+      "pinyin": "shuōfúlì",
+      "zhuyin": "ㄕㄨㄛ ㄈㄨˊ ㄌㄧˋ",
+      "meaning": "Sức thuyết phục",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "有現場照片作證，這篇報導特別有說服力。",
+        "simp": "有现场照片作证，这篇报道特别有说服力。",
+        "pinyin": "Yǒu xiànchǎng zhàopiàn zuòzhèng, zhè piān bàodǎo tèbié yǒu shuōfúlì.",
+        "meaning": "Có ảnh hiện trường làm chứng, bài báo này đặc biệt có sức thuyết phục."
+      }
+    },
+    {
+      "id": "w4_tb_39",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "使命",
+      "simp": "使命",
+      "pinyin": "shǐmìng",
+      "zhuyin": "ㄕˇ ㄇㄧㄥˋ",
+      "meaning": "Sứ mệnh",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "守護每個漢字的準確，是排字師傅的使命。",
+        "simp": "守护每个汉字的准确，是排字师傅的使命。",
+        "pinyin": "Shǒuhù měi gè Hànzì de zhǔnquè, shì páizì shīfù de shǐmìng.",
+        "meaning": "Giữ gìn sự chính xác của từng chữ Hán là sứ mệnh của thợ sắp chữ."
+      }
+    },
+    {
+      "id": "w4_tb_40",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "辨別",
+      "simp": "辨别",
+      "pinyin": "biànbié",
+      "zhuyin": "ㄅㄧㄢˋ ㄅㄧㄝˊ",
+      "meaning": "Phân biệt, nhận diện",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "學會閱讀內文要點，就能輕鬆辨別真假新聞。",
+        "simp": "学会阅读内文要点，就能轻松辨别真假新闻。",
+        "pinyin": "Xuéhuì yuèdú nèiwén yàodiǎn, jiù néng qīngsōng biànbié zhēnjiǎ xīnwén.",
+        "meaning": "Học cách đọc yếu điểm bài viết là có thể dễ dàng phân biệt tin thật giả."
+      }
+    }
+  ]
+}

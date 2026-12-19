@@ -1,0 +1,807 @@
+{
+  "fileId": "w3_tilothi",
+  "topic": "w3_tilothi",
+  "examTag": "HSK3",
+  "items": [
+    {
+      "id": "w3_tl_01",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "絲路",
+      "simp": "丝路",
+      "pinyin": "sīlù",
+      "zhuyin": "ㄙ ㄌㄨˋ",
+      "meaning": "Con đường tơ lụa",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "古老的絲路連接了遠方的商隊與繁華的市集。",
+        "simp": "古老的丝路连接了远方的商队与繁华的市集。",
+        "pinyin": "Gǔlǎo de sīlù liánjiē le yuǎnfāng de shāngduì yǔ fánhuá de shìjí.",
+        "meaning": "Con đường tơ lụa cổ xưa kết nối các đoàn thương buôn phương xa với khu chợ sầm uất."
+      }
+    },
+    {
+      "id": "w3_tl_02",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "市集",
+      "simp": "市集",
+      "pinyin": "shìjí",
+      "zhuyin": "ㄕˋ ㄐㄧˊ",
+      "meaning": "Chợ phiên, khu chợ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "太陽越升越高，絲路市集也越來越熱鬧。",
+        "simp": "太阳越升越高，丝路市集也越来越热闹。",
+        "pinyin": "Tàiyáng yuè shēng yuè gāo, Sīlù Shìjí yě yuèláiyuè rènào.",
+        "meaning": "Mặt trời càng lên cao, Ti Lộ Thị Tập cũng ngày càng nhộn nhịp."
+      }
+    },
+    {
+      "id": "w3_tl_03",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "絲綢",
+      "simp": "丝绸",
+      "pinyin": "sīchóu",
+      "zhuyin": "ㄙ ㄔㄡˊ",
+      "meaning": "Tơ lụa",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "錦娘店裡的絲綢跟雲朵一樣柔軟光滑。",
+        "simp": "锦娘店里的丝绸跟云朵一样柔软光滑。",
+        "pinyin": "Jǐnniáng diànlǐ de sīchóu gēn yúnduǒ yíyàng róuruǎn guānghuá.",
+        "meaning": "Tơ lụa trong tiệm của Cẩm Nương mềm mại và mịn mượt y hệt đám mây."
+      }
+    },
+    {
+      "id": "w3_tl_04",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "錦緞",
+      "simp": "锦缎",
+      "pinyin": "jǐnduàn",
+      "zhuyin": "ㄐㄧㄣˇ ㄉㄨㄢˋ",
+      "meaning": "Gấm vóc, lụa gấm",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這匹錦緞的花紋跟茶山撿到的絲帶完全相同。",
+        "simp": "这匹锦缎的花纹跟茶山捡到的丝带完全相同。",
+        "pinyin": "Zhè pī jǐnduàn de huāwén gēn Cháshān jiǎndào de sīdài wánquán xiāngtóng.",
+        "meaning": "Hoa văn của tấm gấm này hoàn toàn giống hệt dải lụa nhặt được trên Trà Sơn."
+      }
+    },
+    {
+      "id": "w3_tl_05",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "布料",
+      "simp": "布料",
+      "pinyin": "bùliào",
+      "zhuyin": "ㄅㄨˋ ㄌㄧㄠˋ",
+      "meaning": "Vải vóc, chất liệu vải",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "隨著工藝提高，市集上各種布料越來越豐富。",
+        "simp": "随着工艺提高，市集上各种布料越来越丰富。",
+        "pinyin": "Suízhe gōngyì tígāo, shìjí shàng gèzhǒng bùliào yuèláiyuè fēngfù.",
+        "meaning": "Cùng với tay nghề nâng cao, các loại vải vóc ở chợ ngày càng phong phú."
+      }
+    },
+    {
+      "id": "w3_tl_06",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "花紋",
+      "simp": "花纹",
+      "pinyin": "huāwén",
+      "zhuyin": "ㄏㄨㄚ ㄨㄣˊ",
+      "meaning": "Hoa văn, họa tiết",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "青花瓷上的花紋跟錦緞一樣精緻獨特。",
+        "simp": "青花瓷上的花纹跟锦缎一样精致独特。",
+        "pinyin": "Qīnghuácí shàng de huāwén gēn jǐnduàn yíyàng jīngzhì dútè.",
+        "meaning": "Hoa văn trên gốm Thanh Hoa tinh xảo và độc đáo y hệt gấm vóc."
+      }
+    },
+    {
+      "id": "w3_tl_07",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "相同",
+      "simp": "相同",
+      "pinyin": "xiāngtóng",
+      "zhuyin": "ㄒㄧㄤ ㄊㄨㄥˊ",
+      "meaning": "Giống nhau, tương đồng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "雖然來自不同地方，但大家對美的心意是相同的。",
+        "simp": "虽然来自不同地方，但大家对美的心意是相同的。",
+        "pinyin": "Suīrán láizì bùtóng dìfāng, dàn dàjiā duì měi de xīnyì shì xiāngtóng de.",
+        "meaning": "Tuy đến từ những nơi khác nhau, nhưng tấm lòng yêu cái đẹp của mọi người đều giống nhau."
+      }
+    },
+    {
+      "id": "w3_tl_08",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "不同",
+      "simp": "不同",
+      "pinyin": "bùtóng",
+      "zhuyin": "ㄅㄨˋ ㄊㄨㄥˊ",
+      "meaning": "Khác nhau, không giống",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這兩種香料的氣味跟外觀有很明顯的不同。",
+        "simp": "这两种香料的气味跟外观有很明显的不同。",
+        "pinyin": "Zhè liǎng zhǒng xiāngliào de qìwèi gēn wàiguān yǒu hěn míngxiǎn de bùtóng.",
+        "meaning": "Mùi hương và vẻ ngoài của hai loại hương liệu này có sự khác biệt rất rõ rệt."
+      }
+    },
+    {
+      "id": "w3_tl_09",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "差別",
+      "simp": "差别",
+      "pinyin": "chābié",
+      "zhuyin": "ㄔㄚ ㄅㄧㄝˊ",
+      "meaning": "Sự khác biệt, chênh lệch",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "仔細摸一摸，你就能感受到手工絲綢的差別。",
+        "simp": "仔细摸一摸，你就能感受到手工丝绸的差别。",
+        "pinyin": "Zǐxì mō yi mō, nǐ jiù néng gǎnshòudào shǒugōng sīchóu de chābié.",
+        "meaning": "Chạm thử thật kỹ, bạn sẽ cảm nhận được sự khác biệt của tơ lụa thủ công."
+      }
+    },
+    {
+      "id": "w3_tl_10",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "差不多",
+      "simp": "差不多",
+      "pinyin": "chàbuduō",
+      "zhuyin": "ㄔㄚˋ ㄅㄨ˙ ㄉㄨㄛ",
+      "meaning": "Xấp xỉ, gần như giống nhau",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這兩個攤位的青花杯子大小差不多，都很受歡迎。",
+        "simp": "这两个摊位的青花杯子大小差不多，都很受欢迎。",
+        "pinyin": "Zhè liǎng ge tānwèi de qīnghuā bēizi dàxiǎo chàbuduō, dōu hěn shòu huānyíng.",
+        "meaning": "Chén sứ Thanh Hoa ở hai gian hàng này kích cỡ gần như nhau, đều rất được ưa chuộng."
+      }
+    },
+    {
+      "id": "w3_tl_11",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "超過",
+      "simp": "超过",
+      "pinyin": "chāoguò",
+      "zhuyin": "ㄔㄠ ㄍㄨㄛˋ",
+      "meaning": "Vượt quá, hơn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "阿里的商隊走過的路程已經超過三千里了。",
+        "simp": "阿里的商队走过的路程已经超过三千里了。",
+        "pinyin": "Ālǐ de shāngduì zǒuguò de lùchéng yǐjīng chāoguò sānqiān lǐ le.",
+        "meaning": "Quãng đường đoàn buôn của A Lý đi qua đã vượt quá ba ngàn dặm rồi."
+      }
+    },
+    {
+      "id": "w3_tl_12",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "更加",
+      "simp": "更加",
+      "pinyin": "gèngjiā",
+      "zhuyin": "ㄍㄥˋ ㄐㄧㄚ",
+      "meaning": "Càng thêm, hơn nữa",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "褪墨消散後，錦緞的顏色變得更加鮮豔動人。",
+        "simp": "褪墨消散后，锦缎的颜色变得更加鲜艳动人。",
+        "pinyin": "Tuìmò xiāosàn hòu, jǐnduàn de yánsè biànde gèngjiā xiānyàn dòngrén.",
+        "meaning": "Sau khi Phai Mực tan đi, màu sắc tấm gấm trở nên càng thêm rực rỡ cuốn hút."
+      }
+    },
+    {
+      "id": "w3_tl_13",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "逐漸",
+      "simp": "逐渐",
+      "pinyin": "zhújiàn",
+      "zhuyin": "ㄓㄨˊ ㄐㄧㄢˋ",
+      "meaning": "Dần dần, từng bước",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "隨著交流增加，大家彼此越來越信任，友誼逐漸加深。",
+        "simp": "随着交流增加，大家彼此越来越信任，友谊逐渐加深。",
+        "pinyin": "Suízhe jiāoliú zēngjiā, dàjiā bǐcǐ yuèláiyuè xìnrèn, yǒuyì zhújiàn jiāshēn.",
+        "meaning": "Khi giao lưu tăng lên, mọi người ngày càng tin tưởng nhau và tình bạn dần sâu đậm."
+      }
+    },
+    {
+      "id": "w3_tl_14",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "豐富",
+      "simp": "丰富",
+      "pinyin": "fēngfù",
+      "zhuyin": "ㄈㄥ ㄈㄨˋ",
+      "meaning": "Phong phú, dồi dào",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "絲路市集的商品種類越來越豐富，讓人目不暇給。",
+        "simp": "丝路市集的商品种类越来越丰富，让人目不暇给。",
+        "pinyin": "Sīlù Shìjí de shāngpǐn zhǒnglèi yuèláiyuè fēngfù, ràng rén mùbùxiágěi.",
+        "meaning": "Chủng loại hàng hóa ở Ti Lộ Thị Tập ngày càng phong phú, nhìn không xuể."
+      }
+    },
+    {
+      "id": "w3_tl_15",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "增加",
+      "simp": "增加",
+      "pinyin": "zēngjiā",
+      "zhuyin": "ㄗㄥ ㄐㄧㄚ",
+      "meaning": "Tăng thêm, gia tăng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "來市集尋找青花瓷的遠方顧客一年比一年增加。",
+        "simp": "来市集寻找青花瓷的远方顾客一年比一年增加。",
+        "pinyin": "Lái shìjí xúnzhǎo qīnghuácí de yuǎnfāng gùkè yìnián bǐ yìnián zēngjiā.",
+        "meaning": "Khách phương xa tới chợ tìm gốm Thanh Hoa năm sau tăng hơn năm trước."
+      }
+    },
+    {
+      "id": "w3_tl_16",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "提高",
+      "simp": "提高",
+      "pinyin": "tígāo",
+      "zhuyin": "ㄊㄧˊ ㄍㄠ",
+      "meaning": "Nâng cao, cải thiện",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "鄭師傅每天專心練習，燒製瓷器的品質不斷提高。",
+        "simp": "郑师傅每天专心练习，烧制瓷器的品质不断提高。",
+        "pinyin": "Zhèng shīfu měitiān zhuānxīn liànxí, shāozhì cíqì de pǐnzhì búduàn tígāo.",
+        "meaning": "Lão Trịnh ngày nào cũng chuyên tâm rèn luyện, chất lượng gốm nung không ngừng nâng cao."
+      }
+    },
+    {
+      "id": "w3_tl_17",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "明顯",
+      "simp": "明显",
+      "pinyin": "míngxiǎn",
+      "zhuyin": "ㄇㄧㄥˊ ㄒㄧㄢˇ",
+      "meaning": "Rõ ràng, rõ rệt",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "畫卷恢復色彩以後，錦緞邊角的書院印記變得非常明顯。",
+        "simp": "画卷恢复色彩以后，锦缎边角的书院印记变得非常明显。",
+        "pinyin": "Huàjuàn huīfù sècǎi yǐhòu, jǐnduàn biānjiǎo de shūyuàn yìnjì biànde fēicháng míngxiǎn.",
+        "meaning": "Sau khi họa quyển hồi phục sắc màu, dấu ấn thư viện ở góc gấm hiện lên rất rõ ràng."
+      }
+    },
+    {
+      "id": "w3_tl_18",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "獨特",
+      "simp": "独特",
+      "pinyin": "dútè",
+      "zhuyin": "ㄉㄨˊ ㄊㄜˋ",
+      "meaning": "Độc đáo, riêng biệt",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "每一卷手工地毯都有自己獨特的色彩與故事。",
+        "simp": "每一卷手工地毯都有自己独特的色彩与故事。",
+        "pinyin": "Měi yì juǎn shǒugōng dìtǎn dōu yǒu zìjǐ dútè de sècǎi yǔ gùshi.",
+        "meaning": "Mỗi cuộn thảm dệt tay đều có sắc màu và câu chuyện độc đáo riêng."
+      }
+    },
+    {
+      "id": "w3_tl_19",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "柔軟",
+      "simp": "柔软",
+      "pinyin": "róuruǎn",
+      "zhuyin": "ㄖㄡˊ ㄖㄨㄢˇ",
+      "meaning": "Mềm mại",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這種剛織好的絲綢摸起來跟羽毛一樣柔軟。",
+        "simp": "这种刚织好的丝绸摸起来跟羽毛一样柔软。",
+        "pinyin": "Zhè zhǒng gāng zhīhǎo de sīchóu mōqǐlái gēn yǔmáo yíyàng róuruǎn.",
+        "meaning": "Loại tơ lụa mới dệt này sờ vào mềm mại y hệt lông vũ."
+      }
+    },
+    {
+      "id": "w3_tl_20",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "光滑",
+      "simp": "光滑",
+      "pinyin": "guānghuá",
+      "zhuyin": "ㄍㄨㄤ ㄏㄨㄚˊ",
+      "meaning": "Mịn màng, trơn bóng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "青花瓷瓶的表面又光滑又明亮，像鏡子一樣。",
+        "simp": "青花瓷瓶的表面又光滑又明亮，像镜子一样。",
+        "pinyin": "Qīnghuácí píng de biǎomiàn yòu guānghuá yòu míngliàng, xiàng jìngzi yíyàng.",
+        "meaning": "Bề mặt bình sứ Thanh Hoa vừa mịn màng vừa sáng bóng như gương."
+      }
+    },
+    {
+      "id": "w3_tl_21",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "鮮豔",
+      "simp": "鲜艳",
+      "pinyin": "xiānyàn",
+      "zhuyin": "ㄒㄧㄢ ㄧㄢˋ",
+      "meaning": "Tươi tắn, rực rỡ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "陽光下，市集裡掛著的布料看起來格外鮮豔。",
+        "simp": "阳光下，市集里挂着的布料看起来格外鲜艳。",
+        "pinyin": "Yángguāng xià, shìjí lǐ guàzhe de bùliào kànqǐlái géwài xiānyàn.",
+        "meaning": "Dưới ánh nắng, vải vóc treo trong chợ trông rực rỡ lạ thường."
+      }
+    },
+    {
+      "id": "w3_tl_22",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "精緻",
+      "simp": "精致",
+      "pinyin": "jīngzhì",
+      "zhuyin": "ㄐㄧㄥ ㄓˋ",
+      "meaning": "Tinh xảo, tỉ mỉ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這只青花小瓶做工十分精緻，大家看了都忍不住稱讚。",
+        "simp": "这只青花小瓶做工十分精致，大家看了都忍不住称赞。",
+        "pinyin": "Zhè zhī qīnghuā xiǎopíng zuògōng shífēn jīngzhì, dàjiā kànle dōu rěnbuzhù chēngzàn.",
+        "meaning": "Chiếc bình nhỏ Thanh Hoa này chế tác vô cùng tinh xảo, ai xem cũng tấm tắc khen."
+      }
+    },
+    {
+      "id": "w3_tl_23",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "瓷器",
+      "simp": "瓷器",
+      "pinyin": "cíqì",
+      "zhuyin": "ㄘˊ ㄑㄧˋ",
+      "meaning": "Đồ sứ, gốm sứ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "中國的青花瓷器在絲路上跟絲綢一樣有名。",
+        "simp": "中国的青花瓷器在丝路上跟丝绸一样有名。",
+        "pinyin": "Zhōngguó de qīnghuá cíqì zài sīlù shàng gēn sīchóu yíyàng yǒumíng.",
+        "meaning": "Gốm sứ Thanh Hoa Trung Hoa trên con đường tơ lụa nổi tiếng không kém gì tơ lụa."
+      }
+    },
+    {
+      "id": "w3_tl_24",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "香料",
+      "simp": "香料",
+      "pinyin": "xiāngliào",
+      "zhuyin": "ㄒㄧㄤ ㄌㄧㄠˋ",
+      "meaning": "Hương liệu, gia vị thơm",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "阿里打開布袋，裡面裝著從遠方帶來的珍貴香料。",
+        "simp": "阿里打开布袋，里面装着从远方带来的珍贵香料。",
+        "pinyin": "Ālǐ dǎkāi bùdài, lǐmiàn zhuāngzhe cóng yuǎnfāng dàilái de zhēnguì xiāngliào.",
+        "meaning": "A Lý mở túi vải, bên trong đựng đầy hương liệu quý mang từ phương xa về."
+      }
+    },
+    {
+      "id": "w3_tl_25",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "地毯",
+      "simp": "地毯",
+      "pinyin": "dìtǎn",
+      "zhuyin": "ㄉㄧˋ ㄊㄢˇ",
+      "meaning": "Tấm thảm",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "攤位旁捲著幾張圖案華麗的手工地毯。",
+        "simp": "摊位旁卷着几张图案华丽的手工地毯。",
+        "pinyin": "Tānwèi páng juǎnzhe jǐ zhāng tú'àn huálì de shǒugōng dìtǎn.",
+        "meaning": "Cạnh gian hàng cuộn vài tấm thảm thủ công hoa văn lộng lẫy."
+      }
+    },
+    {
+      "id": "w3_tl_26",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "商品",
+      "simp": "商品",
+      "pinyin": "shāngpǐn",
+      "zhuyin": "ㄕㄤ ㄆㄧㄣˇ",
+      "meaning": "Hàng hóa, sản phẩm",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這裡的商品品質可靠，回頭客越來越多。",
+        "simp": "这里的商品品质可靠，回头客越来越多。",
+        "pinyin": "Zhèlǐ de shāngpǐn pǐnzhì kěkào, huítóukè yuèláiyuè duō.",
+        "meaning": "Hàng hóa ở đây chất lượng đáng tin cậy, khách quay lại ngày càng đông."
+      }
+    },
+    {
+      "id": "w3_tl_27",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "貨物",
+      "simp": "货物",
+      "pinyin": "huòwù",
+      "zhuyin": "ㄏㄨㄛˋ ㄨˋ",
+      "meaning": "Hàng hóa (vận chuyển)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "商隊早上就忙著把遠方運來的貨物擺上木架。",
+        "simp": "商队早上就忙着把远方运来的货物摆上木架。",
+        "pinyin": "Shāngduì zǎoshang jiù mángzhe bǎ yuǎnfāng yùnlái de huòwù bǎishàng mùjià.",
+        "meaning": "Đoàn buôn từ sáng sớm đã bận rộn bày hàng hóa chở từ xa tới lên kệ gỗ."
+      }
+    },
+    {
+      "id": "w3_tl_28",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "交易",
+      "simp": "交易",
+      "pinyin": "jiāoyì",
+      "zhuyin": "ㄐㄧㄠ ㄧˋ",
+      "meaning": "Giao dịch, mua bán",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "大家在絲路市集講究誠實，每次交易都很公平。",
+        "simp": "大家在丝路市集讲究诚实，每次交易都很公平。",
+        "pinyin": "Dàjiā zài Sīlù Shìjí jiǎngjiu chéngshí, měicì jiāoyì dōu hěn gōngpíng.",
+        "meaning": "Mọi người ở Ti Lộ Thị Tập đề cao sự trung thực, mỗi lần giao dịch đều rất công bằng."
+      }
+    },
+    {
+      "id": "w3_tl_29",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "交換",
+      "simp": "交换",
+      "pinyin": "jiāohuàn",
+      "zhuyin": "ㄐㄧㄠ ㄏㄨㄢˋ",
+      "meaning": "Trao đổi",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "阿里用遠方香料跟茶農交換了一箱高山新茶。",
+        "simp": "阿里用远方香料跟茶农交换了一箱高山新茶。",
+        "pinyin": "Ālǐ yòng yuǎnfāng xiāngliào gēn chánóng jiāohuàn le yì xiāng gāoshān xīnchá.",
+        "meaning": "A Lý dùng hương liệu phương xa trao đổi với nông dân trà lấy một thùng trà mới núi cao."
+      }
+    },
+    {
+      "id": "w3_tl_30",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "商隊",
+      "simp": "商队",
+      "pinyin": "shāngduì",
+      "zhuyin": "ㄕㄤ ㄉㄨㄟˋ",
+      "meaning": "Đoàn thương buôn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "一聽到駝鈴聲，大家就知道遠方的商隊到市集了。",
+        "simp": "一听到驼铃声，大家就知道远方的商队到市集了。",
+        "pinyin": "Yì tīngdào tuólíngshēng, dàjiā jiù zhīdào yuǎnfāng de shāngduì dào shìjí le.",
+        "meaning": "Vừa nghe thấy tiếng chuông lạc đà, mọi người liền biết đoàn buôn phương xa đã tới chợ."
+      }
+    },
+    {
+      "id": "w3_tl_31",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "顧客",
+      "simp": "顾客",
+      "pinyin": "gùkè",
+      "zhuyin": "ㄍㄨˋ ㄎㄜˋ",
+      "meaning": "Khách hàng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "錦娘總是微笑著為每位顧客介紹不同的絲綢。",
+        "simp": "锦娘总是微笑着为每位顾客介绍不同的丝绸。",
+        "pinyin": "Jǐnniáng zǒngshì wēixiàozhe wèi měiwèi gùkè jièshào bùtóng de sīchóu.",
+        "meaning": "Cẩm Nương luôn mỉm cười giới thiệu từng loại tơ lụa cho mỗi vị khách."
+      }
+    },
+    {
+      "id": "w3_tl_32",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "攤位",
+      "simp": "摊位",
+      "pinyin": "tānwèi",
+      "zhuyin": "ㄊㄢ ㄨㄟˋ",
+      "meaning": "Gian hàng, quầy hàng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "陽光灑在木頭攤位上，各色布簾隨風輕輕飄動。",
+        "simp": "阳光洒在木头摊位上，各色布帘随风轻轻飘动。",
+        "pinyin": "Yángguāng sǎ zài mùtou tānwèi shàng, gèsè bùlián suífēng qīngqīng piāodòng.",
+        "meaning": "Ánh nắng trải lên các gian hàng gỗ, rèm vải đủ màu khẽ bay theo gió."
+      }
+    },
+    {
+      "id": "w3_tl_33",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "品質",
+      "simp": "品质",
+      "pinyin": "pǐnzhì",
+      "zhuyin": "ㄆㄧㄣˇ ㄓˊ",
+      "meaning": "Chất lượng, phẩm chất",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這批青花瓷的品質跟宮廷御用的一樣出色。",
+        "simp": "这批青花瓷的品质跟宫廷御用的一样出色。",
+        "pinyin": "Zhè pī qīnghuácí de pǐnzhì gēn gōngtíng yùyòng de yíyàng chūsè.",
+        "meaning": "Chất lượng lô gốm Thanh Hoa này xuất sắc y hệt đồ ngự dụng cung đình."
+      }
+    },
+    {
+      "id": "w3_tl_34",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "價值",
+      "simp": "价值",
+      "pinyin": "jiàzhí",
+      "zhuyin": "ㄐㄧㄚˋ ㄓˊ",
+      "meaning": "Giá trị",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "手工藝品的價值不只在於價錢，更在於匠人的心血。",
+        "simp": "手工艺品的价值不只在于价钱，更在于匠人的心血。",
+        "pinyin": "Shǒugōngyìpǐn de jiàzhí bùzhǐ zàiyú jiàqian, gèng zàiyú jiàngrén de xīnxuè.",
+        "meaning": "Giá trị của đồ thủ công không chỉ ở giá tiền mà còn ở tâm huyết người thợ."
+      }
+    },
+    {
+      "id": "w3_tl_35",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "公平",
+      "simp": "公平",
+      "pinyin": "gōngpíng",
+      "zhuyin": "ㄍㄨㄥ ㄆㄧㄥˊ",
+      "meaning": "Công bằng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "阿里手裡的銅秤精準公平，大家都喜歡跟他做生意。",
+        "simp": "阿里手里的铜秤精准公平，大家都喜欢跟他做生意。",
+        "pinyin": "Ālǐ shǒulǐ de tóngchèng jīngzhǔn gōngpíng, dàjiā dōu xǐhuan gēn tā zuò shēngyì.",
+        "meaning": "Chiếc cân đồng trong tay A Lý chuẩn xác công bằng, ai cũng thích giao thương với anh."
+      }
+    },
+    {
+      "id": "w3_tl_36",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "信任",
+      "simp": "信任",
+      "pinyin": "xìnrèn",
+      "zhuyin": "ㄒㄧㄣˋ ㄖㄣˋ",
+      "meaning": "Tin tưởng, tín nhiệm",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "長年的誠實交易讓絲路上的商人彼此充滿信任。",
+        "simp": "长年的诚实交易让丝路上的商人彼此充满信任。",
+        "pinyin": "Chángnián de chéngshí jiāoyì ràng sīlù shàng de shāngrén bǐcǐ chōngmǎn xìnrèn.",
+        "meaning": "Nhiều năm giao dịch trung thực khiến thương nhân trên Con đường tơ lụa tin tưởng nhau."
+      }
+    },
+    {
+      "id": "w3_tl_37",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "滿意",
+      "simp": "满意",
+      "pinyin": "mǎnyì",
+      "zhuyin": "ㄇㄢˇ ㄧˋ",
+      "meaning": "Hài lòng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "看到恢復光彩的錦緞，錦娘露出了滿意的笑容。",
+        "simp": "看到恢复光彩的锦缎，锦娘露出了满意的笑容。",
+        "pinyin": "Kàndào huīfù guāngcǎi de jǐnduàn, Jǐnniáng lùchū le mǎnyì de xiàoróng.",
+        "meaning": "Thấy tấm gấm khôi phục vẻ rực rỡ, Cẩm Nương nở nụ cười hài lòng."
+      }
+    },
+    {
+      "id": "w3_tl_38",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "稱讚",
+      "simp": "称赞",
+      "pinyin": "chēngzàn",
+      "zhuyin": "ㄔㄥ ㄗㄢˋ",
+      "meaning": "Khen ngợi, tán dương",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "遠方旅客對鄭師傅的青花花瓶讚不絕口，連連稱讚。",
+        "simp": "远方旅客对郑师傅的青花花瓶赞不绝口，连连称赞。",
+        "pinyin": "Yuǎnfāng lǚkè duì Zhèng shīfu de qīnghuā huāpíng zànbùjuékǒu, liánlián chēngzàn.",
+        "meaning": "Du khách phương xa hết lời khen ngợi bình hoa Thanh Hoa của Lão Trịnh."
+      }
+    },
+    {
+      "id": "w3_tl_39",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "交流",
+      "simp": "交流",
+      "pinyin": "jiāoliú",
+      "zhuyin": "ㄐㄧㄠ ㄌㄧㄡˊ",
+      "meaning": "Giao lưu, trao đổi",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "絲路不只是商品貿易，更是東西方文化的交流。",
+        "simp": "丝路不只是商品贸易，更是东西方文化的交流。",
+        "pinyin": "Sīlù bùzhǐ shì shāngpǐn màoyì, gèng shì dōngxīfāng wénhuà de jiāoliú.",
+        "meaning": "Con đường tơ lụa không chỉ là buôn bán hàng hóa mà còn là sự giao lưu văn hóa Đông Tây."
+      }
+    },
+    {
+      "id": "w3_tl_40",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "繁華",
+      "simp": "繁华",
+      "pinyin": "fánhuá",
+      "zhuyin": "ㄈㄢˊ ㄏㄨㄚˊ",
+      "meaning": "Phồn hoa, sầm uất",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "色彩重回畫卷後，這座絲路市集變得越來越繁華。",
+        "simp": "色彩重回画卷后，这座丝路市集变得越来越繁华。",
+        "pinyin": "Sècǎi chónghuí huàjuàn hòu, zhè zuò Sīlù Shìjí biànde yuèláiyuè fánhuá.",
+        "meaning": "Sau khi sắc màu trở lại họa quyển, Ti Lộ Thị Tập này ngày càng phồn hoa sầm uất."
+      }
+    }
+  ]
+}

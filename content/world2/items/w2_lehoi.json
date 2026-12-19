@@ -1,0 +1,694 @@
+{
+  "fileId": "w2_lehoi",
+  "topic": "w2_lehoi",
+  "items": [
+    {
+      "id": "w2_lh_01",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "節日",
+      "simp": "节日",
+      "pinyin": "jiérì",
+      "zhuyin": "ㄐㄧㄝˊ ㄖˋ",
+      "meaning": "Ngày lễ, lễ hội",
+      "example": {
+        "trad": "春節和中秋節都是台灣最重要的傳統節日。",
+        "simp": "春节和中秋节都是台湾最重要的传统节日。",
+        "pinyin": "Chūnjié hé Zhōngqiūjié dōu shì Táiwān zuì zhòngyào de chuántǒng jiérì.",
+        "meaning": "Tết Nguyên Đán và Trung Thu đều là những lễ hội truyền thống quan trọng nhất Đài Loan."
+      }
+    },
+    {
+      "id": "w2_lh_02",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "春節",
+      "simp": "春节",
+      "pinyin": "Chūnjié",
+      "zhuyin": "ㄔㄨㄣ ㄐㄧㄝˊ",
+      "meaning": "Tết Nguyên Đán",
+      "example": {
+        "trad": "今年春節放假九天，我打算回老家團圓。",
+        "simp": "今年春节放假九天，我打算回老家团圆。",
+        "pinyin": "Jīnnián Chūnjié fàngjià jiǔ tiān, wǒ dǎsuàn huí lǎojiā tuányuán.",
+        "meaning": "Tết Nguyên Đán năm nay nghỉ 9 ngày, mình dự định về quê đoàn viên."
+      }
+    },
+    {
+      "id": "w2_lh_03",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "中秋節",
+      "simp": "中秋节",
+      "pinyin": "Zhōngqiūjié",
+      "zhuyin": "ㄓㄨㄥ ㄑㄧㄡ ㄐㄧㄝˊ",
+      "meaning": "Tết Trung Thu",
+      "example": {
+        "trad": "台灣人中秋節除了吃月餅，還特別喜歡烤肉！",
+        "simp": "台湾人中秋节除了吃月饼，还特别喜欢烤肉！",
+        "pinyin": "Táiwānrén Zhōngqiūjié chúle chī yuèbǐng, hái tèbié xǐhuan kǎoròu!",
+        "meaning": "Người Đài Loan dịp Trung Thu ngoài ăn bánh trung thu ra còn cực kỳ thích nướng thịt!"
+      }
+    },
+    {
+      "id": "w2_lh_04",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "元宵節",
+      "simp": "元宵节",
+      "pinyin": "Yuánxiāojié",
+      "zhuyin": "ㄩㄢˊ ㄒㄧㄠ ㄐㄧㄝˊ",
+      "meaning": "Tết Nguyên Tiêu (Rằm tháng Giêng)",
+      "example": {
+        "trad": "元宵節的時候，平溪放天燈的畫面非常夢幻。",
+        "simp": "元宵节的时候，平溪放天灯的画面非常梦幻。",
+        "pinyin": "Yuánxiāojié de shíhou, Píngxī fàng tiāndēng de huàmiàn fēicháng mènghuàn.",
+        "meaning": "Dịp Tết Nguyên Tiêu, cảnh thả đèn trời ở Bình Khê đẹp như mơ."
+      }
+    },
+    {
+      "id": "w2_lh_05",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "紅包",
+      "simp": "红包",
+      "pinyin": "hóngbāo",
+      "zhuyin": "ㄏㄨㄥˊ ㄅㄠ",
+      "meaning": "Phong bao lì xì",
+      "example": {
+        "trad": "過年的時候，長輩會發紅包給小朋友。",
+        "simp": "过年的时候，长辈会发红包给小朋友。",
+        "pinyin": "Guònián de shíhou, zhǎngbèi huì fā hóngbāo gěi xiǎopéngyou.",
+        "meaning": "Dịp Tết, người lớn sẽ phát bao lì xì cho trẻ nhỏ."
+      }
+    },
+    {
+      "id": "w2_lh_06",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "燈籠",
+      "simp": "灯笼",
+      "pinyin": "dēnglong",
+      "zhuyin": "ㄉㄥ ˙ㄌㄨㄥ",
+      "meaning": "Đèn lồng",
+      "example": {
+        "trad": "老街上掛滿了紅燈籠，晚上看起來特別美。",
+        "simp": "老街上挂满了红灯笼，晚上看起来特别美。",
+        "pinyin": "Lǎojiē shàng guàmǎn le hóng dēnglong, wǎnshang kàn qǐlái tèbié měi.",
+        "meaning": "Phố cổ treo đầy đèn lồng đỏ, buổi tối nhìn đẹp đặc biệt."
+      }
+    },
+    {
+      "id": "w2_lh_07",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "月亮",
+      "simp": "月亮",
+      "pinyin": "yuèliang",
+      "zhuyin": "ㄩㄝˋ ˙ㄌㄧㄤ",
+      "meaning": "Mặt trăng",
+      "example": {
+        "trad": "今晚的月亮又圓又亮，我們去陽台賞月吧。",
+        "simp": "今晚的月亮又圆又亮，我们去阳台赏月吧。",
+        "pinyin": "Jīnwǎn de yuèliang yòu yuán yòu liàng, wǒmen qù yángtái shǎngyuè ba.",
+        "meaning": "Trăng tối nay vừa tròn vừa sáng, tụi mình ra ban công ngắm trăng đi."
+      }
+    },
+    {
+      "id": "w2_lh_08",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "月餅",
+      "simp": "月饼",
+      "pinyin": "yuèbǐng",
+      "zhuyin": "ㄩㄝˋ ㄅㄧㄥˇ",
+      "meaning": "Bánh trung thu",
+      "example": {
+        "trad": "這盒蛋黃酥月餅是朋友特地送給我的。",
+        "simp": "这盒蛋黄酥月饼是朋友特地送给我的。",
+        "pinyin": "Zhè hé dànhuángsū yuèbǐng shì péngyou tèdì sòng gěi wǒ de.",
+        "meaning": "Hộp bánh trung thu trứng muối này là bạn mình cất công tặng."
+      }
+    },
+    {
+      "id": "w2_lh_09",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "煙火",
+      "simp": "烟火",
+      "pinyin": "yānhuǒ",
+      "zhuyin": "ㄧㄢ ㄏㄨㄛˇ",
+      "meaning": "Pháo hoa",
+      "example": {
+        "trad": "跨年那天，台北一零一的煙火非常壯觀！",
+        "simp": "跨年那天，台北一零一的烟火非常壮观！",
+        "pinyin": "Kuànián nèi tiān, Táiběi yī-líng-yī de yānhuǒ fēicháng zhuàngguān!",
+        "meaning": "Đêm Giao thừa, pháo hoa ở tháp Taipei 101 vô cùng hoành tráng!"
+      }
+    },
+    {
+      "id": "w2_lh_10",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "聚會",
+      "simp": "聚会",
+      "pinyin": "jùhuì",
+      "zhuyin": "ㄐㄩˋ ㄏㄨㄟˋ",
+      "meaning": "Buổi tụ họp, gặp mặt",
+      "example": {
+        "trad": "這週五晚上有同學聚會，你要一起參加嗎？",
+        "simp": "这周五晚上有同学聚会，你要一起参加吗？",
+        "pinyin": "Zhè zhōuwǔ wǎnshang yǒu tóngxué jùhuì, nǐ yào yìqǐ cānjiā ma?",
+        "meaning": "Tối thứ Sáu này có buổi họp lớp, bạn có muốn đi cùng không?"
+      }
+    },
+    {
+      "id": "w2_lh_11",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "邀請",
+      "simp": "邀请",
+      "pinyin": "yāoqǐng",
+      "zhuyin": "ㄧㄠ ㄑㄧㄥˇ",
+      "meaning": "Mời, lời mời",
+      "example": {
+        "trad": "謝謝你的邀請，我星期六晚上一定準時到！",
+        "simp": "谢谢你的邀请，我星期六晚上一定准时到！",
+        "pinyin": "Xièxie nǐ de yāoqǐng, wǒ xīngqīliù wǎnshang yídìng zhǔnshí dào!",
+        "meaning": "Cảm ơn lời mời của bạn, tối thứ Bảy mình chắc chắn đến đúng giờ!"
+      }
+    },
+    {
+      "id": "w2_lh_12",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "慶祝",
+      "simp": "庆祝",
+      "pinyin": "qìngzhù",
+      "zhuyin": "ㄑㄧㄥˋ ㄓㄨˋ",
+      "meaning": "Ăn mừng, kỷ niệm",
+      "example": {
+        "trad": "大家一起吃大餐，慶祝你順利通過考試！",
+        "simp": "大家一起吃大餐，庆祝你顺利通过考试！",
+        "pinyin": "Dàjiā yìqǐ chī dàcān, qìngzhù nǐ shùnlì tōngguò kǎoshì!",
+        "meaning": "Mọi người cùng ăn một bữa thịnh soạn để mừng bạn thi đỗ nhé!"
+      }
+    },
+    {
+      "id": "w2_lh_13",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "祝福",
+      "simp": "祝福",
+      "pinyin": "zhùfú",
+      "zhuyin": "ㄓㄨˋ ㄈㄨˊ",
+      "meaning": "Chúc phúc, lời chúc",
+      "example": {
+        "trad": "我把滿滿的祝福寫在天燈上，希望你平安快樂。",
+        "simp": "我把满满的祝福写在天灯上，希望你平安快乐。",
+        "pinyin": "Wǒ bǎ mǎnmǎn de zhùfú xiě zài tiāndēng shàng, xīwàng nǐ píng'ān kuàilè.",
+        "meaning": "Mình viết đầy lời chúc lên đèn trời, mong bạn bình an hạnh phúc."
+      }
+    },
+    {
+      "id": "w2_lh_14",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "熱鬧",
+      "simp": "热闹",
+      "pinyin": "rènao",
+      "zhuyin": "ㄖㄜˋ ˙ㄋㄠ",
+      "meaning": "Náo nhiệt, đông vui",
+      "example": {
+        "trad": "週末晚上的夜市人山人海，非常熱鬧。",
+        "simp": "周末晚上的夜市人山人海，非常热闹。",
+        "pinyin": "Zhōumò wǎnshang de yèshì rénshān rénhǎi, fēicháng rènao.",
+        "meaning": "Chợ đêm tối cuối tuần đông nghịt người, cực kỳ náo nhiệt."
+      }
+    },
+    {
+      "id": "w2_lh_15",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "見面",
+      "simp": "见面",
+      "pinyin": "jiànmiàn",
+      "zhuyin": "ㄐㄧㄢˋ ㄇㄧㄢˋ",
+      "meaning": "Gặp mặt",
+      "example": {
+        "trad": "好久不見了，我們這週末約個時間見面吧！",
+        "simp": "好久不见了，我们这周末约个时间见面吧！",
+        "pinyin": "Hǎojiǔ bújiàn le, wǒmen zhè zhōumò yuē ge shíjiān jiànmiàn ba!",
+        "meaning": "Lâu quá không gặp rồi, cuối tuần này tụi mình hẹn gặp mặt nhé!"
+      }
+    },
+    {
+      "id": "w2_lh_16",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "介紹",
+      "simp": "介绍",
+      "pinyin": "jièshào",
+      "zhuyin": "ㄐㄧㄝˋ ㄕㄠˋ",
+      "meaning": "Giới thiệu",
+      "example": {
+        "trad": "我來給大家介紹一下，這位是我的台灣朋友。",
+        "simp": "我来给大家介绍一下，这位是我的台湾朋友。",
+        "pinyin": "Wǒ lái gěi dàjiā jièshào yíxià, zhè wèi shì wǒ de Táiwān péngyou.",
+        "meaning": "Để mình giới thiệu với mọi người một chút, vị này là bạn người Đài Loan của mình."
+      }
+    },
+    {
+      "id": "w2_lh_17",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "聊天",
+      "simp": "聊天",
+      "pinyin": "liáotiān",
+      "zhuyin": "ㄌㄧㄠˊ ㄊㄧㄢ",
+      "meaning": "Trò chuyện, tán gẫu",
+      "example": {
+        "trad": "我們在茶館一邊喝茶一邊聊天，聊了好久。",
+        "simp": "我们在茶馆一边喝茶一边聊天，聊了好久。",
+        "pinyin": "Wǒmen zài cháguǎn yìbiān hēchá yìbiān liáotiān, liáo le hǎojiǔ.",
+        "meaning": "Tụi mình vừa uống trà vừa tán gẫu ở quán trà, nói chuyện lâu thật lâu."
+      }
+    },
+    {
+      "id": "w2_lh_18",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "歡迎",
+      "simp": "欢迎",
+      "pinyin": "huānyíng",
+      "zhuyin": "ㄏㄨㄢ ㄧㄥˊ",
+      "meaning": "Hoan nghênh, chào đón",
+      "example": {
+        "trad": "歡迎你下次再來台灣找我們玩！",
+        "simp": "欢迎你下次再来台湾找我们玩！",
+        "pinyin": "Huānyíng nǐ xià cì zài lái Táiwān zhǎo wǒmen wán!",
+        "meaning": "Chào đón bạn lần sau lại tới Đài Loan chơi với tụi mình nhé!"
+      }
+    },
+    {
+      "id": "w2_lh_19",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "客氣",
+      "simp": "客气",
+      "pinyin": "kèqi",
+      "zhuyin": "ㄎㄜˋ ˙ㄑㄧ",
+      "meaning": "Khách sáo, lịch sự",
+      "example": {
+        "trad": "大家都是好朋友，不要這麼客氣！",
+        "simp": "大家都是好朋友，不要这么客气！",
+        "pinyin": "Dàjiā dōu shì hǎo péngyou, búyào zhème kèqi!",
+        "meaning": "Mọi người đều là bạn tốt cả, đừng khách sáo như thế!"
+      }
+    },
+    {
+      "id": "w2_lh_20",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "幫忙",
+      "simp": "帮忙",
+      "pinyin": "bāngmáng",
+      "zhuyin": "ㄅㄤ ㄇㄤˊ",
+      "meaning": "Giúp đỡ",
+      "example": {
+        "trad": "謝謝你特地來幫忙準備今天的派對！",
+        "simp": "谢谢你特地来帮忙准备今天的派对！",
+        "pinyin": "Xièxie nǐ tèdì lái bāngmáng zhǔnbèi jīntiān de pàiduì!",
+        "meaning": "Cảm ơn bạn đã cất công tới giúp chuẩn bị bữa tiệc hôm nay!"
+      }
+    },
+    {
+      "id": "w2_lh_21",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "恭喜",
+      "simp": "恭喜",
+      "pinyin": "gōngxǐ",
+      "zhuyin": "ㄍㄨㄥ ㄒㄧˇ",
+      "meaning": "Chúc mừng",
+      "example": {
+        "trad": "恭喜你找到新工作，今晚一定要慶祝！",
+        "simp": "恭喜你找到新工作，今晚一定要庆祝！",
+        "pinyin": "Gōngxǐ nǐ zhǎodào xīn gōngzuò, jīnwǎn yídìng yào qìngzhù!",
+        "meaning": "Chúc mừng bạn tìm được công việc mới, tối nay nhất định phải ăn mừng!"
+      }
+    },
+    {
+      "id": "w2_lh_22",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "天燈",
+      "simp": "天灯",
+      "pinyin": "tiāndēng",
+      "zhuyin": "ㄊㄧㄢ ㄉㄥ",
+      "meaning": "Đèn trời (Bình Khê)",
+      "example": {
+        "trad": "我們在天燈上寫下願望，看著它慢慢飛上天空。",
+        "simp": "我们在天灯上写下愿望，看着它慢慢飞上天空。",
+        "pinyin": "Wǒmen zài tiāndēng shàng xiěxià yuànwàng, kànzhe tā mànmàn fēishàng tiānkōng.",
+        "meaning": "Tụi mình viết điều ước lên đèn trời rồi nhìn nó từ từ bay lên bầu trời."
+      }
+    },
+    {
+      "id": "w2_lh_23",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "生日快樂",
+      "simp": "生日快乐",
+      "pinyin": "shēngrì kuàilè",
+      "zhuyin": "ㄕㄥ ㄖˋ ㄎㄨㄞˋ ㄌㄜˋ",
+      "meaning": "Chúc mừng sinh nhật",
+      "example": {
+        "trad": "祝你生日快樂，天天開心、學業進步！",
+        "simp": "祝你生日快乐，天天开心、学业进步！",
+        "pinyin": "Zhù nǐ shēngrì kuàilè, tiāntiān kāixīn, xuéyè jìnbù!",
+        "meaning": "Chúc bạn sinh nhật vui vẻ, ngày nào cũng hạnh phúc, học hành tiến bộ!"
+      }
+    },
+    {
+      "id": "w2_lh_24",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "新年快樂",
+      "simp": "新年快乐",
+      "pinyin": "xīnnián kuàilè",
+      "zhuyin": "ㄒㄧㄣ ㄋㄧㄢˊ ㄎㄨㄞˋ ㄌㄜˋ",
+      "meaning": "Chúc mừng năm mới",
+      "example": {
+        "trad": "大家新年快樂，身體健康、萬事如意！",
+        "simp": "大家新年快乐，身体健康、万事如意！",
+        "pinyin": "Dàjiā xīnnián kuàilè, shēntǐ jiànkāng, wànshì rúyì!",
+        "meaning": "Chúc mọi người năm mới vui vẻ, sức khỏe dồi dào, vạn sự như ý!"
+      }
+    },
+    {
+      "id": "w2_lh_25",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "送禮物",
+      "simp": "送礼物",
+      "pinyin": "sòng lǐwù",
+      "zhuyin": "ㄙㄨㄥˋ ㄌㄧˇ ㄨˋ",
+      "meaning": "Tặng quà",
+      "example": {
+        "trad": "這份驚喜禮物是大家一起買來送給你的。",
+        "simp": "这份惊喜礼物是大家一起买来送给你的。",
+        "pinyin": "Zhè fèn jīngxǐ lǐwù shì dàjiā yìqǐ mǎi lái sòng gěi nǐ de.",
+        "meaning": "Món quà bất ngờ này là mọi người cùng mua tặng bạn đấy."
+      }
+    },
+    {
+      "id": "w2_lh_26",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "放天燈",
+      "simp": "放天灯",
+      "pinyin": "fàng tiāndēng",
+      "zhuyin": "ㄈㄤˋ ㄊㄧㄢ ㄉㄥ",
+      "meaning": "Thả đèn trời",
+      "example": {
+        "trad": "下次去十分老街，我一定要體驗放天燈許願！",
+        "simp": "下次去十分老街，我一定要体验放天灯许愿！",
+        "pinyin": "Xià cì qù Shífēn Lǎojiē, wǒ yídìng yào tǐyàn fàng tiāndēng xǔyuàn!",
+        "meaning": "Lần tới đi phố cổ Thập Phần, mình nhất định phải trải nghiệm thả đèn trời ước nguyện!"
+      }
+    },
+    {
+      "id": "w2_lh_27",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "好久不見",
+      "simp": "好久不见",
+      "pinyin": "hǎojiǔ bújiàn",
+      "zhuyin": "ㄏㄠˇ ㄐㄧㄡˇ ㄅㄨˊ ㄐㄧㄢˋ",
+      "meaning": "Lâu quá không gặp",
+      "example": {
+        "trad": "好久不見！你最近在台北過得怎麼樣？",
+        "simp": "好久不见！你最近在台北过得怎么样？",
+        "pinyin": "Hǎojiǔ bújiàn! Nǐ zuìjìn zài Táiběi guò de zěnmeyàng?",
+        "meaning": "Lâu quá không gặp! Dạo này bạn sống ở Đài Bắc thế nào?"
+      }
+    },
+    {
+      "id": "w2_lh_28",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "太客氣了",
+      "simp": "太客气了",
+      "pinyin": "tài kèqi le",
+      "zhuyin": "ㄊㄞˋ ㄎㄜˋ ˙ㄑㄧ ˙ㄌㄜ",
+      "meaning": "Khách sáo quá rồi",
+      "example": {
+        "trad": "你來玩還帶這麼多點心，真是太客氣了！",
+        "simp": "你来玩还带这么多点心，真是太客气了！",
+        "pinyin": "Nǐ lái wán hái dài zhème duō diǎnxīn, zhēnshì tài kèqi le!",
+        "meaning": "Bạn tới chơi mà còn mang nhiều bánh kẹo thế này, khách sáo quá rồi!"
+      }
+    },
+    {
+      "id": "w2_lh_29",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "約時間",
+      "simp": "约时间",
+      "pinyin": "yuē shíjiān",
+      "zhuyin": "ㄩㄝ ㄕˊ ㄐㄧㄢ",
+      "meaning": "Hẹn thời gian",
+      "example": {
+        "trad": "我們改天約時間一起去逛月樓夜市吧。",
+        "simp": "我们改天约时间一起去逛月楼夜市吧。",
+        "pinyin": "Wǒmen gǎitiān yuē shíjiān yìqǐ qù guàng Yuèlóu Yèshì ba.",
+        "meaning": "Hôm nào tụi mình hẹn thời gian cùng đi dạo chợ đêm Nguyệt Lâu nhé."
+      }
+    },
+    {
+      "id": "w2_lh_30",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "參加聚會",
+      "simp": "参加聚会",
+      "pinyin": "cānjiā jùhuì",
+      "zhuyin": "ㄘㄢ ㄐㄧㄚ ㄐㄩˋ ㄏㄨㄟˋ",
+      "meaning": "Tham gia buổi tụ họp",
+      "example": {
+        "trad": "除了我以外，班上所有同學都來參加聚會了。",
+        "simp": "除了我以外，班上所有同学都来参加聚会了。",
+        "pinyin": "Chúle wǒ yǐwài, bānshàng suǒyǒu tóngxué dōu lái cānjiā jùhuì le.",
+        "meaning": "Ngoài mình ra, tất cả các bạn trong lớp đều đến dự buổi tụ họp."
+      }
+    },
+    {
+      "id": "w2_lh_31",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "保持聯絡",
+      "simp": "保持联络",
+      "pinyin": "bǎochí liánluò",
+      "zhuyin": "ㄅㄠˇ ㄔˊ ㄌㄧㄢˊ ㄌㄨㄛˋ",
+      "meaning": "Giữ liên lạc nhé",
+      "example": {
+        "trad": "回國以後別忘了我們，記得常保持聯絡喔！",
+        "simp": "回国以后别忘了我们，记得常保持联络喔！",
+        "pinyin": "Huíguó yǐhòu bié wàng le wǒmen, jìde cháng bǎochí liánluò ō!",
+        "meaning": "Về nước rồi đừng quên tụi mình, nhớ thường xuyên giữ liên lạc nhé!"
+      }
+    },
+    {
+      "id": "w2_lh_32",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "一起慶祝",
+      "simp": "一起庆祝",
+      "pinyin": "yìqǐ qìngzhù",
+      "zhuyin": "ㄧˋ ㄑㄧˇ ㄑㄧㄥˋ ㄓㄨˋ",
+      "meaning": "Cùng nhau ăn mừng",
+      "example": {
+        "trad": "中秋節全家人團圓一起慶祝，氣氛特別溫暖。",
+        "simp": "中秋节全家人团圆一起庆祝，气氛特别温暖。",
+        "pinyin": "Zhōngqiūjié quánjiārén tuányuán yìqǐ qìngzhù, qìfēn tèbié wēnnuǎn.",
+        "meaning": "Trung Thu cả nhà đoàn viên cùng ăn mừng, không khí ấm áp vô cùng."
+      }
+    },
+    {
+      "id": "w2_lh_33",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "除了",
+      "simp": "除了",
+      "pinyin": "chúle",
+      "zhuyin": "ㄔㄨˊ ˙ㄌㄜ",
+      "meaning": "Ngoài… ra (除了…以外)",
+      "options": [
+        "除了",
+        "雖然",
+        "如果",
+        "為了"
+      ],
+      "example": {
+        "trad": "除了賞月以外，我們還準備了烤肉和月餅。",
+        "simp": "除了赏月以外，我们还准备了烤肉和月饼。",
+        "pinyin": "Chúle shǎngyuè yǐwài, wǒmen hái zhǔnbèi le kǎoròu hé yuèbǐng.",
+        "meaning": "Ngoài ngắm trăng ra, tụi mình còn chuẩn bị thịt nướng và bánh trung thu."
+      }
+    },
+    {
+      "id": "w2_lh_34",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "以外",
+      "simp": "以外",
+      "pinyin": "yǐwài",
+      "zhuyin": "ㄧˇ ㄨㄞˋ",
+      "meaning": "Ra, ngoài ra (khóa đuôi 除了…以外)",
+      "options": [
+        "以外",
+        "以前",
+        "以後",
+        "裡面"
+      ],
+      "example": {
+        "trad": "除了中文以外，他還會說一點台語。",
+        "simp": "除了中文以外，他还会说一点台语。",
+        "pinyin": "Chúle Zhōngwén yǐwài, tā hái huì shuō yìdiǎn Táiyǔ.",
+        "meaning": "Ngoài tiếng Trung ra, anh ấy còn biết nói một chút tiếng Đài."
+      }
+    },
+    {
+      "id": "w2_lh_35",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "幫",
+      "simp": "帮",
+      "pinyin": "bāng",
+      "zhuyin": "ㄅㄤ",
+      "meaning": "Giúp ai làm gì (幫 + Ai + V)",
+      "options": [
+        "幫",
+        "把",
+        "被",
+        "比"
+      ],
+      "example": {
+        "trad": "可以幫我拍一張放天燈的照片嗎？",
+        "simp": "可以帮我拍一张放天灯的照片吗？",
+        "pinyin": "Kěyǐ bāng wǒ pāi yì zhāng fàng tiāndēng de zhàopiàn ma?",
+        "meaning": "Có thể giúp mình chụp một tấm ảnh thả đèn trời được không?"
+      }
+    },
+    {
+      "id": "w2_lh_36",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "為了",
+      "simp": "为了",
+      "pinyin": "wèile",
+      "zhuyin": "ㄨㄟˋ ˙ㄌㄜ",
+      "meaning": "Để, vì mục đích…",
+      "options": [
+        "為了",
+        "除了",
+        "雖然",
+        "原來"
+      ],
+      "example": {
+        "trad": "為了慶祝她的生日，我們秘密準備了一場派對。",
+        "simp": "为了庆祝她的生日，我们秘密准备了一场派对。",
+        "pinyin": "Wèile qìngzhù tā de shēngrì, wǒmen mìmì zhǔnbèi le yì chǎng pàiduì.",
+        "meaning": "Để chúc mừng sinh nhật cô ấy, tụi mình đã bí mật chuẩn bị một bữa tiệc."
+      }
+    },
+    {
+      "id": "w2_lh_37",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "跟",
+      "simp": "跟",
+      "pinyin": "gēn",
+      "zhuyin": "ㄍㄣ",
+      "meaning": "Cùng với ai (跟 + Ai + V)",
+      "options": [
+        "跟",
+        "離",
+        "往",
+        "向"
+      ],
+      "example": {
+        "trad": "今晚我要跟朋友去逛夜市看燈籠。",
+        "simp": "今晚我要跟朋友去逛夜市看灯笼。",
+        "pinyin": "Jīnwǎn wǒ yào gēn péngyou qù guàng yèshì kàn dēnglong.",
+        "meaning": "Tối nay mình sẽ đi dạo chợ đêm ngắm đèn lồng cùng bạn bè."
+      }
+    },
+    {
+      "id": "w2_lh_38",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "向",
+      "simp": "向",
+      "pinyin": "xiàng",
+      "zhuyin": "ㄒㄧㄤˋ",
+      "meaning": "Hướng về, đối với ai (向 + Ai + V)",
+      "options": [
+        "向",
+        "把",
+        "比",
+        "被"
+      ],
+      "example": {
+        "trad": "過年見到長輩要記得向他們拜年喔！",
+        "simp": "过年见到长辈要记得向他们拜年喔！",
+        "pinyin": "Guònián jiàndào zhǎngbèi yào jìde xiàng tāmen bàinián ō!",
+        "meaning": "Ngày Tết gặp người lớn tuổi nhớ chúc Tết họ nhé!"
+      }
+    },
+    {
+      "id": "w2_lh_39",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "其實",
+      "simp": "其实",
+      "pinyin": "qíshí",
+      "zhuyin": "ㄑㄧˊ ㄕˊ",
+      "meaning": "Thực ra thì…",
+      "options": [
+        "其實",
+        "原來",
+        "千萬",
+        "必須"
+      ],
+      "example": {
+        "trad": "看起來很難，其實只要多練習就能學會！",
+        "simp": "看起来很难，其实只要多练习就能学会！",
+        "pinyin": "Kàn qǐlái hěn nán, qíshí zhǐyào duō liànxí jiù néng xuéhuì!",
+        "meaning": "Nhìn thì có vẻ khó, thực ra chỉ cần luyện nhiều là học được ngay!"
+      }
+    },
+    {
+      "id": "w2_lh_40",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "原來",
+      "simp": "原来",
+      "pinyin": "yuánlái",
+      "zhuyin": "ㄩㄢˊ ㄌㄞˊ",
+      "meaning": "Hóa ra là… (vỡ lẽ)",
+      "options": [
+        "原來",
+        "其實",
+        "應該",
+        "剛才"
+      ],
+      "example": {
+        "trad": "原來這盒月餅是你親手做的，太厲害了！",
+        "simp": "原来这盒月饼是你亲手做的，太厉害了！",
+        "pinyin": "Yuánlái zhè hé yuèbǐng shì nǐ qīnshǒu zuò de, tài lìhai le!",
+        "meaning": "Hóa ra hộp bánh trung thu này do tự tay bạn làm, quá đỉnh luôn!"
+      }
+    }
+  ]
+}

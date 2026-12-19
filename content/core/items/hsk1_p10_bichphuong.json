@@ -1,0 +1,540 @@
+{
+  "fileId": "hsk1_p10_bichphuong",
+  "topic": "w1_bichphuong",
+  "examTag": "HSK1",
+  "items": [
+    {
+      "id": "w_hsk1_da",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "大",
+      "simp": "大",
+      "pinyin": "dà",
+      "zhuyin": "ㄉㄚˋ",
+      "meaning": "To / Lớn",
+      "hint": "Người dang rộng hai tay hai chân",
+      "example": {
+        "trad": "大家",
+        "simp": "大家",
+        "pinyin": "dàjiā",
+        "meaning": "Mọi người"
+      }
+    },
+    {
+      "id": "w_hsk1_xiao",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "小",
+      "simp": "小",
+      "pinyin": "xiǎo",
+      "zhuyin": "ㄒㄧㄠˇ",
+      "meaning": "Nhỏ / Bé",
+      "hint": "Hạt nhỏ tách thành ba chấm",
+      "example": {
+        "trad": "小貓",
+        "simp": "小猫",
+        "pinyin": "xiǎo māo",
+        "meaning": "Mèo con"
+      }
+    },
+    {
+      "id": "w_hsk1_xin",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "新",
+      "simp": "新",
+      "pinyin": "xīn",
+      "zhuyin": "ㄒㄧㄣ",
+      "meaning": "Mới",
+      "example": {
+        "trad": "我買了一件新衣服",
+        "simp": "我买了一件新衣服",
+        "pinyin": "wǒ mǎi le yí jiàn xīn yīfú",
+        "meaning": "Tôi vừa mua một chiếc áo mới"
+      }
+    },
+    {
+      "id": "w_hsk1_jiu_old",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "舊",
+      "simp": "旧",
+      "pinyin": "jiù",
+      "zhuyin": "ㄐㄧㄡˋ",
+      "meaning": "Cũ",
+      "example": {
+        "trad": "這本舊書很珍貴",
+        "simp": "这本旧书很珍贵",
+        "pinyin": "zhè běn jiù shū hěn zhēnguì",
+        "meaning": "Quyển sách cũ này rất quý giá"
+      }
+    },
+    {
+      "id": "w_hsk1_gao",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "高",
+      "simp": "高",
+      "pinyin": "gāo",
+      "zhuyin": "ㄍㄠ",
+      "meaning": "Cao",
+      "example": {
+        "trad": "這座山非常高",
+        "simp": "这座山非常高",
+        "pinyin": "zhè zuò shān fēicháng gāo",
+        "meaning": "Ngọn núi này vô cùng cao"
+      }
+    },
+    {
+      "id": "w_hsk1_ai_short",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "矮",
+      "simp": "矮",
+      "pinyin": "ǎi",
+      "zhuyin": "ㄞˇ",
+      "meaning": "Thấp / Lùn",
+      "example": {
+        "trad": "弟弟比哥哥矮一點",
+        "simp": "弟弟比哥哥矮一点",
+        "pinyin": "dìdi bǐ gēge ǎi yìdiǎn",
+        "meaning": "Em trai thấp hơn anh trai một chút"
+      }
+    },
+    {
+      "id": "w_hsk1_chang",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "長",
+      "simp": "长",
+      "pinyin": "cháng",
+      "zhuyin": "ㄔㄤˊ",
+      "meaning": "Dài",
+      "example": {
+        "trad": "這條路很長",
+        "simp": "这条路很长",
+        "pinyin": "zhè tiáo lù hěn cháng",
+        "meaning": "Con đường này rất dài"
+      }
+    },
+    {
+      "id": "w_hsk1_duan",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "短",
+      "simp": "短",
+      "pinyin": "duǎn",
+      "zhuyin": "ㄉㄨㄢˇ",
+      "meaning": "Ngắn",
+      "example": {
+        "trad": "休息的時間太短了",
+        "simp": "休息的时间太短了",
+        "pinyin": "xiūxí de shíjiān tài duǎn le",
+        "meaning": "Thời gian nghỉ ngơi ngắn quá"
+      }
+    },
+    {
+      "id": "w_hsk1_kuai_fast",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "快",
+      "simp": "快",
+      "pinyin": "kuài",
+      "zhuyin": "ㄎㄨㄞˋ",
+      "meaning": "Nhanh",
+      "example": {
+        "trad": "高鐵開得非常快",
+        "simp": "高铁开得非常快",
+        "pinyin": "gāotiě kāi de fēicháng kuài",
+        "meaning": "Tàu cao tốc chạy vô cùng nhanh"
+      }
+    },
+    {
+      "id": "w_hsk1_man",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "慢",
+      "simp": "慢",
+      "pinyin": "màn",
+      "zhuyin": "ㄇㄢˋ",
+      "meaning": "Chậm",
+      "example": {
+        "trad": "請說慢一點，謝謝",
+        "simp": "请说慢一点，谢谢",
+        "pinyin": "qǐng shuō màn yìdiǎn, xièxie",
+        "meaning": "Xin hãy nói chậm một chút, cảm ơn"
+      }
+    },
+    {
+      "id": "w_hsk1_yuan",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "遠",
+      "simp": "远",
+      "pinyin": "yuǎn",
+      "zhuyin": "ㄩㄢˇ",
+      "meaning": "Xa",
+      "example": {
+        "trad": "我家離機場很遠",
+        "simp": "我家离机场很远",
+        "pinyin": "wǒ jiā lí jīchǎng hěn yuǎn",
+        "meaning": "Nhà tôi cách sân bay rất xa"
+      }
+    },
+    {
+      "id": "w_hsk1_jin_near",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "近",
+      "simp": "近",
+      "pinyin": "jìn",
+      "zhuyin": "ㄐㄧㄣˋ",
+      "meaning": "Gần",
+      "example": {
+        "trad": "超市離我家很近",
+        "simp": "超市离我家很近",
+        "pinyin": "chāoshì lí wǒ jiā hěn jìn",
+        "meaning": "Siêu thị ở rất gần nhà tôi"
+      }
+    },
+    {
+      "id": "w_hsk1_nan_hard",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "難",
+      "simp": "难",
+      "pinyin": "nán",
+      "zhuyin": "ㄋㄢˊ",
+      "meaning": "Khó",
+      "example": {
+        "trad": "這個漢字不難寫",
+        "simp": "这个汉字不难写",
+        "pinyin": "zhège Hànzì bù nán xiě",
+        "meaning": "Chữ Hán này không khó viết"
+      }
+    },
+    {
+      "id": "w_hsk1_rongyi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "容易",
+      "simp": "容易",
+      "pinyin": "róngyì",
+      "zhuyin": "ㄖㄨㄥˊ ㄧˋ",
+      "meaning": "Dễ dàng",
+      "example": {
+        "trad": "這道題很容易",
+        "simp": "这道题很容易",
+        "pinyin": "zhè dào tí hěn róngyì",
+        "meaning": "Câu này rất dễ"
+      }
+    },
+    {
+      "id": "w_hsk1_dui",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "對",
+      "simp": "对",
+      "pinyin": "duì",
+      "zhuyin": "ㄉㄨㄟˋ",
+      "meaning": "Đúng / Đối với",
+      "example": {
+        "trad": "你答對了，真棒！",
+        "simp": "你答对了，真棒！",
+        "pinyin": "nǐ dá duì le, zhēn bàng!",
+        "meaning": "Bạn trả lời đúng rồi, giỏi quá!"
+      }
+    },
+    {
+      "id": "w_hsk1_cuo",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "錯",
+      "simp": "错",
+      "pinyin": "cuò",
+      "zhuyin": "ㄘㄨㄛˋ",
+      "meaning": "Sai",
+      "example": {
+        "trad": "寫錯一個字沒關係",
+        "simp": "写错一个字没关系",
+        "pinyin": "xiě cuò yígè zì méi guānxi",
+        "meaning": "Viết sai một chữ không sao đâu"
+      }
+    },
+    {
+      "id": "w_hsk1_bai_white",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "白",
+      "simp": "白",
+      "pinyin": "bái",
+      "zhuyin": "ㄅㄞˊ",
+      "meaning": "Màu trắng",
+      "example": {
+        "trad": "我喜歡白色的貓",
+        "simp": "我喜欢白色的猫",
+        "pinyin": "wǒ xǐhuān báisè de māo",
+        "meaning": "Tôi thích mèo màu trắng"
+      }
+    },
+    {
+      "id": "w_hsk1_hei",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "黑",
+      "simp": "黑",
+      "pinyin": "hēi",
+      "zhuyin": "ㄏㄟ",
+      "meaning": "Màu đen",
+      "example": {
+        "trad": "他穿一件黑衣服",
+        "simp": "他穿一件黑衣服",
+        "pinyin": "tā chuān yí jiàn hēi yīfú",
+        "meaning": "Anh ấy mặc một chiếc áo đen"
+      }
+    },
+    {
+      "id": "w_hsk1_hong",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "紅",
+      "simp": "红",
+      "pinyin": "hóng",
+      "zhuyin": "ㄏㄨㄥˊ",
+      "meaning": "Màu đỏ",
+      "example": {
+        "trad": "這顆蘋果紅紅的",
+        "simp": "这颗苹果红红的",
+        "pinyin": "zhè kē píngguǒ hónghóng de",
+        "meaning": "Quả táo này đỏ au"
+      }
+    },
+    {
+      "id": "w_hsk1_lan",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "藍",
+      "simp": "蓝",
+      "pinyin": "lán",
+      "zhuyin": "ㄌㄢˊ",
+      "meaning": "Màu xanh lam",
+      "example": {
+        "trad": "今天的天空好藍",
+        "simp": "今天的天空好蓝",
+        "pinyin": "jīntiān de tiānkōng hǎo lán",
+        "meaning": "Bầu trời hôm nay xanh quá"
+      }
+    },
+    {
+      "id": "w_hsk1_huang",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "黃",
+      "simp": "黄",
+      "pinyin": "huáng",
+      "zhuyin": "ㄏㄨㄤˊ",
+      "meaning": "Màu vàng",
+      "example": {
+        "trad": "秋天樹葉變黃了",
+        "simp": "秋天树叶变黄了",
+        "pinyin": "qiūtiān shùyè biàn huáng le",
+        "meaning": "Mùa thu lá cây ngả vàng rồi"
+      }
+    },
+    {
+      "id": "w_hsk1_ming",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "明",
+      "simp": "明",
+      "pinyin": "míng",
+      "zhuyin": "ㄇㄧㄥˊ",
+      "meaning": "Sáng sủa",
+      "hint": "Mặt trời (日) + Mặt trăng (月) cùng sáng",
+      "example": {
+        "trad": "明天",
+        "simp": "明天",
+        "pinyin": "míngtiān",
+        "meaning": "Ngày mai"
+      }
+    },
+    {
+      "id": "w_hsk1_xiu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "休",
+      "simp": "休",
+      "pinyin": "xiū",
+      "zhuyin": "ㄒㄧㄡ",
+      "meaning": "Nghỉ ngơi",
+      "hint": "Người (亻) tựa vào gốc cây (木) nghỉ mát",
+      "example": {
+        "trad": "休息",
+        "simp": "休息",
+        "pinyin": "xiūxí",
+        "meaning": "Nghỉ ngơi"
+      }
+    },
+    {
+      "id": "w_hsk1_xue",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "學",
+      "simp": "学",
+      "pinyin": "xué",
+      "zhuyin": "ㄒㄩㄝˊ",
+      "meaning": "Học",
+      "hint": "Đứa trẻ (子) ngồi dưới mái nhà (冖) tập viết chữ",
+      "example": {
+        "trad": "學習中文",
+        "simp": "学习中文",
+        "pinyin": "xuéxí Zhōngwén",
+        "meaning": "Học tiếng Trung"
+      }
+    },
+    {
+      "id": "w_hsk1_yu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "魚",
+      "simp": "鱼",
+      "pinyin": "yú",
+      "zhuyin": "ㄩˊ",
+      "meaning": "Con cá",
+      "hint": "Tượng hình đầu cá, thân vảy (田) và bốn chấm đuôi cá",
+      "example": {
+        "trad": "吃魚",
+        "simp": "吃鱼",
+        "pinyin": "chī yú",
+        "meaning": "Ăn cá"
+      }
+    },
+    {
+      "id": "w_hsk1_yun",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "雲",
+      "simp": "云",
+      "pinyin": "yún",
+      "zhuyin": "ㄩㄣˊ",
+      "meaning": "Đám mây",
+      "hint": "Bộ Vũ (雨 - mưa) ở trên cuộn hơi nước (云) tạo thành mây",
+      "example": {
+        "trad": "白雲",
+        "simp": "白云",
+        "pinyin": "báiyún",
+        "meaning": "Mây trắng"
+      }
+    },
+    {
+      "id": "w_hsk1_dian",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "電",
+      "simp": "电",
+      "pinyin": "diàn",
+      "zhuyin": "ㄉㄧㄢˋ",
+      "meaning": "Điện / Tia chớp",
+      "hint": "Tia sét giáng xuống từ đám mây mưa (雨)",
+      "example": {
+        "trad": "電話",
+        "simp": "电话",
+        "pinyin": "diànhuà",
+        "meaning": "Điện thoại"
+      }
+    },
+    {
+      "id": "w_hsk1_guo",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "國",
+      "simp": "国",
+      "pinyin": "guó",
+      "zhuyin": "ㄍㄨㄛˊ",
+      "meaning": "Đất nước",
+      "hint": "Khung biên giới (囗) bao bọc lấy lãnh thổ / ngọc ấn (玉)",
+      "example": {
+        "trad": "中國",
+        "simp": "中国",
+        "pinyin": "Zhōngguó",
+        "meaning": "Trung Quốc"
+      }
+    }
+  ]
+}

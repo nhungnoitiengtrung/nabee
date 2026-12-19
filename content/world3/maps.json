@@ -1,0 +1,378 @@
+{
+  "title": "📜 Bản Đồ Sơn Hà Họa Quyển (HSK 3 / B1)",
+  "defaultMapId": "w3_quyenthu",
+  "maps": {
+    "w3_quyenthu": {
+      "name": "📜 Quyển Thủ Đình (卷首亭)",
+      "subtitle": "Giới thiệu bản thân • Chuyện đã qua • 以前 · 後來 · 了 (HSK 3 / B1)",
+      "bg": "content/world3/assets/maps/w3_quyenthu.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 18,
+        "maxX": 82,
+        "minY": 80,
+        "maxY": 91
+      },
+      "topicWeights": {
+        "w3_quyenthu": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w3_giangnam",
+          "label": "🚣 Sang Giang Nam Thủy Hương →",
+          "x": 88,
+          "y": 82,
+          "requiresFlag": "w3_lh_1",
+          "lockedMessage": "🎨 Quyển Thủ Đình còn phai mực! Hãy đạt 70% từ vựng (28/40 từ đạt 3 sao+) và hoàn thành Kể Lại để mở đường sang Giang Nam Thủy Hương nhé!"
+        }
+      ],
+      "lighthouse": {
+        "index": 1,
+        "masteryPct": 70,
+        "chapterId": "w3_ch36",
+        "challengeNpcId": "w3_tuhakhach"
+      },
+      "eventTags": [
+        "ink_scroll"
+      ]
+    },
+    "w3_giangnam": {
+      "name": "🚣 Giang Nam Thủy Hương (江南水鄉)",
+      "subtitle": "Đi thuyền • Tả nơi chốn • Phương vị từ & câu chữ 把 (HSK 3 / B1)",
+      "bg": "content/world3/assets/maps/w3_giangnam.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w3_giangnam": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w3_quyenthu",
+          "label": "← 📜 Về Quyển Thủ Đình",
+          "x": 12,
+          "y": 82
+        },
+        {
+          "targetMap": "w3_dichtram",
+          "label": "📮 Sang Dịch Trạm Cổ Đạo →",
+          "x": 88,
+          "y": 82,
+          "requiresFlag": "w3_lh_2",
+          "lockedMessage": "🎨 Giang Nam Thủy Hương còn phai mực! Hãy đạt 70% từ vựng (28/40 từ đạt 3 sao+) và hoàn thành Kể Lại để lần theo lá thư sang Dịch Trạm Cổ Đạo nhé!"
+        }
+      ],
+      "lighthouse": {
+        "index": 2,
+        "masteryPct": 70,
+        "chapterId": "w3_ch37",
+        "challengeNpcId": "w3_thuyennuong"
+      },
+      "eventTags": [
+        "ink_scroll"
+      ]
+    },
+    "w3_dichtram": {
+      "name": "📮 Dịch Trạm Cổ Đạo (驛站)",
+      "subtitle": "Gửi thư • Bưu kiện & Kế hoạch • Câu chữ 被 · 給 (HSK 3 / B1)",
+      "bg": "content/world3/assets/maps/w3_dichtram.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w3_dichtram": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w3_giangnam",
+          "label": "← 🚣 Về Giang Nam Thủy Hương",
+          "x": 12,
+          "y": 82
+        },
+        {
+          "targetMap": "w3_bianhdai",
+          "label": "🎭 Sang Bì Ảnh Hí Đài →",
+          "x": 88,
+          "y": 82
+        }
+      ],
+      "lighthouse": {
+        "index": 3,
+        "masteryPct": 70,
+        "chapterId": "w3_ch38",
+        "challengeNpcId": "w3_dichthua"
+      },
+      "eventTags": [
+        "ink_scroll"
+      ]
+    },
+    "w3_bianhdai": {
+      "name": "🎭 Bì Ảnh Hí Đài (皮影戲台)",
+      "subtitle": "Rối bóng • Ánh đèn & Nhạc nền • 的時候 · 一…就… (HSK 3 / B1)",
+      "bg": "content/world3/assets/maps/w3_bianhdai.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w3_bianhdai": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w3_dichtram",
+          "label": "← 📮 Về Dịch Trạm Cổ Đạo",
+          "x": 12,
+          "y": 82
+        },
+        {
+          "targetMap": "w3_trason",
+          "label": "🍃 Sang Trà Sơn Thê Điền →",
+          "x": 88,
+          "y": 82
+        }
+      ],
+      "lighthouse": {
+        "index": 4,
+        "masteryPct": 70,
+        "chapterId": "w3_ch40",
+        "challengeNpcId": "w3_nghenhan_ba"
+      },
+      "eventTags": [
+        "ink_scroll"
+      ]
+    },
+    "w3_trason": {
+      "name": "🍃 Trà Sơn Thê Điền (茶山梯田)",
+      "subtitle": "Hái trà • Sao trà & Trà đạo • 先…然後…最後 (HSK 3 / B1)",
+      "bg": "content/world3/assets/maps/w3_trason.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w3_trason": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w3_bianhdai",
+          "label": "← 🎭 Về Bì Ảnh Hí Đài",
+          "x": 12,
+          "y": 82
+        },
+        {
+          "targetMap": "w3_tilothi",
+          "label": "🧵 Sang Ti Lộ Thị Tập →",
+          "x": 88,
+          "y": 82
+        }
+      ],
+      "lighthouse": {
+        "index": 5,
+        "masteryPct": 70,
+        "chapterId": "w3_ch41",
+        "challengeNpcId": "w3_nongtra_bac"
+      },
+      "eventTags": [
+        "ink_scroll"
+      ]
+    },
+    "w3_tilothi": {
+      "name": "🧵 Ti Lộ Thị Tập (絲路市集)",
+      "subtitle": "Chợ tơ lụa • Gốm sứ & Giao thương • 越來越 · 跟…一樣 (HSK 3 / B1)",
+      "bg": "content/world3/assets/maps/w3_tilothi.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w3_tilothi": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w3_trason",
+          "label": "← 🍃 Về Trà Sơn Thê Điền",
+          "x": 12,
+          "y": 82
+        },
+        {
+          "targetMap": "w3_thuvien",
+          "label": "📚 Sang Thư Viện Dạ Độc →",
+          "x": 88,
+          "y": 82
+        }
+      ],
+      "lighthouse": {
+        "index": 6,
+        "masteryPct": 70,
+        "chapterId": "w3_ch42",
+        "challengeNpcId": "w3_chutiem_lua"
+      },
+      "eventTags": [
+        "ink_scroll"
+      ]
+    },
+    "w3_thuvien": {
+      "name": "📚 Thư Viện Dạ Độc (書院夜讀)",
+      "subtitle": "Sách cổ • Đêm đọc sách & Nghiên cứu • 打算 · 為了 (HSK 3 / B1)",
+      "bg": "content/world3/assets/maps/w3_thuvien.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w3_thuvien": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w3_tilothi",
+          "label": "← 🧵 Về Ti Lộ Thị Tập",
+          "x": 12,
+          "y": 82
+        },
+        {
+          "targetMap": "w3_tieucuc",
+          "label": "🚩 Sang Tiêu Cục Sơn Đạo →",
+          "x": 88,
+          "y": 82
+        }
+      ],
+      "lighthouse": {
+        "index": 7,
+        "masteryPct": 70,
+        "chapterId": "w3_ch43",
+        "challengeNpcId": "w3_son_truong"
+      },
+      "eventTags": [
+        "ink_scroll"
+      ]
+    },
+    "w3_tieucuc": {
+      "name": "🚩 Tiêu Cục Sơn Đạo (鏢局山道)",
+      "subtitle": "Hộ tống • Vượt đèo & Boss 2 • 結果 · 只好 (HSK 3 / B1)",
+      "bg": "content/world3/assets/maps/w3_tieucuc.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w3_tieucuc": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w3_thuvien",
+          "label": "← 📚 Về Thư Viện Dạ Độc",
+          "x": 12,
+          "y": 82
+        },
+        {
+          "targetMap": "w3_danghoi",
+          "label": "🏮 Sang Đăng Hội Cổ Thành →",
+          "x": 88,
+          "y": 82
+        }
+      ],
+      "lighthouse": {
+        "index": 8,
+        "masteryPct": 70,
+        "chapterId": "w3_ch44",
+        "challengeNpcId": "w3_tieudau_tc"
+      },
+      "eventTags": [
+        "ink_scroll"
+      ]
+    },
+    "w3_danghoi": {
+      "name": "🏮 Đăng Hội Cổ Thành (燈會古城)",
+      "subtitle": "Hoa đăng • Đố đèn cổ thành • 除了…以外 · 不但…而且 (HSK 3 / B1)",
+      "bg": "content/world3/assets/maps/w3_danghoi.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w3_danghoi": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w3_tieucuc",
+          "label": "← 🚩 Về Tiêu Cục Sơn Đạo",
+          "x": 12,
+          "y": 82
+        },
+        {
+          "targetMap": "w3_quyenvi",
+          "label": "🏯 Lên Quyển Vĩ Các →",
+          "x": 88,
+          "y": 82
+        }
+      ],
+      "lighthouse": {
+        "index": 9,
+        "masteryPct": 70,
+        "chapterId": "w3_ch45",
+        "challengeNpcId": "w3_nghenhan_den"
+      },
+      "eventTags": [
+        "ink_scroll"
+      ]
+    },
+    "w3_quyenvi": {
+      "name": "🏯 Quyển Vĩ Các (卷尾閣)",
+      "subtitle": "Chặng Kết • Lạc Khoản & Boss 3 Đại Khảo Quyển Vĩ (HSK 3 / B1)",
+      "bg": "content/world3/assets/maps/w3_quyenvi.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w3_quyenvi": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w3_danghoi",
+          "label": "← 🏮 Về Đăng Hội Cổ Thành",
+          "x": 12,
+          "y": 82
+        }
+      ],
+      "lighthouse": {
+        "index": 10,
+        "masteryPct": 70,
+        "chapterId": "w3_ch46",
+        "challengeNpcId": "w3_cacchu_qv"
+      },
+      "eventTags": [
+        "ink_scroll"
+      ]
+    }
+  }
+}

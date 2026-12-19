@@ -1,0 +1,912 @@
+{
+  "fileId": "w2_muasam",
+  "topic": "w2_muasam",
+  "examTag": "HSK2",
+  "items": [
+    {
+      "id": "w2_ms_shuaka",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "刷卡",
+      "simp": "刷卡",
+      "pinyin": "shuākǎ",
+      "zhuyin": "ㄕㄨㄚ ㄎㄚˇ",
+      "meaning": "Quẹt thẻ (thanh toán)",
+      "hint": "刷 (quẹt) + 卡 (thẻ) — cực thông dụng khi mua sắm.",
+      "example": {
+        "trad": "請問這家店可以刷卡嗎？",
+        "simp": "请问这家店可以刷卡吗？",
+        "pinyin": "Qǐngwèn zhè jiā diàn kěyǐ shuākǎ ma?",
+        "meaning": "Xin hỏi tiệm này có quẹt thẻ được không?"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_xianjin",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "現金",
+      "simp": "现金",
+      "pinyin": "xiànjīn",
+      "zhuyin": "ㄒㄧㄢˋ ㄐㄧㄣ",
+      "meaning": "Tiền mặt",
+      "hint": "Trái nghĩa thực tế với 刷卡 (quẹt thẻ).",
+      "example": {
+        "trad": "不好意思，夜市只能付現金。",
+        "simp": "不好意思，夜市只能付现金。",
+        "pinyin": "Bùhǎoyìsi, yèshì zhǐ néng fù xiànjīn.",
+        "meaning": "Xin lỗi, chợ đêm chỉ thanh toán bằng tiền mặt thôi."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_dazhe",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "打折",
+      "simp": "打折",
+      "pinyin": "dǎzhé",
+      "zhuyin": "ㄉㄚˇ ㄓㄜˊ",
+      "meaning": "Giảm giá, chiết khấu",
+      "hint": "Chú ý: 打八折 nghĩa là trả 80% (giảm 20%!).",
+      "example": {
+        "trad": "週末的時候，商街很多衣服都在打折。",
+        "simp": "周末的时候，商街很多衣服都在打折。",
+        "pinyin": "Zhōumò de shíhou, shāngjiē hěn duō yīfu dōu zài dǎzhé.",
+        "meaning": "Cuối tuần nhiều quần áo ở phố thương mại đều đang giảm giá."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_chicun",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "尺寸",
+      "simp": "尺寸",
+      "pinyin": "chǐcùn",
+      "zhuyin": "ㄔˇ ㄘㄨㄣˋ",
+      "meaning": "Kích cỡ, size",
+      "hint": "Dùng khi hỏi size áo quần hoặc giày dép.",
+      "example": {
+        "trad": "請問這雙鞋子有大一點的尺寸嗎？",
+        "simp": "请问这双鞋子有大一点的尺寸吗？",
+        "pinyin": "Qǐngwèn zhè shuāng xiézi yǒu dà yìdiǎn de chǐcùn ma?",
+        "meaning": "Xin hỏi đôi giày này có size lớn hơn một chút không?"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_yanse",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "顏色",
+      "simp": "颜色",
+      "pinyin": "yánsè",
+      "zhuyin": "ㄧㄢˊ ㄙㄜˋ",
+      "meaning": "Màu sắc",
+      "hint": "Từ HSK 2 kinh điển khi chọn quần áo & đồ dùng.",
+      "example": {
+        "trad": "這個顏色很適合你，穿起來真好看！",
+        "simp": "这个颜色很适合你，穿起来真好看！",
+        "pinyin": "Zhège yánsè hěn shìhé nǐ, chuān qǐlái zhēn hǎokàn!",
+        "meaning": "Màu này rất hợp với bạn, mặc lên đẹp thật đấy!"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_yangzi",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "樣子",
+      "simp": "样子",
+      "pinyin": "yàngzi",
+      "zhuyin": "ㄧㄤˋ ˙ㄗ",
+      "meaning": "Kiểu dáng, vẻ ngoài",
+      "hint": "Dùng để khen kiểu dáng đồ vật hoặc dáng vẻ.",
+      "example": {
+        "trad": "這條裙子的樣子非常特別。",
+        "simp": "这条裙子的样子非常特别。",
+        "pinyin": "Zhè tiáo qúnzi de yàngzi fēicháng tèbié.",
+        "meaning": "Kiểu dáng của chiếc váy này vô cùng đặc biệt."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_heshi",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "合適",
+      "simp": "合适",
+      "pinyin": "héshì",
+      "zhuyin": "ㄏㄜˊ ㄕˋ",
+      "meaning": "Phù hợp, vừa vặn",
+      "hint": "Dùng cho cả size quần áo lẫn giá cả, thời gian.",
+      "example": {
+        "trad": "這件外套大小很合適，我就買這件。",
+        "simp": "这件外套大小很合适，我就买这件。",
+        "pinyin": "Zhè jiàn wàitào dàxiǎo hěn héshì, wǒ jiù mǎi zhè jiàn.",
+        "meaning": "Áo khoác này kích cỡ rất vừa vặn, tôi mua chiếc này luôn."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_shichuan",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "試穿",
+      "simp": "试穿",
+      "pinyin": "shìchuān",
+      "zhuyin": "ㄕˋ ㄔㄨㄢ",
+      "meaning": "Mặc thử (quần áo, giày)",
+      "hint": "試 (thử) + 穿 (mặc).",
+      "example": {
+        "trad": "請問這件毛衣可以試穿嗎？",
+        "simp": "请问这件毛衣可以试穿吗？",
+        "pinyin": "Qǐngwèn zhè jiàn máoyī kěyǐ shìchuān ma?",
+        "meaning": "Xin hỏi chiếc áo len này có thể mặc thử không?"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_tuihuo",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "退貨",
+      "simp": "退货",
+      "pinyin": "tuìhuò",
+      "zhuyin": "ㄊㄨㄟˋ ㄏㄨㄛˋ",
+      "meaning": "Trả hàng (hoàn tiền)",
+      "hint": "退 (trả lại) + 貨 (hàng hóa).",
+      "example": {
+        "trad": "七天以內帶收據都可以退貨。",
+        "simp": "七天以内带收据都可以退货。",
+        "pinyin": "Qī tiān yǐnèi dài shōujù dōu kěyǐ tuìhuò.",
+        "meaning": "Trong vòng 7 ngày mang theo hóa đơn đều có thể trả hàng."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_huanhuo",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "換貨",
+      "simp": "换货",
+      "pinyin": "huànhuò",
+      "zhuyin": "ㄏㄨㄢˋ ㄏㄨㄛˋ",
+      "meaning": "Đổi hàng (đổi size/màu)",
+      "hint": "換 (đổi) + 貨 (hàng hóa).",
+      "example": {
+        "trad": "如果尺寸太小，明天可以拿來換貨。",
+        "simp": "如果尺寸太小，明天可以拿来换货。",
+        "pinyin": "Rúguǒ chǐcùn tài xiǎo, míngtiān kěyǐ nálái huànhuò.",
+        "meaning": "Nếu size quá nhỏ, ngày mai có thể mang tới đổi hàng."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_shouju",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "收據",
+      "simp": "收据",
+      "pinyin": "shōujù",
+      "zhuyin": "ㄕㄡ ㄐㄩˋ",
+      "meaning": "Hóa đơn, biên lai",
+      "hint": "Giữ lại 收據 để đổi trả hàng nếu cần.",
+      "example": {
+        "trad": "結帳以後別忘了拿收據。",
+        "simp": "结账以后别忘了拿收据。",
+        "pinyin": "Jiézhàng yǐhòu bié wàng le ná shōujù.",
+        "meaning": "Thanh toán xong đừng quên lấy hóa đơn nhé."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_tejia",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "特價",
+      "simp": "特价",
+      "pinyin": "tèjià",
+      "zhuyin": "ㄊㄜˋ ㄐㄧㄚˋ",
+      "meaning": "Giá ưu đãi đặc biệt",
+      "hint": "特 (đặc biệt) + 價 (giá).",
+      "example": {
+        "trad": "今天這幾件外套都在特價！",
+        "simp": "今天这几件外套都在特价！",
+        "pinyin": "Jīntiān zhè jǐ jiàn wàitào dōu zài tèjià!",
+        "meaning": "Hôm nay mấy chiếc áo khoác này đều đang có giá ưu đãi!"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_daizi",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "袋子",
+      "simp": "袋子",
+      "pinyin": "dàizi",
+      "zhuyin": "ㄉㄞˋ ˙ㄗ",
+      "meaning": "Túi, bịch đựng đồ",
+      "hint": "Ở Đài Loan đi siêu thị hay được hỏi: 需要袋子嗎？",
+      "example": {
+        "trad": "請問您需要袋子嗎？一個兩塊錢。",
+        "simp": "请问您需要袋子吗？一个两块钱。",
+        "pinyin": "Qǐngwèn nín xūyào dàizi ma? Yí gè liǎng kuài qián.",
+        "meaning": "Xin hỏi quý khách có cần túi không? Một cái 2 tệ."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_qunzi",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "裙子",
+      "simp": "裙子",
+      "pinyin": "qúnzi",
+      "zhuyin": "ㄑㄩㄣˊ ˙ㄗ",
+      "meaning": "Chân váy, đầm",
+      "hint": "Đi với lượng từ 條 (tiáo) hoặc 件 (jiàn).",
+      "example": {
+        "trad": "她穿這條紅色的裙子真漂亮。",
+        "simp": "她穿这条红色的裙子真漂亮。",
+        "pinyin": "Tā chuān zhè tiáo hóngsè de qúnzi zhēn piàoliang.",
+        "meaning": "Cô ấy mặc chiếc váy màu đỏ này thật xinh đẹp."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_kuzi",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "褲子",
+      "simp": "裤子",
+      "pinyin": "kùzi",
+      "zhuyin": "ㄎㄨˋ ˙ㄗ",
+      "meaning": "Quần dài",
+      "hint": "Luôn đi với lượng từ 條 (tiáo): 一條褲子.",
+      "example": {
+        "trad": "這條褲子比那條長一點。",
+        "simp": "这条裤子比那条长一点。",
+        "pinyin": "Zhè tiáo kùzi bǐ nà tiáo cháng yìdiǎn.",
+        "meaning": "Chiếc quần này dài hơn chiếc kia một chút."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_waitao",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "外套",
+      "simp": "外套",
+      "pinyin": "wàitào",
+      "zhuyin": "ㄨㄞˋ ㄊㄠˋ",
+      "meaning": "Áo khoác",
+      "hint": "Đi với lượng từ 件 (jiàn): 一件外套.",
+      "example": {
+        "trad": "外面風很大，記得多穿一件外套。",
+        "simp": "外面风很大，记得多穿一件外套。",
+        "pinyin": "Wàimiàn fēng hěn dà, jìde duō chuān yí jiàn wàitào.",
+        "meaning": "Bên ngoài gió rất to, nhớ mặc thêm một chiếc áo khoác."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_maoyi",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "毛衣",
+      "simp": "毛衣",
+      "pinyin": "máoyī",
+      "zhuyin": "ㄇㄠˊ ㄧ",
+      "meaning": "Áo len",
+      "hint": "毛 (lông/len) + 衣 (áo) — đi với lượng từ 件.",
+      "example": {
+        "trad": "這件白色毛衣摸起來很暖和。",
+        "simp": "这件白色毛衣摸起来很暖和。",
+        "pinyin": "Zhè jiàn báisè máoyī mō qǐlái hěn nuǎnhuo.",
+        "meaning": "Chiếc áo len trắng này sờ vào rất ấm áp."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_xiezi",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "鞋子",
+      "simp": "鞋子",
+      "pinyin": "xiézi",
+      "zhuyin": "ㄒㄧㄝˊ ˙ㄗ",
+      "meaning": "Giày dép",
+      "hint": "Luôn đi với lượng từ 雙 (shuāng — đôi): 一雙鞋子.",
+      "example": {
+        "trad": "我昨天在錦繡商街買了一雙新鞋子。",
+        "simp": "我昨天在锦绣商街买了一双新鞋子。",
+        "pinyin": "Wǒ zuótiān zài Jǐnxiù shāngjiē mǎi le yì shuāng xīn xiézi.",
+        "meaning": "Hôm qua tôi mua một đôi giày mới ở Phố Cẩm Tú."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_liwu",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "禮物",
+      "simp": "礼物",
+      "pinyin": "lǐwù",
+      "zhuyin": "ㄌㄧˇ ㄨˋ",
+      "meaning": "Quà tặng",
+      "hint": "禮 (lễ) + 物 (vật) — mua quà tặng bạn bè/người thân.",
+      "example": {
+        "trad": "我想買一件特別的禮物送給媽媽。",
+        "simp": "我想买一件特别的礼物送给妈妈。",
+        "pinyin": "Wǒ xiǎng mǎi yí jiàn tèbié de lǐwù sòng gěi māma.",
+        "meaning": "Tôi muốn mua một món quà đặc biệt tặng mẹ."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_qianbao",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "錢包",
+      "simp": "钱包",
+      "pinyin": "qiánbāo",
+      "zhuyin": "ㄑㄧㄢˊ ㄅㄠ",
+      "meaning": "Ví tiền, bóp tiền",
+      "hint": "錢 (tiền) + 包 (túi).",
+      "example": {
+        "trad": "糟了，我忘記帶錢包出門了！",
+        "simp": "糟了，我忘记带钱包出门了！",
+        "pinyin": "Zāo le, wǒ wàngjì dài qiánbāo chūmén le!",
+        "meaning": "Chết rồi, tôi quên mang ví tiền ra ngoài mất rồi!"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_jiage",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "價格",
+      "simp": "价格",
+      "pinyin": "jiàgé",
+      "zhuyin": "ㄐㄧㄚˋ ㄍㄜˊ",
+      "meaning": "Giá cả, mức giá",
+      "hint": "Trang trọng hơn 多少錢, hay dùng khi so sánh.",
+      "example": {
+        "trad": "這家店的東西品質好，價格也合理。",
+        "simp": "这家店的东西品质好，价格也合理。",
+        "pinyin": "Zhè jiā diàn de dōngxi pǐnzhì hǎo, jiàgé yě hélǐ.",
+        "meaning": "Đồ của tiệm này chất lượng tốt, giá cả cũng hợp lý."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_jiezhang",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "結帳",
+      "simp": "结账",
+      "pinyin": "jiézhàng",
+      "zhuyin": "ㄐㄧㄝˊ ㄓㄤˋ",
+      "meaning": "Tính tiền, thanh toán",
+      "hint": "Dùng ở cả cửa hàng quần áo lẫn nhà hàng.",
+      "example": {
+        "trad": "東西都挑好了，我們去櫃檯結帳吧。",
+        "simp": "东西都挑好了，我们去柜台结账吧。",
+        "pinyin": "Dōngxi dōu tiāohǎo le, wǒmen qù guìtái jiézhàng ba.",
+        "meaning": "Chọn đồ xong hết rồi, mình ra quầy thanh toán nhé."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_fuwuyuan",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "服務員",
+      "simp": "服务员",
+      "pinyin": "fúwùyuán",
+      "zhuyin": "ㄈㄨˊ ㄨˋ ㄩㄢˊ",
+      "meaning": "Nhân viên phục vụ / bán hàng",
+      "hint": "Từ HSK 2 siêu quen thuộc khi cần gọi hỗ trợ ở tiệm.",
+      "example": {
+        "trad": "服務員，請問試衣間在哪裡？",
+        "simp": "服务员，请问试衣间在哪里？",
+        "pinyin": "Fúwùyuán, qǐngwèn shìyījiān zài nǎlǐ?",
+        "meaning": "Nhân viên ơi, xin hỏi phòng thử đồ ở đâu vậy?"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_xinyongka",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "信用卡",
+      "simp": "信用卡",
+      "pinyin": "xìnyòngkǎ",
+      "zhuyin": "ㄒㄧㄣˋ ㄩㄥˋ ㄎㄚˇ",
+      "meaning": "Thẻ tín dụng",
+      "hint": "信用 (tín dụng) + 卡 (thẻ).",
+      "example": {
+        "trad": "我沒有帶現金，可以用信用卡付款嗎？",
+        "simp": "我没有带现金，可以用信用卡付款吗？",
+        "pinyin": "Wǒ méiyǒu dài xiànjīn, kěyǐ yòng xìnyòngkǎ fùkuǎn ma?",
+        "meaning": "Tôi không mang tiền mặt, thanh toán bằng thẻ tín dụng được không?"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_shiyijian",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "試衣間",
+      "simp": "试衣间",
+      "pinyin": "shìyījiān",
+      "zhuyin": "ㄕˋ ㄧ ㄐㄧㄢ",
+      "meaning": "Phòng thử đồ",
+      "hint": "試衣 (thử áo) + 間 (phòng).",
+      "example": {
+        "trad": "試衣間在右邊，請跟我來。",
+        "simp": "试衣间在右边，请跟我来。",
+        "pinyin": "Shìyījiān zài yòubiān, qǐng gēn wǒ lái.",
+        "meaning": "Phòng thử đồ ở bên phải, mời đi theo tôi."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_pianyidian",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "便宜點",
+      "simp": "便宜点",
+      "pinyin": "piányí diǎn",
+      "zhuyin": "ㄆㄧㄢˊ ㄧˊ ㄉㄧㄢˇ",
+      "meaning": "Rẻ hơn chút đi (mặc cả)",
+      "hint": "Câu thần chú mặc cả số 1 ở chợ đêm Trung – Đài!",
+      "example": {
+        "trad": "老闆，這件衣服可以便宜點嗎？",
+        "simp": "老板，这件衣服可以便宜点吗？",
+        "pinyin": "Lǎobǎn, zhè jiàn yīfu kěyǐ piányi diǎn ma?",
+        "meaning": "Ông chủ ơi, chiếc áo này rẻ hơn chút được không?"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      },
+      "pinyinSimp": "piányi diǎn"
+    },
+    {
+      "id": "w2_ms_taiguile",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "太貴了",
+      "simp": "太贵了",
+      "pinyin": "tài guì le",
+      "zhuyin": "ㄊㄞˋ ㄍㄨㄟˋ ˙ㄌㄜ",
+      "meaning": "Đắt quá đi mất!",
+      "hint": "Cấu trúc 太 + tính từ + 了 dùng khi trả giá.",
+      "example": {
+        "trad": "五千塊太貴了，我買不起！",
+        "simp": "五千块太贵了，我买不起！",
+        "pinyin": "Wǔqiān kuài tài guì le, wǒ mǎibuqǐ!",
+        "meaning": "Năm nghìn tệ đắt quá trời, tôi không mua nổi đâu!"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_zhaolingqian",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "找零錢",
+      "simp": "找零钱",
+      "pinyin": "zhǎo língqián",
+      "zhuyin": "ㄓㄠˇ ㄌㄧㄥˊ ㄑㄧㄢˊ",
+      "meaning": "Thối tiền lẻ, trả lại tiền thừa",
+      "hint": "找 (thối lại) + 零錢 (tiền lẻ).",
+      "example": {
+        "trad": "給您一千塊，不用找零錢了。",
+        "simp": "给您一千块，不用找零钱了。",
+        "pinyin": "Gěi nín yìqiān kuài, búyòng zhǎo língqián le.",
+        "meaning": "Gửi bác một nghìn tệ, không cần thối tiền lẻ đâu ạ."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_dabazhe",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "打八折",
+      "simp": "打八折",
+      "pinyin": "dǎ bā zhé",
+      "zhuyin": "ㄉㄚˇ ㄅㄚ ㄓㄜˊ",
+      "meaning": "Giảm giá 20% (tính 80%)",
+      "hint": "Cẩn thận bẫy HSK 2: 打八折 = 80% giá gốc (giảm 20%!).",
+      "example": {
+        "trad": "今天會員買衣服全部打八折！",
+        "simp": "今天会员买衣服全部打八折！",
+        "pinyin": "Jīntiān huìyuán mǎi yīfu quánbù dǎ bā zhé!",
+        "meaning": "Hôm nay thành viên mua quần áo đều được giảm 20%!"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_gangganghao",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "剛剛好",
+      "simp": "刚刚好",
+      "pinyin": "gānggāng hǎo",
+      "zhuyin": "ㄍㄤ ㄍㄤ ㄏㄠˇ",
+      "meaning": "Vừa vặn in, vừa khít luôn",
+      "hint": "Cụm khẩu ngữ Đài Loan siêu tự nhiên khi thử đồ.",
+      "example": {
+        "trad": "這雙鞋子的尺寸穿起來剛剛好！",
+        "simp": "这双鞋子的尺寸穿起来刚刚好！",
+        "pinyin": "Zhè shuāng xiézi de chǐcùn chuān qǐlái gānggāng hǎo!",
+        "meaning": "Đôi giày này mang lên vừa khít luôn!"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_maiyisongyi",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "買一送一",
+      "simp": "买一送一",
+      "pinyin": "mǎi yī sòng yī",
+      "zhuyin": "ㄇㄞˇ ㄧ ㄙㄨㄥˋ ㄧ",
+      "meaning": "Mua một tặng một",
+      "hint": "Biển khuyến mãi quen thuộc nhất tại Đài Loan & TQ.",
+      "example": {
+        "trad": "這家店的襪子今天買一送一，太划算了！",
+        "simp": "这家店的袜子今天买一送一，太划算了！",
+        "pinyin": "Zhè jiā diàn de wàzi jīntiān mǎi yī sòng yī, tài huásuàn le!",
+        "meaning": "Tất ở tiệm này hôm nay mua 1 tặng 1, quá hời luôn!"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_dayidian",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "大一點",
+      "simp": "大一点",
+      "pinyin": "dà yìdiǎn",
+      "zhuyin": "ㄉㄚˋ ㄧˋ ㄉㄧㄢˇ",
+      "meaning": "Lớn hơn một chút",
+      "hint": "Tính từ + 一點 = ... hơn một chút (đổi size!).",
+      "example": {
+        "trad": "這件有點緊，請問有大一點的嗎？",
+        "simp": "这件有点紧，请问有大一点的吗？",
+        "pinyin": "Zhè jiàn yǒudiǎn jǐn, qǐngwèn yǒu dà yìdiǎn de ma?",
+        "meaning": "Chiếc này hơi chật, xin hỏi có chiếc lớn hơn chút không?"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_gr_bi",
+      "type": "grammar",
+      "lv": 2,
+      "trad": "比",
+      "simp": "比",
+      "pinyin": "bǐ",
+      "zhuyin": "ㄅㄧˇ",
+      "pattern": "A 比 B + Tính từ",
+      "meaning": "So sánh hơn (A ... hơn B)",
+      "hint": "Cấu trúc so sánh trọng tâm HSK 2: A 比 B + tính từ (không thêm 很).",
+      "answer": "比",
+      "options": [
+        "比",
+        "跟",
+        "離",
+        "往"
+      ],
+      "example": {
+        "trad": "這件外套比那件便宜。",
+        "simp": "这件外套比那件便宜。",
+        "pinyin": "Zhè jiàn wàitào bǐ nà jiàn piányi.",
+        "meaning": "Chiếc áo khoác này rẻ hơn chiếc kia."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_gr_jian",
+      "type": "grammar",
+      "lv": 2,
+      "trad": "件",
+      "simp": "件",
+      "pinyin": "jiàn",
+      "zhuyin": "ㄐㄧㄢˋ",
+      "pattern": "一件 + áo / sự việc",
+      "meaning": "Lượng từ cho áo, áo khoác, quà",
+      "hint": "Áo (衣服, 外套, 毛衣) và sự việc (事情) dùng lượng từ 件 (jiàn).",
+      "answer": "件",
+      "options": [
+        "件",
+        "條",
+        "雙",
+        "張"
+      ],
+      "example": {
+        "trad": "我想試穿這件毛衣。",
+        "simp": "我想试穿这件毛衣。",
+        "pinyin": "Wǒ xiǎng shìchuān zhè jiàn máoyī.",
+        "meaning": "Tôi muốn mặc thử chiếc áo len này."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_gr_tiao",
+      "type": "grammar",
+      "lv": 2,
+      "trad": "條",
+      "simp": "条",
+      "pinyin": "tiáo",
+      "zhuyin": "ㄊㄧㄠˊ",
+      "pattern": "一條 + quần / váy / khăn / đường",
+      "meaning": "Lượng từ cho vật dài (quần, váy, đường)",
+      "hint": "Quần (褲子), váy (裙子), con đường (路) dùng lượng từ 條 (tiáo).",
+      "answer": "條",
+      "options": [
+        "條",
+        "件",
+        "雙",
+        "個"
+      ],
+      "example": {
+        "trad": "這條褲子的顏色很好看。",
+        "simp": "这条裤子的颜色很好看。",
+        "pinyin": "Zhè tiáo kùzi de yánsè hěn hǎokàn.",
+        "meaning": "Màu của chiếc quần này rất đẹp."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_gr_shuang",
+      "type": "grammar",
+      "lv": 2,
+      "trad": "雙",
+      "simp": "双",
+      "pinyin": "shuāng",
+      "zhuyin": "ㄕㄨㄤ",
+      "pattern": "一雙 + giày / tất / đũa",
+      "meaning": "Lượng từ cho đồ đi theo đôi",
+      "hint": "Giày (鞋子), tất (襪子), đũa (筷子) luôn dùng 雙 (shuāng).",
+      "answer": "雙",
+      "options": [
+        "雙",
+        "件",
+        "條",
+        "本"
+      ],
+      "example": {
+        "trad": "這雙鞋子穿起來很舒服。",
+        "simp": "这双鞋子穿起来很舒服。",
+        "pinyin": "Zhè shuāng xiézi chuān qǐlái hěn shūfu.",
+        "meaning": "Đôi giày này mang lên rất thoải mái."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_gr_tai_le",
+      "type": "grammar",
+      "lv": 2,
+      "trad": "太",
+      "simp": "太",
+      "pinyin": "tài",
+      "zhuyin": "ㄊㄞˋ",
+      "pattern": "太 + Tính từ + 了",
+      "meaning": "Quá... rồi! (cảm thán mức độ cao)",
+      "hint": "Cặp khung 太 ... 了 biểu thị sự cảm thán mạnh (太貴了, 太好了).",
+      "answer": "太",
+      "options": [
+        "太",
+        "很",
+        "更",
+        "最"
+      ],
+      "example": {
+        "trad": "這件裙子太貴了，可以打折嗎？",
+        "simp": "这件裙子太贵了，可以打折吗？",
+        "pinyin": "Zhè jiàn qúnzi tài guì le, kěyǐ dǎzhé ma?",
+        "meaning": "Chiếc váy này đắt quá, giảm giá được không?"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_gr_yidian",
+      "type": "grammar",
+      "lv": 2,
+      "trad": "一點",
+      "simp": "一点",
+      "pinyin": "yìdiǎn",
+      "zhuyin": "ㄧˋ ㄉㄧㄢˇ",
+      "pattern": "Tính từ + 一點",
+      "meaning": "... hơn một chút (so sánh nhẹ / mặc cả)",
+      "hint": "Đặt 一點 ngay sau tính từ: 便宜一點 (rẻ hơn chút), 大一點 (to hơn chút).",
+      "answer": "一點",
+      "options": [
+        "一點",
+        "一下",
+        "一樣",
+        "一起"
+      ],
+      "example": {
+        "trad": "老闆，能不能便宜一點？",
+        "simp": "老板，能不能便宜一点？",
+        "pinyin": "Lǎobǎn, néng bù néng piányi yìdiǎn?",
+        "meaning": "Ông chủ ơi, có thể rẻ hơn một chút không?"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_gr_haishi",
+      "type": "grammar",
+      "lv": 2,
+      "trad": "還是",
+      "simp": "还是",
+      "pinyin": "háishì",
+      "zhuyin": "ㄏㄞˊ ㄕˋ",
+      "pattern": "A 還是 B？",
+      "meaning": "Hay là (dùng trong câu hỏi lựa chọn)",
+      "hint": "Trong câu hỏi chọn A hay B luôn dùng 還是 (không dùng 或者!).",
+      "answer": "還是",
+      "options": [
+        "還是",
+        "或者",
+        "因為",
+        "雖然"
+      ],
+      "example": {
+        "trad": "請問您要刷卡還是付現金？",
+        "simp": "请问您要刷卡还是付现金？",
+        "pinyin": "Qǐngwèn nín yào shuākǎ háishì fù xiànjīn?",
+        "meaning": "Xin hỏi quý khách muốn quẹt thẻ hay trả tiền mặt?"
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    },
+    {
+      "id": "w2_ms_gr_gen_yiyang",
+      "type": "grammar",
+      "lv": 2,
+      "trad": "一樣",
+      "simp": "一样",
+      "pinyin": "yíyàng",
+      "zhuyin": "ㄧˊ ㄧㄤˋ",
+      "pattern": "A 跟 B 一樣",
+      "meaning": "Giống nhau như... (so sánh bằng)",
+      "hint": "Cấu trúc so sánh bằng HSK 2: A 跟 B 一樣 (+ tính từ).",
+      "answer": "一樣",
+      "options": [
+        "一樣",
+        "一點",
+        "一起",
+        "一下"
+      ],
+      "example": {
+        "trad": "這個袋子的價格跟那個一樣。",
+        "simp": "这个袋子的价格跟那个一样。",
+        "pinyin": "Zhège dàizi de jiàgé gēn nàge yíyàng.",
+        "meaning": "Giá của chiếc túi này giống hệt chiếc kia."
+      },
+      "levels": {
+        "hsk": 2,
+        "tocfl": "A2"
+      }
+    }
+  ]
+}

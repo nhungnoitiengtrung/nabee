@@ -1,0 +1,294 @@
+{
+  "quests": [
+    {
+      "id": "w3_q_first_10",
+      "title": "Nét Màu Đầu Tiên",
+      "description": "Học vững 10 từ vựng Kể Chuyện HSK 3 / B1 tại Quyển Thủ Đình để bắt đầu khôi phục sắc màu cho cuộn tranh.",
+      "giverNpcId": "w3_tuhakhach",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_quyenthu",
+          "count": 10
+        }
+      ],
+      "rewardExp": 150,
+      "rewardCosmeticId": "w3_title_hoaquyen_khach"
+    },
+    {
+      "id": "w3_q_quyenthu_retell",
+      "title": "Trang Nhật Ký Quyển Thủ Đình",
+      "description": "Khôi phục 100% sắc màu (28/40 từ đạt 3 sao+) và hoàn thành thử thách Kể Lại (Retell) để lưu trang Nhật Ký Hành Trình #1.",
+      "giverNpcId": "w3_hoasu",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_1"
+        }
+      ],
+      "rewardExp": 350,
+      "rewardCosmeticId": "w3_aura_thuymac"
+    },
+    {
+      "id": "w3_q_giangnam_10",
+      "title": "Bến Thuyền Sắc Mực",
+      "description": "Học vững 10 từ vựng Phương vị & Câu chữ 把 tại Giang Nam Thủy Hương để giúp Thuyền Nương A Liên nhớ lại đường sông.",
+      "giverNpcId": "w3_thuyennuong",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_giangnam",
+          "count": 10
+        }
+      ],
+      "rewardExp": 160,
+      "rewardCosmeticId": "w3_title_giangnam_khach"
+    },
+    {
+      "id": "w3_q_giangnam_retell",
+      "title": "Trang Nhật Ký Giang Nam",
+      "description": "Khôi phục 100% sắc màu (28/40 từ đạt 3 sao+) và hoàn thành thử thách Kể Lại tại Giang Nam Thủy Hương để lưu Nhật Ký #2.",
+      "giverNpcId": "w3_chuquan_tra",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_2"
+        }
+      ],
+      "rewardExp": 260,
+      "rewardCosmeticId": "w3_aura_thuyhuong"
+    },
+    {
+      "id": "w3_q_dichtram_10",
+      "title": "Dấu Son Trạm Bưu",
+      "description": "Học vững 10 từ vựng Gửi thư & Câu chữ 被 · 給 tại Dịch Trạm Cổ Đạo để giúp Dịch Thừa tra lại sổ bưu kiện.",
+      "giverNpcId": "w3_dichthua",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_dichtram",
+          "count": 10
+        }
+      ],
+      "rewardExp": 180,
+      "rewardCosmeticId": "w3_title_dichtram_su"
+    },
+    {
+      "id": "w3_q_dichtram_retell",
+      "title": "Giải Mã Lá Thư Không Người Gửi",
+      "description": "Khôi phục 100% sắc màu (28/40 từ đạt 3 sao+) và hoàn thành Kể Lại tại Dịch Trạm để lưu Nhật Ký #3 & mở Chương 38.",
+      "giverNpcId": "w3_co_giai_thu",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_3"
+        }
+      ],
+      "rewardExp": 280,
+      "rewardCosmeticId": "w3_aura_buudien"
+    },
+    {
+      "id": "w3_q_bianhdai_10",
+      "title": "Ánh Đèn Màn Vải",
+      "description": "Học vững 10 từ vựng Rối bóng & cấu trúc 的時候 · 一…就… tại Bì Ảnh Hí Đài để giúp Lão Nghệ Nhân khôi phục kịch bản.",
+      "giverNpcId": "w3_nghenhan_ba",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_bianhdai",
+          "count": 10
+        }
+      ],
+      "rewardExp": 180,
+      "rewardCosmeticId": "w3_title_bianh_su"
+    },
+    {
+      "id": "w3_q_bianhdai_retell",
+      "title": "Viết Tiếp Đoạn Kết Rối Bóng",
+      "description": "Khôi phục 100% sắc màu (28/40 từ đạt 3 sao+) và hoàn thành Kể Lại tại Bì Ảnh Hí Đài để lưu Nhật Ký #4 & mở Chương 40.",
+      "giverNpcId": "w3_co_chieuden",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_4"
+        }
+      ],
+      "rewardExp": 280,
+      "rewardCosmeticId": "w3_aura_bianh"
+    },
+    {
+      "id": "w3_q_trason_10",
+      "title": "Hương Sương Búp Trà",
+      "description": "Học vững 10 từ vựng Đồi trà & chuỗi trình tự 先…然後…最後 tại Trà Sơn Thê Điền để giúp Lão Lục khôi phục công thức sao trà.",
+      "giverNpcId": "w3_nongtra_bac",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_trason",
+          "count": 10
+        }
+      ],
+      "rewardExp": 180,
+      "rewardCosmeticId": "w3_title_trason_su"
+    },
+    {
+      "id": "w3_q_trason_retell",
+      "title": "Đánh Thức Sắc Xanh Trà Sơn",
+      "description": "Khôi phục 100% sắc màu (28/40 từ đạt 3 sao+) và hoàn thành Kể Lại tại Trà Sơn Thê Điền để lưu Nhật Ký #5 & mở Chương 41.",
+      "giverNpcId": "w3_thay_phatra",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_5"
+        }
+      ],
+      "rewardExp": 280,
+      "rewardCosmeticId": "w3_aura_trason"
+    },
+    {
+      "id": "w3_q_tilothi_10",
+      "title": "Sắc Gấm Con Đường Tơ Lụa",
+      "description": "Học vững 10 từ vựng Chợ tơ lụa & cấu trúc 越來越 · 跟…一樣 tại Ti Lộ Thị Tập để giúp Cẩm Nương phục hồi hoa văn tấm gấm.",
+      "giverNpcId": "w3_chutiem_lua",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_tilothi",
+          "count": 10
+        }
+      ],
+      "rewardExp": 180,
+      "rewardCosmeticId": "w3_title_tilo_su"
+    },
+    {
+      "id": "w3_q_tilothi_retell",
+      "title": "Phồn Hoa Ti Lộ Thị Tập",
+      "description": "Khôi phục 100% sắc màu (28/40 từ đạt 3 sao+) và hoàn thành Kể Lại tại Ti Lộ Thị Tập để lưu Nhật Ký #6 & mở Chương 42.",
+      "giverNpcId": "w3_thogom_tl",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_6"
+        }
+      ],
+      "rewardExp": 280,
+      "rewardCosmeticId": "w3_aura_tilo"
+    },
+    {
+      "id": "w3_q_thuvien_10",
+      "title": "Ánh Đèn Tàng Thư Các",
+      "description": "Học vững 10 từ vựng Thư viện & cấu trúc 打算 · 為了 tại Thư Viện Dạ Độc để giúp Tống Tiên Sinh tra cứu bản thảo cổ.",
+      "giverNpcId": "w3_son_truong",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_thuvien",
+          "count": 10
+        }
+      ],
+      "rewardExp": 180,
+      "rewardCosmeticId": "w3_title_thuvien_su"
+    },
+    {
+      "id": "w3_q_thuvien_retell",
+      "title": "Giải Mã Bản Thảo Dạ Độc",
+      "description": "Khôi phục 100% sắc màu (28/40 từ đạt 3 sao+) và hoàn thành Kể Lại tại Thư Viện Dạ Độc để lưu Nhật Ký #7 & mở Chương 43.",
+      "giverNpcId": "w3_thukho_tv",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_7"
+        }
+      ],
+      "rewardExp": 280,
+      "rewardCosmeticId": "w3_aura_thuvien"
+    },
+    {
+      "id": "w3_q_tieucuc_10",
+      "title": "Cờ Tiêu Vượt Đèo",
+      "description": "Học vững 10 từ vựng Sơn đạo & cấu trúc 結果 · 只好 tại Tiêu Cục Sơn Đạo để cùng Triệu Thiết Sơn hộ tống rương khoáng sắc.",
+      "giverNpcId": "w3_tieudau_tc",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_tieucuc",
+          "count": 10
+        }
+      ],
+      "rewardExp": 200,
+      "rewardCosmeticId": "w3_title_tieucuc_su"
+    },
+    {
+      "id": "w3_q_tieucuc_retell",
+      "title": "Hộ Tống Rương Khoáng Sắc",
+      "description": "Khôi phục 100% sắc màu (28/40 từ đạt 3 sao+) và hoàn thành Kể Lại tại Tiêu Cục Sơn Đạo để lưu Nhật Ký #8 & mở Chương 44.",
+      "giverNpcId": "w3_nu_tieusu",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_8"
+        }
+      ],
+      "rewardExp": 320,
+      "rewardCosmeticId": "w3_aura_tieucuc"
+    },
+    {
+      "id": "w3_q_danghoi_10",
+      "title": "Thắp Đèn Đêm Hội",
+      "description": "Đạt 3 sao+ cho 10 từ vựng tại Đăng Hội Cổ Thành để giúp Lục Minh Hoa thắp sáng biển hoa đăng cổ thành.",
+      "giverNpcId": "w3_nghenhan_den",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_danghoi",
+          "count": 10
+        }
+      ],
+      "rewardExp": 200,
+      "rewardCosmeticId": "w3_title_danghoi_su"
+    },
+    {
+      "id": "w3_q_danghoi_retell",
+      "title": "Giải Đố Hoa Đăng Cổ Thành",
+      "description": "Khôi phục 100% sắc màu (28/40 từ đạt 3 sao+) và hoàn thành Kể Lại tại Đăng Hội Cổ Thành để lưu Nhật Ký #9 & mở Chương 45.",
+      "giverNpcId": "w3_co_dochu",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_9"
+        }
+      ],
+      "rewardExp": 300,
+      "rewardCosmeticId": "w3_aura_danghoi"
+    },
+    {
+      "id": "w3_q_quyenvi_10",
+      "title": "Nét Bút Quyển Vĩ",
+      "description": "Đạt 3 sao+ cho 10 từ vựng tại Quyển Vĩ Các để chuẩn bị hạ bút lạc khoản cùng Các Chủ Trình Mặc Uyên.",
+      "giverNpcId": "w3_thu_dong_qv",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w3_quyenvi",
+          "count": 10
+        }
+      ],
+      "rewardExp": 250,
+      "rewardCosmeticId": "w3_aura_quyenvi"
+    },
+    {
+      "id": "w3_q_quyenvi_finale",
+      "title": "Đại Kết Cục Sơn Hà Họa Quyển",
+      "description": "Vượt qua Boss 3 — Đại Khảo Quyển Vĩ (≥ 70%) để khép lại trọn vẹn Thế Giới III (400 từ HSK 3 / B1) & nhận Danh hiệu Họa Thánh Sơn Hà!",
+      "giverNpcId": "w3_cacchu_qv",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "world3_cleared"
+        }
+      ],
+      "rewardExp": 500,
+      "rewardCosmeticId": "w3_title_hoathanh_sonha"
+    }
+  ]
+}

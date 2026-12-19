@@ -1,0 +1,85 @@
+{
+  "id": "w4_chihac",
+  "name": "Chỉ Hạc Tín Sứ",
+  "hanziName": "紙鶴信使",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w4_vandoan",
+    "w4_thanbao"
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Hạc Giấy Dấu Sáp",
+      "hanziName": "蠟印紙雛",
+      "rank": "Mùa 4 · Khởi Đầu",
+      "sprite": "content/world4/assets/sprites/w4_chihac/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Tiểu Hạc Ngậm Thư",
+      "hanziName": "銜信紙鶴",
+      "rank": "Mùa 4 · Nhập Môn",
+      "sprite": "content/world4/assets/sprites/w4_chihac/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 150,
+      "minSeen": 15,
+      "minBox4": 0
+    },
+    {
+      "lv": 3,
+      "name": "Lụa Đỏ Tín Hạc",
+      "hanziName": "朱邊信鶴",
+      "rank": "Mùa 4 · Thành Thạo",
+      "sprite": "content/world4/assets/sprites/w4_chihac/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 500,
+      "minSeen": 60,
+      "minBox4": 0
+    },
+    {
+      "lv": 4,
+      "name": "Mặc Vận Phi Hạc",
+      "hanziName": "墨韻飛鶴",
+      "rank": "Mùa 4 · Tinh Thông",
+      "sprite": "content/world4/assets/sprites/w4_chihac/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 1300,
+      "minSeen": 140,
+      "minBox4": 0
+    },
+    {
+      "lv": 5,
+      "name": "Kim Dực Tín Sứ",
+      "hanziName": "金翼信使",
+      "rank": "Mùa 4 · Đại Sư",
+      "sprite": "content/world4/assets/sprites/w4_chihac/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 2400,
+      "minSeen": 230,
+      "minBox4": 0
+    },
+    {
+      "lv": 6,
+      "name": "Vạn Lý Truyền Thư Hạc",
+      "hanziName": "萬里傳書鶴",
+      "rank": "Mùa 4 · Truyền Thuyết",
+      "sprite": "content/world4/assets/sprites/w4_chihac/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 3800,
+      "minSeen": 320,
+      "minBox4": 0
+    }
+  ],
+  "skins": []
+}

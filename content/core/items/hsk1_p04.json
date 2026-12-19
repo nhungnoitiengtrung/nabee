@@ -1,0 +1,609 @@
+{
+  "fileId": "hsk1_p04",
+  "topic": "w1_ngocthien",
+  "examTag": "HSK1",
+  "items": [
+    {
+      "id": "w_hsk1_jia",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "家",
+      "simp": "家",
+      "pinyin": "jiā",
+      "zhuyin": "ㄐㄧㄚ",
+      "meaning": "Nhà / Gia đình",
+      "hint": "Dưới mái nhà (宀) có chú heo (豕): nhà ấm no",
+      "example": {
+        "trad": "我回家了",
+        "simp": "我回家了",
+        "pinyin": "wǒ huí jiā le",
+        "meaning": "Tôi về nhà rồi"
+      }
+    },
+    {
+      "id": "w_hsk1_jiaren",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "家人",
+      "simp": "家人",
+      "pinyin": "jiārén",
+      "zhuyin": "ㄐㄧㄚ ㄖㄣˊ",
+      "meaning": "Người nhà / Gia đình",
+      "example": {
+        "trad": "我週末陪家人吃飯",
+        "simp": "我周末陪家人吃饭",
+        "pinyin": "wǒ zhōumò péi jiārén chīfàn",
+        "meaning": "Cuối tuần tôi đi ăn cùng gia đình"
+      }
+    },
+    {
+      "id": "w_hsk1_baba",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "爸爸",
+      "simp": "爸爸",
+      "pinyin": "bàba",
+      "zhuyin": "ㄅㄚˋ ˙ㄅㄚ",
+      "meaning": "Bố / Ba",
+      "hint": "Bộ Phụ (父 - cha) ở trên",
+      "example": {
+        "trad": "我愛爸爸",
+        "simp": "我爱爸爸",
+        "pinyin": "wǒ ài bàba",
+        "meaning": "Con yêu bố"
+      }
+    },
+    {
+      "id": "w_hsk1_mama",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "媽媽",
+      "simp": "妈妈",
+      "pinyin": "māma",
+      "zhuyin": "ㄇㄚ ˙ㄇㄚ",
+      "meaning": "Mẹ / Má",
+      "hint": "Bộ Nữ (女) + chữ Mã (馬) chỉ âm",
+      "example": {
+        "trad": "媽媽做飯",
+        "simp": "妈妈做饭",
+        "pinyin": "māma zuòfàn",
+        "meaning": "Mẹ nấu cơm"
+      }
+    },
+    {
+      "id": "w_hsk1_gege",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "哥哥",
+      "simp": "哥哥",
+      "pinyin": "gēge",
+      "zhuyin": "ㄍㄜ ˙ㄍㄜ",
+      "meaning": "Anh trai",
+      "example": {
+        "trad": "我哥哥很帥",
+        "simp": "我哥哥很帅",
+        "pinyin": "wǒ gēge hěn shuài",
+        "meaning": "Anh trai tôi rất đẹp trai"
+      }
+    },
+    {
+      "id": "w_hsk1_jiejie",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "姐姐",
+      "simp": "姐姐",
+      "pinyin": "jiějie",
+      "zhuyin": "ㄐㄧㄝˇ ˙ㄐㄧㄝ",
+      "meaning": "Chị gái",
+      "example": {
+        "trad": "姐姐喜歡喝茶",
+        "simp": "姐姐喜欢喝茶",
+        "pinyin": "jiějie xǐhuān hē chá",
+        "meaning": "Chị gái thích uống trà"
+      }
+    },
+    {
+      "id": "w_hsk1_didi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "弟弟",
+      "simp": "弟弟",
+      "pinyin": "dìdi",
+      "zhuyin": "ㄉㄧˋ ˙ㄉㄧ",
+      "meaning": "Em trai",
+      "example": {
+        "trad": "弟弟今年八歲",
+        "simp": "弟弟今年八岁",
+        "pinyin": "dìdi jīnnián bā suì",
+        "meaning": "Em trai năm nay tám tuổi"
+      }
+    },
+    {
+      "id": "w_hsk1_meimei",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "妹妹",
+      "simp": "妹妹",
+      "pinyin": "mèimei",
+      "zhuyin": "ㄇㄟˋ ˙ㄇㄟ",
+      "meaning": "Em gái",
+      "example": {
+        "trad": "妹妹很愛畫畫",
+        "simp": "妹妹很爱画画",
+        "pinyin": "mèimei hěn ài huàhuà",
+        "meaning": "Em gái rất thích vẽ tranh"
+      }
+    },
+    {
+      "id": "w_hsk1_yeye",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "爺爺",
+      "simp": "爷爷",
+      "pinyin": "yéye",
+      "zhuyin": "ㄧㄝˊ ˙ㄧㄝ",
+      "meaning": "Ông nội",
+      "example": {
+        "trad": "爺爺每天喝茶",
+        "simp": "爷爷每天喝茶",
+        "pinyin": "yéye měitiān hē chá",
+        "meaning": "Ông nội mỗi ngày đều uống trà"
+      }
+    },
+    {
+      "id": "w_hsk1_nainai",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "奶奶",
+      "simp": "奶奶",
+      "pinyin": "nǎinai",
+      "zhuyin": "ㄋㄞˇ ˙ㄋㄞ",
+      "meaning": "Bà nội",
+      "example": {
+        "trad": "奶奶做的菜很好吃",
+        "simp": "奶奶做的菜很好吃",
+        "pinyin": "nǎinai zuò de cài hěn hǎochī",
+        "meaning": "Món bà nội nấu rất ngon"
+      }
+    },
+    {
+      "id": "w_hsk1_erzi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "兒子",
+      "simp": "儿子",
+      "pinyin": "érzi",
+      "zhuyin": "ㄦˊ ˙ㄗ",
+      "meaning": "Con trai",
+      "hint": "Nhi (兒) + Tử (子) = con trai",
+      "example": {
+        "trad": "他是我兒子",
+        "simp": "他是我儿子",
+        "pinyin": "tā shì wǒ érzi",
+        "meaning": "Nó là con trai tôi"
+      }
+    },
+    {
+      "id": "w_hsk1_nver",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "女兒",
+      "simp": "女儿",
+      "pinyin": "nǚ'ér",
+      "zhuyin": "ㄋㄩˇ ㄦˊ",
+      "meaning": "Con gái",
+      "hint": "Nữ (女) + Nhi (兒) = con gái",
+      "example": {
+        "trad": "她是我女兒",
+        "simp": "她是我女儿",
+        "pinyin": "tā shì wǒ nǚ'ér",
+        "meaning": "Bé là con gái tôi"
+      }
+    },
+    {
+      "id": "w_hsk1_haizi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "孩子",
+      "simp": "孩子",
+      "pinyin": "háizi",
+      "zhuyin": "ㄏㄞˊ ˙ㄗ",
+      "meaning": "Trẻ em / Con cái",
+      "example": {
+        "trad": "這個孩子很聰明",
+        "simp": "这个孩子很聪明",
+        "pinyin": "zhège háizi hěn cōngmíng",
+        "meaning": "Đứa trẻ này rất thông minh"
+      }
+    },
+    {
+      "id": "w_hsk1_nan",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "男",
+      "simp": "男",
+      "pinyin": "nán",
+      "zhuyin": "ㄋㄢˊ",
+      "meaning": "Nam / Đàn ông",
+      "example": {
+        "trad": "那位男老師很親切",
+        "simp": "那位男老师很亲切",
+        "pinyin": "nà wèi nán lǎoshī hěn qīnqiè",
+        "meaning": "Thầy giáo nam kia rất thân thiện"
+      }
+    },
+    {
+      "id": "w_hsk1_nv",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "女",
+      "simp": "女",
+      "pinyin": "nǚ",
+      "zhuyin": "ㄋㄩˇ",
+      "meaning": "Nữ / Phụ nữ",
+      "example": {
+        "trad": "她是一個好女孩",
+        "simp": "她是一个好女孩",
+        "pinyin": "tā shì yígè hǎo nǚhái",
+        "meaning": "Cô ấy là một cô gái tốt"
+      }
+    },
+    {
+      "id": "w_hsk1_pengyou",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "朋友",
+      "simp": "朋友",
+      "pinyin": "péngyǒu",
+      "zhuyin": "ㄆㄥˊ ㄧㄡˇ",
+      "meaning": "Bạn bè",
+      "hint": "Hai vầng trăng (月月) sóng đôi làm bạn",
+      "example": {
+        "trad": "好朋友",
+        "simp": "好朋友",
+        "pinyin": "hǎo péngyǒu",
+        "meaning": "Bạn thân"
+      },
+      "pinyinSimp": "péngyou"
+    },
+    {
+      "id": "w_hsk1_nanpengyou",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "男朋友",
+      "simp": "男朋友",
+      "pinyin": "nánpéngyǒu",
+      "zhuyin": "ㄋㄢˊ ㄆㄥˊ ㄧㄡˇ",
+      "meaning": "Bạn trai",
+      "pinyinSimp": "nánpéngyou",
+      "example": {
+        "trad": "這是我男朋友",
+        "simp": "这是我男朋友",
+        "pinyin": "zhè shì wǒ nánpéngyǒu",
+        "meaning": "Đây là bạn trai của tôi"
+      }
+    },
+    {
+      "id": "w_hsk1_nvpengyou",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "女朋友",
+      "simp": "女朋友",
+      "pinyin": "nǚpéngyǒu",
+      "zhuyin": "ㄋㄩˇ ㄆㄥˊ ㄧㄡˇ",
+      "meaning": "Bạn gái",
+      "pinyinSimp": "nǚpéngyou",
+      "example": {
+        "trad": "他沒有女朋友",
+        "simp": "他没有女朋友",
+        "pinyin": "tā méiyǒu nǚpéngyǒu",
+        "meaning": "Anh ấy không có bạn gái"
+      }
+    },
+    {
+      "id": "w_hsk1_xiansheng",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "先生",
+      "simp": "先生",
+      "pinyin": "xiānshēng",
+      "zhuyin": "ㄒㄧㄢ ㄕㄥ",
+      "meaning": "Ông / Ngài / Chồng",
+      "hint": "Cách gọi lịch sự nam giới",
+      "example": {
+        "trad": "王先生",
+        "simp": "王先生",
+        "pinyin": "Wáng xiānshēng",
+        "meaning": "Ông Vương"
+      },
+      "pinyinSimp": "xiānsheng"
+    },
+    {
+      "id": "w_hsk1_xiaojie",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "小姐",
+      "simp": "小姐",
+      "pinyin": "xiǎojiě",
+      "zhuyin": "ㄒㄧㄠˇ ㄐㄧㄝˇ",
+      "meaning": "Cô / Tiểu thư",
+      "hint": "Cách gọi lịch sự phụ nữ trẻ",
+      "example": {
+        "trad": "李小姐",
+        "simp": "李小姐",
+        "pinyin": "Lǐ xiǎojiě",
+        "meaning": "Cô Lý"
+      }
+    },
+    {
+      "id": "w_hsk1_yisheng",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "醫生",
+      "simp": "医生",
+      "pinyin": "yīshēng",
+      "zhuyin": "ㄧ ㄕㄥ",
+      "meaning": "Bác sĩ",
+      "hint": "Y (醫 - chữa bệnh) + Sinh (生)",
+      "example": {
+        "trad": "他是醫生",
+        "simp": "他是医生",
+        "pinyin": "tā shì yīshēng",
+        "meaning": "Ông ấy là bác sĩ"
+      }
+    },
+    {
+      "id": "w_hsk1_bingren",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "病人",
+      "simp": "病人",
+      "pinyin": "bìngrén",
+      "zhuyin": "ㄅㄧㄥˋ ㄖㄣˊ",
+      "meaning": "Bệnh nhân",
+      "example": {
+        "trad": "醫生在看病人",
+        "simp": "医生在看病人",
+        "pinyin": "yīshēng zài kàn bìngrén",
+        "meaning": "Bác sĩ đang khám cho bệnh nhân"
+      }
+    },
+    {
+      "id": "w_hsk1_gongren",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "工人",
+      "simp": "工人",
+      "pinyin": "gōngrén",
+      "zhuyin": "ㄍㄨㄥ ㄖㄣˊ",
+      "meaning": "Công nhân",
+      "example": {
+        "trad": "這些工人很辛苦",
+        "simp": "这些工人很辛苦",
+        "pinyin": "zhèxiē gōngrén hěn xīnkǔ",
+        "meaning": "Những công nhân này rất vất vả"
+      }
+    },
+    {
+      "id": "w_hsk1_dajia",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "大家",
+      "simp": "大家",
+      "pinyin": "dàjiā",
+      "zhuyin": "ㄉㄚˋ ㄐㄧㄚ",
+      "meaning": "Mọi người",
+      "example": {
+        "trad": "大家好，請多多指教",
+        "simp": "大家好，请多多指教",
+        "pinyin": "dàjiā hǎo, qǐng duōduō zhǐjiào",
+        "meaning": "Chào mọi người, mong được chỉ giáo"
+      }
+    },
+    {
+      "id": "w_hsk1_bieren",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "別人",
+      "simp": "别人",
+      "pinyin": "biérén",
+      "zhuyin": "ㄅㄧㄝˊ ㄖㄣˊ",
+      "meaning": "Người khác",
+      "example": {
+        "trad": "不要拿別人的東西",
+        "simp": "不要拿别人的东西",
+        "pinyin": "búyào ná biérén de dōngxī",
+        "meaning": "Đừng lấy đồ của người khác"
+      }
+    },
+    {
+      "id": "w_hsk1_ziji",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "自己",
+      "simp": "自己",
+      "pinyin": "zìjǐ",
+      "zhuyin": "ㄗˋ ㄐㄧˇ",
+      "meaning": "Bản thân / Tự mình",
+      "example": {
+        "trad": "我自己去學校",
+        "simp": "我自己去学校",
+        "pinyin": "wǒ zìjǐ qù xuéxiào",
+        "meaning": "Tôi tự mình đi học"
+      }
+    },
+    {
+      "id": "w_hsk1_mingzi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "名字",
+      "simp": "名字",
+      "pinyin": "míngzi",
+      "zhuyin": "ㄇㄧㄥˊ ˙ㄗ",
+      "meaning": "Tên",
+      "hint": "Danh (名) + Tự (字)",
+      "example": {
+        "trad": "你叫什麼名字？",
+        "simp": "你叫什么名字？",
+        "pinyin": "nǐ jiào shénme míngzi?",
+        "meaning": "Bạn tên là gì?"
+      }
+    },
+    {
+      "id": "w_hsk1_jiao",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "叫",
+      "simp": "叫",
+      "pinyin": "jiào",
+      "zhuyin": "ㄐㄧㄠˋ",
+      "meaning": "Gọi / Tên là",
+      "hint": "Bộ Khẩu (口): mở miệng gọi tên",
+      "example": {
+        "trad": "我叫小龍",
+        "simp": "我叫小龙",
+        "pinyin": "wǒ jiào Xiǎolóng",
+        "meaning": "Tôi tên là Tiểu Long"
+      }
+    },
+    {
+      "id": "w_hsk1_shei",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "誰",
+      "simp": "谁",
+      "pinyin": "shéi",
+      "zhuyin": "ㄕㄟˊ",
+      "meaning": "Ai",
+      "hint": "Từ để hỏi về người (bộ Ngôn 言)",
+      "example": {
+        "trad": "他是誰？",
+        "simp": "他是谁？",
+        "pinyin": "tā shì shéi?",
+        "meaning": "Anh ấy là ai?"
+      }
+    },
+    {
+      "id": "w_hsk1_sui",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "歲",
+      "simp": "岁",
+      "pinyin": "suì",
+      "zhuyin": "ㄙㄨㄟˋ",
+      "meaning": "Tuổi",
+      "example": {
+        "trad": "你今年幾歲？",
+        "simp": "你今年几岁？",
+        "pinyin": "nǐ jīnnián jǐ suì?",
+        "meaning": "Năm nay bạn mấy tuổi?"
+      }
+    },
+    {
+      "id": "w_hsk1_mao",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "貓",
+      "simp": "猫",
+      "pinyin": "māo",
+      "zhuyin": "ㄇㄠ",
+      "meaning": "Con mèo",
+      "hint": "Bộ Khuyển (犭) + Miêu (苗) gợi tiếng kêu meo",
+      "example": {
+        "trad": "小貓",
+        "simp": "小猫",
+        "pinyin": "xiǎo māo",
+        "meaning": "Mèo con"
+      }
+    },
+    {
+      "id": "w_hsk1_gou",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "狗",
+      "simp": "狗",
+      "pinyin": "gǒu",
+      "zhuyin": "ㄍㄡˇ",
+      "meaning": "Con chó",
+      "hint": "Bộ Khuyển (犭) chỉ loài chó",
+      "example": {
+        "trad": "小狗很可愛",
+        "simp": "小狗很可爱",
+        "pinyin": "xiǎo gǒu hěn kě'ài",
+        "meaning": "Chó con rất đáng yêu"
+      }
+    }
+  ]
+}

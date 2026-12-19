@@ -1,0 +1,807 @@
+{
+  "fileId": "w3_bianhdai",
+  "topic": "w3_bianhdai",
+  "examTag": "HSK3",
+  "items": [
+    {
+      "id": "w3_ba_01",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "皮影",
+      "simp": "皮影",
+      "pinyin": "píyǐng",
+      "zhuyin": "ㄆㄧˊ ㄧㄥˇ",
+      "meaning": "Rối bóng (nghệ thuật bì ảnh)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "燈光一亮起來，幕布上的皮影就開始跳舞了。",
+        "simp": "灯光一亮起来，幕布上的皮影就开始跳舞了。",
+        "pinyin": "Dēngguāng yí liàng qǐlái, mùbù shàng de píyǐng jiù kāishǐ tiàowǔ le.",
+        "meaning": "Ánh đèn vừa sáng lên, những con rối bóng trên màn vải liền bắt đầu nhảy múa."
+      }
+    },
+    {
+      "id": "w3_ba_02",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "戲台",
+      "simp": "戏台",
+      "pinyin": "xìtái",
+      "zhuyin": "ㄒㄧˋ ㄊㄞˊ",
+      "meaning": "Sân khấu hí kịch (hí đài)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "傍晚的時候，古老的皮影戲台掛滿了溫暖的燈籠。",
+        "simp": "傍晚的时候，古老的皮影戏台挂满了温暖的灯笼。",
+        "pinyin": "Bàngwǎn de shíhou, gǔlǎo de píyǐng xìtái guàmǎn le wēnnuǎn de dēnglóng.",
+        "meaning": "Lúc chiều tà, sân khấu rối bóng cổ kính treo đầy những chiếc đèn lồng ấm áp."
+      }
+    },
+    {
+      "id": "w3_ba_03",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "舞台",
+      "simp": "舞台",
+      "pinyin": "wǔtái",
+      "zhuyin": "ㄨˇ ㄊㄞˊ",
+      "meaning": "Sân khấu biểu diễn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "一走上舞台，老藝人的眼神就變得特別專注。",
+        "simp": "一走上舞台，老艺人的眼神就变得特别专注。",
+        "pinyin": "Yì zǒushàng wǔtái, lǎo yìrén de yǎnshén jiù biànde tèbié zhuānzhù.",
+        "meaning": "Vừa bước lên sân khấu, ánh mắt của lão nghệ nhân liền trở nên vô cùng tập trung."
+      }
+    },
+    {
+      "id": "w3_ba_04",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "演出",
+      "simp": "演出",
+      "pinyin": "yǎnchū",
+      "zhuyin": "ㄧㄢˇ ㄔㄨ",
+      "meaning": "Buổi biểu diễn, diễn xuất",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這場皮影戲演出的時候，院子裡坐滿了觀眾。",
+        "simp": "这场皮影戏演出的时候，院子里坐满了观众。",
+        "pinyin": "Zhè chǎng píyǐng xì yǎnchū de shíhou, yuànzi lǐ zuòmǎn le guānzhòng.",
+        "meaning": "Lúc vở rối bóng này biểu diễn, trong sân ngồi chật kín khán giả."
+      }
+    },
+    {
+      "id": "w3_ba_05",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "節目",
+      "simp": "节目",
+      "pinyin": "jiémù",
+      "zhuyin": "ㄐㄧㄝˊ ㄇㄨˋ",
+      "meaning": "Tiết mục, chương trình",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "今晚壓軸的節目是大家最期待的燈影傳說。",
+        "simp": "今晚压轴的节目是大家最期待的灯影传说。",
+        "pinyin": "Jīnwǎn yāzhóu de jiémù shì dàjiā zuì qīdài de dēngyǐng chuánshuō.",
+        "meaning": "Tiết mục đinh tối nay là truyền thuyết ánh đèn mà mọi người mong đợi nhất."
+      }
+    },
+    {
+      "id": "w3_ba_06",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "劇情",
+      "simp": "剧情",
+      "pinyin": "jùqíng",
+      "zhuyin": "ㄐㄩˋ ㄑㄧㄥˊ",
+      "meaning": "Cốt truyện, tình tiết vở diễn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "劇情發展到高潮的時候，全場突然安靜下來。",
+        "simp": "剧情发展到高潮的时候，全场突然安静下来。",
+        "pinyin": "Jùqíng fāzhǎn dào gāocháo de shíhou, quánchǎng tūrán ānjìng xiàlái.",
+        "meaning": "Lúc cốt truyện lên tới cao trào, cả sân khấu bỗng lặng phắc."
+      }
+    },
+    {
+      "id": "w3_ba_07",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "結局",
+      "simp": "结局",
+      "pinyin": "jiéjú",
+      "zhuyin": "ㄐㄧㄝˊ ㄐㄩˊ",
+      "meaning": "Đoạn kết, kết cục",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "大家一聽說結局不見了，就立刻幫忙尋找線索。",
+        "simp": "大家一听说结局不见了，就立刻帮忙寻找线索。",
+        "pinyin": "Dàjiā yì tīngshuō jiéjú bújiàn le, jiù lìkè bāngmáng xúnzhǎo xiànsuǒ.",
+        "meaning": "Mọi người vừa nghe nói đoạn kết biến mất liền lập tức giúp tìm manh mối."
+      }
+    },
+    {
+      "id": "w3_ba_08",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "劇本",
+      "simp": "剧本",
+      "pinyin": "jùběn",
+      "zhuyin": "ㄐㄩˋ ㄅㄣˇ",
+      "meaning": "Kịch bản",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "老藝人打開泛黃的劇本，發現最後一頁被褪墨擦掉了。",
+        "simp": "老艺人打开泛黄的剧本，发现最后一页被褪墨擦掉了。",
+        "pinyin": "Lǎo yìrén dǎkāi fànhuáng de jùběn, fāxiàn zuìhòu yí yè bèi Tuìmò cādiào le.",
+        "meaning": "Lão nghệ nhân mở cuốn kịch bản ố vàng, phát hiện trang cuối đã bị Phai Mực xóa mất."
+      }
+    },
+    {
+      "id": "w3_ba_09",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "角色",
+      "simp": "角色",
+      "pinyin": "juésè",
+      "zhuyin": "ㄐㄩㄝˊ ㄙㄜˋ",
+      "meaning": "Nhân vật, vai diễn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "每個皮影角色都有自己獨特的動作和聲音。",
+        "simp": "每个皮影角色都有自己独特的动作和声音。",
+        "pinyin": "Měi ge píyǐng juésè dōu yǒu zìjǐ dútè de dòngzuò hé shēngyīn.",
+        "meaning": "Mỗi nhân vật rối bóng đều có động tác và giọng nói độc đáo riêng."
+      }
+    },
+    {
+      "id": "w3_ba_10",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "觀眾",
+      "simp": "观众",
+      "pinyin": "guānzhòng",
+      "zhuyin": "ㄍㄨㄢ ㄓㄨㄥˋ",
+      "meaning": "Khán giả",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "皮影一恢復色彩，台下的觀眾就激動地拍手。",
+        "simp": "皮影一恢复色彩，台下的观众就激动地拍手。",
+        "pinyin": "Píyǐng yì huīfù sècǎi, táixià de guānzhòng jiù jīdòng de pāishǒu.",
+        "meaning": "Rối bóng vừa khôi phục sắc màu, khán giả dưới sân khấu liền xúc động vỗ tay."
+      }
+    },
+    {
+      "id": "w3_ba_11",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "幕布",
+      "simp": "幕布",
+      "pinyin": "mùbù",
+      "zhuyin": "ㄇㄨˋ ㄅㄨˋ",
+      "meaning": "Màn vải sân khấu, phông màn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "小鶯把白色的幕布拉平，準備迎接今晚的演出。",
+        "simp": "小莺把白色的幕布拉平，准备迎接今晚的演出。",
+        "pinyin": "Xiǎoyīng bǎ báisè de mùbù lāpíng, zhǔnbèi yíngjiē jīnwǎn de yǎnchū.",
+        "meaning": "Tiểu Oanh kéo phẳng tấm màn vải trắng, chuẩn bị đón buổi diễn tối nay."
+      }
+    },
+    {
+      "id": "w3_ba_12",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "燈光",
+      "simp": "灯光",
+      "pinyin": "dēngguāng",
+      "zhuyin": "ㄉㄥ ㄍㄨㄤ",
+      "meaning": "Ánh đèn, ánh sáng sân khấu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "溫暖的燈光照在幕布上，影子看起來栩栩如生。",
+        "simp": "温暖的灯光照在幕布上，影子看起来栩栩如生。",
+        "pinyin": "Wēnnuǎn de dēngguāng zhào zài mùbù shàng, yǐngzi kànqǐlái xǔxǔrúshēng.",
+        "meaning": "Ánh đèn ấm áp chiếu lên màn vải, những chiếc bóng trông sống động như thật."
+      }
+    },
+    {
+      "id": "w3_ba_13",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "油燈",
+      "simp": "油灯",
+      "pinyin": "yóudēng",
+      "zhuyin": "ㄧㄡˊ ㄉㄥ",
+      "meaning": "Đèn dầu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "天黑的時候，小鶯總是第一個去點亮油燈。",
+        "simp": "天黑的时候，小莺总是第一个去点亮油灯。",
+        "pinyin": "Tiānhēi de shíhou, Xiǎoyīng zǒngshì dì-yī ge qù diǎnliàng yóudēng.",
+        "meaning": "Lúc trời tối, Tiểu Oanh luôn là người đầu tiên đi châm sáng đèn dầu."
+      }
+    },
+    {
+      "id": "w3_ba_14",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "點亮",
+      "simp": "点亮",
+      "pinyin": "diǎnliàng",
+      "zhuyin": "ㄉㄧㄢˇ ㄌㄧㄤˋ",
+      "meaning": "Thắp sáng, châm sáng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "油燈一點亮，整座皮影戲台就充滿了溫暖。",
+        "simp": "油灯一点亮，整座皮影戏台就充满了温暖。",
+        "pinyin": "Yóudēng yì diǎnliàng, zhěng zuò píyǐng xìtái jiù chōngmǎn le wēnnuǎn.",
+        "meaning": "Đèn dầu vừa thắp sáng, cả tòa Bì Ảnh Hí Đài liền tràn ngập hơi ấm."
+      }
+    },
+    {
+      "id": "w3_ba_15",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "影子",
+      "simp": "影子",
+      "pinyin": "yǐngzi",
+      "zhuyin": "ㄧㄥˇ ㄗ˙",
+      "meaning": "Cái bóng, bóng hình",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "燈後的小小影子隨著音樂輕輕轉身。",
+        "simp": "灯后的小小影子随着音乐轻轻转身。",
+        "pinyin": "Dēng hòu de xiǎoxiǎo yǐngzi suízhe yīnyuè qīngqīng zhuǎnshēn.",
+        "meaning": "Chiếc bóng nhỏ sau ánh đèn khẽ xoay mình theo điệu nhạc."
+      }
+    },
+    {
+      "id": "w3_ba_16",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "動作",
+      "simp": "动作",
+      "pinyin": "dòngzuò",
+      "zhuyin": "ㄉㄨㄥˋ ㄗㄨㄛˋ",
+      "meaning": "Động tác, cử động",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "老藝人手裡的竹棍一動，皮影的動作就十分流暢。",
+        "simp": "老艺人手里的竹棍一动，皮影的动作就十分流畅。",
+        "pinyin": "Lǎo yìrén shǒulǐ de zhúgùn yí dòng, píyǐng de dòngzuò jiù shífēn liúchàng.",
+        "meaning": "Que tre trong tay lão nghệ nhân vừa nhích, động tác rối bóng liền vô cùng mượt mà."
+      }
+    },
+    {
+      "id": "w3_ba_17",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "節奏",
+      "simp": "节奏",
+      "pinyin": "jiézòu",
+      "zhuyin": "ㄐㄧㄝˊ ㄗㄡˋ",
+      "meaning": "Nhịp điệu, tiết tấu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "演皮影戲的時候，音樂和動作的節奏一定要一致。",
+        "simp": "演皮影戏的时候，音乐和动作的节奏一定要一致。",
+        "pinyin": "Yǎn píyǐng xì de shíhou, yīnyuè hé dòngzuò de jiézòu yídìng yào yízhì.",
+        "meaning": "Khi diễn rối bóng, nhịp điệu của âm nhạc và động tác nhất định phải khớp nhau."
+      }
+    },
+    {
+      "id": "w3_ba_18",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "樂器",
+      "simp": "乐器",
+      "pinyin": "yuèqì",
+      "zhuyin": "ㄩㄝˋ ㄑㄧˋ",
+      "meaning": "Nhạc cụ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "後台擺著二胡、笛子和小鼓等傳統樂器。",
+        "simp": "后台摆着二胡、笛子和小鼓等传统乐器。",
+        "pinyin": "Hòutái bǎizhe èrhú, dízi hé xiǎogǔ děng chuántǒng yuèqì.",
+        "meaning": "Sau hậu trường bày đàn nhị hồ, sáo trúc, trống nhỏ và các nhạc cụ truyền thống."
+      }
+    },
+    {
+      "id": "w3_ba_19",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "二胡",
+      "simp": "二胡",
+      "pinyin": "èrhú",
+      "zhuyin": "ㄦˋ ㄏㄨˊ",
+      "meaning": "Đàn nhị hồ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "阿弦一拉起二胡，院子裡就飄滿了悠揚的琴聲。",
+        "simp": "阿弦一拉起二胡，院子里就飘满了悠扬的琴声。",
+        "pinyin": "Āxián yì lāqǐ èrhú, yuànzi lǐ jiù piāomǎn le yōuyáng de qínshēng.",
+        "meaning": "A Huyền vừa kéo đàn nhị hồ, cả khu sân liền ngập tràn tiếng đàn du dương."
+      }
+    },
+    {
+      "id": "w3_ba_20",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "旋律",
+      "simp": "旋律",
+      "pinyin": "xuánlǜ",
+      "zhuyin": "ㄒㄩㄢˊ ㄌㄩˋ",
+      "meaning": "Giai điệu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "聽到這段熟悉的旋律，我馬上想起了江南的水鄉。",
+        "simp": "听到这段熟悉的旋律，我马上想起了江南的水乡。",
+        "pinyin": "Tīngdào zhè duàn shúxī de xuánlǜ, wǒ mǎshàng xiǎngqǐ le Jiāngnán de shuǐxiāng.",
+        "meaning": "Nghe thấy giai điệu quen thuộc này, tôi lập tức nhớ đến vùng sông nước Giang Nam."
+      }
+    },
+    {
+      "id": "w3_ba_21",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "立刻",
+      "simp": "立刻",
+      "pinyin": "lìkè",
+      "zhuyin": "ㄌㄧˋ ㄎㄜˋ",
+      "meaning": "Lập tức, ngay lập tức",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "大幕一拉開，台下的孩子們立刻安靜了下來。",
+        "simp": "大幕一拉开，台下的孩子们立刻安静了下来。",
+        "pinyin": "Dàmù yì lākāi, táixià de háizimen lìkè ānjìng le xiàlái.",
+        "meaning": "Màn sân khấu vừa kéo mở, lũ trẻ dưới đài lập tức yên lặng."
+      }
+    },
+    {
+      "id": "w3_ba_22",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "馬上",
+      "simp": "马上",
+      "pinyin": "mǎshàng",
+      "zhuyin": "ㄇㄚˇ ㄕㄤˋ",
+      "meaning": "Ngay lập tức, sắp sửa",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "別著急，燈光調好以後，演出馬上就開始。",
+        "simp": "别着急，灯光调好以后，演出马上就开始。",
+        "pinyin": "Bié zháojí, dēngguāng tiáohǎo yǐhòu, yǎnchū mǎshàng jiù kāishǐ.",
+        "meaning": "Đừng vội, chỉnh xong ánh đèn là buổi diễn bắt đầu ngay."
+      }
+    },
+    {
+      "id": "w3_ba_23",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "剛才",
+      "simp": "刚才",
+      "pinyin": "gāngcái",
+      "zhuyin": "ㄍㄤ ㄘㄞˊ",
+      "meaning": "Vừa nãy, ban nãy",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "剛才老藝人講的故事太精彩了，我都聽入迷了。",
+        "simp": "刚才老艺人讲的故事太精彩了，我都听入迷了。",
+        "pinyin": "Gāngcái lǎo yìrén jiǎng de gùshi tài jīngcǎi le, wǒ dōu tīng rùmí le.",
+        "meaning": "Câu chuyện lão nghệ nhân kể vừa nãy hay quá, tôi nghe mà mê mẩn luôn."
+      }
+    },
+    {
+      "id": "w3_ba_24",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "一直",
+      "simp": "一直",
+      "pinyin": "yìzhí",
+      "zhuyin": "ㄧˋ ㄓˊ",
+      "meaning": "Luôn luôn, suốt, liên tục",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這座戲台一直守護著古鎮居民最溫暖的記憶。",
+        "simp": "这座戏台一直守护着古镇居民最温暖的记忆。",
+        "pinyin": "Zhè zuò xìtái yìzhí shǒuhùzhe gǔzhèn jūmín zuì wēnnuǎn de jìyì.",
+        "meaning": "Sân khấu này luôn gìn giữ những ký ức ấm áp nhất của cư dân cổ trấn."
+      }
+    },
+    {
+      "id": "w3_ba_25",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "同時",
+      "simp": "同时",
+      "pinyin": "tóngshí",
+      "zhuyin": "ㄊㄨㄥˊ ㄕˊ",
+      "meaning": "Đồng thời, cùng lúc",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "拉二胡的同時，阿弦還輕輕點頭給皮影打拍子。",
+        "simp": "拉二胡的同时，阿弦还轻轻点头给皮影打拍子。",
+        "pinyin": "Lā èrhú de tóngshí, Āxián hái qīngqīng diǎntóu gěi píyǐng dǎ pāizi.",
+        "meaning": "Cùng lúc kéo nhị hồ, A Huyền còn khẽ gật đầu giữ nhịp cho rối bóng."
+      }
+    },
+    {
+      "id": "w3_ba_26",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "傍晚",
+      "simp": "傍晚",
+      "pinyin": "bàngwǎn",
+      "zhuyin": "ㄅㄤˋ ㄨㄢˇ",
+      "meaning": "Chiều tà, chập tối",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "每到傍晚的時候，桂花香就隨著晚風飄進院子。",
+        "simp": "每到傍晚的时候，桂花香就随着晚风飘进院子。",
+        "pinyin": "Měi dào bàngwǎn de shíhou, guìhuāxiāng jiù suízhe wǎnfēng piāojìn yuànzi.",
+        "meaning": "Mỗi khi chiều tà, hương hoa quế lại theo gió tối bay vào sân."
+      }
+    },
+    {
+      "id": "w3_ba_27",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "瞬間",
+      "simp": "瞬间",
+      "pinyin": "shùnjiān",
+      "zhuyin": "ㄕㄨㄣˋ ㄐㄧㄢ",
+      "meaning": "Khoảnh khắc, trong chớp mắt",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "褪墨消散的瞬間，所有皮影重新綻放出彩光。",
+        "simp": "褪墨消散的瞬间，所有皮影重新绽放出彩光。",
+        "pinyin": "Tuìmò xiāosàn de shùnjiān, suǒyǒu píyǐng chóngxīn zhànfàng chū cǎiguāng.",
+        "meaning": "Khoảnh khắc Phai Mực tan biến, tất cả rối bóng bừng sáng sắc màu trở lại."
+      }
+    },
+    {
+      "id": "w3_ba_28",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "精彩",
+      "simp": "精彩",
+      "pinyin": "jīngcǎi",
+      "zhuyin": "ㄐㄧㄥ ㄘㄞˇ",
+      "meaning": "Đặc sắc, tuyệt vời",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這場皮影戲演得非常精彩，大家都不想離開。",
+        "simp": "这场皮影戏演得非常精彩，大家都不想离开。",
+        "pinyin": "Zhè chǎng píyǐng xì yǎn de fēicháng jīngcǎi, dàjiā dōu bù xiǎng líkāi.",
+        "meaning": "Vở rối bóng này diễn vô cùng đặc sắc, ai cũng không muốn rời đi."
+      }
+    },
+    {
+      "id": "w3_ba_29",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "鼓掌",
+      "simp": "鼓掌",
+      "pinyin": "gǔzhǎng",
+      "zhuyin": "ㄍㄨˇ ㄓㄤˇ",
+      "meaning": "Vỗ tay",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "結局一出現，全場觀眾就開心地鼓掌歡呼。",
+        "simp": "结局一出现，全场观众就开心地鼓掌欢呼。",
+        "pinyin": "Jiéjú yì chūxiàn, quánchǎng guānzhòng jiù kāixīn de gǔzhǎng huānhū.",
+        "meaning": "Đoạn kết vừa xuất hiện, cả khán đài liền vui mừng vỗ tay reo hò."
+      }
+    },
+    {
+      "id": "w3_ba_30",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "歡呼",
+      "simp": "欢呼",
+      "pinyin": "huānhū",
+      "zhuyin": "ㄏㄨㄢ ㄏㄨ",
+      "meaning": "Reo hò, hoan hô",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "看到小燈籠點亮夜空，孩子們高興得大聲歡呼。",
+        "simp": "看到小灯笼点亮夜空，孩子们高兴得大声欢呼。",
+        "pinyin": "Kàndào xiǎo dēnglóng diǎnliàng yèkōng, háizimen gāoxìng de dàshēng huānhū.",
+        "meaning": "Thấy chiếc đèn nhỏ thắp sáng bầu trời đêm, lũ trẻ vui sướng reo hò vang dội."
+      }
+    },
+    {
+      "id": "w3_ba_31",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "掌聲",
+      "simp": "掌声",
+      "pinyin": "zhǎngshēng",
+      "zhuyin": "ㄓㄤˇ ㄕㄥ",
+      "meaning": "Tiếng vỗ tay",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "演出圓滿結束的時候，熱烈的掌聲久久沒有停下。",
+        "simp": "演出圆满结束的时候，热烈的掌声久久没有停下。",
+        "pinyin": "Yǎnchū yuánmǎn jiéshù de shíhou, rèliè de zhǎngshēng jiǔjiǔ méiyǒu tíngxià.",
+        "meaning": "Lúc buổi diễn kết thúc viên mãn, tiếng vỗ tay nồng nhiệt mãi không ngớt."
+      }
+    },
+    {
+      "id": "w3_ba_32",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "驚訝",
+      "simp": "惊讶",
+      "pinyin": "jīngyà",
+      "zhuyin": "ㄐㄧㄥ ㄧㄚˋ",
+      "meaning": "Kinh ngạc, ngạc nhiên",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "看到畫師的筆跡，老藝人驚訝得睜大了眼睛。",
+        "simp": "看到画师的笔迹，老艺人惊讶得睁大了眼睛。",
+        "pinyin": "Kàndào huàshī de bǐjì, lǎo yìrén jīngyà de zhēngdà le yǎnjīng.",
+        "meaning": "Thấy nét bút của Họa Sư, lão nghệ nhân kinh ngạc mở to mắt."
+      }
+    },
+    {
+      "id": "w3_ba_33",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "激動",
+      "simp": "激动",
+      "pinyin": "jīdòng",
+      "zhuyin": "ㄐㄧ ㄉㄨㄥˋ",
+      "meaning": "Xúc động, phấn khích",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "故事重新接上結局，小鶯激動地拉住大家的手。",
+        "simp": "故事重新接上结局，小莺激动地拉住大家的手。",
+        "pinyin": "Gùshi chóngxīn jiēshàng jiéjú, Xiǎoyīng jīdòng de lāzhù dàjiā de shǒu.",
+        "meaning": "Câu chuyện nối lại được đoạn kết, Tiểu Oanh xúc động nắm lấy tay mọi người."
+      }
+    },
+    {
+      "id": "w3_ba_34",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "配合",
+      "simp": "配合",
+      "pinyin": "pèihé",
+      "zhuyin": "ㄆㄟˋ ㄏㄜˊ",
+      "meaning": "Phối hợp, ăn ý",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "點燈、拉琴和操縱皮影需要三人默契配合。",
+        "simp": "点灯、拉琴和操纵皮影需要三人默契配合。",
+        "pinyin": "Diǎndēng, lāqín hé cāozòng píyǐng xūyào sānrén mòqì pèihé.",
+        "meaning": "Châm đèn, kéo đàn và điều khiển rối bóng cần cả ba người phối hợp ăn ý."
+      }
+    },
+    {
+      "id": "w3_ba_35",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "專心",
+      "simp": "专心",
+      "pinyin": "zhuānxīn",
+      "zhuyin": "ㄓㄨㄢ ㄒㄧㄣ",
+      "meaning": "Chuyên tâm, tập trung",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "觀眾們都非常專心地看著幕布上的一舉一動。",
+        "simp": "观众们都非常专心地看着幕布上的一举一动。",
+        "pinyin": "Guānzhòngmen dōu fēicháng zhuānxīn de kànzhe mùbù shàng de yìjǔ-yídòng.",
+        "meaning": "Khán giả đều vô cùng chăm chú dõi theo từng cử động trên màn vải."
+      }
+    },
+    {
+      "id": "w3_ba_36",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "繼續",
+      "simp": "继续",
+      "pinyin": "jìxù",
+      "zhuyin": "ㄐㄧˋ ㄒㄩˋ",
+      "meaning": "Tiếp tục",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "只要燈火不滅，我們就能把故事繼續講下去。",
+        "simp": "只要灯火不灭，我们就能把故事继续讲下去。",
+        "pinyin": "Zhǐyào dēnghuǒ bú miè, wǒmen jiù néng bǎ gùshi jìxù jiǎng xiàqù.",
+        "meaning": "Chỉ cần ánh đèn không tắt, chúng ta vẫn có thể tiếp tục kể câu chuyện này."
+      }
+    },
+    {
+      "id": "w3_ba_37",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "停止",
+      "simp": "停止",
+      "pinyin": "tíngzhǐ",
+      "zhuyin": "ㄊㄧㄥˊ ㄓˇ",
+      "meaning": "Dừng lại, ngừng lại",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "褪墨靠近的時候，舞台上的影子突然停止了移動。",
+        "simp": "褪墨靠近的时候，舞台上的影子突然停止了移动。",
+        "pinyin": "Tuìmò kàojìn de shíhou, wǔtái shàng de yǐngzi tūrán tíngzhǐ le yídòng.",
+        "meaning": "Khi Phai Mực tiến lại gần, chiếc bóng trên sân khấu bỗng ngừng chuyển động."
+      }
+    },
+    {
+      "id": "w3_ba_38",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "出現",
+      "simp": "出现",
+      "pinyin": "chūxiàn",
+      "zhuyin": "ㄔㄨ ㄒㄧㄢˋ",
+      "meaning": "Xuất hiện",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "新的線索一出現，大家馬上知道下一站要去哪裡。",
+        "simp": "新的线索一出现，大家马上知道下一站要去哪里。",
+        "pinyin": "Xīn de xiànsuǒ yì chūxiàn, dàjiā mǎshàng zhīdào xià yí zhàn yào qù nǎlǐ.",
+        "meaning": "Manh mối mới vừa xuất hiện, mọi người liền biết chặng kế tiếp phải đi đâu."
+      }
+    },
+    {
+      "id": "w3_ba_39",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "消失",
+      "simp": "消失",
+      "pinyin": "xiāoshī",
+      "zhuyin": "ㄒㄧㄠ ㄕ",
+      "meaning": "Biến mất, tiêu tan",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "清晨霧氣散開的時候，夜裡的褪墨也跟著消失了。",
+        "simp": "清晨雾气散开的时候，夜里的褪墨也跟着消失了。",
+        "pinyin": "Qīngchén wùqì sànkāi de shíhou, yèlǐ de Tuìmò yě gēnzhe xiāoshī le.",
+        "meaning": "Lúc sương sớm tan đi, mảng Phai Mực trong đêm cũng biến mất theo."
+      }
+    },
+    {
+      "id": "w3_ba_40",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "欣賞",
+      "simp": "欣赏",
+      "pinyin": "xīnshǎng",
+      "zhuyin": "ㄒㄧㄣ ㄕㄤˇ",
+      "meaning": "Thưởng thức, chiêm ngưỡng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們坐在桂花樹下，一邊喝茶一邊欣賞皮影戲。",
+        "simp": "我们坐在桂花树下，一边喝茶一边欣赏皮影戏。",
+        "pinyin": "Wǒmen zuò zài guìhuāshù xià, yìbiān hēchá yìbiān xīnshǎng píyǐng xì.",
+        "meaning": "Chúng tôi ngồi dưới gốc cây quế, vừa uống trà vừa thưởng thức kịch rối bóng."
+      }
+    }
+  ]
+}

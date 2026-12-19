@@ -1,0 +1,736 @@
+{
+  "fileId": "w2_amthuc",
+  "topic": "w2_amthuc",
+  "examTag": "HSK2",
+  "items": [
+    {
+      "id": "w2_at_01",
+      "type": "vocab",
+      "trad": "菜單",
+      "simp": "菜单",
+      "pinyin": "càidān",
+      "zhuyin": "ㄘㄞˋ ㄉㄢ",
+      "meaning": "Thực đơn / Menu",
+      "hint": "Danh sách các món ăn và đồ uống của quán.",
+      "example": {
+        "trad": "請問可以看菜單嗎？",
+        "simp": "请问可以看菜单吗？",
+        "pinyin": "Qǐngwèn kěyǐ kàn càidān ma?",
+        "meaning": "Xin hỏi có thể xem thực đơn được không?"
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_02",
+      "type": "vocab",
+      "trad": "奶茶",
+      "simp": "奶茶",
+      "pinyin": "nǎichá",
+      "zhuyin": "ㄋㄞˇ ㄔㄚˊ",
+      "meaning": "Trà sữa",
+      "hint": "Thức uống quốc dân của Đài Loan (sữa + trà).",
+      "example": {
+        "trad": "我想點一杯珍珠奶茶。",
+        "simp": "我想点一杯珍珠奶茶。",
+        "pinyin": "Wǒ xiǎng diǎn yì bēi zhēnzhū nǎichá.",
+        "meaning": "Tôi muốn gọi một ly trà sữa trân châu."
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_03",
+      "type": "vocab",
+      "trad": "珍珠",
+      "simp": "珍珠",
+      "pinyin": "zhēnzhū",
+      "zhuyin": "ㄓㄣ ㄓㄨ",
+      "meaning": "Trân châu",
+      "hint": "Hạt trân châu dai dẻo màu đen hoặc mật đường.",
+      "example": {
+        "trad": "這家的黑糖珍珠很Q。",
+        "simp": "这家的黑糖珍珠很Q。",
+        "pinyin": "Zhè jiā de hēitáng zhēnzhū hěn Q.",
+        "meaning": "Trân châu đường đen của quán này rất dai ngon."
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_04",
+      "type": "vocab",
+      "trad": "牛肉麵",
+      "simp": "牛肉面",
+      "pinyin": "niúròumiàn",
+      "zhuyin": "ㄋㄧㄡˊ ㄖㄡˋ ㄇㄧㄢˋ",
+      "meaning": "Mì bò (đặc sản Đài Loan)",
+      "hint": "Món mì nước bò hầm nổi tiếng khắp Đài Loan.",
+      "example": {
+        "trad": "台北的牛肉麵非常有名。",
+        "simp": "台北的牛肉面非常有名。",
+        "pinyin": "Táiběi de niúròumiàn fēicháng yǒumíng.",
+        "meaning": "Mì bò Đài Bắc vô cùng nổi tiếng."
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_05",
+      "type": "vocab",
+      "trad": "小籠包",
+      "simp": "小笼包",
+      "pinyin": "xiǎolóngbāo",
+      "zhuyin": "ㄒㄧㄠˇ ㄌㄨㄥˊ ㄅㄠ",
+      "meaning": "Bánh bao tiểu long bao",
+      "hint": "Bánh hấp vỏ mỏng có nước súp nóng bên trong.",
+      "example": {
+        "trad": "吃小籠包要小心裡面的湯。",
+        "simp": "吃小笼包要小心里面的汤。",
+        "pinyin": "Chī xiǎolóngbāo yào xiǎoxīn lǐmiàn de tāng.",
+        "meaning": "Ăn tiểu long bao phải cẩn thận nước súp bên trong."
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_06",
+      "type": "vocab",
+      "trad": "炒飯",
+      "simp": "炒饭",
+      "pinyin": "chǎofàn",
+      "zhuyin": "ㄔㄠˇ ㄈㄢˋ",
+      "meaning": "Cơm chiên / Cơm rang",
+      "hint": "Cơm chiên trên chảo nóng cùng trứng và hành.",
+      "example": {
+        "trad": "老闆，我要一份蝦仁炒飯。",
+        "simp": "老板，我要一份虾仁炒饭。",
+        "pinyin": "Lǎobǎn, wǒ yào yí fèn xiārén chǎofàn.",
+        "meaning": "Ông chủ, cho tôi một phần cơm chiên tôm."
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_07",
+      "type": "vocab",
+      "trad": "火鍋",
+      "simp": "火锅",
+      "pinyin": "huǒguō",
+      "zhuyin": "ㄏㄨㄛˇ ㄍㄨㄛ",
+      "meaning": "Lẩu",
+      "hint": "Nồi nước dùng sôi nhúng thịt, rau và nấm.",
+      "example": {
+        "trad": "冬天吃火鍋最舒服了。",
+        "simp": "冬天吃火锅最舒服了。",
+        "pinyin": "Dōngtiān chī huǒguō zuì shūfu le.",
+        "meaning": "Mùa đông ăn lẩu là sướng nhất."
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_08",
+      "type": "vocab",
+      "trad": "豆腐",
+      "simp": "豆腐",
+      "pinyin": "dòufǔ",
+      "pinyinSimp": "dòufu",
+      "zhuyin": "ㄉㄡˋ ㄈㄨˇ",
+      "meaning": "Đậu phụ / Đậu hũ",
+      "hint": "Đài Loan đọc thanh 3 (dòufǔ), đại lục đọc thanh nhẹ (dòufu).",
+      "example": {
+        "trad": "台灣的臭豆腐很特別。",
+        "simp": "台湾的臭豆腐很特别。",
+        "pinyin": "Táiwān de chòudòufǔ hěn tèbié.",
+        "meaning": "Đậu hũ thối Đài Loan rất đặc biệt."
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_09",
+      "type": "vocab",
+      "trad": "烏龍茶",
+      "simp": "乌龙茶",
+      "pinyin": "wūlóngchá",
+      "zhuyin": "ㄨ ㄌㄨㄥˊ ㄔㄚˊ",
+      "meaning": "Trà ô long",
+      "hint": "Loại trà núi cao trứ danh của Đài Loan (A Lý Sơn).",
+      "example": {
+        "trad": "這杯熱烏龍茶好香喔。",
+        "simp": "这杯热乌龙茶好香喔。",
+        "pinyin": "Zhè bēi rè wūlóngchá hǎo xiāng ō.",
+        "meaning": "Ly trà ô long nóng này thơm quá đi."
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_10",
+      "type": "vocab",
+      "trad": "果汁",
+      "simp": "果汁",
+      "pinyin": "guǒzhī",
+      "zhuyin": "ㄍㄨㄛˇ ㄓ",
+      "meaning": "Nước ép trái cây",
+      "hint": "Nước ép tươi từ hoa quả.",
+      "example": {
+        "trad": "小朋友都喜歡喝蘋果果汁。",
+        "simp": "小朋友都喜欢喝苹果果汁。",
+        "pinyin": "Xiǎopéngyǒu dōu xǐhuān hē píngguǒ guǒzhī.",
+        "meaning": "Các bạn nhỏ đều thích uống nước ép táo."
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_11",
+      "type": "vocab",
+      "trad": "甜點",
+      "simp": "甜点",
+      "pinyin": "tiándiǎn",
+      "zhuyin": "ㄊㄧㄢˊ ㄉㄧㄢˇ",
+      "meaning": "Món tráng miệng / Bánh ngọt",
+      "hint": "Các món ngọt dùng sau bữa ăn hoặc uống trà.",
+      "example": {
+        "trad": "飯後我們一起吃甜點吧。",
+        "simp": "饭后我们一起吃甜点吧。",
+        "pinyin": "Fànhòu wǒmen yìqǐ chī tiándiǎn ba.",
+        "meaning": "Sau bữa ăn tụi mình cùng ăn tráng miệng nhé."
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_12",
+      "type": "vocab",
+      "trad": "味道",
+      "simp": "味道",
+      "pinyin": "wèidào",
+      "zhuyin": "ㄨㄟˋ ㄉㄠˋ",
+      "meaning": "Hương vị / Mùi vị",
+      "hint": "Vị ngon của món ăn hoặc mùi thơm của trà.",
+      "example": {
+        "trad": "這道菜的味道好極了！",
+        "simp": "这道菜的味道好极了！",
+        "pinyin": "Zhè dào cài de wèidào hǎo jíle!",
+        "meaning": "Hương vị của món này tuyệt vời lắm!"
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_13",
+      "type": "vocab",
+      "trad": "推薦",
+      "simp": "推荐",
+      "pinyin": "tuījiàn",
+      "zhuyin": "ㄊㄨㄟ ㄐㄧㄢˋ",
+      "meaning": "Đề xuất / Gợi ý",
+      "hint": "Hỏi nhân viên xem món nào ngon nhất để gọi.",
+      "example": {
+        "trad": "請問你有推薦的菜嗎？",
+        "simp": "请问你有推荐的菜吗？",
+        "pinyin": "Qǐngwèn nǐ yǒu tuījiàn de cài ma?",
+        "meaning": "Xin hỏi bạn có món nào gợi ý không?"
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_14",
+      "type": "vocab",
+      "trad": "招牌",
+      "simp": "招牌",
+      "pinyin": "zhāopái",
+      "zhuyin": "ㄓㄠ ㄆㄞˊ",
+      "meaning": "Món tủ / Biển hiệu đặc trưng",
+      "hint": "Món làm nên tên tuổi của quán.",
+      "example": {
+        "trad": "黑糖珍奶是我們的招牌。",
+        "simp": "黑糖珍奶是我们的招牌。",
+        "pinyin": "Hēitáng zhēnnǎi shì wǒmen de zhāopái.",
+        "meaning": "Trà sữa trân châu đường đen là món tủ của quán chúng tôi."
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_15",
+      "type": "vocab",
+      "trad": "飲料",
+      "simp": "饮料",
+      "pinyin": "yǐnliào",
+      "zhuyin": "ㄧㄣˇ ㄌㄧㄠˋ",
+      "meaning": "Đồ uống / Thức uống",
+      "hint": "Từ gọi chung cho trà, nước ép, soda...",
+      "example": {
+        "trad": "你想喝什麼飲料？",
+        "simp": "你想喝什么饮料？",
+        "pinyin": "Nǐ xiǎng hē shénme yǐnliào?",
+        "meaning": "Bạn muốn uống đồ uống gì?"
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_16",
+      "type": "vocab",
+      "trad": "早餐",
+      "simp": "早餐",
+      "pinyin": "zǎocān",
+      "zhuyin": "ㄗㄠˇ ㄘㄢ",
+      "meaning": "Bữa sáng / Điểm tâm",
+      "hint": "Văn hóa tiệm ăn sáng (早餐店) rất đặc trưng ở Đài Loan.",
+      "example": {
+        "trad": "我早上常吃蛋餅當早餐。",
+        "simp": "我早上常吃蛋饼当早餐。",
+        "pinyin": "Wǒ zǎoshàng cháng chī dànbǐng dāng zǎocān.",
+        "meaning": "Buổi sáng tôi hay ăn bánh trứng cuốn làm bữa sáng."
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_17",
+      "type": "vocab",
+      "trad": "午餐",
+      "simp": "午餐",
+      "pinyin": "wǔcān",
+      "zhuyin": "ㄨˇ ㄘㄢ",
+      "meaning": "Bữa trưa",
+      "hint": "Bữa ăn vào buổi trưa.",
+      "example": {
+        "trad": "中午我們去吃午餐吧！",
+        "simp": "中午我们去吃午餐吧！",
+        "pinyin": "Zhōngwǔ wǒmen qù chī wǔcān ba!",
+        "meaning": "Buổi trưa tụi mình đi ăn trưa nhé!"
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_18",
+      "type": "vocab",
+      "trad": "晚餐",
+      "simp": "晚餐",
+      "pinyin": "wǎncān",
+      "zhuyin": "ㄨㄢˇ ㄘㄢ",
+      "meaning": "Bữa tối",
+      "hint": "Bữa ăn vào buổi tối.",
+      "example": {
+        "trad": "今晚的晚餐很豐富。",
+        "simp": "今晚的晚餐很丰富。",
+        "pinyin": "Jīnwǎn de wǎncān hěn fēngfù.",
+        "meaning": "Bữa tối nay rất phong phú."
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_19",
+      "type": "vocab",
+      "trad": "筷子",
+      "simp": "筷子",
+      "pinyin": "kuàizi",
+      "zhuyin": "ㄎㄨㄞˋ ˙ㄗ",
+      "meaning": "Đôi đũa",
+      "hint": "Dụng cụ gắp thức ăn quen thuộc.",
+      "example": {
+        "trad": "你會用筷子吃麵嗎？",
+        "simp": "你会用筷子吃面吗？",
+        "pinyin": "Nǐ huì yòng kuàizi chī miàn ma?",
+        "meaning": "Bạn biết dùng đũa ăn mì không?"
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_20",
+      "type": "vocab",
+      "trad": "湯匙",
+      "simp": "汤匙",
+      "pinyin": "tāngchí",
+      "zhuyin": "ㄊㄤ ㄔˊ",
+      "meaning": "Cái thìa / Muỗng",
+      "hint": "Từ dùng phổ biến ở Đài Loan để xin muỗng ăn canh/súp.",
+      "example": {
+        "trad": "麻煩再給我一個湯匙。",
+        "simp": "麻烦再给我一个汤匙。",
+        "pinyin": "Máfan zài gěi wǒ yí ge tāngchí.",
+        "meaning": "Phiền cho tôi thêm một cái muỗng nữa."
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_21",
+      "type": "vocab",
+      "trad": "服務費",
+      "simp": "服务费",
+      "pinyin": "fúwùfèi",
+      "zhuyin": "ㄈㄨˊ ㄨˋ ㄈㄟˋ",
+      "meaning": "Phí phục vụ",
+      "hint": "Nhiều nhà hàng ở Đài Loan tính thêm 10% phí phục vụ.",
+      "example": {
+        "trad": "這家餐廳收一成服務費。",
+        "simp": "这家餐厅收一成服务费。",
+        "pinyin": "Zhè jiā cāntīng shōu yì chéng fúwùfèi.",
+        "meaning": "Nhà hàng này thu 10% phí phục vụ."
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_22",
+      "type": "vocab",
+      "trad": "素食",
+      "simp": "素食",
+      "pinyin": "sùshí",
+      "zhuyin": "ㄙㄨˋ ㄕˊ",
+      "meaning": "Đồ chay / Ăn chay",
+      "hint": "Rất cần khi gọi món cho người ăn chay ở Đài Loan.",
+      "example": {
+        "trad": "請問你們有素食餐點嗎？",
+        "simp": "请问你们有素食餐点吗？",
+        "pinyin": "Qǐngwèn nǐmen yǒu sùshí cāndiǎn ma?",
+        "meaning": "Xin hỏi quán mình có món chay không ạ?"
+      },
+      "lv": 1
+    },
+    {
+      "id": "w2_at_23",
+      "type": "vocab",
+      "trad": "請問幾位",
+      "simp": "请问几位",
+      "pinyin": "qǐngwèn jǐ wèi",
+      "zhuyin": "ㄑㄧㄥˇ ㄨㄣˋ ㄐㄧˇ ㄨㄟˋ",
+      "meaning": "Xin hỏi đi mấy người ạ?",
+      "hint": "Câu chào đầu tiên của nhân viên khi bạn bước vào quán ăn.",
+      "example": {
+        "trad": "歡迎光臨，請問幾位？",
+        "simp": "欢迎光临，请问几位？",
+        "pinyin": "Huānyíng guānglín, qǐngwèn jǐ wèi?",
+        "meaning": "Hoan nghênh quý khách, xin hỏi đi mấy người ạ?"
+      },
+      "lv": 2
+    },
+    {
+      "id": "w2_at_24",
+      "type": "vocab",
+      "trad": "半糖少冰",
+      "simp": "半糖少冰",
+      "pinyin": "bàntáng shǎobīng",
+      "zhuyin": "ㄅㄢˋ ㄊㄤˊ ㄕㄠˇ ㄅㄧㄥ",
+      "meaning": "Nửa đường ít đá",
+      "hint": "Khẩu quyết gọi trà sữa chuẩn dân Đài Loan.",
+      "example": {
+        "trad": "我的奶茶要半糖少冰。",
+        "simp": "我的奶茶要半糖少冰。",
+        "pinyin": "Wǒ de nǎichá yào bàntáng shǎobīng.",
+        "meaning": "Trà sữa của tôi lấy nửa đường ít đá."
+      },
+      "lv": 2
+    },
+    {
+      "id": "w2_at_25",
+      "type": "vocab",
+      "trad": "內用外帶",
+      "simp": "内用外带",
+      "pinyin": "nèiyòng wàidài",
+      "zhuyin": "ㄋㄟˋ ㄩㄥˋ ㄨㄞˋ ㄉㄞˋ",
+      "meaning": "Ăn tại quán hay mang về",
+      "hint": "Nhân viên quán sẽ hỏi: 內用還是外帶？",
+      "example": {
+        "trad": "請問要內用還是外帶？",
+        "simp": "请问要内用还是外带？",
+        "pinyin": "Qǐngwèn yào nèiyòng háishì wàidài?",
+        "meaning": "Xin hỏi quý khách dùng tại quán hay mang về ạ?"
+      },
+      "lv": 2
+    },
+    {
+      "id": "w2_at_26",
+      "type": "vocab",
+      "trad": "不要香菜",
+      "simp": "不要香菜",
+      "pinyin": "búyào xiāngcài",
+      "zhuyin": "ㄅㄨˊ ㄧㄠˋ ㄒㄧㄤ ㄘㄞˋ",
+      "meaning": "Không cho rau mùi (ngò)",
+      "hint": "Câu cứu cánh cho ai không ăn được rau mùi!",
+      "example": {
+        "trad": "我的麵不要香菜，謝謝。",
+        "simp": "我的面不要香菜，谢谢。",
+        "pinyin": "Wǒ de miàn búyào xiāngcài, xièxie.",
+        "meaning": "Mì của tôi không cho rau mùi nhé, cảm ơn."
+      },
+      "lv": 2
+    },
+    {
+      "id": "w2_at_27",
+      "type": "vocab",
+      "trad": "微辣就好",
+      "simp": "微辣就好",
+      "pinyin": "wéilà jiù hǎo",
+      "zhuyin": "ㄨㄟˊ ㄌㄚˋ ㄐㄧㄡˋ ㄏㄠˇ",
+      "meaning": "Cay nhẹ thôi là được",
+      "hint": "Dặn độ cay vừa phải khi gọi mì hoặc lẩu.",
+      "example": {
+        "trad": "這碗牛肉麵微辣就好。",
+        "simp": "这碗牛肉面微辣就好。",
+        "pinyin": "Zhè wǎn niúròumiàn wéilà jiù hǎo.",
+        "meaning": "Tô mì bò này cay nhẹ thôi là được ạ."
+      },
+      "lv": 2
+    },
+    {
+      "id": "w2_at_28",
+      "type": "vocab",
+      "trad": "請給我菜單",
+      "simp": "请给我菜单",
+      "pinyin": "qǐng gěi wǒ càidān",
+      "zhuyin": "ㄑㄧㄥˇ ㄍㄟˇ ㄨㄛˇ ㄘㄞˋ ㄉㄢ",
+      "meaning": "Xin cho tôi xem thực đơn",
+      "hint": "Dùng ngay khi ngồi vào bàn.",
+      "example": {
+        "trad": "不好意思，請給我菜單。",
+        "simp": "不好意思，请给我菜单。",
+        "pinyin": "Bùhǎoyìsi, qǐng gěi wǒ càidān.",
+        "meaning": "Xin lỗi, cho tôi xin thực đơn ạ."
+      },
+      "lv": 2
+    },
+    {
+      "id": "w2_at_29",
+      "type": "vocab",
+      "trad": "這個很好吃",
+      "simp": "这个很好吃",
+      "pinyin": "zhège hěn hǎochī",
+      "zhuyin": "ㄓㄜˋ ˙ㄍㄜ ㄏㄣˇ ㄏㄠˇ ㄔ",
+      "meaning": "Món này rất ngon",
+      "hint": "Câu khen trực tiếp món ăn khiến chủ quán rất vui.",
+      "example": {
+        "trad": "你做的炒飯，這個很好吃！",
+        "simp": "你做的炒饭，这个很好吃！",
+        "pinyin": "Nǐ zuò de chǎofàn, zhège hěn hǎochī!",
+        "meaning": "Cơm chiên bạn làm, món này rất ngon!"
+      },
+      "lv": 2
+    },
+    {
+      "id": "w2_at_30",
+      "type": "vocab",
+      "trad": "我吃飽了",
+      "simp": "我吃饱了",
+      "pinyin": "wǒ chībǎo le",
+      "zhuyin": "ㄨㄛˇ ㄔ ㄅㄠˇ ˙ㄌㄜ",
+      "meaning": "Tôi ăn no rồi",
+      "hint": "飽 (bǎo) nghĩa là no bụng.",
+      "example": {
+        "trad": "謝謝招待，我吃飽了。",
+        "simp": "谢谢招待，我吃饱了。",
+        "pinyin": "Xièxie zhāodài, wǒ chībǎo le.",
+        "meaning": "Cảm ơn đã tiếp đón, tôi ăn no rồi ạ."
+      },
+      "lv": 2
+    },
+    {
+      "id": "w2_at_31",
+      "type": "vocab",
+      "trad": "請問可以點餐嗎",
+      "simp": "请问可以点餐吗",
+      "pinyin": "qǐngwèn kěyǐ diǎncān ma",
+      "zhuyin": "ㄑㄧㄥˇ ㄨㄣˋ ㄎㄜˇ ㄧˇ ㄉㄧㄢˇ ㄘㄢ ㄇㄚ",
+      "meaning": "Xin hỏi có thể gọi món chưa ạ?",
+      "hint": "Lịch sự gọi nhân viên lại bàn order.",
+      "example": {
+        "trad": "服務員，請問可以點餐嗎？",
+        "simp": "服务员，请问可以点餐吗？",
+        "pinyin": "Fúwùyuán, qǐngwèn kěyǐ diǎncān ma?",
+        "meaning": "Phục vụ ơi, xin hỏi có thể gọi món được chưa ạ?"
+      },
+      "lv": 2
+    },
+    {
+      "id": "w2_at_32",
+      "type": "vocab",
+      "trad": "麻煩幫我打包",
+      "simp": "麻烦帮我打包",
+      "pinyin": "máfan bāng wǒ dǎbāo",
+      "zhuyin": "ㄇㄚˊ ㄈㄢˊ ㄅㄤ ㄨㄛˇ ㄉㄚˇ ㄅㄠ",
+      "meaning": "Phiền gói mang về giúp tôi",
+      "hint": "打包 (dǎbāo) là gói đồ ăn thừa mang về.",
+      "example": {
+        "trad": "吃不完，麻煩幫我打包。",
+        "simp": "吃不完，麻烦帮我打包。",
+        "pinyin": "Chī bù wán, máfan bāng wǒ dǎbāo.",
+        "meaning": "Ăn không hết, phiền gói mang về giúp tôi."
+      },
+      "lv": 2
+    },
+    {
+      "id": "w2_at_33",
+      "type": "grammar",
+      "trad": "點菜",
+      "simp": "点菜",
+      "pinyin": "diǎncài",
+      "zhuyin": "ㄉㄧㄢˇ ㄘㄞˋ",
+      "meaning": "Gọi món (động từ ly hợp)",
+      "hint": "Dùng trước khi ăn để gọi món từ thực đơn.",
+      "options": [
+        "點菜",
+        "吃飽",
+        "打包",
+        "洗碗"
+      ],
+      "example": {
+        "trad": "我們先點菜，然後再喝茶吧。",
+        "simp": "我们先点菜，然后再喝茶吧。",
+        "pinyin": "Wǒmen xiān diǎncài, ránhòu zài hē chá ba.",
+        "meaning": "Tụi mình gọi món trước, rồi uống trà sau nhé."
+      },
+      "lv": 3
+    },
+    {
+      "id": "w2_at_34",
+      "type": "grammar",
+      "trad": "吃過",
+      "simp": "吃过",
+      "pinyin": "chīguò",
+      "zhuyin": "ㄔ ㄍㄨㄛˋ",
+      "meaning": "Đã từng ăn (trải nghiệm quá khứ)",
+      "hint": "Động từ + 過 diễn tả trải nghiệm đã từng làm.",
+      "options": [
+        "吃過",
+        "吃飽",
+        "點菜",
+        "喝完"
+      ],
+      "example": {
+        "trad": "你吃過台灣的牛肉麵嗎？",
+        "simp": "你吃过台湾的牛肉面吗？",
+        "pinyin": "Nǐ chīguò Táiwān de niúròumiàn ma?",
+        "meaning": "Bạn đã từng ăn mì bò Đài Loan chưa?"
+      },
+      "lv": 3
+    },
+    {
+      "id": "w2_at_35",
+      "type": "grammar",
+      "trad": "剛",
+      "simp": "刚",
+      "pinyin": "gāng",
+      "zhuyin": "ㄍㄤ",
+      "meaning": "Vừa mới (hành động vừa xảy ra)",
+      "hint": "Đứng trước động từ: vừa mới làm xong.",
+      "options": [
+        "剛",
+        "已經",
+        "正在",
+        "還想"
+      ],
+      "example": {
+        "trad": "這碗熱湯剛做好，請小心燙。",
+        "simp": "这碗热汤刚做好，请小心烫。",
+        "pinyin": "Zhè wǎn rètāng gāng zuòhǎo, qǐng xiǎoxīn tàng.",
+        "meaning": "Tô canh nóng này vừa mới nấu xong, cẩn thận bỏng."
+      },
+      "lv": 3
+    },
+    {
+      "id": "w2_at_36",
+      "type": "grammar",
+      "trad": "越來越",
+      "simp": "越来越",
+      "pinyin": "yuèláiyuè",
+      "zhuyin": "ㄩㄝˋ ㄌㄞˊ ㄩㄝˋ",
+      "meaning": "Càng ngày càng",
+      "hint": "越來越 + tính từ (thay đổi tăng dần theo thời gian).",
+      "options": [
+        "越來越",
+        "比較",
+        "非常",
+        "一點"
+      ],
+      "example": {
+        "trad": "這家茶館的生意越來越好了。",
+        "simp": "这家茶馆的生意越来越好了。",
+        "pinyin": "Zhè jiā cháguǎn de shēngyì yuèláiyuè hǎo le.",
+        "meaning": "Việc kinh doanh của quán trà này càng ngày càng tốt."
+      },
+      "lv": 3
+    },
+    {
+      "id": "w2_at_37",
+      "type": "grammar",
+      "trad": "還想",
+      "simp": "还想",
+      "pinyin": "hái xiǎng",
+      "zhuyin": "ㄏㄞˊ ㄒㄧㄤˇ",
+      "meaning": "Vẫn muốn / Còn muốn thêm",
+      "hint": "Diễn tả mong muốn làm thêm điều gì đó nữa.",
+      "options": [
+        "還想",
+        "不要",
+        "剛才",
+        "比較"
+      ],
+      "example": {
+        "trad": "喝完奶茶後，我還想吃一盤小籠包。",
+        "simp": "喝完奶茶后，我还想吃一盘小笼包。",
+        "pinyin": "Hē wán nǎichá hòu, wǒ hái xiǎng chī yì pán xiǎolóngbāo.",
+        "meaning": "Uống xong trà sữa, tôi vẫn muốn ăn thêm một đĩa tiểu long bao."
+      },
+      "lv": 3
+    },
+    {
+      "id": "w2_at_38",
+      "type": "grammar",
+      "trad": "比較",
+      "simp": "比较",
+      "pinyin": "bǐjiào",
+      "zhuyin": "ㄅㄧˇ ㄐㄧㄠˋ",
+      "meaning": "Khá / Tương đối / Thích hơn",
+      "hint": "比較 + tính từ hoặc động từ tâm lý (喜歡).",
+      "options": [
+        "比較",
+        "越來越",
+        "先",
+        "別"
+      ],
+      "example": {
+        "trad": "我比較喜歡喝無糖的烏龍茶。",
+        "simp": "我比较喜欢喝无糖的乌龙茶。",
+        "pinyin": "Wǒ bǐjiào xǐhuān hē wútáng de wūlóngchá.",
+        "meaning": "Tôi thích uống trà ô long không đường hơn."
+      },
+      "lv": 3
+    },
+    {
+      "id": "w2_at_39",
+      "type": "grammar",
+      "trad": "先",
+      "simp": "先",
+      "pinyin": "xiān",
+      "zhuyin": "ㄒㄧㄢ",
+      "meaning": "Trước tiên (先…再…)",
+      "hint": "Cặp liên từ: làm việc A trước (先), rồi mới làm việc B (再).",
+      "options": [
+        "先",
+        "剛",
+        "別",
+        "越來越"
+      ],
+      "example": {
+        "trad": "請你先看菜單，再告訴我。",
+        "simp": "请你先看菜单，再告诉我。",
+        "pinyin": "Qǐng nǐ xiān kàn càidān, zài gàosù wǒ.",
+        "meaning": "Mời bạn xem thực đơn trước, rồi hãy nói cho tôi biết."
+      },
+      "lv": 3
+    },
+    {
+      "id": "w2_at_40",
+      "type": "grammar",
+      "trad": "別",
+      "simp": "别",
+      "pinyin": "bié",
+      "zhuyin": "ㄅㄧㄝˊ",
+      "meaning": "Đừng (câu khuyên ngăn / dặn dò)",
+      "hint": "別 + động từ/tính từ: khuyên đừng làm gì.",
+      "options": [
+        "別",
+        "先",
+        "剛",
+        "還想"
+      ],
+      "example": {
+        "trad": "吃太飽了，今晚別再喝甜飲料了。",
+        "simp": "吃太饱了，今晚别再喝甜饮料了。",
+        "pinyin": "Chī tài bǎo le, jīnwǎn bié zài hē tián yǐnliào le.",
+        "meaning": "Ăn no quá rồi, tối nay đừng uống đồ ngọt nữa nhé."
+      },
+      "lv": 3
+    }
+  ]
+}

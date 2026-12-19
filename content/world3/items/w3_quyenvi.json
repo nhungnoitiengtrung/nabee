@@ -1,0 +1,807 @@
+{
+  "fileId": "w3_quyenvi",
+  "topic": "w3_quyenvi",
+  "examTag": "HSK3",
+  "items": [
+    {
+      "id": "w3_qv_01",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "卷尾",
+      "simp": "卷尾",
+      "pinyin": "juànwěi",
+      "zhuyin": "ㄐㄩㄢˋ ㄨㄟˇ",
+      "meaning": "Quyển vĩ, phần cuối cuộn tranh/sách",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們從卷首亭一路走到卷尾閣，終於把整幅山河畫卷補全了。",
+        "simp": "我们从卷首亭一路走到卷尾阁，终于把整幅山河画卷补全了。",
+        "pinyin": "Wǒmen cóng Juànshǒutíng yílù zǒudào Juànwěigé, zhōngyú bǎ zhěng fú Shānhé Huàjuàn bǔquán le.",
+        "meaning": "Chúng tôi đi một mạch từ Quyển Thủ Đình tới Quyển Vĩ Các, cuối cùng đã bù trọn cả bức Sơn Hà Họa Quyển."
+      }
+    },
+    {
+      "id": "w3_qv_02",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "閣樓",
+      "simp": "阁楼",
+      "pinyin": "gélóu",
+      "zhuyin": "ㄍㄜˊ ㄌㄡˊ",
+      "meaning": "Các lầu, lầu gác cao",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這座建在懸崖上的金色閣樓，在朝陽照耀下顯得格外壯麗。",
+        "simp": "这座建在悬崖上的金色阁楼，在朝阳照耀下显得格外壮丽。",
+        "pinyin": "Zhè zuò jiàn zài xuányá shàng de jīnsè gélóu, zài zhāoyáng zhàoyào xià xiǎnde géwài zhuànglì.",
+        "meaning": "Tòa lầu gác dát vàng dựng trên vách đá này trở nên vô cùng tráng lệ dưới ánh bình minh."
+      }
+    },
+    {
+      "id": "w3_qv_03",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "落款",
+      "simp": "落款",
+      "pinyin": "luòkuǎn",
+      "zhuyin": "ㄌㄨㄛˋ ㄎㄨㄢˇ",
+      "meaning": "Đề tên, lạc khoản trên tranh thư pháp",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "程閣主遞上玉筆，請我們親手在山河畫卷的最後寫下落款。",
+        "simp": "程阁主递上玉笔，请我们亲手在山河画卷的最后写下落款。",
+        "pinyin": "Chéng gézhǔ dìshàng yùbǐ, qǐng wǒmen qīnshǒu zài Shānhé Huàjuàn de zuìhòu xiěxià luòkuǎn.",
+        "meaning": "Các chủ Trình trao cây bút ngọc, mời chúng tôi tự tay đề tên ở phần cuối Sơn Hà Họa Quyển."
+      }
+    },
+    {
+      "id": "w3_qv_04",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "筆墨",
+      "simp": "笔墨",
+      "pinyin": "bǐmò",
+      "zhuyin": "ㄅㄧˇ ㄇㄛˋ",
+      "meaning": "Bút mực, văn chương thư họa",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "經過十個站點的歷練，我們對漢字的筆墨韻味有了更深的體會。",
+        "simp": "经过十个站点的历练，我们对汉字的笔墨韵味有了更深的体会。",
+        "pinyin": "Jīngguò shí ge zhàndiǎn de lìliàn, wǒmen duì Hànzì de bǐmò yùnwèi yǒule gèng shēn de tǐhuì.",
+        "meaning": "Trải qua rèn luyện ở mười chặng đường, chúng tôi càng thấm thía nét tinh tế bút mực của chữ Hán."
+      }
+    },
+    {
+      "id": "w3_qv_05",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "丹青",
+      "simp": "丹青",
+      "pinyin": "dānqīng",
+      "zhuyin": "ㄉㄢ ㄑㄧㄥ",
+      "meaning": "Đan thanh, hội họa truyền thống",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這幅流傳百年的丹青名畫，不但色彩鮮明，而且充滿故事。",
+        "simp": "这幅流传百年的丹青名画，不但色彩鲜明，而且充满故事。",
+        "pinyin": "Zhè fú liúchuán bǎinián de dānqīng mínghuà, búdàn sècǎi xiānmíng, érqiě chōngmǎn gùshi.",
+        "meaning": "Bức danh họa đan thanh lưu truyền trăm năm này không những sắc màu tươi sáng mà còn chan chứa câu chuyện."
+      }
+    },
+    {
+      "id": "w3_qv_06",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "圓滿",
+      "simp": "圆满",
+      "pinyin": "yuánmǎn",
+      "zhuyin": "ㄩㄢˊ ㄇㄢˇ",
+      "meaning": "Viên mãn, trọn vẹn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "在大家的齊心協力之下，第三世界的畫卷修復任務圓滿結束。",
+        "simp": "在大家的齐心协力之下，第三世界的画卷修复任务圆满结束。",
+        "pinyin": "Zài dàjiā de qíxīn xiélì zhīxià, dì-sān shìjiè de huàjuàn xiūfù rènwu yuánmǎn jiéshù.",
+        "meaning": "Nhờ sự đồng lòng của mọi người, nhiệm vụ khôi phục họa quyển Thế Giới III đã khép lại viên mãn."
+      }
+    },
+    {
+      "id": "w3_qv_07",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "輝煌",
+      "simp": "辉煌",
+      "pinyin": "huīhuáng",
+      "zhuyin": "ㄏㄨㄟ ㄏㄨㄤˊ",
+      "meaning": "Huy hoàng, rực rỡ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "通過卷尾大考的那一刻，金光照亮了我們一路寫下的輝煌成績。",
+        "simp": "通过卷尾大考的那一刻，金光照亮了我们一路写下的辉煌成绩。",
+        "pinyin": "Tōngguò Juànwěi Dàkǎo de nà yí kè, jīnguāng zhàoliàng le wǒmen yílù xiěxià de huīhuáng chéngjī.",
+        "meaning": "Khoảnh khắc vượt qua Đại Khảo Quyển Vĩ, ánh vàng soi rạng thành tích huy hoàng chúng ta viết nên dọc đường."
+      }
+    },
+    {
+      "id": "w3_qv_08",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "榮譽",
+      "simp": "荣誉",
+      "pinyin": "róngyù",
+      "zhuyin": "ㄖㄨㄥˊ ㄩˋ",
+      "meaning": "Vinh dự, danh dự",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "獲得「畫聖山河」的稱號，是旅人在第三世界最高的榮譽。",
+        "simp": "获得「画圣山河」的称号，是旅人在第三世界最高的荣誉。",
+        "pinyin": "Huòdé 'Huàshèng Shānhé' de chēnghào, shì lǚrén zài dì-sān shìjiè zuìgāo de róngyù.",
+        "meaning": "Đạt được danh hiệu Họa Thánh Sơn Hà là vinh dự cao quý nhất của lữ khách tại Thế Giới III."
+      }
+    },
+    {
+      "id": "w3_qv_09",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "驕傲",
+      "simp": "骄傲",
+      "pinyin": "jiāo'ào",
+      "zhuyin": "ㄐㄧㄠ ㄠˋ",
+      "meaning": "Tự hào, kiêu hãnh",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "看著十篇親手完成的旅行日記，我為自己的堅持感到無比驕傲。",
+        "simp": "看着十篇亲手完成的旅行日记，我为自己的坚持感到无比骄傲。",
+        "pinyin": "Kànzhe shí piān qīnshǒu wánchéng de lǚxíng rìjì, wǒ wèi zìjǐ de jiānchí gǎndào wúbǐ jiāo'ào.",
+        "meaning": "Nhìn mười trang nhật ký hành trình tự tay hoàn thành, tôi cảm thấy vô cùng tự hào về sự kiên trì của mình."
+      }
+    },
+    {
+      "id": "w3_qv_10",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "成就",
+      "simp": "成就",
+      "pinyin": "chéngjiù",
+      "zhuyin": "ㄔㄥˊ ㄐㄧㄡˋ",
+      "meaning": "Thành tựu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "掌握四百個新詞彙並不是奇蹟，而是每天一步步累積的成就。",
+        "simp": "掌握四百个新词汇并不是奇迹，而是每天一步步累积的成就。",
+        "pinyin": "Zhǎngwò sìbǎi ge xīn cíhuì bìng búshì qíjī, érshì měitiān yíbùbù lěijī de chéngjiù.",
+        "meaning": "Nắm vững bốn trăm từ vựng mới không phải phép màu, mà là thành tựu tích lũy từng bước mỗi ngày."
+      }
+    },
+    {
+      "id": "w3_qv_11",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "見證",
+      "simp": "见证",
+      "pinyin": "jiànzhèng",
+      "zhuyin": "ㄐㄧㄢˋ ㄓㄥˋ",
+      "meaning": "Chứng kiến, minh chứng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "五隻陪伴成長的畫卷靈獸，共同見證了我們從新手變高手的過程。",
+        "simp": "五只陪伴成长的画卷灵兽，共同见证了我们从新手变高手的过程。",
+        "pinyin": "Wǔ zhī péibàn chéngzhǎng de huàjuàn língshòu, gòngtóng jiànzhèng le wǒmen cóng xīnshǒu biàn gāoshǒu de guòchéng.",
+        "meaning": "Năm linh thú họa quyển đồng hành trưởng thành đã cùng chứng kiến hành trình ta từ tân thủ thành cao thủ."
+      }
+    },
+    {
+      "id": "w3_qv_12",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "銘記",
+      "simp": "铭记",
+      "pinyin": "míngjì",
+      "zhuyin": "ㄇㄧㄥˊ ㄐㄧˋ",
+      "meaning": "Khắc ghi trong lòng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "旅途中遇見的每一位親切師傅與朋友，我都將永遠銘記在心。",
+        "simp": "旅途中遇见的每一位亲切师傅与朋友，我都将永远铭记在心。",
+        "pinyin": "Lǚtú zhōng yùjiàn de měi yí wèi qīnqiè shīfu yǔ péngyou, wǒ dōu jiāng yǒngyuǎn míngjì zàixīn.",
+        "meaning": "Mỗi vị sư phụ và người bạn thân thiện gặp trên đường đi, tôi đều sẽ mãi khắc ghi trong tim."
+      }
+    },
+    {
+      "id": "w3_qv_13",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "傳承",
+      "simp": "传承",
+      "pinyin": "chuánchéng",
+      "zhuyin": "ㄔㄨㄢˊ ㄔㄥˊ",
+      "meaning": "Kế thừa, truyền nối",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "除了保存古畫以外，卷尾閣更肩負著傳承文化智慧的重任。",
+        "simp": "除了保存古画以外，卷尾阁更肩负着传承文化智慧的重任。",
+        "pinyin": "Chúle bǎocún gǔhuà yǐwài, Juànwěigé gèng jiānfù zhe chuánchéng wénhuà zhìhuì de zhòngrèn.",
+        "meaning": "Ngoài lưu giữ tranh cổ ra, Quyển Vĩ Các còn gánh vác trọng trách kế thừa trí tuệ văn hóa."
+      }
+    },
+    {
+      "id": "w3_qv_14",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "境界",
+      "simp": "境界",
+      "pinyin": "jìngjiè",
+      "zhuyin": "ㄐㄧㄥˋ ㄐㄧㄝˋ",
+      "meaning": "Cảnh giới, tầm mức",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "能用流利的中文講出完整故事，代表你的語言能力已邁入新境界。",
+        "simp": "能用流利的中文讲出完整故事，代表你的语言能力已迈入新境界。",
+        "pinyin": "Néng yòng liúlì de Zhōngwén jiǎngchū wánzhěng gùshi, dàibiǎo nǐ de yǔyán nénglì yǐ màirù xīn jìngjiè.",
+        "meaning": "Có thể kể trọn vẹn câu chuyện bằng tiếng Trung lưu loát chứng tỏ năng lực ngôn ngữ của bạn đã sang cảnh giới mới."
+      }
+    },
+    {
+      "id": "w3_qv_15",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "啟發",
+      "simp": "启发",
+      "pinyin": "qǐfā",
+      "zhuyin": "ㄑㄧˇ ㄈㄚ",
+      "meaning": "Gợi mở, truyền cảm hứng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "書院夜讀與古鎮故事給了我許多啟發，讓我更熱愛學習語言。",
+        "simp": "书院夜读与古镇故事给了我许多启发，让我更热爱学习语言。",
+        "pinyin": "Shūyuàn yèdú yǔ gǔzhèn gùshi gěile wǒ xǔduō qǐfā, ràng wǒ gèng rè'ài xuéxí yǔyán.",
+        "meaning": "Những đêm đọc sách ở thư viện và chuyện cổ trấn đã gợi mở nhiều cảm hứng khiến tôi càng yêu việc học ngoại ngữ."
+      }
+    },
+    {
+      "id": "w3_qv_16",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "領悟",
+      "simp": "领悟",
+      "pinyin": "lǐngwù",
+      "zhuyin": "ㄌㄧㄥˇ ㄨˋ",
+      "meaning": "Lĩnh hội, thấu hiểu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "只要多讀多說，你很快就能領悟各種進階句型的使用訣竅。",
+        "simp": "只要多读多说，你很快就能领悟各种进阶句型的使用诀窍。",
+        "pinyin": "Zhǐyào duō dú duō shuō, nǐ hěn kuài jiù néng lǐngwù gèzhǒng jìnjiē jùxíng de shǐyòng juéqiào.",
+        "meaning": "Chỉ cần đọc nhiều nói nhiều, bạn sẽ nhanh chóng lĩnh hội bí quyết dùng các mẫu câu nâng cao."
+      }
+    },
+    {
+      "id": "w3_qv_17",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "體會",
+      "simp": "体会",
+      "pinyin": "tǐhuì",
+      "zhuyin": "ㄊㄧˇ ㄏㄨㄟˋ",
+      "meaning": "Cảm nhận, thấm thía",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "親自走過江南水鄉與鏢局山道，才真正體會到行萬里路的樂趣。",
+        "simp": "亲自走过江南水乡与镖局山道，才真正体会到行万里路的乐趣。",
+        "pinyin": "Qīnzì zǒuguò Jiāngnán Shuǐxiāng yǔ Biāojú Shāndào, cái zhēnzhèng tǐhuì dào xíng wànlǐlù de lèqù.",
+        "meaning": "Tự mình đi qua Giang Nam Thủy Hương và Tiêu Cục Sơn Đạo mới thực sự thấm thía niềm vui đi vạn dặm đường."
+      }
+    },
+    {
+      "id": "w3_qv_18",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "珍惜",
+      "simp": "珍惜",
+      "pinyin": "zhēnxī",
+      "zhuyin": "ㄓㄣ ㄒㄧ",
+      "meaning": "Trân trọng, nâng niu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這段充滿汗水與歡笑的冒險非常寶貴，我會好好珍惜每段回憶。",
+        "simp": "这段充满汗水与欢笑的冒险非常宝贵，我会好好珍惜每段回忆。",
+        "pinyin": "Zhè duàn chōngmǎn hànshuǐ yǔ huānxiào de màoxiǎn fēicháng bǎoguì, wǒ huì hǎohǎo zhēnxī měi duàn huíyì.",
+        "meaning": "Chuyến phiêu lưu đầy mồ hôi và tiếng cười này vô cùng quý giá, tôi sẽ trân trọng từng kỷ niệm."
+      }
+    },
+    {
+      "id": "w3_qv_19",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "感激",
+      "simp": "感激",
+      "pinyin": "gǎnjī",
+      "zhuyin": "ㄍㄢˇ ㄐㄧ",
+      "meaning": "Cảm kích, biết ơn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我由衷感激一路上互相幫助的夥伴與熱心指路的當地居民。",
+        "simp": "我由衷感激一路上互相帮助的伙伴与热心指路的当地居民。",
+        "pinyin": "Wǒ yóuzhōng gǎnjī yílù shàng hùxiāng bāngzhù de huǒbàn yǔ rèxīn zhǐlù de dāngdì jūmín.",
+        "meaning": "Tôi chân thành biết ơn những người bạn đồng hành tương trợ và cư dân bản địa nhiệt tình chỉ đường."
+      }
+    },
+    {
+      "id": "w3_qv_20",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "告別",
+      "simp": "告别",
+      "pinyin": "gàobié",
+      "zhuyin": "ㄍㄠˋ ㄅㄧㄝˊ",
+      "meaning": "Từ biệt, chia tay",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "雖然有些捨不得向山河畫卷告別，但更精彩的新世界就在前方。",
+        "simp": "虽然有些舍不得向山河画卷告别，但更精彩的新世界就在前方。",
+        "pinyin": "Suīrán yǒuxiē shěbude xiàng Shānhé Huàjuàn gàobié, dàn gèng jīngcǎi de xīn shìjiè jiù zài qiánfāng.",
+        "meaning": "Dù hơi lưu luyến khi từ biệt Sơn Hà Họa Quyển, nhưng thế giới mới rực rỡ hơn đang chờ phía trước."
+      }
+    },
+    {
+      "id": "w3_qv_21",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "啟程",
+      "simp": "启程",
+      "pinyin": "qǐchéng",
+      "zhuyin": "ㄑㄧˇ ㄔㄥˊ",
+      "meaning": "Khởi hành, lên đường",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "整理好行囊與印章後，我們將在明天的朝陽中向下一站啟程。",
+        "simp": "整理好行囊与印章后，我们将在明天的朝阳中向下一站启程。",
+        "pinyin": "Zhěnglǐ hǎo xíngnáng yǔ yìnzhāng hòu, wǒmen jiāng zài míngtiān de zhāoyáng zhōng xiàng xià yí zhàn qǐchéng.",
+        "meaning": "Sau khi thu xếp hành lý và ấn triện, chúng tôi sẽ khởi hành tới chặng tiếp theo trong ánh bình minh ngày mai."
+      }
+    },
+    {
+      "id": "w3_qv_22",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "展望",
+      "simp": "展望",
+      "pinyin": "zhǎnwàng",
+      "zhuyin": "ㄓㄢˇ ㄨㄤˋ",
+      "meaning": "Hướng tới, trông mong tương lai",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "站在卷尾閣的石階上展望未來，心中充滿無限的希望與勇氣。",
+        "simp": "站在卷尾阁的石阶上展望未来，心中充满无限的希望与勇气。",
+        "pinyin": "Zhàn zài Juànwěigé de shíjiē shàng zhǎnwàng wèilái, xīnzhōng chōngmǎn wúxiàn de xīwàng yǔ yǒngqì.",
+        "meaning": "Đứng trên bậc đá Quyển Vĩ Các hướng về tương lai, trong lòng tràn đầy hy vọng và dũng khí vô biên."
+      }
+    },
+    {
+      "id": "w3_qv_23",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "遠方",
+      "simp": "远方",
+      "pinyin": "yuǎnfāng",
+      "zhuyin": "ㄩㄢˇ ㄈㄤ",
+      "meaning": "Phương xa",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "雲海彼端的遠方隱約浮現出下一本天書的微光，召喚著旅人。",
+        "simp": "云海彼端的远方隐约浮现出下一本天书的微光，召唤着旅人。",
+        "pinyin": "Yúnhǎi bǐduān de yuǎnfāng yǐnyuē fúxiàn chū xià yì běn Tiānshū de wēiguāng, zhàohuàn zhe lǚrén.",
+        "meaning": "Nơi phương xa bên kia biển mây thấp thoáng ánh sáng của trang Thiên Thư tiếp theo vẫy gọi lữ khách."
+      }
+    },
+    {
+      "id": "w3_qv_24",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "雲海",
+      "simp": "云海",
+      "pinyin": "yúnhǎi",
+      "zhuyin": "ㄩㄣˊ ㄏㄞˇ",
+      "meaning": "Biển mây",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "金色陽光照進翻湧的雲海，讓整座卷尾閣彷彿漂浮在仙境中。",
+        "simp": "金色阳光照进翻涌的云海，让整座卷尾阁仿佛漂浮在仙境中。",
+        "pinyin": "Jīnsè yángguāng zhàojìn fānyǒng de yúnhǎi, ràng zhěng zuò Juànwěigé fǎngfú piāofú zài xiānjìng zhōng.",
+        "meaning": "Nắng vàng rọi xuống biển mây cuộn sóng, khiến cả Quyển Vĩ Các như bồng bềnh giữa tiên cảnh."
+      }
+    },
+    {
+      "id": "w3_qv_25",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "朝陽",
+      "simp": "朝阳",
+      "pinyin": "zhāoyáng",
+      "zhuyin": "ㄓㄠ ㄧㄤˊ",
+      "meaning": "Ánh bình minh, mặt trời buổi sớm",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "清晨的第一道朝陽灑在漢白玉廣場上，驅散了最後一絲褪墨。",
+        "simp": "清晨的第一道朝阳洒在汉白玉广场上，驱散了最后一丝褪墨。",
+        "pinyin": "Qīngchén de dì-yī dào zhāoyáng sǎ zài Hànbáiyù guǎngchǎng shàng, qūsàn le zuìhòu yì sī Tuìmò.",
+        "meaning": "Tia nắng bình minh đầu tiên trải xuống sân đá cẩm thạch, xua tan vệt Phai Mực cuối cùng."
+      }
+    },
+    {
+      "id": "w3_qv_26",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "曙光",
+      "simp": "曙光",
+      "pinyin": "shǔguāng",
+      "zhuyin": "ㄕㄨˇ ㄍㄨㄤ",
+      "meaning": "Ánh rạng đông, tia hy vọng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "只要不放棄學習，再困難的考驗終究會迎來勝利的曙光。",
+        "simp": "只要不放弃学习，再困难的考验终究会迎来胜利的曙光。",
+        "pinyin": "Zhǐyào bú fàngqì xuéxí, zài kùnnan de kǎoyàn zhōngjiū huì yínglái shènglì de shǔguāng.",
+        "meaning": "Chỉ cần không bỏ cuộc học tập, thử thách khó khăn đến mấy cuối cùng cũng đón ánh rạng đông chiến thắng."
+      }
+    },
+    {
+      "id": "w3_qv_27",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "宏偉",
+      "simp": "宏伟",
+      "pinyin": "hóngwěi",
+      "zhuyin": "ㄏㄨㄥˊ ㄨㄟˇ",
+      "meaning": "Hùng vĩ, đồ sộ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "抬頭仰望這座宏偉的卷尾閣，大家都被它的氣勢深深震撼。",
+        "simp": "抬头仰望这座宏伟的卷尾阁，大家都被它的气势深深震撼。",
+        "pinyin": "Táitóu yǎngwàng zhè zuò hóngwěi de Juànwěigé, dàjiā dōu bèi tā de qìshì shēnshēn zhènhàn.",
+        "meaning": "Ngước nhìn tòa Quyển Vĩ Các hùng vĩ, ai nấy đều choáng ngợp trước khí thế uy nghi của nó."
+      }
+    },
+    {
+      "id": "w3_qv_28",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "莊嚴",
+      "simp": "庄严",
+      "pinyin": "zhuāngyán",
+      "zhuyin": "ㄓㄨㄤ ㄧㄢˊ",
+      "meaning": "Trang nghiêm",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "蓋上圓滿印章的儀式既莊嚴又溫暖，令人終生難忘。",
+        "simp": "盖上圆满印章的仪式既庄严又温暖，令人终生难忘。",
+        "pinyin": "Gàishàng yuánmǎn yìnzhāng de yíshì jì zhuāngyán yòu wēnnuǎn, lìng rén zhōngshēng nánwàng.",
+        "meaning": "Nghi thức đóng dấu viên mãn vừa trang nghiêm vừa ấm áp, khiến người ta nhớ mãi không quên."
+      }
+    },
+    {
+      "id": "w3_qv_29",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "永恆",
+      "simp": "永恒",
+      "pinyin": "yǒnghéng",
+      "zhuyin": "ㄩㄥˇ ㄏㄥˊ",
+      "meaning": "Vĩnh hằng, trường tồn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "真正學會的語言與友誼不會褪色，將會成為生命中永恆的寶藏。",
+        "simp": "真正学会的语言与友谊不会褪色，将会成为生命中永恒的宝藏。",
+        "pinyin": "Zhēnzhèng xuéhuì de yǔyán yǔ yǒuyì búhuì tuìsè, jiānghuì chéngwéi shēngmìng zhōng yǒnghéng de bǎozàng.",
+        "meaning": "Ngôn ngữ thực sự thấm nhuần và tình bạn sẽ không bao giờ phai màu, trở thành kho báu vĩnh hằng trong đời."
+      }
+    },
+    {
+      "id": "w3_qv_30",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "回顧",
+      "simp": "回顾",
+      "pinyin": "huígù",
+      "zhuyin": "ㄏㄨㄟˊ ㄍㄨˋ",
+      "meaning": "Nhìn lại, hồi tưởng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "在卷尾閣靜靜回顧這十個地圖的點滴，每一步都走得踏實精彩。",
+        "simp": "在卷尾阁静静回顾这十个地图的点滴，每一步都走得踏实精彩。",
+        "pinyin": "Zài Juànwěigé jìngjìng huígù zhè shí ge dìtú de diǎndī, měi yí bù dōu zǒu de tāshi jīngcǎi.",
+        "meaning": "Lặng lẽ nhìn lại từng dấu ấn qua mười bản đồ tại Quyển Vĩ Các, mỗi bước đi đều vững vàng và rực rỡ."
+      }
+    },
+    {
+      "id": "w3_qv_31",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "歷程",
+      "simp": "历程",
+      "pinyin": "lìchéng",
+      "zhuyin": "ㄌㄧˋ ㄔㄥˊ",
+      "meaning": "Hành trình, chặng đường đã qua",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這趟從 HSK 1 到 HSK 3 的學習歷程，記錄了你驚人的成長。",
+        "simp": "这趟从 HSK 1 到 HSK 3 的学习历程，记录了你惊人的成长。",
+        "pinyin": "Zhè tàng cóng HSK 1 dào HSK 3 de xuéxí lìchéng, jìlù le nǐ jīngrén de chéngzhǎng.",
+        "meaning": "Chặng đường học tập từ HSK 1 đến HSK 3 này ghi dấu sự trưởng thành đáng kinh ngạc của bạn."
+      }
+    },
+    {
+      "id": "w3_qv_32",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "足跡",
+      "simp": "足迹",
+      "pinyin": "zújì",
+      "zhuyin": "ㄗㄨˊ ㄐㄧ",
+      "meaning": "Dấu chân",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "從江南水鄉到茶山梯田，山河畫卷的每個角落都留有我們的足跡。",
+        "simp": "从江南水乡到茶山梯田，山河画卷的每个角落都留有我们的足迹。",
+        "pinyin": "Cóng Jiāngnán Shuǐxiāng dào Cháshān Tītián, Shānhé Huàjuàn de měi ge jiǎoluò dōu liúyǒu wǒmen de zújì.",
+        "meaning": "Từ Giang Nam Thủy Hương đến Trà Sơn Thê Điền, mọi góc của Sơn Hà Họa Quyển đều in dấu chân chúng ta."
+      }
+    },
+    {
+      "id": "w3_qv_33",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "篇章",
+      "simp": "篇章",
+      "pinyin": "piānzhāng",
+      "zhuyin": "ㄆㄧㄢ ㄓㄤ",
+      "meaning": "Thiên chương, chương sách",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "隨著第四十八章順利解鎖，山河畫卷的精彩篇章正式圓滿落幕。",
+        "simp": "随着第四十八章顺利解锁，山河画卷的精彩篇章正式圆满落幕。",
+        "pinyin": "Suízhe dì-sìshíbā zhāng shùnlì jiěsuǒ, Shānhé Huàjuàn de jīngcǎi piānzhāng zhèngshì yuánmǎn luòmù.",
+        "meaning": "Cùng với việc mở khóa Chương 48, thiên chương rực rỡ của Sơn Hà Họa Quyển chính thức khép lại trọn vẹn."
+      }
+    },
+    {
+      "id": "w3_qv_34",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "序幕",
+      "simp": "序幕",
+      "pinyin": "xùmù",
+      "zhuyin": "ㄒㄩˋ ㄇㄨˋ",
+      "meaning": "Mở màn, khúc dạo đầu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "第三世界的結束不是終點，而是邁向更高階冒險的全新序幕。",
+        "simp": "第三世界的结束不是终点，而是迈向更高阶冒险的全新序幕。",
+        "pinyin": "Dì-sān shìjiè de jiéshù búshì zhōngdiǎn, érshì màixiàng gèng gāojiē màoxiǎn de quánxīn xùmù.",
+        "meaning": "Kết thúc Thế Giới III không phải điểm dừng, mà là khúc dạo đầu mới cho chuyến phiêu lưu cao cấp hơn."
+      }
+    },
+    {
+      "id": "w3_qv_35",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "尾聲",
+      "simp": "尾声",
+      "pinyin": "wěishēng",
+      "zhuyin": "ㄨㄟˇ ㄕㄥ",
+      "meaning": "Đoạn kết, hồi kết",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "雖然山河畫卷已接近尾聲，但我們心中的學習熱情依然高漲。",
+        "simp": "虽然山河画卷已接近尾声，但我们心中的学习热情依然高涨。",
+        "pinyin": "Suīrán Shānhé Huàjuàn yǐ jiējìn wěishēng, dàn wǒmen xīnzhōng de xuéxí rèqíng yīrán gāozhǎng.",
+        "meaning": "Dù Sơn Hà Họa Quyển đã đi tới hồi kết, nhưng ngọn lửa ham học trong lòng chúng ta vẫn rực cháy."
+      }
+    },
+    {
+      "id": "w3_qv_36",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "毅力",
+      "simp": "毅力",
+      "pinyin": "yìlì",
+      "zhuyin": "ㄧˋ ㄌㄧˋ",
+      "meaning": "Nghị lực, sự kiên trì",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "除了聰明與方法以外，持續不懈的毅力才是通過大考的關鍵。",
+        "simp": "除了聪明与方法以外，持续不懈的毅力才是通过大考的关键。",
+        "pinyin": "Chúle cōngmíng yǔ fāngfǎ yǐwài, chíxù búxiè de yìlì cái shì tōngguò dàkǎo de guānjiàn.",
+        "meaning": "Ngoài sự thông minh và phương pháp ra, nghị lực bền bỉ mới là chìa khóa vượt qua kỳ đại khảo."
+      }
+    },
+    {
+      "id": "w3_qv_37",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "信念",
+      "simp": "信念",
+      "pinyin": "xìnniàn",
+      "zhuyin": "ㄒㄧㄣˋ ㄋㄧㄢˋ",
+      "meaning": "Niềm tin vững chắc",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "懷抱著一定能學好中文的信念，無論遇到什麼困難都不會退縮。",
+        "simp": "怀抱着一定能学好中文的信念，无论遇到什么困难都不会退缩。",
+        "pinyin": "Huáibào zhe yídìng néng xuéhǎo Zhōngwén de xìnniàn, wúlùn yùdào shénme kùnnan dōu búhuì tuìsuō.",
+        "meaning": "Giữ vững niềm tin nhất định sẽ học giỏi tiếng Trung, gặp khó khăn nào ta cũng không lùi bước."
+      }
+    },
+    {
+      "id": "w3_qv_38",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "精通",
+      "simp": "精通",
+      "pinyin": "jīngtōng",
+      "zhuyin": "ㄐㄧㄥ ㄊㄨㄥ",
+      "meaning": "Tinh thông, thành thạo sâu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "你不但熟記了四百個核心詞彙，而且越來越精通中文敘事技巧。",
+        "simp": "你不但熟记了四百个核心词汇，而且越来越精通中文叙事技巧。",
+        "pinyin": "Nǐ búdàn shújì le sìbǎi ge héxīn cíhuì, érqiě yuèláiyuè jīngtōng Zhōngwén xùshì jìqiǎo.",
+        "meaning": "Bạn không những thuộc nằm lòng 400 từ cốt lõi mà còn ngày càng tinh thông kỹ năng kể chuyện tiếng Trung."
+      }
+    },
+    {
+      "id": "w3_qv_39",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "熟練",
+      "simp": "熟练",
+      "pinyin": "shúliàn",
+      "zhuyin": "ㄕㄨˊ ㄌㄧㄢˋ",
+      "meaning": "Thành thạo, thuần thục",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "經過不斷練習，現在我已經能熟練運用把字句、被字句和各種連詞。",
+        "simp": "经过不断练习，现在我已经能熟练运用把字句、被字句和各种连词。",
+        "pinyin": "Jīngguò búduàn liànxí, xiànzài wǒ yǐjīng néng shúliàn yùnyòng bǎ-zìjù, bèi-zìjù hé gèzhǒng liáncí.",
+        "meaning": "Qua rèn luyện không ngừng, giờ tôi đã có thể vận dụng thuần thục câu chữ 把, câu chữ 被 và các liên từ."
+      }
+    },
+    {
+      "id": "w3_qv_40",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "夥伴",
+      "simp": "伙伴",
+      "pinyin": "huǒbàn",
+      "zhuyin": "ㄏㄨㄛˇ ㄅㄢˋ",
+      "meaning": "Bạn đồng hành, đối tác",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "感謝最棒的靈獸夥伴一路陪伴，我們一起完成了山河畫卷的傳奇！",
+        "simp": "感谢最棒的灵兽伙伴一路陪伴，我们一起完成了山河画卷的传奇！",
+        "pinyin": "Gǎnxiè zuìbàng de língshòu huǒbàn yílù péibàn, wǒmen yìqǐ wánchéng le Shānhé Huàjuàn de chuánqí!",
+        "meaning": "Cảm ơn người bạn linh thú tuyệt vời nhất đã đồng hành suốt chặng đường, chúng ta đã cùng viết nên huyền thoại Sơn Hà Họa Quyển!"
+      }
+    }
+  ]
+}

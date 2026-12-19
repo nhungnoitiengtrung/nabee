@@ -1,0 +1,103 @@
+{
+  "id": "w2_tieukinhmay",
+  "name": "Tiểu Kình Mây",
+  "hanziName": "雲鯨寶寶",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w2_muasam",
+    "w2_thoitiet"
+  ],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w2_tieukinhmay_vi",
+      "lang": "vi-VN",
+      "text": "Ú òa! Tiểu Kình Mây vừa thức dậy từ biển mây nè chủ nhân ơi! Mình đeo sẵn ba lô đi dạo Phố Thương Hội Cẩm Tú săn đồ giảm giá HSK 2 nha!"
+    },
+    {
+      "id": "studio_pet_w2_tieukinhmay_zh",
+      "lang": "zh-TW",
+      "text": "雲鯨寶寶來囉！這件比那件便宜一點，我們一起學中文吧！",
+      "pinyin": "Yúnjīng bǎobǎo lái luō! Zhè jiàn bǐ nà jiàn piányi yìdiǎn, wǒmen yìqǐ xué Zhōngwén ba!"
+    },
+    {
+      "id": "studio_pet_w2_tieukinhmay_enc",
+      "lang": "vi-VN",
+      "text": "Tuyệt vời quá chủ nhân ơi! Học thêm vài cụm mặc cả nữa là Hải Đăng số 2 sáng rực cả Phố Cẩm Tú luôn đó!"
+    }
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Trứng Mây Đuôi Kình",
+      "hanziName": "雲鯨卵",
+      "rank": "Mùa 2 · Khởi Đầu",
+      "sprite": "content/world2/assets/sprites/w2_tieukinhmay/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Cá Voi Mây Nhỏ",
+      "hanziName": "雲鯨寶寶",
+      "rank": "Mùa 2 · Nhập Môn",
+      "sprite": "content/world2/assets/sprites/w2_tieukinhmay/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 150,
+      "minSeen": 15,
+      "minBox4": 0
+    },
+    {
+      "lv": 3,
+      "name": "Kình Du Hành",
+      "hanziName": "旅人雲鯨",
+      "rank": "Mùa 2 · Phiêu Lưu",
+      "sprite": "content/world2/assets/sprites/w2_tieukinhmay/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 500,
+      "minSeen": 60,
+      "minBox4": 0
+    },
+    {
+      "lv": 4,
+      "name": "Bạch Kình Cánh Mây",
+      "hanziName": "飛翼雲鯨",
+      "rank": "HSK 2 · TOCFL A2",
+      "sprite": "content/world2/assets/sprites/w2_tieukinhmay/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 1300,
+      "minSeen": 140,
+      "minBox4": 0
+    },
+    {
+      "lv": 5,
+      "name": "Tinh Tú Vân Kình",
+      "hanziName": "星圖雲鯨",
+      "rank": "Vân Hải Tinh Thông",
+      "sprite": "content/world2/assets/sprites/w2_tieukinhmay/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 2400,
+      "minSeen": 230,
+      "minBox4": 0
+    },
+    {
+      "lv": 6,
+      "name": "Thiên Hà Thần Kình",
+      "hanziName": "天河神鯨",
+      "rank": "Thần Thú Vân Hải",
+      "sprite": "content/world2/assets/sprites/w2_tieukinhmay/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 3800,
+      "minSeen": 320,
+      "minBox4": 0
+    }
+  ],
+  "skins": []
+}

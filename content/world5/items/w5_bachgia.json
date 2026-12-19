@@ -1,0 +1,1047 @@
+{
+  "fileId": "w5_bachgia",
+  "topic": "w5_bachgia",
+  "items": [
+    {
+      "id": "w5_bg_01",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "寓言",
+      "simp": "寓言",
+      "pinyin": "yùyán",
+      "zhuyin": "ㄩˋ ㄧㄢˊ",
+      "meaning": "truyện ngụ ngôn, lời răn ẩn dụ",
+      "hint": "Hán-Việt: Ngụ Ngôn • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ngụ Ngôn",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "莊子善用生動的寓言來闡明深奧的人生哲理。",
+        "simp": "庄子善用生动的寓言来阐明深奥的人生哲理。",
+        "pinyin": "Zhuāngzǐ shànyòng shēngdòng de yùyán lái chǎnmíng shēn'ào de rénshēng zhélǐ.",
+        "meaning": "Trang Tử giỏi dùng truyện ngụ ngôn sinh động để làm sáng tỏ triết lý nhân sinh sâu sắc."
+      }
+    },
+    {
+      "id": "w5_bg_02",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "哲理",
+      "simp": "哲理",
+      "pinyin": "zhélǐ",
+      "zhuyin": "ㄓㄜˊ ㄌㄧˇ",
+      "meaning": "triết lý, chân lý triết học sâu sắc",
+      "hint": "Hán-Việt: Triết Lý • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Triết Lý",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "這則短短的故事蘊含著耐人尋味的哲理。",
+        "simp": "这则短短的故事蕴含着耐人寻味的哲理。",
+        "pinyin": "Zhè zé duǎnduǎn de gùshì yùnhán zhe nàirén xúnwèi de zhélǐ.",
+        "meaning": "Câu chuyện ngắn ngủi này hàm chứa triết lý sâu xa đáng suy ngẫm."
+      }
+    },
+    {
+      "id": "w5_bg_03",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "隱喻",
+      "simp": "隐喻",
+      "pinyin": "yǐnyù",
+      "zhuyin": "ㄧㄣˇ ㄩˋ",
+      "meaning": "ẩn dụ, phép ví von ngầm",
+      "hint": "Hán-Việt: Ẩn Dụ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ẩn Dụ",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "蝴蝶在古文中常被當作自由與夢境的隱喻。",
+        "simp": "蝴蝶在古文中常被当作自由与梦境的隐喻。",
+        "pinyin": "Húdié zài gǔwén zhōng cháng bèi dàngzuò zìyóu yǔ mèngjìng de yǐnyù.",
+        "meaning": "Cánh bướm trong cổ văn thường được xem là ẩn dụ của tự do và giấc mộng."
+      }
+    },
+    {
+      "id": "w5_bg_04",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "推理",
+      "simp": "推理",
+      "pinyin": "tuīlǐ",
+      "zhuyin": "ㄊㄨㄟ ㄌㄧˇ",
+      "meaning": "suy lý, suy luận logic",
+      "hint": "Hán-Việt: Suy Lý • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Suy Lý",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "透過嚴密的推理，我們就能找出隱藏的真相。",
+        "simp": "透过严密的推理，我们就能找出隐藏的真相。",
+        "pinyin": "Tòuguò yánmì de tuīlǐ, wǒmen jiù néng zhǎochū yǐncáng de zhēnxiàng.",
+        "meaning": "Thông qua suy lý chặt chẽ, chúng ta có thể tìm ra chân tướng ẩn giấu."
+      }
+    },
+    {
+      "id": "w5_bg_05",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "詭辯",
+      "simp": "诡辩",
+      "pinyin": "guǐbiàn",
+      "zhuyin": "ㄍㄨㄟˇ ㄅㄧㄢˋ",
+      "meaning": "ngụy biện, lý lẽ đánh tráo khái niệm",
+      "hint": "Hán-Việt: Ngụy Biện • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ngụy Biện",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "書蟲常以似是而非的詭辯來迷惑初學者。",
+        "simp": "书虫常以似是而非的诡辩来迷惑初学者。",
+        "pinyin": "Shūchóng cháng yǐ sìshì érfēi de guǐbiàn lái míhuò chūxuézhě.",
+        "meaning": "Bầy mọt sách thường dùng những lời ngụy biện na ná đúng để mê hoặc người mới học."
+      }
+    },
+    {
+      "id": "w5_bg_06",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "思辨",
+      "simp": "思辨",
+      "pinyin": "sībiàn",
+      "zhuyin": "ㄙ ㄅㄧㄢˋ",
+      "meaning": "tư biện, tư duy phản biện sâu sắc",
+      "hint": "Hán-Việt: Tư Biện • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tư Biện",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "閱讀諸子百家的經典能培養獨立思辨的能力。",
+        "simp": "阅读诸子百家的经典能培养独立思辨的能力。",
+        "pinyin": "Yuèdú Zhūzǐ Bǎijiā de jīngdiǎn néng péiyǎng dúlì sībiàn de nénglì.",
+        "meaning": "Đọc kinh điển Chư Tử Bách Gia giúp rèn luyện năng lực tư biện độc lập."
+      }
+    },
+    {
+      "id": "w5_bg_07",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "悖論",
+      "simp": "悖论",
+      "pinyin": "bèilùn",
+      "zhuyin": "ㄅㄟˋ ㄌㄨㄣˋ",
+      "meaning": "nghịch lý, mệnh đề tưởng như mâu thuẫn",
+      "hint": "Hán-Việt: Bội Luận • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bội Luận",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "這個看似荒謬的悖論其實暗藏著巧妙的邏輯。",
+        "simp": "这个看似荒谬的悖论其实暗藏着巧妙的逻辑。",
+        "pinyin": "Zhège kànsì huāngmiù de bèilùn qíshí àncáng zhe qiǎomiào de luójí.",
+        "meaning": "Nghịch lý tưởng chừng phi lý này thực ra ẩn chứa logic vô cùng tinh tế."
+      }
+    },
+    {
+      "id": "w5_bg_08",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "啟迪",
+      "simp": "启迪",
+      "pinyin": "qǐdí",
+      "zhuyin": "ㄑㄧˇ ㄉㄧˊ",
+      "meaning": "khai sáng, gợi mở tư duy",
+      "hint": "Hán-Việt: Khải Địch • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khải Địch",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "先秦哲人的對話至今仍給後世帶來深刻啟迪。",
+        "simp": "先秦哲人的对话至今仍给后世带来深刻启迪。",
+        "pinyin": "Xiān-Qín zhérén de duìhuà zhìjīn réng gěi hòushì dàilái shēnkè qǐdí.",
+        "meaning": "Những cuộc đối thoại của triết gia Tiên Tần đến nay vẫn khai sáng sâu sắc cho hậu thế."
+      }
+    },
+    {
+      "id": "w5_bg_09",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "駁斥",
+      "simp": "驳斥",
+      "pinyin": "bóchì",
+      "zhuyin": "ㄅㄛˊ ㄔˋ",
+      "meaning": "bác bỏ thẳng thắn bằng lý lẽ đanh thép",
+      "hint": "Hán-Việt: Bác Xích • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bác Xích",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "惠施舉出三個反例，當場駁斥了對方的謬論。",
+        "simp": "惠施举出三个反例，当场驳斥了对方的谬论。",
+        "pinyin": "Huì Shī jǔchū sān gè fǎnlì, dāngchǎng bóchì le duìfāng de miùlùn.",
+        "meaning": "Huệ Thi đưa ra ba phản ví dụ, lập tức bác bỏ luận điệu sai lầm của đối phương."
+      }
+    },
+    {
+      "id": "w5_bg_10",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "涵義",
+      "simp": "涵义",
+      "pinyin": "hányì",
+      "zhuyin": "ㄏㄢˊ ㄧˋ",
+      "meaning": "hàm nghĩa, tầng nghĩa ẩn chứa bên trong",
+      "hint": "Hán-Việt: Hàm Nghĩa • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hàm Nghĩa",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "細讀這句古語，才能體會其中豐富的涵義。",
+        "simp": "细读这句古语，才能体会其中丰富的涵义。",
+        "pinyin": "Xìdú zhè jù gǔyǔ, cáinéng tǐhuì qízhōng fēngfù de hányì.",
+        "meaning": "Đọc kỹ câu cổ ngữ này mới thấm thía hết hàm nghĩa phong phú bên trong."
+      }
+    },
+    {
+      "id": "w5_bg_11",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "寓意",
+      "simp": "寓意",
+      "pinyin": "yùyì",
+      "zhuyin": "ㄩˋ ㄧˋ",
+      "meaning": "ngụ ý, ý sâu xa gửi gắm",
+      "hint": "Hán-Việt: Ngụ Ý • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ngụ Ý",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "「莊周夢蝶」的寓意在於打破物我之間的界線。",
+        "simp": "「庄周梦蝶」的寓意在于打破物我之间的界线。",
+        "pinyin": "\"Zhuāngzhōu mèng dié\" de yùyì zàiyú dǎpò wùwǒ zhījiān de jièxiàn.",
+        "meaning": "Ngụ ý của 'Trang Chu mộng điệp' nằm ở việc phá bỏ ranh giới giữa vật và ta."
+      }
+    },
+    {
+      "id": "w5_bg_12",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "譬喻",
+      "simp": "譬喻",
+      "pinyin": "pìyù",
+      "zhuyin": "ㄆㄧˋ ㄩˋ",
+      "meaning": "thí dụ, phép ví von dễ hiểu",
+      "hint": "Hán-Việt: Thí Dụ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thí Dụ",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "古人講道時喜歡用生活中的譬喻來說明道理。",
+        "simp": "古人讲道时喜欢用生活中的譬喻来说明道理。",
+        "pinyin": "Gǔrén jiǎngdào shí xǐhuān yòng shēnghuó zhōng de pìyù lái shuōmíng dàolǐ.",
+        "meaning": "Người xưa khi giảng đạo thích dùng những thí dụ đời thường để giải thích đạo lý."
+      }
+    },
+    {
+      "id": "w5_bg_13",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "類比",
+      "simp": "类比",
+      "pinyin": "lèibǐ",
+      "zhuyin": "ㄌㄟˋ ㄅㄧˇ",
+      "meaning": "loại tỷ, so sánh tương đồng để suy luận",
+      "hint": "Hán-Việt: Loại Tỷ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Loại Tỷ",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "用自然界的水流來類比時間流逝非常貼切。",
+        "simp": "用自然界的水流来类比时间流逝非常贴切。",
+        "pinyin": "Yòng zìránjiè de shuǐliú lái lèibǐ shíjiān liúshì fēicháng tiēqiè.",
+        "meaning": "Dùng dòng nước tự nhiên để loại tỷ với thời gian trôi qua vô cùng xác đáng."
+      }
+    },
+    {
+      "id": "w5_bg_14",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "推演",
+      "simp": "推演",
+      "pinyin": "tuīyǎn",
+      "zhuyin": "ㄊㄨㄟ ㄧㄢˇ",
+      "meaning": "suy diễn từng bước theo mạch lý",
+      "hint": "Hán-Việt: Suy Diễn • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Suy Diễn",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "從這條基本原則出發，可以推演出多種結論。",
+        "simp": "从这条基本原则出发，可以推演出多种结论。",
+        "pinyin": "Cóng zhè tiáo jīběn yuánzé chūfā, kěyǐ tuīyǎn chū duōzhǒng jiélùn.",
+        "meaning": "Xuất phát từ nguyên tắc cơ bản này, có thể suy diễn ra nhiều kết luận."
+      }
+    },
+    {
+      "id": "w5_bg_15",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "演繹",
+      "simp": "演绎",
+      "pinyin": "yǎnyì",
+      "zhuyin": "ㄧㄢˇ ㄧˋ",
+      "meaning": "diễn dịch từ nguyên lý chung xuống cụ thể",
+      "hint": "Hán-Việt: Diễn Dịch • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Diễn Dịch",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "演繹法是先確立普遍法則，再推論個別情況。",
+        "simp": "演绎法是先确立普遍法则，再推论个别情况。",
+        "pinyin": "Yǎnyìfǎ shì xiān quèlì pǔbiàn fǎzé, zài tuīlùn gèbié qíngkuàng.",
+        "meaning": "Phương pháp diễn dịch là xác lập quy luật chung trước rồi suy ra trường hợp riêng."
+      }
+    },
+    {
+      "id": "w5_bg_16",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "虛實",
+      "simp": "虚实",
+      "pinyin": "xūshí",
+      "zhuyin": "ㄒㄩ ㄕˊ",
+      "meaning": "hư thực, ranh giới giữa ảo và thật",
+      "hint": "Hán-Việt: Hư Thực • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hư Thực",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "夢境與現實的虛實交錯，令人忍不住深思。",
+        "simp": "梦境与现实的虚实交错，令人忍不住深思。",
+        "pinyin": "Mèngjìng yǔ xiànshí de xūshí jiāocuò, lìngrén rěnbuzhù shēnsī.",
+        "meaning": "Sự đan xen hư thực giữa giấc mộng và hiện thực khiến người ta không khỏi trầm ngâm."
+      }
+    },
+    {
+      "id": "w5_bg_17",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "幻覺",
+      "simp": "幻觉",
+      "pinyin": "huànjué",
+      "zhuyin": "ㄏㄨㄢˋ ㄐㄩㄝˊ",
+      "meaning": "ảo giác, cảm giác sai lệch không có thật",
+      "hint": "Hán-Việt: Ảo Giác • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ảo Giác",
+        "register": "中性",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "迷霧中的光影容易讓人產生錯綜複雜的幻覺。",
+        "simp": "迷雾中的光影容易让人产生错综复杂的幻觉。",
+        "pinyin": "Míwù zhōng de guāngyǐng róngyì ràng rén chǎnshēng cuòzōng fùzá de huànjué.",
+        "meaning": "Ánh sáng trong sương mù dễ khiến người ta nảy sinh những ảo giác rối rắm."
+      }
+    },
+    {
+      "id": "w5_bg_18",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "逍遙",
+      "simp": "逍遥",
+      "pinyin": "xiāoyáo",
+      "zhuyin": "ㄒㄧㄠ ㄧㄠˊ",
+      "meaning": "tiêu dao, tự tại thong dong ngoài trói buộc",
+      "hint": "Hán-Việt: Tiêu Dao • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tiêu Dao",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "放下名利執念，心靈便能如大鵬般自在逍遙。",
+        "simp": "放下名利执念，心灵便能如大鹏般自在逍遥。",
+        "pinyin": "Fàngxià mínglì zhíniàn, xīnlíng biàn néng rú Dàpéng bān zìzài xiāoyáo.",
+        "meaning": "Buông bỏ chấp niệm danh lợi, tâm hồn liền tự tại tiêu dao như chim Đại Bằng."
+      }
+    },
+    {
+      "id": "w5_bg_19",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "豁達",
+      "simp": "豁达",
+      "pinyin": "huòdá",
+      "zhuyin": "ㄏㄨㄛˋ ㄉㄚˊ",
+      "meaning": "khoát đạt, rộng lượng và cởi mở",
+      "hint": "Hán-Việt: Khoát Đạt • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khoát Đạt",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "面對人生起伏，他始終保持著樂觀豁達的心態。",
+        "simp": "面对人生起伏，他始终保持着乐观豁达的心态。",
+        "pinyin": "Miànduì rénshēng qǐfú, tā shǐzhōng bǎochí zhe lèguān huòdá de xīntài.",
+        "meaning": "Đối mặt thăng trầm cuộc đời, ông luôn giữ tâm thế lạc quan khoát đạt."
+      }
+    },
+    {
+      "id": "w5_bg_20",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "執著",
+      "simp": "执着",
+      "pinyin": "zhízhuó",
+      "zhuyin": "ㄓˊ ㄓㄨㄛˊ",
+      "meaning": "chấp trước, cố chấp hoặc kiên định bám lấy",
+      "hint": "Hán-Việt: Chấp Trước • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Chấp Trước",
+        "register": "中性",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "若過度執著於表面字義，反而會錯過真正重點。",
+        "simp": "若过度执着于表面字义，反而会错过真正重点。",
+        "pinyin": "Ruò guòdù zhízhuó yú biǎomiàn zìyì, fǎn'ér huì cuòguò zhēnzhèng zhòngdiǎn.",
+        "meaning": "Nếu quá chấp trước vào nghĩa mặt chữ, ngược lại sẽ bỏ lỡ trọng tâm thực sự."
+      }
+    },
+    {
+      "id": "w5_bg_21",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "頓悟",
+      "simp": "顿悟",
+      "pinyin": "dùnwù",
+      "zhuyin": "ㄉㄨㄣˋ ㄨˋ",
+      "meaning": "đốn ngộ, bỗng nhiên hiểu thấu tức thì",
+      "hint": "Hán-Việt: Đốn Ngộ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đốn Ngộ",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "聽完莊子的一番話，眾人豁然開朗、瞬間頓悟。",
+        "simp": "听完庄子的一番话，众人豁然开朗、瞬间顿悟。",
+        "pinyin": "Tīngwán Zhuāngzǐ de yīfān huà, zhòngrén huòrán kāilǎng, shùnjiān dùnwù.",
+        "meaning": "Nghe xong lời Trang Tử, mọi người bừng tỉnh và lập tức đốn ngộ."
+      }
+    },
+    {
+      "id": "w5_bg_22",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "涵養",
+      "simp": "涵养",
+      "pinyin": "hányǎng",
+      "zhuyin": "ㄏㄢˊ ㄧㄤˇ",
+      "meaning": "hàm dưỡng, sự tu dưỡng nội tâm và đức độ",
+      "hint": "Hán-Việt: Hàm Dưỡng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hàm Dưỡng",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "真正的智者在激烈爭辯時依然展現出深厚涵養。",
+        "simp": "真正的智者在激烈争辩时依然展现出深厚涵养。",
+        "pinyin": "Zhēnzhèng de zhìzhě zài jīliè zhēngbiàn shí yīrán zhǎnxiàn chū shēnhòu hányǎng.",
+        "meaning": "Bậc trí giả thực thụ dù tranh biện gay gắt vẫn thể hiện hàm dưỡng sâu dày."
+      }
+    },
+    {
+      "id": "w5_bg_23",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "儒家",
+      "simp": "儒家",
+      "pinyin": "Rújiā",
+      "zhuyin": "ㄖㄨˊ ㄐㄧㄚ",
+      "meaning": "Nho gia (học phái Khổng Tử, trọng nhân lễ)",
+      "hint": "Hán-Việt: Nho Gia • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Nho Gia",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "儒家思想重視仁愛、禮儀與個人品德的修養。",
+        "simp": "儒家思想重视仁爱、礼仪与个人品德的修养。",
+        "pinyin": "Rújiā sīxiǎng zhòngshì rén'ài, lǐyí yǔ gèrén pǐndé de xiūyǎng.",
+        "meaning": "Tư tưởng Nho gia coi trọng nhân ái, lễ nghi và việc tu dưỡng phẩm đức cá nhân."
+      }
+    },
+    {
+      "id": "w5_bg_24",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "道家",
+      "simp": "道家",
+      "pinyin": "Dàojiā",
+      "zhuyin": "ㄉㄠˋ ㄐㄧㄚ",
+      "meaning": "Đạo gia (học phái Lão Tử, Trang Tử, thuận tự nhiên)",
+      "hint": "Hán-Việt: Đạo Gia • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đạo Gia",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "道家主張順應自然，不過度干預萬物生長。",
+        "simp": "道家主张顺应自然，不过度干预万物生长。",
+        "pinyin": "Dàojiā zhǔzhāng shùnyìng zìrán, bù guòdù gānyù wànwù shēngzhǎng.",
+        "meaning": "Đạo gia chủ trương thuận theo tự nhiên, không can thiệp thái quá vào sự sinh trưởng của vạn vật."
+      }
+    },
+    {
+      "id": "w5_bg_25",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "墨家",
+      "simp": "墨家",
+      "pinyin": "Mòjiā",
+      "zhuyin": "ㄇㄛˋ ㄐㄧㄚ",
+      "meaning": "Mặc gia (học phái Mặc Tử, kiêm ái và logic học)",
+      "hint": "Hán-Việt: Mặc Gia • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Mặc Gia",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "墨家提倡兼愛非攻，同時也非常講究邏輯論證。",
+        "simp": "墨家提倡兼爱非攻，同时也非常讲究逻辑论证。",
+        "pinyin": "Mòjiā tíchàng jiān'ài fēigōng, tóngshí yě fēicháng jiǎngjiū luójí lùnzhèng.",
+        "meaning": "Mặc gia đề xướng kiêm ái phi công, đồng thời vô cùng chú trọng luận chứng logic."
+      }
+    },
+    {
+      "id": "w5_bg_26",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "法家",
+      "simp": "法家",
+      "pinyin": "Fǎjiā",
+      "zhuyin": "ㄈㄚˇ ㄐㄧㄚ",
+      "meaning": "Pháp gia (học phái đề cao pháp luật và kỷ cương)",
+      "hint": "Hán-Việt: Pháp Gia • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Pháp Gia",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "法家強調以明確的制度和律法來治理國家。",
+        "simp": "法家强调以明确的制度和律法来治理国家。",
+        "pinyin": "Fǎjiā qiángdiào yǐ míngquè de zhìdù hé lǜfǎ lái zhìlǐ guójiā.",
+        "meaning": "Pháp gia nhấn mạnh việc dùng chế độ và luật pháp rõ ràng để trị quốc."
+      }
+    },
+    {
+      "id": "w5_bg_27",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "學派",
+      "simp": "学派",
+      "pinyin": "xuépài",
+      "zhuyin": "ㄒㄩㄝˊ ㄆㄞˋ",
+      "meaning": "học phái, trường phái tư tưởng học thuật",
+      "hint": "Hán-Việt: Học Phái • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Học Phái",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "春秋戰國時期，各大思想學派紛紛創立書院。",
+        "simp": "春秋战国时期，各大思想学派纷纷创立书院。",
+        "pinyin": "Chūnqiū Zhànguó shíqī, gèdà sīxiǎng xuépài fēnfēn chuànglì shūyuàn.",
+        "meaning": "Thời Xuân Thu Chiến Quốc, các học phái tư tưởng lớn nối nhau lập thư viện."
+      }
+    },
+    {
+      "id": "w5_bg_28",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "爭鳴",
+      "simp": "争鸣",
+      "pinyin": "zhēngmíng",
+      "zhuyin": "ㄓㄥ ㄇㄧㄥˊ",
+      "meaning": "tranh minh, trăm nhà đua tiếng tranh luận",
+      "hint": "Hán-Việt: Tranh Minh • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tranh Minh",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "百家島重現了古代百家爭鳴的熱烈學術氣氛。",
+        "simp": "百家岛重现了古代百家争鸣的热烈学术气氛。",
+        "pinyin": "Bǎijiādǎo chóngxiàn le gǔdài bǎijiā zhēngmíng de rèliè xuéshù qìfēn.",
+        "meaning": "Bách Gia Đảo tái hiện bầu không khí học thuật trăm nhà đua tiếng sôi nổi thuở xưa."
+      }
+    },
+    {
+      "id": "w5_bg_29",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "典範",
+      "simp": "典范",
+      "pinyin": "diǎnfàn",
+      "zhuyin": "ㄉㄧㄢˇ ㄈㄢˋ",
+      "meaning": "điển phạm, khuôn mẫu chuẩn mực để noi theo",
+      "hint": "Hán-Việt: Điển Phạm • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Điển Phạm",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "濠梁之辯堪稱古代哲學思辨的經典典範。",
+        "simp": "濠梁之辩堪称古代哲学思辨的经典典范。",
+        "pinyin": "Háoliáng zhī biàn kānchēng gǔdài zhéxué sībiàn de jīngdiǎn diǎnfàn.",
+        "meaning": "Cuộc tranh luận trên cầu Hào Lương xứng đáng là điển phạm kinh điển của tư biện cổ đại."
+      }
+    },
+    {
+      "id": "w5_bg_30",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "精闢",
+      "simp": "精辟",
+      "pinyin": "jīngpì",
+      "zhuyin": "ㄐㄧㄥ ㄆㄧˋ",
+      "meaning": "tinh tịch, sắc sảo và thấu đáo",
+      "hint": "Hán-Việt: Tinh Tịch • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tinh Tịch",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "他對這段寓言的分析十分精闢，一針見血。",
+        "simp": "他对这段寓言的分析十分精辟，一针见血。",
+        "pinyin": "Tā duì zhè duàn yùyán de fēnxī shífēn jīngpì, yīzhēn jiànxuè.",
+        "meaning": "Bài phân tích đoạn ngụ ngôn này của ông ấy vô cùng sắc sảo, đánh trúng trọng tâm."
+      }
+    },
+    {
+      "id": "w5_bg_31",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "深奧",
+      "simp": "深奥",
+      "pinyin": "shēn'ào",
+      "zhuyin": "ㄕㄣ ㄠˋ",
+      "meaning": "thâm áo, sâu xa uyên thâm khó hiểu",
+      "hint": "Hán-Việt: Thâm Áo • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thâm Áo",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "原本深奧難懂的古籍，配上比喻後便清晰許多。",
+        "simp": "原本深奥难懂的古籍，配上比喻后便清晰许多。",
+        "pinyin": "Yuánběn shēn'ào nándǒng de gǔjí, pèishàng bǐyù hòu biàn qīngxī xǔduō.",
+        "meaning": "Sách cổ vốn sâu xa khó hiểu, sau khi ghép thêm phép ví von liền sáng rõ hơn nhiều."
+      }
+    },
+    {
+      "id": "w5_bg_32",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "透徹",
+      "simp": "透彻",
+      "pinyin": "tòuchè",
+      "zhuyin": "ㄊㄡˋ ㄔㄜˋ",
+      "meaning": "thấu triệt, rõ ràng sâu sắc đến tận gốc",
+      "hint": "Hán-Việt: Thấu Triệt • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thấu Triệt",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "她把整套立論結構講解得非常透徹明白。",
+        "simp": "她把整套立论结构讲解得非常透彻明白。",
+        "pinyin": "Tā bǎ zhěngtào lìlùn jiégòu jiǎngjiě de fēicháng tòuchè míngbái.",
+        "meaning": "Cô ấy giảng giải toàn bộ cấu trúc lập luận vô cùng thấu triệt rõ ràng."
+      }
+    },
+    {
+      "id": "w5_bg_33",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "盲點",
+      "simp": "盲点",
+      "pinyin": "mángdiǎn",
+      "zhuyin": "ㄇㄤˊ ㄉㄧㄢˇ",
+      "meaning": "điểm mù, chỗ thiếu sót không nhận ra trong tư duy",
+      "hint": "Hán-Việt: Manh Điểm • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Manh Điểm",
+        "register": "中性",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "多聽取不同立場的意見，有助於發現自身盲點。",
+        "simp": "多听取不同立场的意见，有助于发现自身盲点。",
+        "pinyin": "Duō tīngqǔ bùtóng lìchǎng de yìjiàn, yǒuzhùyú fāxiàn zìshēn mángdiǎn.",
+        "meaning": "Lắng nghe thêm ý kiến từ nhiều lập trường giúp phát hiện điểm mù của chính mình."
+      }
+    },
+    {
+      "id": "w5_bg_34",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "牽強",
+      "simp": "牵强",
+      "pinyin": "qiānqiǎng",
+      "zhuyin": "ㄑㄧㄢ ㄑㄧㄤˇ",
+      "meaning": "khiên cưỡng, gượng ép thiếu thuyết phục",
+      "hint": "Hán-Việt: Khiên Cưỡng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khiên Cưỡng",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "這個解釋太過牽強，完全無法說服在場學者。",
+        "simp": "这个解释太过牵强，完全无法说服在场学者。",
+        "pinyin": "Zhège jiěshì tàiguò qiānqiǎng, wánquán wúfǎ shuōfú zàichǎng xuézhě.",
+        "meaning": "Lời giải thích này quá khiên cưỡng, hoàn toàn không thể thuyết phục các học giả có mặt."
+      }
+    },
+    {
+      "id": "w5_bg_35",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "折服",
+      "simp": "折服",
+      "pinyin": "zhéfú",
+      "zhuyin": "ㄓㄜˊ ㄈㄨˊ",
+      "meaning": "chiết phục, khiến người khác tâm phục khẩu phục",
+      "hint": "Hán-Việt: Chiết Phục • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Chiết Phục",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "莊子機智幽默的應答讓所有辯士為之折服。",
+        "simp": "庄子机智幽默的应答让所有辩士为之折服。",
+        "pinyin": "Zhuāngzǐ jīzhì yōumò de yìngdá ràng suǒyǒu biànshì wèizhī zhéfú.",
+        "meaning": "Lời đối đáp cơ trí hóm hỉnh của Trang Tử khiến mọi biện sĩ đều tâm phục khẩu phục."
+      }
+    },
+    {
+      "id": "w5_bg_36",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "啟示",
+      "simp": "启示",
+      "pinyin": "qǐshì",
+      "zhuyin": "ㄑㄧˇ ㄕˋ",
+      "meaning": "khải thị, bài học gợi mở giá trị",
+      "hint": "Hán-Việt: Khải Thị • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khải Thị",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "每則寓言都像一盞燈，為迷茫者點亮啟示。",
+        "simp": "每则寓言都像一盏灯，为迷茫者点亮启示。",
+        "pinyin": "Měi zé yùyán dōu xiàng yī zhǎn dēng, wèi mímángzhě diǎnliàng qǐshì.",
+        "meaning": "Mỗi truyện ngụ ngôn giống như ngọn đèn, thắp sáng bài học gợi mở cho người đang bối rối."
+      }
+    },
+    {
+      "id": "w5_bg_37",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "觀照",
+      "simp": "观照",
+      "pinyin": "guānzhào",
+      "zhuyin": "ㄍㄨㄢ ㄓㄠˋ",
+      "meaning": "quan chiếu, soi rọi chiêm nghiệm bình tâm",
+      "hint": "Hán-Việt: Quan Chiếu • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Quan Chiếu",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "靜下心來觀照萬物，便會看見不一樣的風景。",
+        "simp": "静下心来观照万物，便会看见不一样的风景。",
+        "pinyin": "Jìngxià xīn lái guānzhào wànwù, biàn huì kànjiàn bù yīyàng de fēngjǐng.",
+        "meaning": "Tĩnh tâm soi rọi vạn vật, ta sẽ thấy một khung cảnh hoàn toàn khác biệt."
+      }
+    },
+    {
+      "id": "w5_bg_38",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "體悟",
+      "simp": "体悟",
+      "pinyin": "tǐwù",
+      "zhuyin": "ㄊㄧˇ ㄨˋ",
+      "meaning": "thể ngộ, thấm thía ngộ ra qua trải nghiệm",
+      "hint": "Hán-Việt: Thể Ngộ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thể Ngộ",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "有些道理必須親身經歷過，才能真正體悟。",
+        "simp": "有些道理必须亲身经历过，才能真正体悟。",
+        "pinyin": "Yǒuxiē dàolǐ bìxū qīnshēn jīnglì guò, cáinéng zhēnzhèng tǐwù.",
+        "meaning": "Có những đạo lý phải tự mình trải qua mới có thể thực sự thấm thía."
+      }
+    },
+    {
+      "id": "w5_bg_39",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "辯證",
+      "simp": "辩证",
+      "pinyin": "biànzhèng",
+      "zhuyin": "ㄅㄧㄢˋ ㄓㄥˋ",
+      "meaning": "biện chứng, nhìn nhận vấn đề đa chiều hai mặt",
+      "hint": "Hán-Việt: Biện Chứng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Biện Chứng",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "學會辯證地看待得失，就不會輕易陷入焦慮。",
+        "simp": "学会辩证地看待得失，就不会轻易陷入焦虑。",
+        "pinyin": "Xuéhuì biànzhèng de kàndài déshī, jiù bù huì qīngyì xiànrù jiāolǜ.",
+        "meaning": "Học cách nhìn nhận được mất một cách biện chứng thì sẽ không dễ rơi vào lo âu."
+      }
+    },
+    {
+      "id": "w5_bg_40",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "淺顯",
+      "simp": "浅显",
+      "pinyin": "qiǎnxiǎn",
+      "zhuyin": "ㄑㄧㄢˇ ㄒㄧㄢˇ",
+      "meaning": "thiển hiển, mộc mạc dễ hiểu (hoặc nông cạn)",
+      "hint": "Hán-Việt: Thiển Hiển • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thiển Hiển",
+        "register": "書面語",
+        "topic": "w5_bachgia"
+      },
+      "example": {
+        "trad": "大師用淺顯的比方，就把複雜哲學講清楚了。",
+        "simp": "大师用浅显的比方，就把复杂哲学讲清楚了。",
+        "pinyin": "Dàshī yòng qiǎnxiǎn de bǐfāng, jiù bǎ fùzá zhéxué jiǎng qīngchu le.",
+        "meaning": "Bậc đại sư chỉ dùng ví dụ mộc mạc dễ hiểu đã giảng rõ triết học phức tạp."
+      }
+    }
+  ],
+  "examTag": "HSK5"
+}

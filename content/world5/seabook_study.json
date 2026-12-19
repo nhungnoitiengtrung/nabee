@@ -1,0 +1,582 @@
+{
+  "islands": {
+    "w5_dothu": {
+      "index": 1,
+      "flag": "w5_lh_1",
+      "title": "⚓ Độ Thư Cảng — Văn Phong 書面語 & Đọc Lướt",
+      "hanziTitle": "渡書港 · 書面語與略讀策略",
+      "guide": "Ở Bách Gia Thư Hải (HSK 5 / C1), phiên âm ẩn hoàn toàn. Hãy dùng âm Hán-Việt làm la bàn suy nghĩa, phân biệt cặp từ văn nói (口語) vs văn viết (書面語), và đọc lướt nắm chủ chỉ!",
+      "stylePairs": [
+        {
+          "spoken": "因為 (yīnwèi)",
+          "formal": "由於 / 鑑於",
+          "hanViet": "Do ư / Giám ư",
+          "vi": "bởi vì / xét thấy"
+        },
+        {
+          "spoken": "但是 (dànshì)",
+          "formal": "然而 (rán'ér)",
+          "hanViet": "Nhiên nhi",
+          "vi": "tuy nhiên, nhưng mà"
+        },
+        {
+          "spoken": "一定要 (yídìng yào)",
+          "formal": "務必 (wùbì)",
+          "hanViet": "Vụ tất",
+          "vi": "nhất định phải"
+        },
+        {
+          "spoken": "千萬不要 (qiānwàn búyào)",
+          "formal": "切勿 (qièwù)",
+          "hanViet": "Thiết vật",
+          "vi": "tuyệt đối đừng"
+        },
+        {
+          "spoken": "如果 (rúguǒ)",
+          "formal": "倘若 (tǎngruò)",
+          "hanViet": "Thảng nhược",
+          "vi": "nếu như, giả sử"
+        },
+        {
+          "spoken": "到現在為止",
+          "formal": "迄今 (qìjīn)",
+          "hanViet": "Hất kim",
+          "vi": "cho đến nay"
+        }
+      ],
+      "questions": [
+        {
+          "tag": "⚖️ Văn Phong 書面語",
+          "prompt": "Trong thông báo trang trọng trước khi nhổ neo: 「登船前，請____妥善保管航海手冊。」Từ 書面語 nào thay thế chuẩn nhất cho 「一定要」?",
+          "options": [
+            "務必 (Vụ tất)",
+            "切勿 (Thiết vật)",
+            "迄今 (Hất kim)",
+            "倘若 (Thảng nhược)"
+          ],
+          "answer": 0,
+          "explain": "務必 (vụ tất) là dạng 書面語 trang trọng của 一定要 (nhất định phải)."
+        },
+        {
+          "tag": "⚖️ Văn Phong 書面語",
+          "prompt": "Câu nào sau đây dùng đúng từ nối 書面語 mang nghĩa 'Xét thấy sương mù dày đặc...'?",
+          "options": [
+            "鑑於前方海霧濃厚，船隊決定暫緩啟航。",
+            "切勿前方海霧濃厚，船隊決定暫緩啟航。",
+            "迄今前方海霧濃厚，船隊決定暫緩啟航。",
+            "口語前方海霧濃厚，船隊決定暫緩啟航。"
+          ],
+          "answer": 0,
+          "explain": "鑑於 (giám ư) = xét thấy / căn cứ vào, chuyên mở đầu câu nêu nguyên nhân trong văn viết trang trọng."
+        },
+        {
+          "tag": "🔍 Đọc Lướt (Skimming)",
+          "prompt": "Đọc lướt đoạn sau: 「在百家書海啟航，切勿逐字死讀。善用概覽與檢索策略，抓準關鍵詞，能使閱讀效率有顯著提升。」Chủ chỉ của đoạn văn là gì?",
+          "options": [
+            "Vận dụng chiến lược đọc lướt và đọc tìm giúp tăng rõ rệt hiệu quả đọc văn bản dài.",
+            "Phải học thuộc từng chữ một trong mọi cuốn sách cổ ở bến cảng.",
+            "Sương mù ở Bách Gia Thư Hải làm tàu không thể nhổ neo.",
+            "Chỉ cần học văn nói khẩu ngữ là đủ để đọc hiểu toàn bộ điển tịch."
+          ],
+          "answer": 0,
+          "explain": "Từ khóa: 切勿逐字死讀 (đừng đọc chết từng chữ) + 概覽與檢索 (đọc lướt & đọc tìm) → 顯著提升 (tăng rõ rệt)."
+        },
+        {
+          "tag": "🧭 La Bàn Hán-Việt",
+          "prompt": "Dựa vào âm Hán-Việt, cặp từ nào có nghĩa là 'tối nghĩa, khó hiểu' trái ngược với 通俗 (thông tục, dễ hiểu)?",
+          "options": [
+            "晦澀 (Hối sáp)",
+            "典雅 (Điển nhã)",
+            "精煉 (Tinh luyện)",
+            "涵蓋 (Hàm cái)"
+          ],
+          "answer": 0,
+          "explain": "晦澀 (hối sáp) = tối nghĩa, trúc trắc, khó hiểu — đối lập trực tiếp với 通俗 (dễ hiểu)."
+        }
+      ]
+    },
+    "w5_thidao": {
+      "index": 2,
+      "flag": "w5_lh_2",
+      "title": "🏮 Thi Đảo — Cảm Thụ Hình Ảnh & Thơ Đường",
+      "hanziTitle": "詩島 · 意象、韻律與言外之意",
+      "guide": "Giúp Thi Tiên Lý Bạch khôi phục vần thơ Đường (phạm vi công cộng) bị bầy mọt sách gặm rỗng: nắm bắt ý tượng (意象), phép tả cảnh ngụ tình (借景抒情) và phân biệt văn phong thơ ca!",
+      "stylePairs": [
+        {
+          "spoken": "很想家 (hěn xiǎngjiā)",
+          "formal": "鄉愁 / 思故鄉",
+          "hanViet": "Hương sầu",
+          "vi": "nỗi nhớ quê hương"
+        },
+        {
+          "spoken": "念詩 (niànshī)",
+          "formal": "吟誦 (yínsòng)",
+          "hanViet": "Ngâm tụng",
+          "vi": "ngâm thơ truyền cảm"
+        },
+        {
+          "spoken": "很壯觀 (hěn zhuàngguān)",
+          "formal": "氣勢磅礴",
+          "hanViet": "Khí thế bàng bạc",
+          "vi": "hùng vĩ cuồn cuộn"
+        },
+        {
+          "spoken": "不直接說出來",
+          "formal": "含蓄 / 留白",
+          "hanViet": "Hàm súc / Lưu bạch",
+          "vi": "ý ngoài lời, gợi mở"
+        },
+        {
+          "spoken": "以後再見面",
+          "formal": "重逢 (chóngféng)",
+          "hanViet": "Trùng phùng",
+          "vi": "gặp lại sau xa cách"
+        }
+      ],
+      "questions": [
+        {
+          "tag": "🌙 Khôi Phục Tĩnh Dạ Tư (靜夜思)",
+          "prompt": "Lý Bạch bị mọt sách gặm mất chữ cuối: 「床前明月光，疑是地上霜。舉頭望明月，低頭____。」Cụm nào vừa đúng ý cảnh nỗi nhớ quê vừa khớp vần 霜 (shuāng)?",
+          "options": [
+            "思故鄉 (sī gùxiāng)",
+            "看飛瀑 (kàn fēipù)",
+            "去啟航 (qù qǐháng)",
+            "聽清風 (tīng qīngfēng)"
+          ],
+          "answer": 0,
+          "explain": "「舉頭望明月，低頭思故鄉」— 鄉 (xiāng) hiệp vần với 光 (guāng) và 霜 (shuāng), thể hiện trọn vẹn nỗi 鄉愁 (hương sầu)."
+        },
+        {
+          "tag": "🌊 Ý Tượng & Khí Thế (望廬山瀑布)",
+          "prompt": "Trong câu thơ nổi tiếng của Lý Bạch: 「飛流直下三千尺，疑是銀河落九天。」Từ HSK 5 nào miêu tả chuẩn nhất phong cách thơ này?",
+          "options": [
+            "豪放、磅礴 (Hào phóng, bàng bạc)",
+            "晦澀、口語 (Tối nghĩa, khẩu ngữ)",
+            "幽靜、婉約 (U tĩnh, uyển ước)",
+            "切勿、迄今 (Thiết vật, hất kim)"
+          ],
+          "answer": 0,
+          "explain": "Phóng đại thác nước như dải Ngân Hà rơi từ chín tầng trời thể hiện rõ phong cách 豪放 (hào phóng) và khí thế 磅礴 (bàng bạc)."
+        },
+        {
+          "tag": "⛵ Ý Ngoài Lời (早發白帝城)",
+          "prompt": "Đọc hai câu kết của Lý Bạch: 「兩岸猿聲啼不住，輕舟已過萬重山。」Ý ngoài lời (言外之意) ẩn sau hình ảnh chiếc thuyền nhẹ lướt qua vạn ngọn núi là gì?",
+          "options": [
+            "Tâm trạng nhẹ nhõm, vui sướng tột độ khi được trở về sau biến cố.",
+            "Con thuyền bị hỏng mái chèo nên trôi dạt ngoài ý muốn.",
+            "Tác giả sợ tiếng vượn kêu nên không dám dừng lại ngắm cảnh.",
+            "Con đường thủy quá nguy hiểm và đi lại mất rất nhiều ngày."
+          ],
+          "answer": 0,
+          "explain": "Đây là thủ pháp 借景抒情 (tả cảnh ngụ tình) & 烘托 (tôn bật): thuyền nhẹ lướt qua vạn núi ẩn dụ cho nỗi lòng nhẹ bẫng, phấn chấn khi được ân xá trở về."
+        },
+        {
+          "tag": "🧭 La Bàn Hán-Việt Thơ Ca",
+          "prompt": "Từ 書面語 nào có âm Hán-Việt là 'Dư vận', chỉ dư âm ngân vang sâu lắng đọng lại trong lòng người đọc sau khi gấp trang thơ?",
+          "options": [
+            "餘韻 (yúyùn)",
+            "押韻 (yāyùn)",
+            "飛瀑 (fēipù)",
+            "對仗 (duìzhàng)"
+          ],
+          "answer": 0,
+          "explain": "餘韻 (dư vận) = dư âm, dư vị kéo dài sau khi đọc xong bài thơ."
+        }
+      ]
+    },
+    "w5_sudao": {
+      "index": 3,
+      "flag": "w5_lh_3",
+      "title": "📜 Sử Đảo — Tách Sự Kiện Thật & Lời Bình",
+      "hanziTitle": "史島 · 史實與評論辨析",
+      "guide": "Giúp Thái Sử Công Tư Mã Thiên lọc bỏ các câu bình luận chủ quan bị bầy mọt sách chèn vào thẻ tre Sử Ký: phân biệt 史實 (sự kiện thật kiểm chứng được) với 評述 / 臆測 (lời bình, suy đoán)!",
+      "stylePairs": [
+        {
+          "spoken": "寫書 (xiěshū)",
+          "formal": "撰寫 / 記載",
+          "hanViet": "Soạn tả / Ký tải",
+          "vi": "biên soạn, ghi chép"
+        },
+        {
+          "spoken": "隨便亂改",
+          "formal": "刪改 / 篡改",
+          "hanViet": "San cải / Soán cải",
+          "vi": "cắt sửa / xuyên tạc"
+        },
+        {
+          "spoken": "瞎猜 (xiācāi)",
+          "formal": "臆測 / 杜撰",
+          "hanViet": "Ức trắc / Đỗ soạn",
+          "vi": "đoán mò / bịa đặt"
+        },
+        {
+          "spoken": "查清楚 (chá qīngchu)",
+          "formal": "考證 / 核實",
+          "hanViet": "Khảo chứng / Hạch thực",
+          "vi": "khảo cứu xác minh"
+        },
+        {
+          "spoken": "聽說的 (tīngshuō de)",
+          "formal": "據傳 (jùchuán)",
+          "hanViet": "Cứ truyền",
+          "vi": "theo lời truyền lại"
+        }
+      ],
+      "questions": [
+        {
+          "tag": "📜 Sự Kiện vs Lời Bình",
+          "prompt": "Đọc đoạn trích trên thẻ tre: 「① 西漢建元年間，張騫奉命出使西域。② 他顯然是歷史上最聰明、無人能及的使者。」Câu nào là LỜI BÌNH CHỦ QUAN bị chèn vào?",
+          "options": [
+            "Câu ② (dùng từ đánh giá chủ quan '顯然', '最聰明、無人能及')",
+            "Câu ① (nêu mốc thời gian Tây Hán và hành động đi sứ Tây Vực)",
+            "Cả hai câu đều là sự kiện thật đã được khảo chứng",
+            "Cả hai câu đều là lời đồn bịa đặt không có thật"
+          ],
+          "answer": 0,
+          "explain": "Câu ① ghi mốc thời gian và hành động có thể kiểm chứng (史實); câu ② dùng 顯然 và tính từ tuyệt đối 最聰明 — điển hình của 評述 (lời bình chủ quan)."
+        },
+        {
+          "tag": "🔍 Nhận Diện Sử Thực (史實)",
+          "prompt": "Trong 4 câu sau, câu nào là SỰ KIỆN LỊCH SỬ KHÁCH QUAN (史實) thuần túy, không pha trộn khen chê?",
+          "options": [
+            "《史記》全書共一百三十篇，涵蓋本紀、世家、列傳等體例。",
+            "《史記》顯然比其他任何朝代的書籍都更加精彩動人。",
+            "據傳這塊碑文背後一定藏著某位君王不可告人的秘密。",
+            "那位大臣的決定實在過於愚蠢，導致整個王朝迅速滅亡。"
+          ],
+          "answer": 0,
+          "explain": "Số lượng 130 thiên và các thể lệ của Sử Ký là dữ kiện khách quan có thể 核實 (xác minh) trực tiếp."
+        },
+        {
+          "tag": "⚖️ Văn Phong Khảo Sử",
+          "prompt": "Bầy mọt sách cố tình sửa sai mốc năm trên thẻ tre để xuyên tạc lịch sử. Từ 書面語 HSK 5 nào diễn tả chính xác hành vi 'sửa đổi xuyên tạc sự thật' này?",
+          "options": [
+            "篡改 (Soán cải)",
+            "還原 (Hoàn nguyên)",
+            "印證 (Ấn chứng)",
+            "借鏡 (Tá kính)"
+          ],
+          "answer": 0,
+          "explain": "篡改 (soán cải) = cố tình sửa đổi, xuyên tạc sự thật lịch sử hoặc văn bản gốc."
+        },
+        {
+          "tag": "🧭 La Bàn Hán-Việt Sử Quán",
+          "prompt": "Dựa vào âm Hán-Việt, từ nào mang nghĩa 'bằng chứng phụ trợ để củng cố xác thực' trong câu 「這塊碑文為該戰役提供了珍貴____」?",
+          "options": [
+            "佐證 (Tá chứng)",
+            "臆測 (Ức trắc)",
+            "偏頗 (Thiên pha)",
+            "更迭 (Canh điệt)"
+          ],
+          "answer": 0,
+          "explain": "佐證 (tá chứng) = bằng chứng phụ trợ dùng để đối chiếu, củng cố cho sử liệu."
+        }
+      ]
+    },
+    "w5_bachgia": {
+      "flag": "w5_lh_4",
+      "title": "🦋 Giải Mã Ẩn Dụ & Lập Luận Cổ (Bách Gia Đảo)",
+      "hanziTitle": "百家島 • 寓言隱喻與思辨推理",
+      "guide": "Khi đọc văn triết học cổ (諸子百家), đừng dịch máy móc từng chữ: hãy tách lớp 隱喻 (ẩn dụ), nhận diện 類比 (loại tỷ) và vạch trần 詭辯 (ngụy biện) đánh tráo khái niệm!",
+      "stylePairs": [
+        {
+          "spoken": "說故事講道理 (kể chuyện dạy đạo lý)",
+          "formal": "寓言",
+          "hanViet": "Ngụ Ngôn"
+        },
+        {
+          "spoken": "暗中打比方 (ví von ngầm)",
+          "formal": "隱喻",
+          "hanViet": "Ẩn Dụ"
+        },
+        {
+          "spoken": "歪理硬拗 (lý cùn, đánh tráo)",
+          "formal": "詭辯",
+          "hanViet": "Ngụy Biện"
+        },
+        {
+          "spoken": "一下子想通 (chợt hiểu thấu)",
+          "formal": "頓悟",
+          "hanViet": "Đốn Ngộ"
+        }
+      ],
+      "questions": [
+        {
+          "tag": "🦋 Giải Mã Ẩn Dụ Trang Tử",
+          "prompt": "Trong ngụ ngôn 「莊周夢蝶」 (Trang Chu mộng điệp), hình ảnh cánh bướm bay lượn gửi gắm 寓意 (ngụ ý) cốt lõi nào?",
+          "options": [
+            "Phá bỏ ranh giới cố chấp giữa 虛實 (hư thực) và vật-ta để tâm hồn 逍遙 (tiêu dao) tự tại.",
+            "Khuyên con người nên ngủ nhiều hơn để gặp giấc mơ đẹp.",
+            "Chứng minh loài bướm có trí tuệ cao hơn con người."
+          ],
+          "answer": 0,
+          "explain": "Trang Tử mượn giấc mộng hóa bướm làm 隱喻 (ẩn dụ) cho sự giao hòa vật-ta và tâm thái 豁達 (khoát đạt), không 執著 (chấp trước)."
+        },
+        {
+          "tag": "⚖️ Vạch Trần Ngụy Biện (詭辯)",
+          "prompt": "Bầy Thư Trùng lập luận: 'Sách cổ rất dày; đá tảng cũng rất dày; vậy đọc sách cổ cũng vô ích như ôm đá!' Lập luận này mắc lỗi gì?",
+          "options": [
+            "類比牽強 & 詭辯 (loại tỷ khiên cưỡng và ngụy biện đánh tráo bản chất).",
+            "演繹嚴密 (suy luận diễn dịch chặt chẽ).",
+            "辯證透徹 (tư duy biện chứng thấu triệt)."
+          ],
+          "answer": 0,
+          "explain": "Dùng một đặc điểm bề ngoài ('dày') để đánh đồng hai sự vật khác hẳn bản chất là lỗi 類比 (loại tỷ) 牽強 (khiên cưỡng) điển hình của 詭辯 (ngụy biện)."
+        },
+        {
+          "tag": "🏛️ Phân Biệt Bách Gia Học Phái",
+          "prompt": "Câu 「順應自然，不過度干預萬物生長」 phản ánh tư tưởng cốt lõi của 學派 (học phái) nào trên Bách Gia Đảo?",
+          "options": [
+            "道家 (Đạo gia — Lão Tử, Trang Tử)",
+            "法家 (Pháp gia — trọng luật pháp nghiêm minh)",
+            "墨家 (Mặc gia — kiêm ái, phi công)"
+          ],
+          "answer": 0,
+          "explain": "道家 (Đạo gia) đề cao thuận theo tự nhiên (順應自然) và tâm thái tiêu dao tự tại."
+        },
+        {
+          "tag": "🧭 La Bàn Hán-Việt Tư Biện",
+          "prompt": "Dựa vào âm Hán-Việt, chọn từ 書面語 HSK 5 phù hợp nhất điền vào câu 「他對這則寓言的分析十分____，一下子點出了關鍵盲點」:",
+          "options": [
+            "精闢 (Tinh tịch — sắc sảo, thấu đáo)",
+            "幻覺 (Ảo giác)",
+            "牽強 (Khiên cưỡng)",
+            "執著 (Chấp trước)"
+          ],
+          "answer": 0,
+          "explain": "精闢 (tinh tịch) nghĩa là phân tích sắc sảo, thấu đáo, đánh trúng điểm mù (盲點)."
+        }
+      ]
+    },
+    "w5_loidai": {
+      "flag": "w5_lh_5",
+      "title": "⚔️ Đấu Trường Nối Thành Ngữ (成語接龍 · chengyu_chain)",
+      "hanziTitle": "成語擂台 • 首尾相連與典故辨析",
+      "guide": "Luật Nối Thành Ngữ (成語接龍): Chữ cuối của thành ngữ trước làm chữ đầu của thành ngữ sau (一舉兩「得」→「得」心應「手」→「手」舞足蹈), đồng thời dùng đúng ngữ cảnh, tránh 望文生義!",
+      "stylePairs": [
+        {
+          "spoken": "一件事兩個好處",
+          "formal": "一舉兩得",
+          "hanViet": "Nhất Cử Lưỡng Đắc"
+        },
+        {
+          "spoken": "多做反而弄壞",
+          "formal": "畫蛇添足",
+          "hanViet": "Họa Xà Thiêm Túc"
+        },
+        {
+          "spoken": "遇到困難時幫忙",
+          "formal": "雪中送炭",
+          "hanViet": "Tuyết Trung Tống Thán"
+        },
+        {
+          "spoken": "自己騙自己",
+          "formal": "掩耳盜鈴",
+          "hanViet": "Yểm Nhĩ Đạo Linh"
+        }
+      ],
+      "questions": [
+        {
+          "tag": "⚔️ Nối Thành Ngữ (Lượt 1)",
+          "prompt": "Ma Tôn ra chiêu: 「一舉兩得」 → 「得心應手」 → ____. Chọn thành ngữ nối tiếp chuẩn xác chữ 「手」:",
+          "options": [
+            "手舞足蹈 (Thủ vũ túc đạo — vui mừng khôn xiết)",
+            "守株待兔 (Thủ chu đãi thố — ôm cây đợi thỏ)",
+            "畫蛇添足 (Họa xà thiêm túc — vẽ rắn thêm chân)",
+            "胸有成竹 (Hung hữu thành trúc — vô cùng tự tin)"
+          ],
+          "answer": 0,
+          "explain": "Chữ cuối 「手」 của 得心應手 nối trực tiếp sang 「手舞足蹈」 (múa tay múa chân vì vui sướng)."
+        },
+        {
+          "tag": "⚔️ Nối Thành Ngữ (Lượt 2)",
+          "prompt": "Tiếp chuỗi Lôi Đài: 「畫蛇添足」 → 「足智多謀」 → 「謀事在人」 → 「人山人海」 → ____. Chọn thành ngữ nối chữ 「海」:",
+          "options": [
+            "海闊天空 (Hải khoát thiên không — biển rộng trời cao)",
+            "精衛填海 (Tinh Vệ điền hải — Tinh Vệ lấp biển)",
+            "水落石出 (Thủy lạc thạch xuất — chân tướng sáng tỏ)",
+            "空前絕後 (Không tiền tuyệt hậu — vô tiền khoáng hậu)"
+          ],
+          "answer": 0,
+          "explain": "Chữ cuối 「海」 của 人山人海 nối sang chữ đầu 「海」 của 「海闊天空」, và có thể nối tiếp sang 「空前絕後」!"
+        },
+        {
+          "tag": "⚔️ Nối Thành Ngữ (Lượt 3)",
+          "prompt": "Trọng Tài Mộc Bảng ra đề: 「對牛彈琴」 → 「琴棋書畫」 → ____. Thành ngữ nào nối tiếp chữ 「畫」 với nghĩa 'thêm nét then chốt làm bừng sáng toàn bài'?",
+          "options": [
+            "畫龍點睛 (Họa long điểm tình)",
+            "畫蛇添足 (Họa xà thiêm túc)",
+            "錦上添花 (Cẩm thượng thiêm hoa)",
+            "一目瞭然 (Nhất mục liễu nhiên)"
+          ],
+          "answer": 0,
+          "explain": "Cả 畫龍點睛 và 畫蛇添足 đều bắt đầu bằng 「畫」, nhưng nghĩa 'tạo điểm nhấn then chốt làm bừng sáng' là 畫龍點睛!"
+        },
+        {
+          "tag": "🧭 Tránh Bẫy 望文生義 (Đoán Bừa)",
+          "prompt": "Trong câu 「他在最困難的時候出手相助，真是____」, nên chọn thành ngữ nào thay vì nhầm sang nghĩa 'thêm đẹp cho cái vốn đã tốt'?",
+          "options": [
+            "雪中送炭 (Tuyết trung tống thán — giúp lúc khốn khó)",
+            "錦上添花 (Cẩm thượng thiêm hoa — tốt sẵn lại thêm tốt)",
+            "葉公好龍 (Diệp Công hiếu long — thích giả tạo)",
+            "刻舟求劍 (Khắc chu cầu kiếm — bảo thủ máy móc)"
+          ],
+          "answer": 0,
+          "explain": "雪中送炭 dùng khi giúp đỡ đúng lúc hoạn nạn; còn 錦上添花 là tô điểm thêm khi vốn đã thuận lợi."
+        }
+      ]
+    },
+    "w5_hikhuc": {
+      "flag": "w5_lh_6",
+      "title": "🎭 Cảm Thụ Ngữ Khí & Thoại Kịch (Hí Khúc Đảo)",
+      "hanziTitle": "戲曲島 • 潛台詞與人物語氣分析",
+      "guide": "Khi đọc thoại kịch (對白) hoặc nghe khẩu ngữ cao cấp HSK 5/C1, đừng chỉ hiểu nghĩa đen: hãy bắt nhịp 潛台詞 (lời ngầm), 反諷 (phản phúng), 婉轉 (nói khéo) và 犀利 (chất vấn sắc bén)!",
+      "stylePairs": [
+        {
+          "spoken": "話裡藏著沒說的意思",
+          "formal": "潛台詞",
+          "hanViet": "Tiềm Đài Từ"
+        },
+        {
+          "spoken": "說反話來諷刺",
+          "formal": "反諷",
+          "hanViet": "Phản Phúng"
+        },
+        {
+          "spoken": "說話客氣委婉",
+          "formal": "婉轉",
+          "hanViet": "Uyển Chuyển"
+        },
+        {
+          "spoken": "前面先埋下線索",
+          "formal": "伏筆",
+          "hanViet": "Phục Bút"
+        }
+      ],
+      "questions": [
+        {
+          "tag": "🎭 Bắt Nhịp Phản Phúng (反諷)",
+          "prompt": "Trên sân khấu, vị quan tham vừa nhận hối lộ vừa khoe mình lo cho dân. Vai Lão Sinh cười nhạt nói: 「大人您真是『清廉』得讓百姓連飯都省了！」 Ngữ khí câu thoại này là gì?",
+          "options": [
+            "反諷 & 犀利 (phản phúng châm biếm sắc bén — nói ngược để vạch trần).",
+            "慷慨稱讚 (chân thành ca ngợi sự thanh liêm).",
+            "婉轉道歉 (xin lỗi nhẹ nhàng khéo léo)."
+          ],
+          "answer": 0,
+          "explain": "Dùng chữ 『清廉』 trong ngoặc kép đi kèm vế 'khiến dân tiết kiệm cả bữa cơm' là thủ pháp 反諷 (phản phúng) cực kỳ sắc bén!"
+        },
+        {
+          "tag": "💬 Đọc Vị Tiềm Đài Từ (潛台詞)",
+          "prompt": "Hoa Đán Thu Nguyệt cúi đầu khẽ phất tay áo thủy tụ nói với khách không mời: 「天色已晚，門外風涼，公子還是早些回府歇息吧。」 潛台詞 (lời ngầm) của câu này là gì?",
+          "options": [
+            "婉轉逐客 (khéo léo đuổi khéo khách ra về mà vẫn giữ lễ độ).",
+            "熱情留客 (nhiệt tình mời khách ở lại ăn tối).",
+            "慷慨求助 (khẩn cầu khách giúp đỡ việc lớn)."
+          ],
+          "answer": 0,
+          "explain": "Nhắc 'trời đã tối, gió lạnh, công tử sớm về nghỉ' là lối nói 婉轉 (uyển chuyển) để tiễn khách đầy tế nhị."
+        },
+        {
+          "tag": "🎬 Cấu Trúc Kịch Bản Cổ",
+          "prompt": "Ở Màn 1, biên kịch cho nhân vật vô tình làm rơi chiếc ngọc bội; đến Màn 3 chiếc ngọc bội ấy giúp phá án. Chi tiết Màn 1 gọi là gì?",
+          "options": [
+            "伏筆 (Phục bút — chi tiết cài cắm trước)",
+            "謝幕 (Tạ mạc — chào kết màn)",
+            "旁白 (Bàng bạch — lời dẫn chuyện)",
+            "彩排 (Thải bài — buổi tổng duyệt)"
+          ],
+          "answer": 0,
+          "explain": "伏筆 (phục bút) là chi tiết tác giả cố ý gieo ở đầu vở kịch để tạo bất ngờ hợp lý ở cao trào sau."
+        },
+        {
+          "tag": "🧭 La Bàn Hán-Việt Sân Khấu",
+          "prompt": "Dựa vào âm Hán-Việt, chọn từ 書面語 HSK 5 phù hợp nhất điền vào câu 「她只用一個微小的眼神，就把角色的委屈演得極為____」:",
+          "options": [
+            "傳神 (Truyền thần — lột tả sống động đúng cái hồn)",
+            "停頓 (Đình đốn — nhịp ngừng)",
+            "布景 (Bố cảnh — phông cảnh)",
+            "懸念 (Huyền niệm — sự hồi hộp)"
+          ],
+          "answer": 0,
+          "explain": "傳神 (truyền thần) nghĩa là diễn xuất/miêu tả sống động đến mức toát lên trọn vẹn thần thái nhân vật."
+        }
+      ]
+    },
+    "w5_khoapho": {
+      "flag": "w5_lh_7",
+      "title": "🔬 Đọc Số Liệu & Tách Nhân Quả (Khoa Phổ Đảo)",
+      "hanziTitle": "科普島 • 圖表趨勢與因果辨析",
+      "guide": "Khi đọc bài khoa phổ & biểu đồ HSK 5/C1, đừng bị con số đánh lừa: hãy tách 相關性 (tương quan) khỏi 因果 (nhân quả), kiểm tra 樣本 (cỡ mẫu), 對照組 (nhóm đối chứng) và nhận diện 偏差 (thiên lệch)!",
+      "stylePairs": [
+        {
+          "spoken": "一起變高變低",
+          "formal": "相關性",
+          "hanViet": "Tương Quan Tính"
+        },
+        {
+          "spoken": "誰造成誰的結果",
+          "formal": "因果",
+          "hanViet": "Nhân Quả"
+        },
+        {
+          "spoken": "突然大幅下降",
+          "formal": "驟降",
+          "hanViet": "Sậu Giáng"
+        },
+        {
+          "spoken": "一路往上漲",
+          "formal": "攀升",
+          "hanViet": "Phàn Thăng"
+        }
+      ],
+      "questions": [
+        {
+          "tag": "🔬 Tách Nhân Quả & Tương Quan",
+          "prompt": "Biểu đồ cho thấy mỗi khi doanh số bán kem 攀升 (tăng vọt), số vụ đuối nước ngoài biển cũng tăng theo. Kết luận khoa học chuẩn xác nhất là gì?",
+          "options": [
+            "Hai dữ liệu có 相關性 (tương quan) vì cùng chịu tác động của 變數 (biến số) thứ ba là nhiệt độ mùa hè, không phải 因果 (nhân quả).",
+            "Ăn kem là nguyên nhân trực tiếp gây ra đuối nước.",
+            "Biểu đồ chắc chắn sai số liệu và không có giá trị quan sát."
+          ],
+          "answer": 0,
+          "explain": "Hai hiện tượng tăng cùng lúc thường do biến thứ ba (nhiệt độ cao mùa hè) tác động — đây là 相關性 (tương quan), không phải 因果 (nhân quả)!"
+        },
+        {
+          "tag": "📊 Bẫy Thống Kê Cỡ Mẫu (樣本偏差)",
+          "prompt": "Một tờ rơi quảng cáo viết: '90% người được hỏi khen trà thảo mộc chữa bách bệnh!' — nhưng khảo sát chỉ hỏi đúng 10 khách quen của tiệm và không có 對照組. Điểm yếu lớn nhất là gì?",
+          "options": [
+            "樣本 (cỡ mẫu) quá nhỏ, thiếu 隨機抽樣 (lấy mẫu ngẫu nhiên) và không có 對照組 (nhóm đối chứng) nên gây 偏差 (thiên lệch) nặng.",
+            "Tỷ lệ 90% quá cao nên phải giảm xuống 50%.",
+            "Cần vẽ lại thành đường 曲線 (đường cong) cho đẹp hơn."
+          ],
+          "answer": 0,
+          "explain": "Kết luận khoa học đáng tin cậy đòi hỏi 樣本 (cỡ mẫu) đủ lớn, 隨機抽樣 (ngẫu nhiên) và có 對照組 (nhóm đối chứng) để loại trừ 偏差 (thiên lệch)."
+        },
+        {
+          "tag": "📈 Đọc Ngôn Ngữ Biểu Đồ HSK 5",
+          "prompt": "Trong câu 「寒流來襲後，山頂氣溫在一夜之間____了十度」, chọn động từ 書面語 chuẩn nhất diễn tả 'giảm đột ngột':",
+          "options": [
+            "驟降 (Sậu giáng — giảm đột ngột)",
+            "攀升 (Phàn thăng — tăng vọt)",
+            "趨緩 (Xu hoãn — dịu chậm lại)",
+            "折射 (Chiết xạ — khúc xạ ánh sáng)"
+          ],
+          "answer": 0,
+          "explain": "驟降 (sậu giáng) = tụt giảm đột ngột trong thời gian ngắn, trái nghĩa với 攀升 (tăng vọt)."
+        },
+        {
+          "tag": "🧭 La Bàn Hán-Việt Thống Kê",
+          "prompt": "Trong một nhóm 9 người có 8 người lương 10 triệu và 1 tỷ phú lương 1 tỷ. Để phản ánh sát thu nhập phổ biến nhất mà không bị giá trị cực đoan kéo lệch, nên dùng chỉ số nào?",
+          "options": [
+            "中位數 (Trung vị số — giá trị đứng giữa)",
+            "峰值 (Phong trị — giá trị đỉnh)",
+            "誤差 (Ngộ sai — sai số)",
+            "磁場 (Từ trường)"
+          ],
+          "answer": 0,
+          "explain": "中位數 (trung vị) không bị giá trị cực đoan làm lệch như 平均值 (trung bình cộng)."
+        }
+      ]
+    }
+  }
+}

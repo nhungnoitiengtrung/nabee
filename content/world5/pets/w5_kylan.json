@@ -1,0 +1,99 @@
+{
+  "id": "w5_kylan",
+  "name": "Tiểu Kỳ Lân",
+  "hanziName": "麒麟",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w5_dothu",
+    "w5_thidao",
+    "w5_hikhuc"
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Kỳ Lân Ấu Giác",
+      "hanziName": "幼角麒麟",
+      "rank": "Mùa 5 · Khởi Đầu",
+      "sprite": "content/world5/assets/sprites/w5_kylan/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Thanh Văn Kỳ Lân",
+      "hanziName": "清文麒麟",
+      "rank": "Mùa 5 · Giương Buồm",
+      "sprite": "content/world5/assets/sprites/w5_kylan/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 400,
+      "minSeen": 15,
+      "minBox4": 5
+    },
+    {
+      "lv": 3,
+      "name": "Nhã Ngôn Thụy Lân",
+      "hanziName": "雅言瑞麟",
+      "rank": "Mùa 5 · Đọc Rộng",
+      "sprite": "content/world5/assets/sprites/w5_kylan/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 1100,
+      "minSeen": 45,
+      "minBox4": 18
+    },
+    {
+      "lv": 4,
+      "name": "Điển Tịch Kim Lân",
+      "hanziName": "典籍金麟",
+      "rank": "Mùa 5 · Thông Văn",
+      "sprite": "content/world5/assets/sprites/w5_kylan/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 2200,
+      "minSeen": 90,
+      "minBox4": 40
+    },
+    {
+      "lv": 5,
+      "name": "Văn Chương Thần Lân",
+      "hanziName": "文章神麟",
+      "rank": "Mùa 5 · Bách Gia",
+      "sprite": "content/world5/assets/sprites/w5_kylan/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "phoenix_aura",
+      "minTotalExp": 3800,
+      "minSeen": 160,
+      "minBox4": 80
+    },
+    {
+      "lv": 6,
+      "name": "Thánh Đức Kỳ Lân",
+      "hanziName": "聖德麒麟",
+      "rank": "Mùa 5 · Thần Thoại",
+      "sprite": "content/world5/assets/sprites/w5_kylan/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "phoenix_aura",
+      "minTotalExp": 6000,
+      "minSeen": 260,
+      "minBox4": 150
+    }
+  ],
+  "skins": [],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w5_kylan_vi",
+      "lang": "vi-VN",
+      "text": "Xin chào quý hữu! Tiểu Kỳ Lân luôn yêu nét đẹp trang nhã của văn phong cổ điển. Hãy cùng mình phân biệt thật tinh tế giữa khẩu ngữ đời thường và văn viết trang trọng nhé!"
+    },
+    {
+      "id": "studio_pet_w5_kylan_zh",
+      "lang": "zh-TW",
+      "text": "辭藻典雅，禮潤千秋。一起細細品味口語與書面語的精妙之處吧！",
+      "pinyin": "Cízǎo diǎnyǎ, lǐ rùn qiānqiū. Yìqǐ xìxì pǐnwèi kǒuyǔ yǔ shūmiànyǔ de jīngmiào zhī chù ba!"
+    }
+  ]
+}

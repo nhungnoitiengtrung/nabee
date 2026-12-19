@@ -1,0 +1,807 @@
+{
+  "fileId": "w4_vandoan",
+  "topic": "w4_vandoan",
+  "examTag": "HSK4",
+  "items": [
+    {
+      "id": "w4_vd_01",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "無論",
+      "simp": "无论",
+      "pinyin": "wúlùn",
+      "zhuyin": "ㄨˊ ㄌㄨㄣˋ",
+      "meaning": "Bất kể, dù… (đều 都…)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "無論專案進度多麼緊湊，我們都要先確認官方公告。",
+        "simp": "无论专案进度多么紧凑，我们都要先确认官方公告。",
+        "pinyin": "Wúlùn zhuān'àn jìndù duōme jǐncòu, wǒmen dōu yào xiān quèrèn guānfāng gōnggào.",
+        "meaning": "Bất kể tiến độ dự án gấp gáp thế nào, ta đều phải xác nhận thông báo chính thức trước."
+      }
+    },
+    {
+      "id": "w4_vd_02",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "職場",
+      "simp": "职场",
+      "pinyin": "zhíchǎng",
+      "zhuyin": "ㄓˊ ㄔㄤˇ",
+      "meaning": "Nơi công sở, môi trường làm việc",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "在雲端職場工作，清楚禮貌的溝通比什麼都重要。",
+        "simp": "在云端职场工作，清楚礼貌的沟通比什么都重要。",
+        "pinyin": "Zài Yúnduān Zhíchǎng gōngzuò, qīngchu lǐmào de gōutōng bǐ shénme dōu zhòngyào.",
+        "meaning": "Làm việc ở Vân Đoan Chức Trường, giao tiếp rõ ràng lịch sự quan trọng hơn hết."
+      }
+    },
+    {
+      "id": "w4_vd_03",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "專案",
+      "simp": "专案",
+      "pinyin": "zhuān'àn",
+      "zhuyin": "ㄓㄨㄢ ㄢˋ",
+      "meaning": "Dự án, đề án (Đài Loan)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "沈瑜經理每週二上午都會主持部門專案會議。",
+        "simp": "沈瑜经理每周二上午都会主持部门专案会议。",
+        "pinyin": "Shěn Yú jīnglǐ měi zhōu'èr shàngwǔ dōu huì zhǔchí bùmén zhuān'àn huìyì.",
+        "meaning": "Quản lý Thẩm Du sáng thứ Ba hàng tuần đều chủ trì cuộc họp dự án phòng ban."
+      }
+    },
+    {
+      "id": "w4_vd_04",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "進度",
+      "simp": "进度",
+      "pinyin": "jìndù",
+      "zhuyin": "ㄐㄧㄣˋ ㄉㄨˋ",
+      "meaning": "Tiến độ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "請各位在今天下班前更新各自負責的任務進度。",
+        "simp": "请各位在今天下班前更新各自负责的任务进度。",
+        "pinyin": "Qǐng gèwèi zài jīntiān xiàbān qián gēngxīn gèzì fùzé de rènwù jìndù.",
+        "meaning": "Xin mọi người cập nhật tiến độ công việc mình phụ trách trước giờ tan làm hôm nay."
+      }
+    },
+    {
+      "id": "w4_vd_05",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "流程",
+      "simp": "流程",
+      "pinyin": "liúchéng",
+      "zhuyin": "ㄌㄧㄡˊ ㄔㄥˊ",
+      "meaning": "Quy trình, trình tự công việc",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "簡化報帳流程之後，大家節省了許多寶貴時間。",
+        "simp": "简化报账流程之后，大家节省了许多宝贵时间。",
+        "pinyin": "Jiǎnhuà bàozhàng liúchéng zhīhòu, dàjiā jiéshěngle xǔduō bǎoguì shíjiān.",
+        "meaning": "Sau khi đơn giản hóa quy trình thanh toán, mọi người tiết kiệm được nhiều thời gian quý."
+      }
+    },
+    {
+      "id": "w4_vd_06",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "部門",
+      "simp": "部门",
+      "pinyin": "bùmén",
+      "zhuyin": "ㄅㄨˋ ㄇㄣˊ",
+      "meaning": "Phòng ban, bộ phận",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "跨部門協作時，一定要先對齊目標與時程。",
+        "simp": "跨部门协作时，一定要先对齐目标与时程。",
+        "pinyin": "Kuà bùmén xiézuò shí, yídìng yào xiān duìqí mùbiāo yǔ shíchéng.",
+        "meaning": "Khi phối hợp liên phòng ban, nhất định phải thống nhất mục tiêu và lịch trình trước."
+      }
+    },
+    {
+      "id": "w4_vd_07",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "團隊",
+      "simp": "团队",
+      "pinyin": "tuánduì",
+      "zhuyin": "ㄊㄨㄢˊ ㄉㄨㄟˋ",
+      "meaning": "Đội ngũ, nhóm làm việc",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "只要團隊成員互相支援，再難的任務也能順利完成。",
+        "simp": "只要团队成员互相支援，再难的任务也能顺利完成。",
+        "pinyin": "Zhǐyào tuánduì chéngyuán hùxiāng zhīyuán, zài nán de rènwù yě néng shùnlì wánchéng.",
+        "meaning": "Chỉ cần thành viên đội ngũ hỗ trợ lẫn nhau, nhiệm vụ khó mấy cũng hoàn thành suôn sẻ."
+      }
+    },
+    {
+      "id": "w4_vd_08",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "分工",
+      "simp": "分工",
+      "pinyin": "fēngōng",
+      "zhuyin": "ㄈㄣ ㄍㄨㄥ",
+      "meaning": "Phân công công việc",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "明確的分工能避免重複作業，讓專案更有條理。",
+        "simp": "明确的分工能避免重复作业，让专案更有条理。",
+        "pinyin": "Míngquè de fēngōng néng bìmiǎn chóngfù zuòyè, ràng zhuān'àn gèng yǒu tiáolǐ.",
+        "meaning": "Phân công rõ ràng giúp tránh làm trùng việc và khiến dự án có trật tự hơn."
+      }
+    },
+    {
+      "id": "w4_vd_09",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "效率",
+      "simp": "效率",
+      "pinyin": "xiàolǜ",
+      "zhuyin": "ㄒㄧㄠˋ ㄌㄩˋ",
+      "meaning": "Hiệu suất, hiệu quả",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "先列出議程再開會，整體工作效率提升了三成。",
+        "simp": "先列出议程再开会，整体工作效率提升了三成。",
+        "pinyin": "Xiān lièchū yìchéng zài kāihuì, zhěngtǐ gōngzuò xiàolǜ tíshēngle sān chéng.",
+        "meaning": "Liệt kê chương trình họp trước khi họp giúp hiệu suất công việc chung tăng 30%."
+      }
+    },
+    {
+      "id": "w4_vd_10",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "郵件",
+      "simp": "邮件",
+      "pinyin": "yóujiàn",
+      "zhuyin": "ㄧㄡˊ ㄐㄧㄢˋ",
+      "meaning": "Thư điện tử, email",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這封要求點擊陌生連結的郵件明顯是虛言偽造的。",
+        "simp": "这封要求点击陌生连结的邮件明显是虚言伪造的。",
+        "pinyin": "Zhè fēng yāoqiú diǎnjī mòshēng liánjié de yóujiàn míngxiǎn shì Xūyán wěizào de.",
+        "meaning": "Email yêu cầu bấm vào đường link lạ này rõ ràng do Hư Ngôn giả mạo."
+      }
+    },
+    {
+      "id": "w4_vd_11",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "主旨",
+      "simp": "主旨",
+      "pinyin": "zhǔzhǐ",
+      "zhuyin": "ㄓㄨˇ ㄓˇ",
+      "meaning": "Tiêu đề email, chủ đề chính",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "寫商務郵件時，主旨應該簡短扼要地說明重點。",
+        "simp": "写商务邮件时，主旨应该简短扼要地说明重点。",
+        "pinyin": "Xiě shāngwù yóujiàn shí, zhǔzhǐ yīnggāi jiǎnduǎn èyào de shuōmíng zhòngdiǎn.",
+        "meaning": "Khi viết email công việc, tiêu đề nên ngắn gọn súc tích nêu rõ trọng tâm."
+      }
+    },
+    {
+      "id": "w4_vd_12",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "附件",
+      "simp": "附件",
+      "pinyin": "fùjiàn",
+      "zhuyin": "ㄈㄨˋ ㄐㄧㄢˋ",
+      "meaning": "Tệp đính kèm",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "寄出郵件之前，別忘了檢查報表附件有沒有附上。",
+        "simp": "寄出邮件之前，别忘了检查报表附件有没有附上。",
+        "pinyin": "Jìchū yóujiàn zhīqián, bié wàngle jiǎnchá bàobiǎo fùjiàn yǒuméiyǒu fùshàng.",
+        "meaning": "Trước khi gửi email, đừng quên kiểm tra đã đính kèm tệp báo cáo chưa."
+      }
+    },
+    {
+      "id": "w4_vd_13",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "回覆",
+      "simp": "回复",
+      "pinyin": "huífù",
+      "zhuyin": "ㄏㄨㄟˊ ㄈㄨˋ",
+      "meaning": "Phản hồi, trả lời (email/tin nhắn)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "收到客戶的詢問郵件後，請在二十四小時內回覆。",
+        "simp": "收到客户的询问邮件后，请在二十四小时内回复。",
+        "pinyin": "Shōudào kèhù de xúnwèn yóujiàn hòu, qǐng zài èrshísì xiǎoshí nèi huífù.",
+        "meaning": "Sau khi nhận email hỏi từ khách hàng, xin phản hồi trong vòng 24 giờ."
+      }
+    },
+    {
+      "id": "w4_vd_14",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "轉寄",
+      "simp": "转寄",
+      "pinyin": "zhuǎnjì",
+      "zhuyin": "ㄓㄨㄢˇ ㄐㄧˋ",
+      "meaning": "Chuyển tiếp (email)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "遇到可疑信件千萬別隨便轉寄給其他同事。",
+        "simp": "遇到可疑信件千万别随便转寄给其他同事。",
+        "pinyin": "Yùdào kěyí xìnjiàn qiānwàn bié suíbiàn zhuǎnjì gěi qítā tóngshì.",
+        "meaning": "Gặp thư đáng ngờ tuyệt đối đừng tùy tiện chuyển tiếp cho đồng nghiệp khác."
+      }
+    },
+    {
+      "id": "w4_vd_15",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "連結",
+      "simp": "连结",
+      "pinyin": "liánjié",
+      "zhuyin": "ㄌㄧㄢˊ ㄐㄧㄝˊ",
+      "meaning": "Đường dẫn, đường link",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "程浩提醒大家不要點擊來路不明的外部連結。",
+        "simp": "程浩提醒大家不要点击来路不明的外部连结。",
+        "pinyin": "Chéng Hào tíxǐng dàjiā búyào diǎnjī láilù bùmíng de wàibù liánjié.",
+        "meaning": "Trình Hạo nhắc mọi người không bấm vào đường dẫn bên ngoài không rõ nguồn gốc."
+      }
+    },
+    {
+      "id": "w4_vd_16",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "遠距",
+      "simp": "远距",
+      "pinyin": "yuǎnjù",
+      "zhuyin": "ㄩㄢˇ ㄐㄩˋ",
+      "meaning": "Từ xa (làm việc/học tập)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "遠距辦公讓住得遠的員工省下了每天通勤的時間。",
+        "simp": "远距办公让住得远的员工省下了每天通勤的时间。",
+        "pinyin": "Yuǎnjù bàngōng ràng zhù de yuǎn de yuángōng shěngxiàle měitiān tōngqín de shíjiān.",
+        "meaning": "Làm việc từ xa giúp nhân viên ở xa tiết kiệm thời gian đi lại mỗi ngày."
+      }
+    },
+    {
+      "id": "w4_vd_17",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "彈性",
+      "simp": "弹性",
+      "pinyin": "tánxìng",
+      "zhuyin": "ㄊㄢˊ ㄒㄧㄥˋ",
+      "meaning": "Linh hoạt, co giãn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "公司依然維持彈性工時制度，沒有任何取消計畫。",
+        "simp": "公司依然维持弹性工时制度，没有任何取消计划。",
+        "pinyin": "Gōngsī yīrán wéichí tánxìng gōngshí zhìdù, méiyǒu rènhé qǔxiāo jìhuà.",
+        "meaning": "Công ty vẫn duy trì chế độ giờ làm linh hoạt, hoàn toàn không có kế hoạch hủy."
+      }
+    },
+    {
+      "id": "w4_vd_18",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "工時",
+      "simp": "工时",
+      "pinyin": "gōngshí",
+      "zhuyin": "ㄍㄨㄥ ㄕˊ",
+      "meaning": "Giờ làm việc",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "妥善規劃每日工時，才能兼顧工作表現與生活品質。",
+        "simp": "妥善规划每日工时，才能兼顾工作表现与生活品质。",
+        "pinyin": "Tuǒshàn guīhuà měirì gōngshí, cái néng jiāngù gōngzuò biǎoxiàn yǔ shēnghuó pǐnzhì.",
+        "meaning": "Sắp xếp hợp lý giờ làm mỗi ngày mới cân bằng được hiệu quả công việc và cuộc sống."
+      }
+    },
+    {
+      "id": "w4_vd_19",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "同步",
+      "simp": "同步",
+      "pinyin": "tóngbù",
+      "zhuyin": "ㄊㄨㄥˊ ㄅㄨˋ",
+      "meaning": "Đồng bộ, cập nhật cùng lúc",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "會議檔案已經同步上傳到雲端資料夾，大家可以下載了。",
+        "simp": "会议档案已经同步上传到云端资料夹，大家可以下载了。",
+        "pinyin": "Huìyì dàng'àn yǐjīng tóngbù shàngchuán dào yúnduān zīliàojiá, dàjiā kěyǐ xiàzǎi le.",
+        "meaning": "Tài liệu cuộc họp đã được tải đồng bộ lên thư mục đám mây, mọi người có thể tải xuống."
+      }
+    },
+    {
+      "id": "w4_vd_20",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "議程",
+      "simp": "议程",
+      "pinyin": "yìchéng",
+      "zhuyin": "ㄧˋ ㄔㄥˊ",
+      "meaning": "Chương trình nghị sự, nội dung họp",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "今天的會議議程共有三項，預計四十分鐘內結束。",
+        "simp": "今天的会议议程共有三项，预计四十分钟内结束。",
+        "pinyin": "Jīntiān de huìyì yìchéng gòng yǒu sān xiàng, yùjì sìshí fēnzhōng nèi jiéshù.",
+        "meaning": "Chương trình họp hôm nay có ba mục, dự kiến kết thúc trong 40 phút."
+      }
+    },
+    {
+      "id": "w4_vd_21",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "簡報",
+      "simp": "简报",
+      "pinyin": "jiǎnbào",
+      "zhuyin": "ㄐㄧㄢˇ ㄅㄠˋ",
+      "meaning": "Bài thuyết trình, slide trình bày",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "你的簡報版面乾淨又有重點，客戶看得很滿意。",
+        "simp": "你的简报版面干净又有重点，客户看得很满意。",
+        "pinyin": "Nǐ de jiǎnbào bǎnmiàn gānjìng yòu yǒu zhòngdiǎn, kèhù kàn de hěn mǎnyì.",
+        "meaning": "Slide thuyết trình của bạn trình bày sạch sẽ rõ trọng tâm, khách hàng xem rất hài lòng."
+      }
+    },
+    {
+      "id": "w4_vd_22",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "提案",
+      "simp": "提案",
+      "pinyin": "tí'àn",
+      "zhuyin": "ㄊㄧˊ ㄢˋ",
+      "meaning": "Đề xuất, bản đề án",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這份綠色辦公提案獲得了管理委員會的一致支持。",
+        "simp": "这份绿色办公提案获得了管理委员会的一致支持。",
+        "pinyin": "Zhè fèn lǜsè bàngōng tí'àn huòdéle guǎnlǐ wěiyuánhuì de yízhì zhīchí.",
+        "meaning": "Đề xuất văn phòng xanh này nhận được sự ủng hộ nhất trí từ ban quản lý."
+      }
+    },
+    {
+      "id": "w4_vd_23",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "執行",
+      "simp": "执行",
+      "pinyin": "zhíxíng",
+      "zhuyin": "ㄓˊ ㄒㄧㄥˊ",
+      "meaning": "Thực thi, triển khai",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "計畫核准後，團隊立刻進入第一階段的執行工作。",
+        "simp": "计划核准后，团队立刻进入第一阶段的执行工作。",
+        "pinyin": "Jìhuà hézhǔn hòu, tuánduì lìkè jìnrù dì yī jiēduàn de zhíxíng gōngzuò.",
+        "meaning": "Sau khi kế hoạch được duyệt, nhóm lập tức bước vào giai đoạn triển khai đầu tiên."
+      }
+    },
+    {
+      "id": "w4_vd_24",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "審核",
+      "simp": "审核",
+      "pinyin": "shěnhé",
+      "zhuyin": "ㄕㄣˇ ㄏㄜˊ",
+      "meaning": "Thẩm định, xét duyệt",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "所有對外公告都必須經過主管審核才能正式發布。",
+        "simp": "所有对外公告都必须经过主管审核才能正式发布。",
+        "pinyin": "Suǒyǒu duìwài gōnggào dōu bìxū jīngguò zhǔguǎn shěnhé cái néng zhèngshì fābù.",
+        "meaning": "Mọi thông báo ra bên ngoài đều phải qua cấp trên xét duyệt mới được công bố."
+      }
+    },
+    {
+      "id": "w4_vd_25",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "核准",
+      "simp": "核准",
+      "pinyin": "hézhǔn",
+      "zhuyin": "ㄏㄜˊ ㄓㄨㄣˇ",
+      "meaning": "Phê duyệt, chấp thuận",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "你的出差申請已經獲得核准，請記得預訂高鐵票。",
+        "simp": "你的出差申请已经获得核准，请记得预订高铁票。",
+        "pinyin": "Nǐ de chūchāi shēnqǐng yǐjīng huòdé hézhǔn, qǐng jìde yùdìng gāotiě piào.",
+        "meaning": "Đơn xin đi công tác của bạn đã được phê duyệt, nhớ đặt vé tàu cao tốc nhé."
+      }
+    },
+    {
+      "id": "w4_vd_26",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "回饋",
+      "simp": "回馈",
+      "pinyin": "huíkuì",
+      "zhuyin": "ㄏㄨㄟˊ ㄎㄨㄟˋ",
+      "meaning": "Phản hồi góp ý (feedback)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "感謝大家提供具體的回饋，幫助我們持續優化產品。",
+        "simp": "感谢大家提供具体的回馈，帮助我们持续优化产品。",
+        "pinyin": "Gǎnxiè dàjiā tígōng jùtǐ de huíkuì, bāngzhù wǒmen chíxù yōuhuà chǎnpǐn.",
+        "meaning": "Cảm ơn mọi người đã góp ý cụ thể giúp chúng tôi liên tục tối ưu sản phẩm."
+      }
+    },
+    {
+      "id": "w4_vd_27",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "績效",
+      "simp": "绩效",
+      "pinyin": "jìxiào",
+      "zhuyin": "ㄐㄧˋ ㄒㄧㄠˋ",
+      "meaning": "Hiệu quả công việc, thành tích (KPI)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "透明公平的績效考核能激勵員工發揮最大潛力。",
+        "simp": "透明公平的绩效考核能激励员工发挥最大潜力。",
+        "pinyin": "Tòumíng gōngpíng de jìxiào kǎohé néng jīlì yuángōng fāhuī zuìdà qiánlì.",
+        "meaning": "Đánh giá thành tích minh bạch công bằng giúp khích lệ nhân viên phát huy tiềm năng."
+      }
+    },
+    {
+      "id": "w4_vd_28",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "培訓",
+      "simp": "培训",
+      "pinyin": "péixùn",
+      "zhuyin": "ㄆㄟˊ ㄒㄩㄣˋ",
+      "meaning": "Đào tạo, tập huấn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "人資部門每季都會安排資訊安全培訓課程。",
+        "simp": "人资部门每季都会安排资讯安全培训课程。",
+        "pinyin": "Rénzī bùmén měi jì dōu huì ānpái zīxùn ānquán péixùn kèchéng.",
+        "meaning": "Phòng nhân sự mỗi quý đều tổ chức khóa đào tạo an toàn thông tin."
+      }
+    },
+    {
+      "id": "w4_vd_29",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "入職",
+      "simp": "入职",
+      "pinyin": "rùzhí",
+      "zhuyin": "ㄖㄨˋ ㄓˊ",
+      "meaning": "Nhận việc, gia nhập công ty",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "許儀為新入職的夥伴準備了非常詳盡的新人手冊。",
+        "simp": "许仪为新入职的伙伴准备了非常详尽的新人手册。",
+        "pinyin": "Xǔ Yí wèi xīn rùzhí de huǒbàn zhǔnbèile fēicháng xiángjìn de xīnrén shǒucè.",
+        "meaning": "Hứa Nghi chuẩn bị sổ tay nhân viên mới rất chi tiết cho các bạn vừa nhận việc."
+      }
+    },
+    {
+      "id": "w4_vd_30",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "合約",
+      "simp": "合约",
+      "pinyin": "héyuē",
+      "zhuyin": "ㄏㄜˊ ㄩㄝ",
+      "meaning": "Hợp đồng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "簽署合約以前，務必逐條閱讀每一項權利與義務。",
+        "simp": "签署合约以前，务必逐条阅读每一项权利与义务。",
+        "pinyin": "Qiānshǔ héyuē yǐqián, wùbì zhútiáo yuèdú měi yí xiàng quánlì yǔ yìwù.",
+        "meaning": "Trước khi ký hợp đồng, nhất định phải đọc từng điều khoản quyền lợi và nghĩa vụ."
+      }
+    },
+    {
+      "id": "w4_vd_31",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "條款",
+      "simp": "条款",
+      "pinyin": "tiáokuǎn",
+      "zhuyin": "ㄊㄧㄠˊ ㄎㄨㄢˇ",
+      "meaning": "Điều khoản",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "如果對合約中的保密條款有疑問，歡迎隨時提出。",
+        "simp": "如果对合约中的保密条款有疑问，欢迎随时提出。",
+        "pinyin": "Rúguǒ duì héyuē zhōng de bǎomì tiáokuǎn yǒu yíwèn, huānyíng suíshí tíchū.",
+        "meaning": "Nếu có thắc mắc về điều khoản bảo mật trong hợp đồng, cứ tự nhiên nêu ra."
+      }
+    },
+    {
+      "id": "w4_vd_32",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "保密",
+      "simp": "保密",
+      "pinyin": "bǎomì",
+      "zhuyin": "ㄅㄠˇ ㄇㄧˋ",
+      "meaning": "Bảo mật, giữ bí mật",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "尚未公開的專案數據屬於機密，請大家嚴格保密。",
+        "simp": "尚未公开的专案数据属于机密，请大家严格保密。",
+        "pinyin": "Shàngwèi gōngkāi de zhuān'àn shùjù shǔyú jīmì, qǐng dàjiā yángé bǎomì.",
+        "meaning": "Dữ liệu dự án chưa công bố thuộc diện mật, xin mọi người bảo mật nghiêm ngặt."
+      }
+    },
+    {
+      "id": "w4_vd_33",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "系統",
+      "simp": "系统",
+      "pinyin": "xìtǒng",
+      "zhuyin": "ㄒㄧˋ ㄊㄨㄥˇ",
+      "meaning": "Hệ thống",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "程浩連夜升級了雲端郵件系統，徹底擋下釣魚信。",
+        "simp": "程浩连夜升级了云端邮件系统，彻底挡下钓鱼信。",
+        "pinyin": "Chéng Hào liányè shēngjíle yúnduān yóujiàn xìtǒng, chèdǐ dǎngxià diàoyúxìn.",
+        "meaning": "Trình Hạo thức đêm nâng cấp hệ thống email đám mây, chặn sạch thư lừa đảo."
+      }
+    },
+    {
+      "id": "w4_vd_34",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "帳號",
+      "simp": "帐号",
+      "pinyin": "zhànghào",
+      "zhuyin": "ㄓㄤˋ ㄏㄠˋ",
+      "meaning": "Tài khoản",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "切勿將公司帳號與密碼輸入到未經驗證的網頁中。",
+        "simp": "切勿将公司帐号与密码输入到未经验证的网页中。",
+        "pinyin": "Qièwù jiāng gōngsī zhànghào yǔ mìmǎ shūrù dào wèijīng yànzhèng de wǎngyè zhōng.",
+        "meaning": "Tuyệt đối không nhập tài khoản và mật khẩu công ty vào trang web chưa xác minh."
+      }
+    },
+    {
+      "id": "w4_vd_35",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "權限",
+      "simp": "权限",
+      "pinyin": "quánxiàn",
+      "zhuyin": "ㄑㄩㄢˊ ㄒㄧㄢˋ",
+      "meaning": "Quyền hạn, quyền truy cập",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "你已取得專案資料夾的編輯權限，可以直接線上協作。",
+        "simp": "你已取得专案资料夹的编辑权限，可以直接线上协作。",
+        "pinyin": "Nǐ yǐ qǔdé zhuān'àn zīliàojiá de biānjí quánxiàn, kěyǐ zhíjiē xiànshàng xiézuò.",
+        "meaning": "Bạn đã được cấp quyền chỉnh sửa thư mục dự án, có thể cộng tác trực tuyến ngay."
+      }
+    },
+    {
+      "id": "w4_vd_36",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "異常",
+      "simp": "异常",
+      "pinyin": "yìcháng",
+      "zhuyin": "ㄧˋ ㄔㄤˊ",
+      "meaning": "Bất thường, khác thường",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "系統偵測到異常登入通知時，請立即向資訊部回報。",
+        "simp": "系统侦测到异常登入通知时，请立即向资讯部回报。",
+        "pinyin": "Xìtǒng zhēncè dào yìcháng dēngrù tōngzhī shí, qǐng lìjí xiàng zīxùnbù huíbào.",
+        "meaning": "Khi hệ thống phát hiện thông báo đăng nhập bất thường, hãy báo ngay cho bộ phận IT."
+      }
+    },
+    {
+      "id": "w4_vd_37",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "緊急",
+      "simp": "紧急",
+      "pinyin": "jǐnjí",
+      "zhuyin": "ㄐㄧㄣˇ ㄐㄧˊ",
+      "meaning": "Khẩn cấp, gấp rút",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "越是標榜「緊急」的陌生信件，越要冷靜查證來源。",
+        "simp": "越是标榜「紧急」的陌生信件，越要冷静查证来源。",
+        "pinyin": "Yuè shì biāobǎng \"jǐnjí\" de mòshēng xìnjiàn, yuè yào lěngjìng cházhèng láiyuán.",
+        "meaning": "Thư lạ càng gắn mác 'khẩn cấp' thì càng phải bình tĩnh kiểm tra nguồn gửi."
+      }
+    },
+    {
+      "id": "w4_vd_38",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "照常",
+      "simp": "照常",
+      "pinyin": "zhàocháng",
+      "zhuyin": "ㄓㄠˋ ㄔㄤˊ",
+      "meaning": "Như thường lệ, vẫn như cũ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "每週二的線上同步會議照常舉行，請準時上線。",
+        "simp": "每周二的线上同步会议照常举行，请准时上线。",
+        "pinyin": "Měi zhōu'èr de xiànshàng tóngbù huìyì zhàocháng jǔxíng, qǐng zhǔnshí shàngxiàn.",
+        "meaning": "Cuộc họp đồng bộ trực tuyến thứ Ba hàng tuần vẫn diễn ra như thường lệ."
+      }
+    },
+    {
+      "id": "w4_vd_39",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "維持",
+      "simp": "维持",
+      "pinyin": "wéichí",
+      "zhuyin": "ㄨㄟˊ ㄔˊ",
+      "meaning": "Duy trì, giữ nguyên",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "管理委員會宣布混合辦公制度維持不變，員工安心許多。",
+        "simp": "管理委员会宣布混合办公制度维持不变，员工安心许多。",
+        "pinyin": "Guǎnlǐ wěiyuánhuì xuānbù hùnhé bàngōng zhìdù wéichí búbiàn, yuángōng ānxīn xǔduō.",
+        "meaning": "Ban quản lý thông báo chế độ làm việc kết hợp giữ nguyên không đổi, nhân viên yên tâm hẳn."
+      }
+    },
+    {
+      "id": "w4_vd_40",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "協調",
+      "simp": "协调",
+      "pinyin": "xiétiáo",
+      "zhuyin": "ㄒㄧㄝˊ ㄊㄧㄠˊ",
+      "meaning": "Điều phối, hòa giải phối hợp",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "沈瑜非常擅長協調不同部門的需求，讓專案順暢推進。",
+        "simp": "沈瑜非常擅长协调不同部门的需求，让专案顺畅推进。",
+        "pinyin": "Shěn Yú fēicháng shàncháng xiétiáo bùtóng bùmén de xūqiú, ràng zhuān'àn shùnchàng tuījìn.",
+        "meaning": "Thẩm Du rất giỏi điều phối nhu cầu giữa các phòng ban giúp dự án tiến triển trôi chảy."
+      }
+    }
+  ]
+}

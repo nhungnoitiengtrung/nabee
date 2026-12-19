@@ -1,0 +1,324 @@
+{
+  "broadcasts": {
+    "w4_vanthanhtram": {
+      "title": "Đài Nabee FM #1 — Tin Giao Thông Chiều Vạn Thanh Trạm",
+      "audioId": "studio_w4_fm_1_zh",
+      "transcriptZh": "各位旅客晚安，歡迎收聽萬聲城 Nabee FM 傍晚交通快報！今天傍晚六點起，由於車站廣場正在舉辦文化交流市集，開往晨報社方向的二號輕軌班次會稍微加密，每五分鐘就有一班車，請大家放心搭乘，不需要提前改搭計程車。另外，網路上流傳今晚高架橋將全面封閉的消息並不屬實，只有西側出口暫時施工兩小時。既然大家已經來到萬聲站，只要打開站內電子看板，就能查詢最準確的即時路線。祝您旅途順利！",
+      "transcriptVi": "Chào buổi tối quý hành khách, mừng quý vị đón nghe bản tin giao thông chiều của Nabee FM Vạn Thanh Thành! Từ 6 giờ chiều hôm nay, do quảng trường nhà ga đang tổ chức hội chợ giao lưu văn hóa, tuyến tàu điện nhẹ số 2 hướng Thần Báo Xã sẽ tăng nhẹ tần suất, cứ 5 phút có một chuyến, xin mọi người yên tâm lên tàu, không cần đổi sang taxi sớm. Ngoài ra, tin đồn lan truyền trên mạng rằng tối nay cầu vượt sẽ đóng hoàn toàn là không đúng sự thật, chỉ có lối ra phía Tây tạm thi công trong hai giờ. Đã đến Vạn Thanh Trạm rồi, chỉ cần mở bảng điện tử trong ga là tra được lộ trình tức thời chính xác nhất. Chúc quý vị thượng lộ bình an!",
+      "claims": [
+        {
+          "claimZh": "傍晚六點起，開往晨報社方向的二號輕軌每五分鐘就有一班車。",
+          "claimVi": "Từ 6 giờ chiều, tuyến tàu điện nhẹ số 2 đi hướng Thần Báo Xã cứ 5 phút lại có một chuyến.",
+          "verdict": "true",
+          "evidenceZh": "「開往晨報社方向的二號輕軌班次會稍微加密，每五分鐘就有一班車。」",
+          "evidenceVi": "Bản tin Nabee FM xác nhận rõ ràng tuyến số 2 tăng chuyến lên 5 phút/chuyến!",
+          "hintVi": "Nghe kỹ đoạn nhắc đến 二號輕軌 (tuyến tàu điện số 2) và 每五分鐘 nhé!"
+        },
+        {
+          "claimZh": "今晚萬聲站旁的高架橋將全面封閉，旅客必須改搭計程車。",
+          "claimVi": "Tối nay cầu vượt cạnh Vạn Thanh Trạm sẽ đóng hoàn toàn, hành khách bắt buộc đổi sang taxi.",
+          "verdict": "false",
+          "evidenceZh": "「高架橋將全面封閉的消息並不屬實，只有西側出口暫時施工兩小時。」",
+          "evidenceVi": "Đó là tin đồn Hư Ngôn! Chỉ có lối ra phía Tây tạm thi công 2 tiếng, không đóng toàn bộ cầu vượt.",
+          "hintVi": "Chú ý cụm 並不屬實 (không đúng sự thật) trong bản tin gốc!"
+        },
+        {
+          "claimZh": "文化交流市集明天上午還會繼續在萬聲站廣場舉辦，並贈送免費車票。",
+          "claimVi": "Hội chợ giao lưu văn hóa sáng mai vẫn tiếp tục tổ chức ở quảng trường và tặng vé tàu miễn phí.",
+          "verdict": "unverified",
+          "evidenceZh": "廣播中完全沒有提到明天市集是否繼續或是否贈送免費車票。",
+          "evidenceVi": "Bản tin hoàn toàn không nhắc đến lịch ngày mai hay chuyện tặng vé miễn phí — đây là thông tin chưa đủ căn cứ!",
+          "hintVi": "Hãy kiểm tra xem bản tin gốc có hề nhắc tới 'ngày mai' hay 'vé miễn phí' không nhé!"
+        }
+      ]
+    },
+    "w4_thanbao": {
+      "title": "Đài Nabee FM #2 — Bản Tin Sáng Thần Báo Xã & Sửa Tiêu Đề Hư Ngôn",
+      "audioId": "studio_w4_fm_2_zh",
+      "transcriptZh": "各位聽眾早安，這裡是萬聲城 Nabee FM 晨間新聞速報！根據晨報社剛剛發布的正式公告，雖然昨天深夜印刷廠的機器曾短暫停機二十分鐘，但是今天早上的報紙已經全部準時送達各個書報攤，沒有任何缺貨情形。其實，網路上流傳「晨報社即將停刊」的誇張標題，只是虛言故意竄改了舊新聞的內容。只要讀者花十秒鐘閱讀內文重點，就能發現這是一則假消息。感謝您的收聽，祝您有個清醒又充實的早晨！",
+      "transcriptVi": "Chào buổi sáng quý thính giả, đây là bản tin sáng nhanh của Đài Nabee FM Vạn Thanh Thành! Theo thông báo chính thức Thần Báo Xã vừa công bố, tuy máy in tại xưởng đêm qua từng tạm dừng hai mươi phút, nhưng báo sáng nay đã được giao đúng giờ tới toàn bộ các sạp báo, hoàn toàn không thiếu hàng. Thực ra, tiêu đề giật gân lan truyền trên mạng rằng 'Thần Báo Xã sắp đình bản' chỉ là do Hư Ngôn cố tình sửa méo nội dung một bản tin cũ. Chỉ cần độc giả dành mười giây đọc ý chính trong bài là phát hiện ngay đó là tin giả. Cảm ơn quý vị đã lắng nghe, chúc một buổi sáng tỉnh táo và trọn vẹn!",
+      "claims": [
+        {
+          "claimZh": "雖然印刷廠昨晚曾短暫停機二十分鐘，但今天早報已全部準時送達書報攤。",
+          "claimVi": "Tuy xưởng in đêm qua tạm dừng 20 phút, nhưng báo sáng nay đã giao đúng giờ tới mọi sạp báo.",
+          "verdict": "true",
+          "evidenceZh": "「雖然昨天深夜印刷廠的機器曾短暫停機二十分鐘，但是今天早上的報紙已經全部準時送達各個書報攤。」",
+          "evidenceVi": "Bản tin Nabee FM #2 xác nhận chính xác: máy in chỉ dừng 20 phút và báo sáng đã giao đầy đủ đúng giờ!",
+          "hintVi": "Nghe kỹ vế sau chữ 但是 (nhưng) trong đoạn nói về 印刷廠 và 書報攤 nhé!"
+        },
+        {
+          "claimZh": "晨報社因印刷機故障，已正式宣布即將停刊，各書報攤全面缺貨。",
+          "claimVi": "Thần Báo Xã vì hỏng máy in đã chính thức tuyên bố sắp đình bản, mọi sạp báo đều hết hàng.",
+          "verdict": "false",
+          "evidenceZh": "「沒有任何缺貨情形。其實，『晨報社即將停刊』的誇張標題，只是虛言故意竄改了舊新聞的內容。」",
+          "evidenceVi": "Hoàn toàn sai sự thật! Đây là tiêu đề giật gân bị Hư Ngôn cắt ghép từ tin cũ.",
+          "hintVi": "Chú ý từ 其實 (thực ra) và 沒有任何缺貨情形 trong bản tin sáng!"
+        },
+        {
+          "claimZh": "晨報社計畫在下個月推出免費的電子版早報，並關閉所有實體書報攤。",
+          "claimVi": "Thần Báo Xã dự định tháng sau ra mắt báo điện tử miễn phí và đóng toàn bộ sạp báo giấy.",
+          "verdict": "unverified",
+          "evidenceZh": "本則 Nabee FM 晨間速報並未提及下個月推出電子版或關閉實體書報攤的任何計畫。",
+          "evidenceVi": "Bản tin gốc hoàn toàn không nhắc tới kế hoạch tháng sau hay đóng sạp báo -> Chưa đủ căn cứ!",
+          "hintVi": "Kiểm tra xem bản tin sáng của Cô Nhung có nhắc tới 下個月 (tháng sau) hay 電子版 không nhé!"
+        }
+      ]
+    },
+    "w4_trabien": {
+      "title": "Đài Nabee FM #3 — Bản Tin Trà Thoại Trà Quán Biện Phường",
+      "audioId": "studio_w4_fm_3_zh",
+      "transcriptZh": "各位聽眾午後好，這裡是萬聲城 Nabee FM 文化茶話快報！今天下午，茶館辯坊舉辦了每週一次的公開辯論會，主題是「城市圖書館是否應該二十四小時開放」。儘管雙方在管理成本與安全問題上有不少分歧，大家還是保持理智，互相傾聽對方的論點，最後達成了一項折衷共識：先在週末試行延長開放到午夜十二點。網路上有人造謠說現場發生激烈衝突、活動被迫取消，這完全是虛言捏造的假消息。理性討論才能讓城市更進步，祝您有個平靜愉快的下午！",
+      "transcriptVi": "Chào buổi chiều quý thính giả, đây là bản tin trà thoại văn hóa của Đài Nabee FM Vạn Thanh Thành! Chiều nay, Trà Quán Biện Phường đã tổ chức buổi tranh biện công khai hàng tuần với chủ đề 'Thư viện thành phố có nên mở cửa 24 giờ không'. Mặc dù hai bên có không ít bất đồng về chi phí quản lý và vấn đề an ninh, mọi người vẫn giữ lý trí, lắng nghe luận điểm của nhau và cuối cùng đạt được đồng thuận dung hòa: trước mắt thử nghiệm mở kéo dài tới 12 giờ đêm vào cuối tuần. Trên mạng có kẻ tung tin đồn rằng hiện trường xảy ra xô xát gay gắt khiến sự kiện phải hủy bỏ, đây hoàn toàn là tin giả do Hư Ngôn bịa đặt. Thảo luận lý trí mới giúp thành phố tiến bộ hơn, chúc quý vị một buổi chiều bình an vui vẻ!",
+      "claims": [
+        {
+          "claimZh": "雙方討論後達成折衷共識，決定先在週末試行將圖書館開放延長到午夜十二點。",
+          "claimVi": "Sau khi thảo luận, hai bên đạt đồng thuận dung hòa: thử nghiệm mở thư viện đến 12 giờ đêm vào cuối tuần trước.",
+          "verdict": "true",
+          "evidenceZh": "「最後達成了一項折衷共識：先在週末試行延長開放到午夜十二點。」",
+          "evidenceVi": "Chính xác! Bản tin Nabee FM #3 xác nhận hai bên đã đạt được đồng thuận dung hòa rất văn minh.",
+          "hintVi": "Nghe kỹ đoạn nhắc đến 折衷共識 (đồng thuận dung hòa) và 週末試行 nhé!"
+        },
+        {
+          "claimZh": "茶館辯坊的公開辯論會因為現場發生激烈衝突而被迫中途取消。",
+          "claimVi": "Buổi tranh biện công khai ở Trà Quán Biện Phường phải hủy giữa chừng vì xảy ra xung đột gay gắt.",
+          "verdict": "false",
+          "evidenceZh": "「網路上有人造謠說現場發生激烈衝突、活動被迫取消，這完全是虛言捏造的假消息。」",
+          "evidenceVi": "Hoàn toàn sai sự thật! Đây là tin đồn do Hư Ngôn bịa đặt để phá hoại không khí tranh biện văn minh.",
+          "hintVi": "Chú ý cụm 虛言捏造的假消息 (tin giả do Hư Ngôn bịa đặt) ở cuối bản tin!"
+        },
+        {
+          "claimZh": "萬聲城市政府已經批准增加三倍預算，從下週一起免費供應茶館辯坊的熱茶。",
+          "claimVi": "Chính quyền Vạn Thanh Thành đã duyệt tăng gấp ba ngân sách để cấp trà nóng miễn phí cho Trà Quán Biện Phường từ thứ Hai tuần sau.",
+          "verdict": "unverified",
+          "evidenceZh": "本則 Nabee FM 文化茶話快報並未提及市政府預算或下週起免費供應熱茶的消息。",
+          "evidenceVi": "Bản tin hoàn toàn không nhắc tới ngân sách thành phố hay trà miễn phí -> Chưa đủ căn cứ!",
+          "hintVi": "Kiểm tra xem Cô Nhung có nhắc đến 預算 (ngân sách) hay 免費供應熱茶 không nhé!"
+        }
+      ]
+    },
+    "w4_daihoc": {
+      "title": "Đài Nabee FM #4 — Bản Tin Học Thuật & Học Bổng Đại Học Thành",
+      "audioId": "studio_w4_fm_4_zh",
+      "transcriptZh": "各位同學與聽眾朋友大家好，歡迎收聽萬聲城 Nabee FM 校園學術快報！本學期大學城圖書館不僅延長了自習區的開放時間，還新增了免費的論文引用查核服務，對正在準備畢業論文的學生來說，這是一項非常實用的資源。另外，校方特別澄清，社群媒體上傳出「今年海外交換獎學金名額減半」的說法並不正確，實際上名額與去年完全相同，只是申請截止日期提前了一週，請有意申請的同學務必留意公告。祝各位學業順利！",
+      "transcriptVi": "Xin chào các bạn sinh viên và quý thính giả, mừng đón nghe bản tin học thuật khuôn viên của Đài Nabee FM Vạn Thanh Thành! Học kỳ này thư viện Đại Học Thành không chỉ kéo dài giờ mở cửa khu tự học mà còn bổ sung dịch vụ kiểm tra trích dẫn luận văn miễn phí — đối với sinh viên đang làm luận văn tốt nghiệp thì đây là nguồn tài nguyên vô cùng hữu ích. Ngoài ra, nhà trường đính chính tin đồn trên mạng xã hội rằng 'chỉ tiêu học bổng trao đổi nước ngoài năm nay bị giảm một nửa' là không chính xác; thực tế số suất hoàn toàn giống năm ngoái, chỉ có hạn chót nộp đơn dời sớm một tuần, các bạn có ý định đăng ký nhớ lưu ý thông báo. Chúc các bạn học tập thuận lợi!",
+      "claims": [
+        {
+          "claimZh": "本學期大學城圖書館不僅延長自習區開放時間，還提供免費的論文引用查核服務。",
+          "claimVi": "Học kỳ này thư viện Đại Học Thành không chỉ kéo dài giờ mở khu tự học mà còn có dịch vụ kiểm tra trích dẫn luận văn miễn phí.",
+          "verdict": "true",
+          "evidenceZh": "「本學期大學城圖書館不僅延長了自習區的開放時間，還新增了免費的論文引用查核服務。」",
+          "evidenceVi": "Chính xác! Bản tin Nabee FM #4 xác nhận cả hai tiện ích mới này của thư viện.",
+          "hintVi": "Nghe kỹ cặp từ 不僅…還… (không chỉ… mà còn…) ở ngay đầu bản tin nhé!"
+        },
+        {
+          "claimZh": "今年海外交換獎學金的名額確定比去年減少一半。",
+          "claimVi": "Chỉ tiêu học bổng trao đổi nước ngoài năm nay chắc chắn bị giảm một nửa so với năm ngoái.",
+          "verdict": "false",
+          "evidenceZh": "「『今年海外交換獎學金名額減半』的說法並不正確，實際上名額與去年完全相同。」",
+          "evidenceVi": "Sai sự thật! Số suất giữ nguyên như năm ngoái, chỉ có hạn chót nộp đơn dời sớm 1 tuần.",
+          "hintVi": "Chú ý câu đính chính 並不正確 và 實際上名額與去年完全相同!"
+        },
+        {
+          "claimZh": "所有申請海外交換獎學金的學生都必須先在國際期刊發表兩篇以上論文。",
+          "claimVi": "Mọi sinh viên nộp đơn học bổng trao đổi đều bắt buộc phải có từ hai bài báo trên tạp chí quốc tế trở lên.",
+          "verdict": "unverified",
+          "evidenceZh": "本則 Nabee FM 校園學術快報並未提及申請獎學金需要發表國際期刊論文的條件。",
+          "evidenceVi": "Bản tin gốc hoàn toàn không nhắc tới yêu cầu công bố bài báo quốc tế -> Chưa đủ căn cứ!",
+          "hintVi": "Kiểm tra xem Cô Nhung có nhắc tới 國際期刊 (tạp chí quốc tế) hay 兩篇論文 không nhé!"
+        }
+      ]
+    },
+    "w4_vandoan": {
+      "title": "Đài Nabee FM #5 — Bản Tin Công Sở & Cảnh Báo Email Giả Mạo",
+      "audioId": "studio_w4_fm_5_zh",
+      "transcriptZh": "各位上班族聽眾午安，這裡是萬聲城 Nabee FM 職場即時快報！針對今天上午在企業內部流傳的「下週起全面取消遠距辦公與彈性工時」的郵件，雲端職場管理委員會已正式發布聲明：該封郵件是虛言偽造的釣魚信件，請大家切勿點擊裡面的陌生連結。目前的混合辦公制度完全維持不變，無論員工選擇進辦公室或在家作業，每週二上午的部門專案會議都照常線上同步舉行。遇到異常通知，請務必透過官方公告系統再次確認。祝您工作高效順心！",
+      "transcriptVi": "Chào buổi trưa quý thính giả công sở, đây là bản tin tức thời nơi làm việc của Đài Nabee FM Vạn Thanh Thành! Liên quan đến email lan truyền nội bộ sáng nay rằng 'từ tuần sau hủy hoàn toàn làm việc từ xa và giờ làm linh hoạt', Ban quản lý Vân Đoan Chức Trường đã ra tuyên bố chính thức: đó là thư lừa đảo do Hư Ngôn giả mạo, xin mọi người tuyệt đối không bấm vào đường link lạ bên trong. Chế độ làm việc kết hợp hiện tại hoàn toàn giữ nguyên, bất kể nhân viên chọn lên văn phòng hay làm tại nhà, cuộc họp dự án phòng ban sáng thứ Ba hàng tuần vẫn tổ chức trực tuyến đồng bộ như thường lệ. Khi gặp thông báo bất thường, nhớ xác nhận lại qua hệ thống thông báo chính thức. Chúc quý vị làm việc hiệu quả suôn sẻ!",
+      "claims": [
+        {
+          "claimZh": "目前的混合辦公與彈性工時制度維持不變，每週二上午的部門專案會議照常線上同步舉行。",
+          "claimVi": "Chế độ làm việc kết hợp và giờ làm linh hoạt hiện tại giữ nguyên không đổi, cuộc họp dự án sáng thứ Ba vẫn họp trực tuyến như thường lệ.",
+          "verdict": "true",
+          "evidenceZh": "「目前的混合辦公制度完全維持不變……每週二上午的部門專案會議都照常線上同步舉行。」",
+          "evidenceVi": "Chính xác! Bản tin Nabee FM #5 xác nhận quy chế hiện hành hoàn toàn giữ nguyên.",
+          "hintVi": "Nghe kỹ cụm 維持不變 (giữ nguyên không đổi) và 照常線上同步舉行 nhé!"
+        },
+        {
+          "claimZh": "雲端職場已決定下週起全面取消遠距辦公，所有員工必須每天進辦公室打卡。",
+          "claimVi": "Vân Đoan Chức Trường đã quyết định hủy toàn bộ làm việc từ xa từ tuần sau, mọi nhân viên phải lên văn phòng mỗi ngày.",
+          "verdict": "false",
+          "evidenceZh": "「該封郵件是虛言偽造的釣魚信件……目前的混合辦公制度完全維持不變。」",
+          "evidenceVi": "Sai sự thật! Email đó là thư giả mạo (釣魚信件) do Hư Ngôn phát tán.",
+          "hintVi": "Chú ý tuyên bố của 管理委員會 về bức email lan truyền sáng nay!"
+        },
+        {
+          "claimZh": "雲端職場將於下個月開始實施每週休假三天的全新工時制度。",
+          "claimVi": "Vân Đoan Chức Trường sẽ bắt đầu áp dụng chế độ nghỉ 3 ngày/tuần hoàn toàn mới vào tháng sau.",
+          "verdict": "unverified",
+          "evidenceZh": "本則 Nabee FM 職場即時快報並未提及下個月改為每週休假三天的任何計畫。",
+          "evidenceVi": "Bản tin gốc hoàn toàn không nhắc đến chế độ nghỉ 3 ngày/tuần vào tháng sau -> Chưa đủ căn cứ!",
+          "hintVi": "Kiểm tra xem Cô Nhung có nhắc tới 下個月 (tháng sau) hay 每週休假三天 không nhé!"
+        }
+      ]
+    },
+    "w4_nhantam": {
+      "title": "Đài Nabee FM #6 — Cảnh Báo Y Tế & Đập Tan Tin Đồn Thần Dược",
+      "audioId": "studio_w4_fm_6_zh",
+      "transcriptZh": "各位市民朋友好，歡迎收聽萬聲城 Nabee FM 健康醫療快報！近期網路上流傳「感冒發燒時千萬別喝溫水，改喝來路不明的偏方草藥就能立刻痊癒」的說法，仁心醫院醫師團隊特別提醒：這完全是虛言散布的危險謠言！生病時應該遵照醫師指示按時服藥、補充適當水分並多加休息，千萬別隨意停藥或購買未經檢驗的偏方，否則不但無法改善症狀，還可能造成肝腎負擔。如有任何用藥疑問，歡迎隨時諮詢專業藥師。祝您身體健康！",
+      "transcriptVi": "Xin chào quý cư dân, mừng đón nghe bản tin sức khỏe y tế của Đài Nabee FM Vạn Thanh Thành! Gần đây trên mạng lan truyền lời đồn 'khi cảm sốt tuyệt đối đừng uống nước ấm, chuyển sang uống thảo dược truyền miệng không rõ nguồn là khỏi ngay lập tức' — đội ngũ bác sĩ Nhân Tâm Y Viện đặc biệt nhắc nhở: đây hoàn toàn là tin đồn nguy hiểm do Hư Ngôn phát tán! Khi ốm nên tuân theo chỉ dẫn bác sĩ uống thuốc đúng giờ, bổ sung đủ nước và nghỉ ngơi, tuyệt đối đừng tự ý ngừng thuốc hoặc mua bài thuốc chưa qua kiểm định, nếu không chẳng những không cải thiện triệu chứng mà còn gây gánh nặng gan thận. Nếu có thắc mắc về dùng thuốc, hãy tư vấn dược sĩ chuyên môn bất cứ lúc nào. Chúc quý vị dồi dào sức khỏe!",
+      "claims": [
+        {
+          "claimZh": "生病時應該遵照醫師指示按時服藥、補充適當水分並多休息，有疑問可諮詢專業藥師。",
+          "claimVi": "Khi ốm nên tuân theo chỉ dẫn bác sĩ uống thuốc đúng giờ, bổ sung đủ nước và nghỉ ngơi, có thắc mắc thì hỏi dược sĩ chuyên môn.",
+          "verdict": "true",
+          "evidenceZh": "「生病時應該遵照醫師指示按時服藥、補充適當水分並多加休息……歡迎隨時諮詢專業藥師。」",
+          "evidenceVi": "Hoàn toàn chính xác! Đây là khuyến cáo y khoa chính thức từ đội ngũ bác sĩ Nhân Tâm Y Viện.",
+          "hintVi": "Nghe kỹ đoạn nhắc đến 應該遵照醫師指示 và 補充適當水分 nhé!"
+        },
+        {
+          "claimZh": "感冒發燒時千萬別喝溫水，改喝網路流傳的偏方草藥就能立刻痊癒。",
+          "claimVi": "Khi cảm sốt tuyệt đối không uống nước ấm, chỉ cần uống thảo dược truyền miệng trên mạng là khỏi ngay.",
+          "verdict": "false",
+          "evidenceZh": "「這完全是虛言散布的危險謠言！……千萬別隨意停藥或購買未經檢驗的偏方，否則……還可能造成肝腎負擔。」",
+          "evidenceVi": "Sai sự thật và nguy hiểm! Đây là tin đồn do Hư Ngôn phát tán để hại sức khỏe người dân.",
+          "hintVi": "Chú ý cảnh báo 危險謠言 (tin đồn nguy hiểm) và 未經檢驗的偏方 trong bản tin!"
+        },
+        {
+          "claimZh": "仁心醫院下週起將在夜間全面停止門診，只保留線上看診服務。",
+          "claimVi": "Nhân Tâm Y Viện từ tuần sau sẽ dừng toàn bộ khám ngoại trú ban đêm và chỉ giữ khám trực tuyến.",
+          "verdict": "unverified",
+          "evidenceZh": "本則 Nabee FM 健康醫療快報並未提及仁心醫院下週停止夜間門診或改為線上看診。",
+          "evidenceVi": "Bản tin y tế hoàn toàn không đề cập lịch khám tuần sau hay khám trực tuyến -> Chưa đủ căn cứ!",
+          "hintVi": "Kiểm tra xem Cô Nhung có nhắc tới 下週 (tuần sau) hay 線上看診 không nhé!"
+        }
+      ]
+    },
+    "w4_lucdinh": {
+      "title": "Đài Nabee FM #7 — Dữ Liệu Xanh & Bóc Trần Tin Giả Năng Lượng Mặt Trời",
+      "audioId": "studio_w4_fm_7_zh",
+      "transcriptZh": "各位聽眾大家好，歡迎收聽萬聲城廣播電台第七集。最近網路上流傳著一則消息，說綠頂花園的太陽能板會讓周圍氣溫升高，甚至傷害屋頂植物。事實上，根據生態團隊的長期監測，綠頂花園為了降低都市熱島效應，特地結合了太陽能棚架與遮陰植栽，不但能發電，還讓屋頂平均降溫三度以上。此外，園方也建立雨水回收系統，以免寶貴的水資源白白浪費。請大家查證數據，別輕信未經證實的環保謠言喔！",
+      "transcriptVi": "Xin chào quý thính giả, chào mừng đến với Đài Phát Thanh Vạn Thanh Thành tập 7! Gần đây trên mạng lan truyền tin đồn rằng các tấm pin mặt trời ở Lục Đỉnh Hoa Viên làm tăng nhiệt độ xung quanh, thậm chí gây hại cây trồng trên mái. Thực tế, theo số liệu giám sát dài hạn của đội ngũ sinh thái, để giảm hiệu ứng đảo nhiệt đô thị, Lục Đỉnh Hoa Viên đã kết hợp giàn pin mặt trời với mảng cây che bóng mát, không chỉ phát điện mà còn giúp mái nhà giảm trung bình hơn 3 độ. Ngoài ra, vườn còn xây dựng hệ thống thu hồi nước mưa để tránh lãng phí nguồn nước quý giá. Mong mọi người kiểm chứng dữ liệu, đừng vội tin tin đồn môi trường chưa được xác thực nhé!",
+      "claims": [
+        {
+          "claimZh": "綠頂花園結合太陽能棚架與遮陰植栽，不但能發電，還讓屋頂平均降溫三度以上。",
+          "claimVi": "Lục Đỉnh Hoa Viên kết hợp giàn pin mặt trời với cây che bóng mát, vừa phát điện vừa giúp mái nhà hạ nhiệt trung bình hơn 3 độ.",
+          "verdict": "true",
+          "evidenceZh": "「根據生態團隊的長期監測……結合了太陽能棚架與遮陰植栽，不但能發電，還讓屋頂平均降溫三度以上。」",
+          "evidenceVi": "Chính xác hoàn toàn! Đây là kết quả giám sát dài hạn của đội ngũ sinh thái Lục Đỉnh Hoa Viên.",
+          "hintVi": "Nghe kỹ đoạn 結合了太陽能棚架與遮陰植栽 và 降溫三度以上 nhé!"
+        },
+        {
+          "claimZh": "綠頂花園的太陽能板會讓周圍氣溫升高，並且嚴重傷害屋頂植物。",
+          "claimVi": "Tấm pin mặt trời ở Lục Đỉnh Hoa Viên làm tăng nhiệt độ xung quanh và gây hại nghiêm trọng cho cây trên mái.",
+          "verdict": "false",
+          "evidenceZh": "「最近網路上流傳著一則消息……事實上……不但能發電，還讓屋頂平均降溫三度以上……別輕信未經證實的環保謠言喔！」",
+          "evidenceVi": "Sai sự thật! Đây là tin đồn môi trường chưa kiểm chứng đang lan truyền trên mạng.",
+          "hintVi": "Chú ý từ 事實上 (thực tế là) và 環保謠言 (tin đồn môi trường) trong bản tin!"
+        },
+        {
+          "claimZh": "綠頂花園預計下個月起開始向入園市民收取高額的門票費用。",
+          "claimVi": "Lục Đỉnh Hoa Viên dự kiến từ tháng sau sẽ bắt đầu thu phí vé vào cổng mức cao đối với cư dân.",
+          "verdict": "unverified",
+          "evidenceZh": "本集萬聲城廣播電台並未提及綠頂花園下個月起要收取門票費用。",
+          "evidenceVi": "Bản tin FM #7 hoàn toàn không nhắc đến chuyện thu vé vào cổng -> Chưa đủ căn cứ!",
+          "hintVi": "Kiểm tra xem bản tin có nhắc tới 下個月 (tháng sau) hay 門票 (vé vào cổng) không nhé!"
+        }
+      ]
+    },
+    "w4_quangcao": {
+      "title": "Đài Nabee FM #8 — Bóc Trần Chiêu Trò Quảng Cáo Phóng Đại & Giá Ảo",
+      "audioId": "studio_w4_fm_8_zh",
+      "transcriptZh": "各位聽眾晚安，歡迎收聽萬聲城廣播電台第八集。最近夜市廣告街出現大量限時搶購廣告，宣稱某款能量手環只要戴上就能立刻消除疲勞，還打著「原價三千、今晚只要兩百」的誇張口號。消保官提醒大家，這類商品看起來非常划算，其實沒有任何科學檢驗報告，所謂的原價也是刻意拉高的噱頭。與其衝動下單買回無效商品，不如先看清標示、比較評價再理性消費，才不會落入虛假宣傳的陷阱喔！",
+      "transcriptVi": "Chào buổi tối quý thính giả, chào mừng đến với Đài Phát Thanh Vạn Thanh Thành tập 8! Gần đây tại Dạ Thị Quảng Cáo Nhai xuất hiện hàng loạt quảng cáo săn sale giới hạn thời gian, rao rằng một loại vòng tay năng lượng chỉ cần đeo lên là hết mệt ngay lập tức, kèm khẩu hiệu phóng đại 'giá gốc 3.000, tối nay chỉ 200'. Chuyên viên bảo vệ người tiêu dùng nhắc nhở: loại hàng này nhìn có vẻ rất hời, thực chất không có bất kỳ báo cáo kiểm định khoa học nào, cái gọi là giá gốc cũng chỉ là chiêu trò cố tình thổi phồng. Thà xem kỹ nhãn mác, so sánh đánh giá rồi tiêu dùng lý trí còn hơn bốc đồng đặt mua món đồ vô dụng để rơi vào bẫy quảng cáo sai sự thật nhé!",
+      "claims": [
+        {
+          "claimZh": "夜市廣告街上那款「原價三千、今晚只要兩百」的能量手環沒有任何科學檢驗報告，原價也是刻意拉高的噱頭。",
+          "claimVi": "Chiếc vòng tay năng lượng 'giá gốc 3.000, tối nay chỉ 200' trên phố quảng cáo không có báo cáo kiểm định khoa học nào, giá gốc cũng chỉ là chiêu trò cố tình nâng khống.",
+          "verdict": "true",
+          "evidenceZh": "「其實沒有任何科學檢驗報告，所謂的原價也是刻意拉高的噱頭。」",
+          "evidenceVi": "Chính xác! Đây là cảnh báo chính thức từ chuyên viên bảo vệ người tiêu dùng trên Đài Nabee FM #8.",
+          "hintVi": "Nghe kỹ đoạn 沒有任何科學檢驗報告 và 刻意拉高的噱頭 nhé!"
+        },
+        {
+          "claimZh": "該款能量手環已經通過科學檢驗，戴上就能立刻消除疲勞，非常值得趁限時搶購。",
+          "claimVi": "Chiếc vòng tay năng lượng đó đã qua kiểm định khoa học, đeo vào hết mệt ngay và rất đáng săn sale giới hạn.",
+          "verdict": "false",
+          "evidenceZh": "「這類商品看起來非常划算，其實沒有任何科學檢驗報告……才不會落入虛假宣傳的陷阱喔！」",
+          "evidenceVi": "Sai sự thật! Bản tin khẳng định đó là chiêu trò quảng cáo sai sự thật không có kiểm định khoa học.",
+          "hintVi": "Chú ý câu 其實沒有任何科學檢驗報告 (thực chất không có bất kỳ báo cáo kiểm định khoa học nào)!"
+        },
+        {
+          "claimZh": "夜市廣告街將於明天起全面關閉霓虹招牌，改為白天營業的早市。",
+          "claimVi": "Dạ Thị Quảng Cáo Nhai từ ngày mai sẽ tắt toàn bộ biển hiệu neon và đổi thành chợ sáng.",
+          "verdict": "unverified",
+          "evidenceZh": "本集萬聲城廣播電台並未提及夜市廣告街要關閉霓虹招牌或改為早市。",
+          "evidenceVi": "Bản tin hoàn toàn không đề cập chuyện tắt biển neon hay đổi thành chợ sáng -> Chưa đủ căn cứ!",
+          "hintVi": "Kiểm tra xem Cô Nhung có nhắc tới 明天關閉招牌 hay 早市 không nhé!"
+        }
+      ]
+    },
+    "w4_quangbathap": {
+      "title": "Đài Nabee FM #9 — Bản Tin Khẩn Cấp Phá Tan Tin Đồn Mất Điện & Lừa Đảo OTP",
+      "audioId": "studio_w4_fm_9_zh",
+      "transcriptZh": "各位市民請注意，這裡是萬聲城廣播塔緊急插播的第九集節目。剛才虛言駭入部分轉播頻道，散播假訊息說「據說全城即將大停電，而且民眾必須點擊簡訊連結輸入密碼才能恢復供電」。塔長與資安團隊在此嚴正澄清：這其實是典型的釣魚詐騙謠言，萬聲城的電網運作一切正常，官方並不曾發送任何索取密碼的簡訊！請大家千萬不要轉發未經查證的傳聞，也別點擊不明連結，共同守住資訊安全防線！",
+      "transcriptVi": "Quý cư dân xin chú ý, đây là chương trình phát chèn khẩn cấp tập 9 từ Quảng Bá Tháp Vạn Thanh Thành. Vừa rồi Hư Ngôn đã xâm nhập một số kênh tiếp sóng, phát tán tin giả rằng 'nghe đồn toàn thành sắp mất điện lớn và người dân phải bấm vào link SMS nhập mật khẩu để khôi phục điện'. Tháp trưởng và đội ngũ an ninh mạng nghiêm túc đính chính: đây thực chất là tin đồn lừa đảo giả mạo điển hình, lưới điện Vạn Thanh Thành vận hành hoàn toàn bình thường, phía chính thức không hề gửi bất kỳ tin nhắn nào đòi mật khẩu! Xin mọi người tuyệt đối không chuyển tiếp tin đồn chưa kiểm chứng và không bấm link lạ, cùng giữ vững phòng tuyến an toàn thông tin!",
+      "claims": [
+        {
+          "claimZh": "萬聲城電網運作一切正常，官方並不曾發送任何索取密碼的簡訊，那是典型的釣魚詐騙謠言。",
+          "claimVi": "Lưới điện Vạn Thanh Thành vận hành hoàn toàn bình thường, phía chính thức không hề gửi tin nhắn đòi mật khẩu — đó là tin đồn lừa đảo giả mạo điển hình.",
+          "verdict": "true",
+          "evidenceZh": "「這其實是典型的釣魚詐騙謠言，萬聲城的電網運作一切正常，官方並不曾發送任何索取密碼的簡訊！」",
+          "evidenceVi": "Hoàn toàn chính xác! Đây là thông báo đính chính chính thức từ Tháp Trưởng và đội ngũ an ninh mạng.",
+          "hintVi": "Nghe kỹ cụm 其實是典型的釣魚詐騙謠言 và 官方並不曾發送 nhé!"
+        },
+        {
+          "claimZh": "全城即將大停電，市民必須立刻點擊簡訊連結並輸入帳號密碼才能恢復供電。",
+          "claimVi": "Toàn thành sắp mất điện lớn, cư dân phải bấm ngay vào link SMS và nhập mật khẩu để có điện lại.",
+          "verdict": "false",
+          "evidenceZh": "「剛才虛言駭入部分轉播頻道，散播假訊息說……這其實是典型的釣魚詐騙謠言！」",
+          "evidenceVi": "Sai sự thật! Đây chính là tin giả do Hư Ngôn xâm nhập kênh phát sóng để lừa lấy mật khẩu.",
+          "hintVi": "Chú ý đoạn 虛言駭入……散播假訊息 (Hư Ngôn xâm nhập phát tán tin giả)!"
+        },
+        {
+          "claimZh": "廣播塔將於本週末全面停止廣播服務三天，進行天線更換工程。",
+          "claimVi": "Quảng Bá Tháp cuối tuần này sẽ ngừng phát sóng hoàn toàn 3 ngày để thay ăng-ten.",
+          "verdict": "unverified",
+          "evidenceZh": "本集緊急插播廣播並未提及廣播塔本週末停止服務三天或更換天線。",
+          "evidenceVi": "Bản tin khẩn cấp hoàn toàn không nhắc tới việc ngừng phát sóng cuối tuần -> Chưa đủ căn cứ!",
+          "hintVi": "Kiểm tra xem Cô Nhung có nhắc tới 本週末 (cuối tuần này) hay 更換天線 không nhé!"
+        }
+      ]
+    },
+    "w4_congnghi": {
+      "title": "Đài Nabee FM #10 (Tập Cuối) — Trực Tiếp Từ Công Nghị Sảnh & Hiến Chương Minh Bạch",
+      "audioId": "studio_w4_fm_10_zh",
+      "transcriptZh": "各位市民朋友，歡迎收聽萬聲城廣播電台最終回第十集，我們正在公議廳現場為大家連線。虛言最後一次散布謠言，宣稱公議廳已經取消市民發言權，所有提案都將由少數人私下決定。公議長沈正言鄭重宣布：首先，公議廳的所有表決過程皆全程公開透明；其次，每位市民都享有平等的提案與討論權利；總之，唯有透過理性共識與制度監督，城市才能長遠進步。請市民踴躍參與公議，別讓虛言動搖大家的信任！",
+      "transcriptVi": "Thưa quý cư dân, chào mừng đến với tập cuối số 10 của Đài Phát Thanh Vạn Thanh Thành, phát sóng trực tiếp từ Công Nghị Sảnh! Hư Ngôn vừa tung tin đồn cuối cùng rằng Công Nghị Sảnh đã hủy quyền phát biểu của cư dân và mọi đề xuất sẽ do thiểu số tự quyết bí mật. Nghị trưởng Thẩm Chính Ngôn long trọng tuyên bố: Trước hết, mọi quy trình biểu quyết tại Công Nghị Sảnh đều công khai minh bạch toàn phần; Kế tiếp, mỗi cư dân đều có quyền đề xuất và thảo luận bình đẳng; Tóm lại, chỉ thông qua đồng thuận lý trí và giám sát thể chế, thành phố mới tiến bộ lâu dài. Mong cư dân tích cực tham gia công nghị, đừng để Hư Ngôn lay chuyển niềm tin chung!",
+      "claims": [
+        {
+          "claimZh": "公議廳所有表決皆全程公開透明，且每位市民都享有平等的提案與討論權利。",
+          "claimVi": "Mọi quy trình biểu quyết tại Công Nghị Sảnh đều công khai minh bạch toàn phần và mỗi cư dân đều có quyền đề xuất, thảo luận bình đẳng.",
+          "verdict": "true",
+          "evidenceZh": "「首先，公議廳的所有表決過程皆全程公開透明；其次，每位市民都享有平等的提案與討論權利。」",
+          "evidenceVi": "Hoàn toàn chính xác! Đây là tuyên bố chính thức của Nghị Trưởng Thẩm Chính Ngôn trên Đài Nabee FM #10.",
+          "hintVi": "Nghe kỹ hai vế 首先……公開透明 và 其次……平等的提案與討論權利 nhé!"
+        },
+        {
+          "claimZh": "公議廳已經取消市民發言權，所有公共提案都改由少數人私下決定。",
+          "claimVi": "Công Nghị Sảnh đã hủy bỏ quyền phát biểu của cư dân, mọi đề xuất công đều do thiểu số bí mật quyết định.",
+          "verdict": "false",
+          "evidenceZh": "「虛言最後一次散布謠言，宣稱公議廳已經取消市民發言權……公議長沈正言鄭重宣布：……全程公開透明。」",
+          "evidenceVi": "Sai sự thật! Đây là đòn tung tin giả cuối cùng của Hư Ngôn nhằm chia rẽ lòng tin cư dân.",
+          "hintVi": "Chú ý cụm 虛言最後一次散布謠言 (tin đồn cuối cùng do Hư Ngôn phát tán)!"
+        },
+        {
+          "claimZh": "公議廳決定在下個月將大樓整體搬遷至萬聲城郊外的新園區。",
+          "claimVi": "Công Nghị Sảnh quyết định tháng sau sẽ di dời toàn bộ tòa nhà ra khu mới ở ngoại ô Vạn Thanh Thành.",
+          "verdict": "unverified",
+          "evidenceZh": "萬聲城廣播電台最終回第十集並未提及公議廳搬遷至郊外新園區。",
+          "evidenceVi": "Bản tin chung kết hoàn toàn không đề cập chuyện di dời tòa nhà -> Chưa đủ căn cứ!",
+          "hintVi": "Kiểm tra xem Cô Nhung có nhắc tới 搬遷 (di dời) hay 郊外 (ngoại ô) không nhé!"
+        }
+      ]
+    }
+  }
+}

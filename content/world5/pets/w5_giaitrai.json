@@ -1,0 +1,99 @@
+{
+  "id": "w5_giaitrai",
+  "name": "Giải Trãi",
+  "hanziName": "獬豸",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w5_dothu",
+    "w5_sudao",
+    "w5_thuongdao"
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Giải Trãi Độc Giác",
+      "hanziName": "獨角獬豸",
+      "rank": "Mùa 5 · Khởi Đầu",
+      "sprite": "content/world5/assets/sprites/w5_giaitrai/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Minh Biện Linh Trãi",
+      "hanziName": "明辨靈豸",
+      "rank": "Mùa 5 · Giương Buồm",
+      "sprite": "content/world5/assets/sprites/w5_giaitrai/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 400,
+      "minSeen": 15,
+      "minBox4": 5
+    },
+    {
+      "lv": 3,
+      "name": "Chính Ngôn Huyền Trãi",
+      "hanziName": "正言玄豸",
+      "rank": "Mùa 5 · Đọc Rộng",
+      "sprite": "content/world5/assets/sprites/w5_giaitrai/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 1100,
+      "minSeen": 45,
+      "minBox4": 18
+    },
+    {
+      "lv": 4,
+      "name": "Thẩm Lý Kim Trãi",
+      "hanziName": "審理金豸",
+      "rank": "Mùa 5 · Thông Văn",
+      "sprite": "content/world5/assets/sprites/w5_giaitrai/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 2200,
+      "minSeen": 90,
+      "minBox4": 40
+    },
+    {
+      "lv": 5,
+      "name": "Thiết Luật Thần Trãi",
+      "hanziName": "鐵律神豸",
+      "rank": "Mùa 5 · Bách Gia",
+      "sprite": "content/world5/assets/sprites/w5_giaitrai/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "phoenix_aura",
+      "minTotalExp": 3800,
+      "minSeen": 160,
+      "minBox4": 80
+    },
+    {
+      "lv": 6,
+      "name": "Chính Pháp Thần Trãi",
+      "hanziName": "正法神豸",
+      "rank": "Mùa 5 · Thần Thoại",
+      "sprite": "content/world5/assets/sprites/w5_giaitrai/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "phoenix_aura",
+      "minTotalExp": 6000,
+      "minSeen": 260,
+      "minBox4": 150
+    }
+  ],
+  "skins": [],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w5_giaitrai_vi",
+      "lang": "vi-VN",
+      "text": "Ta là Giải Trãi, thần thú phân minh đúng sai! Dù bầy mọt sách có gặm rỗng nghĩa chữ hay gài bẫy ngữ cảnh, ta sẽ cùng bạn mổ xẻ mạch văn và tìm ra sự thật!"
+    },
+    {
+      "id": "studio_pet_w5_giaitrai_zh",
+      "lang": "zh-TW",
+      "text": "明辨是非，字字如磐！讓我們剖析文章脈絡，驅散書蟲的迷霧！",
+      "pinyin": "Míngbiàn shìfēi, zìzì rúpán! Ràng wǒmen pōuxī wénzhāng màiluò, qūsàn shūchóng de míwù!"
+    }
+  ]
+}
