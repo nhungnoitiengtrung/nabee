@@ -1,0 +1,1047 @@
+{
+  "fileId": "w5_hikhuc",
+  "topic": "w5_hikhuc",
+  "examTag": "HSK5",
+  "items": [
+    {
+      "id": "w5_hk_01",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "戲曲",
+      "simp": "戏曲",
+      "pinyin": "xìqǔ",
+      "zhuyin": "ㄒㄧˋ ㄑㄩˇ",
+      "meaning": "hí khúc, kịch hát cổ truyền Trung Hoa",
+      "hint": "Hán-Việt: Hí Khúc • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hí Khúc",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "戲曲島每逢夜晚都會上演經典傳統戲曲，燈火通明。",
+        "simp": "戏曲岛每逢夜晚都会上演经典传统戏曲，灯火通明。",
+        "pinyin": "Xìqǔdǎo měiféng yèwǎn dōuhuì shàngyǎn jīngdiǎn chuántǒng xìqǔ, dēnghuǒ tōngmíng.",
+        "meaning": "Hí Khúc Đảo mỗi đêm đều công diễn những vở hí khúc cổ truyền kinh điển, đèn đuốc sáng trưng."
+      }
+    },
+    {
+      "id": "w5_hk_02",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "台詞",
+      "simp": "台词",
+      "pinyin": "táicí",
+      "zhuyin": "ㄊㄞˊ ㄘˊ",
+      "meaning": "lời thoại của nhân vật trên sân khấu",
+      "hint": "Hán-Việt: Đài Từ • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đài Từ",
+        "register": "中性",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "這句台詞表面平淡，細品卻藏著深深的無奈。",
+        "simp": "这句台词表面平淡，细品却藏着深深的无奈。",
+        "pinyin": "Zhè jù táicí biǎomiàn píngdàn, xìpǐn què cángzhe shēnshēn de wúnài.",
+        "meaning": "Câu thoại này bề ngoài bình thản, ngẫm kỹ lại ẩn chứa nỗi bất lực sâu xa."
+      }
+    },
+    {
+      "id": "w5_hk_03",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "潛台詞",
+      "simp": "潜台词",
+      "pinyin": "qiántáicí",
+      "zhuyin": "ㄑㄧㄢˊ ㄊㄞˊ ㄘˊ",
+      "meaning": "lời thoại ngầm, ẩn ý sau câu nói",
+      "hint": "Hán-Việt: Tiềm Đài Từ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tiềm Đài Từ",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "聽懂角色的潛台詞，才能真正看透劇情的玄機。",
+        "simp": "听懂角色的潜台词，才能真正看透剧情的玄机。",
+        "pinyin": "Tīngdǒng juésè de qiántáicí, cáinéng zhēnzhèng kàntòu jùqíng de xuánjī.",
+        "meaning": "Hiểu được lời thoại ngầm của nhân vật mới thực sự thấu tỏ huyền cơ cốt truyện."
+      }
+    },
+    {
+      "id": "w5_hk_04",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "語氣",
+      "simp": "语气",
+      "pinyin": "yǔqì",
+      "zhuyin": "ㄩˇ ㄑㄧˋ",
+      "meaning": "ngữ khí, sắc thái giọng điệu khi nói",
+      "hint": "Hán-Việt: Ngữ Khí • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ngữ Khí",
+        "register": "中性",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "同樣一句稱讚，換成冷淡的語氣就變成了諷刺。",
+        "simp": "同样一句称赞，换成冷淡的语气就变成了讽刺。",
+        "pinyin": "Tóngyàng yījù chēngzàn, huànchéng lěngdàn de yǔqì jiù biànchéng le fěngcì.",
+        "meaning": "Cùng một câu khen, đổi sang ngữ khí lạnh nhạt liền biến thành mỉa mai."
+      }
+    },
+    {
+      "id": "w5_hk_05",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "語調",
+      "simp": "语调",
+      "pinyin": "yǔdiào",
+      "zhuyin": "ㄩˇ ㄉㄧㄠˋ",
+      "meaning": "ngữ điệu, sự lên xuống cao thấp của giọng nói",
+      "hint": "Hán-Việt: Ngữ Điệu • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ngữ Điệu",
+        "register": "中性",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "花旦秋月念白時語調婉轉動聽，令人陶醉。",
+        "simp": "花旦秋月念白时语调婉转动听，令人陶醉。",
+        "pinyin": "Huādàn Qiūyuè niànbái shí yǔdiào wǎnzhuǎn dòngtīng, lìngrén táozuì.",
+        "meaning": "Hoa Đán Thu Nguyệt đọc thoại với ngữ điệu uyển chuyển du dương khiến ai nấy say mê."
+      }
+    },
+    {
+      "id": "w5_hk_06",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "獨白",
+      "simp": "独白",
+      "pinyin": "dúbái",
+      "zhuyin": "ㄉㄨˊ ㄅㄞˊ",
+      "meaning": "độc thoại nội tâm trên sân khấu",
+      "hint": "Hán-Việt: Độc Bạch • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Độc Bạch",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "主角站在燈下的一段內心獨白讓全場觀眾動容。",
+        "simp": "主角站在灯下的一段内心独白让全场观众动容。",
+        "pinyin": "Zhǔjué zhànzài dēngxià de yīduàn nèixīn dúbái ràng quánchǎng guānzhòng dòngróng.",
+        "meaning": "Đoạn độc thoại nội tâm dưới ánh đèn của nhân vật chính khiến cả khán phòng xúc động."
+      }
+    },
+    {
+      "id": "w5_hk_07",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "對白",
+      "simp": "对白",
+      "pinyin": "duìbái",
+      "zhuyin": "ㄉㄨㄟˋ ㄅㄞˊ",
+      "meaning": "đối thoại giữa các nhân vật trong kịch",
+      "hint": "Hán-Việt: Đối Bạch • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đối Bạch",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "這兩位角色之間的精彩對白充滿了機鋒與張力。",
+        "simp": "这两位角色之间的精彩对白充满了机锋与张力。",
+        "pinyin": "Zhè liǎngwèi juésè zhījiān de jīngcǎi duìbái chōngmǎn le jīfēng yǔ zhānglì.",
+        "meaning": "Màn đối thoại xuất sắc giữa hai nhân vật tràn đầy sắc bén và kịch tính."
+      }
+    },
+    {
+      "id": "w5_hk_08",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "旁白",
+      "simp": "旁白",
+      "pinyin": "pángbái",
+      "zhuyin": "ㄆㄤˊ ㄅㄞˊ",
+      "meaning": "lời dẫn chuyện, thuyết minh ngoài sân khấu",
+      "hint": "Hán-Việt: Bàng Bạch • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bàng Bạch",
+        "register": "中性",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "書蟲把開頭的旁白吃掉了，導致觀眾一時摸不著頭緒。",
+        "simp": "书虫把开头的旁白吃掉了，导致观众一时摸不着头绪。",
+        "pinyin": "Shūchóng bǎ kāitóu de pángbái chīdiào le, dǎozhì guānzhòng yīshí mōbuzháo tóuxù.",
+        "meaning": "Bầy mọt sách ăn mất lời dẫn mở đầu khiến khán giả nhất thời chẳng rõ đầu đuôi."
+      }
+    },
+    {
+      "id": "w5_hk_09",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "唱腔",
+      "simp": "唱腔",
+      "pinyin": "chàngqiāng",
+      "zhuyin": "ㄔㄤˋ ㄑㄧㄤ",
+      "meaning": "làn điệu, giọng hát đặc trưng của hí khúc",
+      "hint": "Hán-Việt: Xướng Khang • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Xướng Khang",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "她的唱腔清亮圓潤，把悲歡離合表現得淋漓盡致。",
+        "simp": "她的唱腔清亮圆润，把悲欢离合表现得淋漓尽致。",
+        "pinyin": "Tā de chàngqiāng qīngliàng yuánrùn, bǎ bēihuān-líhé biǎoxiàn de línlí-jìnzhì.",
+        "meaning": "Giọng hát hí khúc của cô trong trẻo tròn trịa, diễn tả trọn vẹn nỗi bi hoan ly hợp."
+      }
+    },
+    {
+      "id": "w5_hk_10",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "身段",
+      "simp": "身段",
+      "pinyin": "shēnduàn",
+      "zhuyin": "ㄕㄣ ㄉㄨㄢˋ",
+      "meaning": "bộ pháp, dáng điệu hình thể của diễn viên tuồng kịch",
+      "hint": "Hán-Việt: Thân Đoạn • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thân Đoạn",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "戲曲演員舉手投足的身段都經過多年苦練。",
+        "simp": "戏曲演员举手投足的身段都经过多年苦练。",
+        "pinyin": "Xìqǔ yǎnyuán jǔshǒu-tóuzú de shēnduàn dōu jīngguò duōnián kǔliàn.",
+        "meaning": "Từng dáng điệu cử chỉ của diễn viên hí khúc đều trải qua nhiều năm khổ luyện."
+      }
+    },
+    {
+      "id": "w5_hk_11",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "臉譜",
+      "simp": "脸谱",
+      "pinyin": "liǎnpǔ",
+      "zhuyin": "ㄌㄧㄢˇ ㄆㄨˇ",
+      "meaning": "mặt nạ hóa trang Kinh kịch (biểu trưng tính cách)",
+      "hint": "Hán-Việt: Kiểm Phổ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Kiểm Phổ",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "紅臉代表忠勇，白臉多半象徵奸詐，這是臉譜的學問。",
+        "simp": "红脸代表忠勇，白脸多半象征奸诈，这是脸谱的学问。",
+        "pinyin": "Hóngliǎn dàibiǎo zhōngyǒng, báiliǎn duōbàn xiàngzhēng jiānzhà, zhè shì liǎnpǔ de xuéwèn.",
+        "meaning": "Mặt đỏ tượng trưng trung dũng, mặt trắng thường chỉ gian trá, đó là nghệ thuật mặt nạ hí kịch."
+      }
+    },
+    {
+      "id": "w5_hk_12",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "水袖",
+      "simp": "水袖",
+      "pinyin": "shuǐxiù",
+      "zhuyin": "ㄕㄨㄟˇ ㄒㄧㄡˋ",
+      "meaning": "tay áo lụa dài (thủy tụ) dùng múa biểu cảm trong hí khúc",
+      "hint": "Hán-Việt: Thủy Tụ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thủy Tụ",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "秋月輕輕一甩水袖，便流露出角色內心的委屈。",
+        "simp": "秋月轻轻一甩水袖，便流露出角色内心的委屈。",
+        "pinyin": "Qiūyuè qīngqīng yī shuǎi shuǐxiù, biàn liúlù chū juésè nèixīn de wěiqu.",
+        "meaning": "Thu Nguyệt khẽ phất tay áo thủy tụ liền toát lên nỗi uất ức trong lòng nhân vật."
+      }
+    },
+    {
+      "id": "w5_hk_13",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "道具",
+      "simp": "道具",
+      "pinyin": "dàojù",
+      "zhuyin": "ㄉㄠˋ ㄐㄩˋ",
+      "meaning": "đạo cụ biểu diễn trên sân khấu",
+      "hint": "Hán-Việt: Đạo Cụ • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đạo Cụ",
+        "register": "中性",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "一把摺扇和一塊醒木，就是古戲台上最精巧的道具。",
+        "simp": "一把折扇和一块醒木，就是古戏台上最精巧的道具。",
+        "pinyin": "Yībǎ zhéshàn hé yīkuài xǐngmù, jiùshì gǔ xìtái shàng zuì jīngqiǎo de dàojù.",
+        "meaning": "Một chiếc quạt xếp và một thanh phách gỗ là đạo cụ tinh tế nhất trên sân khấu cổ."
+      }
+    },
+    {
+      "id": "w5_hk_14",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "布景",
+      "simp": "布景",
+      "pinyin": "bùjǐng",
+      "zhuyin": "ㄅㄨˋ ㄐㄧㄥˇ",
+      "meaning": "bối cảnh, phông cảnh dàn dựng sân khấu",
+      "hint": "Hán-Việt: Bố Cảnh • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bố Cảnh",
+        "register": "中性",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "這座臨水戲台以荷花燈籠為布景，美得如詩如畫。",
+        "simp": "这座临水戏台以荷花灯笼为布景，美得如诗如画。",
+        "pinyin": "Zhè zuò línshuǐ xìtái yǐ héhuā dēnglóng wéi bùjǐng, měi de rúshī-rúhuà.",
+        "meaning": "Sân khấu bên hồ này lấy đèn hoa sen làm phông cảnh, đẹp tựa tranh vẽ."
+      }
+    },
+    {
+      "id": "w5_hk_15",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "幕後",
+      "simp": "幕后",
+      "pinyin": "mùhòu",
+      "zhuyin": "ㄇㄨˋ ㄏㄡˋ",
+      "meaning": "hậu trường, phía sau cánh gà",
+      "hint": "Hán-Việt: Mạc Hậu • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Mạc Hậu",
+        "register": "中性",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "一場好戲離不開幕後工作人員的默默付出。",
+        "simp": "一场好戏离不开幕后工作人员的默默付出。",
+        "pinyin": "Yīchǎng hǎoxì líbukāi mùhòu gōngzuò rényuán de mòmò fùchū.",
+        "meaning": "Một vở kịch hay không thể thiếu sự cống hiến thầm lặng của đội ngũ hậu trường."
+      }
+    },
+    {
+      "id": "w5_hk_16",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "謝幕",
+      "simp": "谢幕",
+      "pinyin": "xièmù",
+      "zhuyin": "ㄒㄧㄝˋ ㄇㄨˋ",
+      "meaning": "chào kết màn, cúi chào khán giả cuối buổi diễn",
+      "hint": "Hán-Việt: Tạ Mạc • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tạ Mạc",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "大戲落幕後，演員們三次出來謝幕才平息歡呼。",
+        "simp": "大戏落幕后，演员们三次出来谢幕才平息欢呼。",
+        "pinyin": "Dàxì luòmù hòu, yǎnyuánmen sāncì chūlái xièmù cái píngxī huānhū.",
+        "meaning": "Sau khi vở diễn hạ màn, dàn diễn viên ra chào kết màn ba lần mới lắng tiếng reo hò."
+      }
+    },
+    {
+      "id": "w5_hk_17",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "彩排",
+      "simp": "彩排",
+      "pinyin": "cǎipái",
+      "zhuyin": "ㄘㄞˇ ㄆㄞˊ",
+      "meaning": "tổng duyệt, diễn tập đầy đủ trang phục trước giờ diễn",
+      "hint": "Hán-Việt: Thải Bài • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thải Bài",
+        "register": "中性",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "開演前的最後一次彩排，正好補齊了缺少的配角。",
+        "simp": "开演前的最后一次彩排，正好补齐了缺少的配角。",
+        "pinyin": "Kāiyǎn qián de zuìhòu yīcì cǎipái, zhènghǎo bǔqí le quēshǎo de pèijué.",
+        "meaning": "Buổi tổng duyệt cuối trước giờ mở màn vừa khéo bổ sung đủ vai diễn còn thiếu."
+      }
+    },
+    {
+      "id": "w5_hk_18",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "即興",
+      "simp": "即兴",
+      "pinyin": "jíxìng",
+      "zhuyin": "ㄐㄧˊ ㄒㄧㄥˋ",
+      "meaning": "ứng biến ngẫu hứng ngay tại chỗ",
+      "hint": "Hán-Việt: Tức Hứng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tức Hứng",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "面對突發狀況，班主即興加上兩句台詞圓了場。",
+        "simp": "面对突发状况，班主即兴加上两句台词圆了场。",
+        "pinyin": "Miànduì tūfā zhuàngkuàng, bānzhǔ jíxìng jiāshàng liǎngjù táicí yuán le chǎng.",
+        "meaning": "Trước tình huống bất ngờ, ban chủ ứng biến thêm hai câu thoại để cứu nguy trọn vẹn."
+      }
+    },
+    {
+      "id": "w5_hk_19",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "入戲",
+      "simp": "入戏",
+      "pinyin": "rùxì",
+      "zhuyin": "ㄖㄨˋ ㄒㄧˋ",
+      "meaning": "nhập vai, hòa mình sâu vào nhân vật/vở kịch",
+      "hint": "Hán-Việt: Nhập Hí • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Nhập Hí",
+        "register": "中性",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "她的演技太有感染力，觀眾不到三分鐘就完全入戲了。",
+        "simp": "她的演技太有感染力，观众不到三分钟就完全入戏了。",
+        "pinyin": "Tā de yǎnjì tài yǒu gǎnrǎnlì, guānzhòng bùdào sānfēnzhōng jiù wánquán rùxì le.",
+        "meaning": "Diễn xuất của cô quá cuốn hút, khán giả chưa đầy ba phút đã hoàn toàn nhập tâm."
+      }
+    },
+    {
+      "id": "w5_hk_20",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "高潮",
+      "simp": "高潮",
+      "pinyin": "gāocháo",
+      "zhuyin": "ㄍㄠ ㄔㄠˊ",
+      "meaning": "cao trào, đỉnh điểm kịch tính của câu chuyện",
+      "hint": "Hán-Việt: Cao Trào • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Cao Trào",
+        "register": "中性",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "當真相在公堂上揭曉時，整齣戲迎來了最高潮。",
+        "simp": "当真相在公堂上揭晓时，整出戏迎来了最高潮。",
+        "pinyin": "Dāng zhēnxiàng zài gōngtáng shàng jiēxiǎo shí, zhěngchū xì yínglái le zuì gāocháo.",
+        "meaning": "Khi chân tướng được phơi bày trước công đường, cả vở kịch bước vào cao trào nhất."
+      }
+    },
+    {
+      "id": "w5_hk_21",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "伏筆",
+      "simp": "伏笔",
+      "pinyin": "fúbǐ",
+      "zhuyin": "ㄈㄨˊ ㄅㄧˇ",
+      "meaning": "phục bút, chi tiết cài cắm báo trước diễn biến sau",
+      "hint": "Hán-Việt: Phục Bút • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Phục Bút",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "第一幕出現的玉佩，原來是編劇早就埋下的伏筆。",
+        "simp": "第一幕出现的玉佩，原来是编剧早就埋下的伏笔。",
+        "pinyin": "Dìyīmù chūxiàn de yùpèi, yuánlái shì biānjù zǎojiù máixià de fúbǐ.",
+        "meaning": "Miếng ngọc bội xuất hiện ở màn một hóa ra là chi tiết phục bút biên kịch cài sẵn."
+      }
+    },
+    {
+      "id": "w5_hk_22",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "轉折",
+      "simp": "转折",
+      "pinyin": "zhuǎnzhé",
+      "zhuyin": "ㄓㄨㄢˇ ㄓㄜˊ",
+      "meaning": "bước ngoặt, cú xoay chuyển tình tiết bất ngờ",
+      "hint": "Hán-Việt: Chuyển Chiết • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Chuyển Chiết",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "這封遲來的書信，成為整場劇情最關鍵的轉折。",
+        "simp": "这封迟来的书信，成为整场剧情最关键的转折。",
+        "pinyin": "Zhè fēng chílái de shūxìn, chéngwéi zhěngchǎng jùqíng zuì guānjiàn de zhuǎnzhé.",
+        "meaning": "Bức thư đến muộn này trở thành bước ngoặt then chốt nhất của toàn bộ vở kịch."
+      }
+    },
+    {
+      "id": "w5_hk_23",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "懸念",
+      "simp": "悬念",
+      "pinyin": "xuánniàn",
+      "zhuyin": "ㄒㄩㄢˊ ㄋㄧㄢˋ",
+      "meaning": "sự hồi hộp gay cấn, nút thắt khiến người xem tò mò",
+      "hint": "Hán-Việt: Huyền Niệm • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Huyền Niệm",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "每幕結尾都留下巧妙懸念，讓觀眾迫不及待看下去。",
+        "simp": "每幕结尾都留下巧妙悬念，让观众迫不及待看下去。",
+        "pinyin": "Měimù jiéwěi dōu liúxià qiǎomiào xuánniàn, ràng guānzhòng pòbùjídài kàn xiàqù.",
+        "meaning": "Cuối mỗi màn đều để lại nút thắt hồi hộp khiến khán giả nóng lòng xem tiếp."
+      }
+    },
+    {
+      "id": "w5_hk_24",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "悲劇",
+      "simp": "悲剧",
+      "pinyin": "bēijù",
+      "zhuyin": "ㄅㄟ ㄐㄩˋ",
+      "meaning": "bi kịch, vở kịch kết thúc đau thương sâu sắc",
+      "hint": "Hán-Việt: Bi Kịch • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bi Kịch",
+        "register": "中性",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "關漢卿筆下的《竇娥冤》是中國古代著名的悲劇。",
+        "simp": "关汉卿笔下的《窦娥冤》是中国古代著名的悲剧。",
+        "pinyin": "Guān Hànqīng bǐxià de 《Dòu'é Yuān》 shì Zhōngguó gǔdài zhùmíng de bēijù.",
+        "meaning": "Vở Đậu Nga Oan dưới ngòi bút Quan Hán Khanh là bi kịch lừng danh thời cổ đại."
+      }
+    },
+    {
+      "id": "w5_hk_25",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "喜劇",
+      "simp": "喜剧",
+      "pinyin": "xǐjù",
+      "zhuyin": "ㄒㄧˇ ㄐㄩˋ",
+      "meaning": "hài kịch, vở kịch vui nhộn hóm hỉnh",
+      "hint": "Hán-Việt: Hỉ Kịch • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hỉ Kịch",
+        "register": "中性",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "輕鬆幽默的喜劇常常透過笑聲針砭社會怪象。",
+        "simp": "轻松幽默的喜剧常常透过笑声针砭社会怪象。",
+        "pinyin": "Qīngsōng yōumò de xǐjù chángcháng tòuguò xiàoshēng zhēnbiān shèhuì guàixiàng.",
+        "meaning": "Hài kịch nhẹ nhàng hóm hỉnh thường mượn tiếng cười để châm biếm thói hư xã hội."
+      }
+    },
+    {
+      "id": "w5_hk_26",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "反諷",
+      "simp": "反讽",
+      "pinyin": "fǎnfěng",
+      "zhuyin": "ㄈㄢˇ ㄈㄥˇ",
+      "meaning": "phản phúng, nói ngược để châm biếm sâu cay",
+      "hint": "Hán-Việt: Phản Phúng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Phản Phúng",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "說貪官「真是清廉」其實是極具力量的反諷台詞。",
+        "simp": "说贪官「真是清廉」其实是极具力量的反讽台词。",
+        "pinyin": "Shuō tānguān \"zhēnshì qīnglián\" qíshí shì jíchù lìliàng de fǎnfěng táicí.",
+        "meaning": "Khen quan tham 'thật thanh liêm' thực chất là câu thoại phản phúng đầy sức nặng."
+      }
+    },
+    {
+      "id": "w5_hk_27",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "婉轉",
+      "simp": "婉转",
+      "pinyin": "wǎnzhuǎn",
+      "zhuyin": "ㄨㄢˇ ㄓㄨㄢˇ",
+      "meaning": "uyển chuyển, nói năng khéo léo nhẹ nhàng hoặc giọng hát du dương",
+      "hint": "Hán-Việt: Uyển Chuyển • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Uyển Chuyển",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "她用婉轉的措辭拒絕了無理要求，既得體又堅定。",
+        "simp": "她用婉转的措辞拒绝了无理要求，既得体又坚定。",
+        "pinyin": "Tā yòng wǎnzhuǎn de cuòcí jùjué le wúlǐ yāoqiú, jì détǐ yòu jiāndìng.",
+        "meaning": "Cô dùng lời lẽ uyển chuyển từ chối yêu cầu vô lý, vừa nhã nhặn vừa kiên quyết."
+      }
+    },
+    {
+      "id": "w5_hk_28",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "犀利",
+      "simp": "犀利",
+      "pinyin": "xīlì",
+      "zhuyin": "ㄒㄧ ㄌㄧˋ",
+      "meaning": "sắc bén, ngôn từ sắc sảo đánh trúng tim đen",
+      "hint": "Hán-Việt: Tê Lợi • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tê Lợi",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "老生在公堂上一番犀利質問，問得反派啞口無言。",
+        "simp": "老生在公堂上一番犀利质问，问得反派哑口无言。",
+        "pinyin": "Lǎoshēng zài gōngtáng shàng yīfān xīlì zhìwèn, wèn de fǎnpài yǎkǒu-wúyán.",
+        "meaning": "Màn chất vấn sắc bén của vai Lão Sinh trước công đường khiến kẻ phản diện cứng họng."
+      }
+    },
+    {
+      "id": "w5_hk_29",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "慷慨",
+      "simp": "慷慨",
+      "pinyin": "kāngkǎi",
+      "zhuyin": "ㄎㄤ ㄎㄞˇ",
+      "meaning": "khảng khái, hào sảng đầy khí phách (hoặc rộng rãi)",
+      "hint": "Hán-Việt: Khảng Khái • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khảng Khái",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "英雄臨行前一段慷慨激昂的陳詞贏得滿堂喝彩。",
+        "simp": "英雄临行前一段慷慨激昂的陈词赢得满堂喝彩。",
+        "pinyin": "Yīngxióng línxíng qián yīduàn kāngkǎi-jī'áng de chéncí yíngdé mǎntáng hècǎi.",
+        "meaning": "Đoạn diễn thuyết khảng khái hào hùng của vị anh hùng trước lúc lên đường được vỗ tay vang dội."
+      }
+    },
+    {
+      "id": "w5_hk_30",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "詼諧",
+      "simp": "诙谐",
+      "pinyin": "huīxié",
+      "zhuyin": "ㄏㄨㄟ ㄒㄧㄝˊ",
+      "meaning": "hóm hỉnh, dí dỏm vui tươi",
+      "hint": "Hán-Việt: Khôi Hài • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khôi Hài",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "丑角總能用詼諧的俏皮話化解緊繃的氣氛。",
+        "simp": "丑角总能用诙谐的俏皮话化解紧绷的气氛。",
+        "pinyin": "Chǒujué zǒng néng yòng huīxié de qiàopíhuà huàjiě jǐnbēng de qìfēn.",
+        "meaning": "Vai Hề luôn biết dùng lời dí dỏm hóm hỉnh để xoa dịu bầu không khí căng thẳng."
+      }
+    },
+    {
+      "id": "w5_hk_31",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "神韻",
+      "simp": "神韵",
+      "pinyin": "shényùn",
+      "zhuyin": "ㄕㄣˊ ㄩㄣˋ",
+      "meaning": "thần thái, phong vị tinh tế toát ra từ nghệ thuật",
+      "hint": "Hán-Việt: Thần Vận • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thần Vận",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "模仿動作容易，要演出古人那份從容神韻卻很難。",
+        "simp": "模仿动作容易，要演出古人那份从容神韵却很难。",
+        "pinyin": "Mófǎng dòngzuò róngyì, yào yǎnchū gǔrén nàfèn cóngróng shényùn què hěnnán.",
+        "meaning": "Bắt chước động tác thì dễ, nhưng diễn ra được thần thái ung dung của người xưa mới khó."
+      }
+    },
+    {
+      "id": "w5_hk_32",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "刻畫",
+      "simp": "刻画",
+      "pinyin": "kèhuà",
+      "zhuyin": "ㄎㄜˋ ㄏㄨㄚˋ",
+      "meaning": "khắc họa sinh động tính cách nhân vật",
+      "hint": "Hán-Việt: Khắc Họa • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khắc Họa",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "短短三句對白就把角色內心的掙扎刻畫得入木三分。",
+        "simp": "短短三句对白就把角色内心的挣扎刻画得入木三分。",
+        "pinyin": "Duǎnduǎn sānjù duìbái jiù bǎ juésè nèixīn de zhēngzhá kèhuà de rùmù-sānfēn.",
+        "meaning": "Chỉ ba câu đối thoại ngắn đã khắc họa nỗi giằng xé nội tâm nhân vật cực kỳ sâu sắc."
+      }
+    },
+    {
+      "id": "w5_hk_33",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "張力",
+      "simp": "张力",
+      "pinyin": "zhānglì",
+      "zhuyin": "ㄓㄤ ㄌㄧˋ",
+      "meaning": "kịch tính, sức căng cảm xúc trên sân khấu",
+      "hint": "Hán-Việt: Trương Lực • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Trương Lực",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "兩位主角沉默對視的十秒鐘充滿了戲劇張力。",
+        "simp": "两位主角沉默对视的十秒钟充满了戏剧张力。",
+        "pinyin": "Liǎngwèi zhǔjué chénmò duìshì de shímiǎozhōng chōngmǎn le xìjù zhānglì.",
+        "meaning": "Mười giây lặng im nhìn nhau của hai nhân vật chính tràn đầy sức căng kịch tính."
+      }
+    },
+    {
+      "id": "w5_hk_34",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "停頓",
+      "simp": "停顿",
+      "pinyin": "tíngdùn",
+      "zhuyin": "ㄊㄧㄥˊ ㄉㄨㄣˋ",
+      "meaning": "nhịp ngừng, khoảng lặng có chủ ý trong lời thoại",
+      "hint": "Hán-Việt: Đình Đốn • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đình Đốn",
+        "register": "中性",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "在關鍵詞之前刻意停頓半拍，能讓觀眾屏息凝神。",
+        "simp": "在关键词之前刻意停顿半拍，能让观众屏息凝神。",
+        "pinyin": "Zài guānjiàncí zhīqián kèyì tíngdùn bànpāi, néng ràng guānzhòng bǐngxī-níngshén.",
+        "meaning": "Cố ý ngừng nửa nhịp trước từ khóa giúp khán giả nín thở chăm chú lắng nghe."
+      }
+    },
+    {
+      "id": "w5_hk_35",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "喝彩",
+      "simp": "喝彩",
+      "pinyin": "hècǎi",
+      "zhuyin": "ㄏㄜˋ ㄘㄞˇ",
+      "meaning": "hò reo tán thưởng, vỗ tay khen ngợi",
+      "hint": "Hán-Việt: Hát Thải • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hát Thải",
+        "register": "中性",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "花旦完成高難度轉身動作，台下頓時響起熱烈喝彩。",
+        "simp": "花旦完成高难度转身动作，台下顿时响起热烈喝彩。",
+        "pinyin": "Huādàn wánchéng gāonándù zhuǎnshēn dòngzuò, táixià dùnshí xiǎngqǐ rèliè hècǎi.",
+        "meaning": "Hoa Đán vừa xoay người điêu luyện, dưới sân khấu lập tức vang lên tiếng tán thưởng nồng nhiệt."
+      }
+    },
+    {
+      "id": "w5_hk_36",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "精湛",
+      "simp": "精湛",
+      "pinyin": "jīngzhàn",
+      "zhuyin": "ㄐㄧㄥ ㄓㄢˋ",
+      "meaning": "tinh xảo, điêu luyện đến mức xuất sắc",
+      "hint": "Hán-Việt: Tinh Trạm • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tinh Trạm",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "他憑藉精湛的演技，將一位普通小販演得活靈活現。",
+        "simp": "他凭借精湛的演技，将一位普通小贩演得活灵活现。",
+        "pinyin": "Tā píngjiè jīngzhàn de yǎnjì, jiāng yīwèi pǔtōng xiǎofàn yǎn de huólíng-huóxiàn.",
+        "meaning": "Nhờ diễn xuất điêu luyện, ông hóa thân thành một tiểu thương bình dị sống động như thật."
+      }
+    },
+    {
+      "id": "w5_hk_37",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "傳神",
+      "simp": "传神",
+      "pinyin": "chuánshén",
+      "zhuyin": "ㄔㄨㄢˊ ㄕㄣˊ",
+      "meaning": "truyền thần, lột tả sống động đúng cái hồn",
+      "hint": "Hán-Việt: Truyền Thần • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Truyền Thần",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "只需一個微妙眼神，便將角色的不甘演得極為傳神。",
+        "simp": "只需一个微妙眼神，便将角色的不甘演得极为传神。",
+        "pinyin": "Zhǐxū yīgè wēimiào yǎnshén, biàn jiāng juésè de bùgān yǎn de jíwéi chuánshén.",
+        "meaning": "Chỉ cần một ánh mắt tinh tế đã lột tả nỗi ấm ức của nhân vật vô cùng truyền thần."
+      }
+    },
+    {
+      "id": "w5_hk_38",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "配角",
+      "simp": "配角",
+      "pinyin": "pèijué",
+      "zhuyin": "ㄆㄟˋ ㄐㄩㄝˊ",
+      "meaning": "vai phụ, nhân vật phụ hỗ trợ mạch kịch",
+      "hint": "Hán-Việt: Phối Giác • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Phối Giác",
+        "register": "中性",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "別小看這個不起眼的配角，沒有他這齣戲就演不下去。",
+        "simp": "别小看这个不起眼的配角，没有他这出戏就演不下去。",
+        "pinyin": "Bié xiǎokàn zhège bùqǐyǎn de pèijué, méiyǒu tā zhèchū xì jiù yǎnbuxiàqù.",
+        "meaning": "Đừng xem thường vai phụ nhỏ bé này, thiếu anh ta thì vở kịch không thể diễn tiếp."
+      }
+    },
+    {
+      "id": "w5_hk_39",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "花旦",
+      "simp": "花旦",
+      "pinyin": "huādàn",
+      "zhuyin": "ㄏㄨㄚ ㄉㄢˋ",
+      "meaning": "Hoa Đán (vai nữ trẻ trung hoạt bát trong Kinh kịch)",
+      "hint": "Hán-Việt: Hoa Đán • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hoa Đán",
+        "register": "書面語",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "花旦在傳統戲曲中多半飾演活潑聰慧的年輕女子。",
+        "simp": "花旦在传统戏曲中多半饰演活泼聪慧的年轻女子。",
+        "pinyin": "Huādàn zài chuántǒng xìqǔ zhōng duōbàn shìyǎn huópō cōnghuì de niánqīng nǚzǐ.",
+        "meaning": "Hoa Đán trong hí khúc cổ truyền thường đóng vai thiếu nữ lanh lợi hoạt bát."
+      }
+    },
+    {
+      "id": "w5_hk_40",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "反派",
+      "simp": "反派",
+      "pinyin": "fǎnpài",
+      "zhuyin": "ㄈㄢˇ ㄆㄞˋ",
+      "meaning": "vai phản diện trong kịch/phim",
+      "hint": "Hán-Việt: Phản Phái • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Phản Phái",
+        "register": "中性",
+        "topic": "w5_hikhuc"
+      },
+      "example": {
+        "trad": "一個立體迷人的反派，往往能讓整部戲更有深度。",
+        "simp": "一个立体迷人的反派，往往能让整部戏更有深度。",
+        "pinyin": "Yīgè lìtǐ mírén de fǎnpài, wǎngwǎng néng ràng zhěngbù xì gèngyǒu shēndù.",
+        "meaning": "Một vai phản diện có chiều sâu thường khiến cả vở kịch hấp dẫn hơn nhiều."
+      }
+    }
+  ]
+}

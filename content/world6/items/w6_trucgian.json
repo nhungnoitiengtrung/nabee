@@ -1,0 +1,767 @@
+{
+  "fileId": "w6_trucgian",
+  "topic": "w6_trucgian",
+  "examTag": "HSK6",
+  "items": [
+    {
+      "id": "w6_tg_01",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "隸變",
+      "simp": "隶变",
+      "pinyin": "lì biàn",
+      "meaning": "Lệ Biến (cuộc cách mạng chuyển từ nét cong Tiểu Triện sang nét ngang gãy gọn chữ Lệ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Lệ biến",
+        "register": "Ngôn ngữ học / Lịch sử",
+        "exampleZh": "隸變破圓為方，是漢字從古文字跨入今文字的關鍵分水嶺。",
+        "exampleVi": "Lệ Biến phá nét tròn thành nét vuông, là ranh giới then chốt đưa chữ Hán từ cổ văn tự sang kim văn tự."
+      }
+    },
+    {
+      "id": "w6_tg_02",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "漢隸",
+      "simp": "汉隶",
+      "pinyin": "hàn lì",
+      "meaning": "Hán Lệ (chữ Lệ thời Hán — giai đoạn chín muồi, rộng dẹt và đầu tằm đuôi én)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Hán lệ",
+        "register": "Học thuật / Thư pháp",
+        "exampleZh": "成熟期的漢隸結構寬扁舒展，既美觀又利於官府疾書。",
+        "exampleVi": "Hán Lệ thời kỳ chín muồi có kết cấu rộng dẹt khoáng đạt, vừa đẹp mắt vừa tiện cho quan phủ viết nhanh."
+      }
+    },
+    {
+      "id": "w6_tg_03",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "簡牘",
+      "simp": "简牍",
+      "pinyin": "jiǎn dú",
+      "meaning": "giản độc (thẻ tre và thẻ gỗ dùng ghi chép văn thư, sử sách thời Tần–Hán)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Giản độc",
+        "register": "Khảo cổ / Lịch sử",
+        "exampleZh": "在紙張普及以前，簡牘是記載史書與律令的主要載體。",
+        "exampleVi": "Trước khi giấy phổ biến, giản độc là vật mang chính để ghi chép sử sách và luật lệnh."
+      }
+    },
+    {
+      "id": "w6_tg_04",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "木牘",
+      "simp": "木牍",
+      "pinyin": "mù dú",
+      "meaning": "mộc độc (tấm gỗ mỏng dùng để viết thư từ, công văn thời Hán)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Mộc độc",
+        "register": "Khảo cổ / Lịch sử",
+        "exampleZh": "邊塞屯戍官兵常用木牘通報軍情與糧草數目。",
+        "exampleVi": "Quan binh đồn trú biên ải thường dùng tấm gỗ mộc độc để báo cáo quân tình và số lương thảo."
+      }
+    },
+    {
+      "id": "w6_tg_05",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "縑帛",
+      "simp": "缣帛",
+      "pinyin": "jiān bó",
+      "meaning": "kiêm bạch (lụa trắng mịn dùng để viết thư tịch, vẽ bản đồ thời cổ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Kiêm bạch",
+        "register": "Khảo cổ / Văn hóa",
+        "exampleZh": "西漢王室常於縑帛上抄錄經卷並繪製精細地圖。",
+        "exampleVi": "Hoàng thất Tây Hán thường chép kinh quyển và vẽ bản đồ tinh xảo lên lụa kiêm bạch."
+      }
+    },
+    {
+      "id": "w6_tg_06",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "殺青",
+      "simp": "杀青",
+      "pinyin": "shā qīng",
+      "meaning": "sát thanh (hơ lửa khử nhựa xanh của thẻ tre để chống mọt; nghĩa mở rộng: hoàn tất tác phẩm)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Sát thanh",
+        "register": "Văn hóa / Điện ảnh",
+        "exampleZh": "古人先以微火烘烤竹簡去水分，此工序稱為殺青。",
+        "exampleVi": "Người xưa trước tiên dùng lửa nhỏ sấy thẻ tre khử hơi nước, công đoạn này gọi là sát thanh."
+      }
+    },
+    {
+      "id": "w6_tg_07",
+      "type": "idiom",
+      "lv": 6,
+      "trad": "韋編三絕",
+      "simp": "韦编三绝",
+      "pinyin": "wéi biān sān jué",
+      "meaning": "dây da buộc thẻ tre đứt ba lần (chỉ sự đọc sách nghiền ngẫm cực kỳ cần mẫn)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Vi biên tam tuyệt",
+        "register": "Thành ngữ / Học thuật",
+        "exampleZh": "孔子晚年研讀《周易》至韋編三絕，成為後世勤學典範。",
+        "exampleVi": "Khổng Tử tuổi già nghiền ngẫm Chu Dịch đến đứt ba lần dây da, trở thành tấm gương hiếu học đời sau."
+      }
+    },
+    {
+      "id": "w6_tg_08",
+      "type": "idiom",
+      "lv": 6,
+      "trad": "蠶頭燕尾",
+      "simp": "蚕头燕尾",
+      "pinyin": "cán tóu yàn wěi",
+      "meaning": "đầu tằm đuôi én (đặc trưng nét ngang chữ Hán Lệ: đầu tròn đầy, đuôi hất nhọn xòe nhẹ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tàm đầu yến vĩ",
+        "register": "Thư pháp / Thành ngữ",
+        "exampleZh": "漢隸最迷人之處，便在於主筆橫畫呈現蠶頭燕尾的韻味。",
+        "exampleVi": "Nét cuốn hút nhất của Hán Lệ nằm ở nét ngang chủ đạo mang thần thái đầu tằm đuôi én."
+      }
+    },
+    {
+      "id": "w6_tg_09",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "波磔",
+      "simp": "波磔",
+      "pinyin": "bō zhé",
+      "meaning": "nét ba trạch (nét ngang uốn sóng và nét mác hất mạnh đặc trưng của chữ Lệ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Ba trạch",
+        "register": "Thư pháp",
+        "exampleZh": "寫好漢隸的波磔，全賴行筆時的輕重提按。",
+        "exampleVi": "Viết đẹp nét ba trạch của Hán Lệ hoàn toàn nhờ vào độ nhấn nhấc nặng nhẹ khi đưa bút."
+      }
+    },
+    {
+      "id": "w6_tg_10",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "蠶絲",
+      "simp": "蚕丝",
+      "pinyin": "cán sī",
+      "meaning": "tơ tằm (dùng dệt lụa kiêm bạch hoặc bện dây xâu thẻ tre)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tàm ti",
+        "register": "Văn hóa / Thủ công",
+        "exampleZh": "以韌性極佳的蠶絲編綴簡牘，翻閱時方不易散落。",
+        "exampleVi": "Dùng tơ tằm cực kỳ dẻo dai để xâu kết giản độc, khi lật xem mới không dễ bị bung rời."
+      }
+    },
+    {
+      "id": "w6_tg_11",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "編綴",
+      "simp": "编缀",
+      "pinyin": "biān zhuì",
+      "meaning": "xâu kết, biên tập ghép nối các thẻ tre hoặc tư liệu thành tập",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Biên chuyết",
+        "register": "Văn viết / Học thuật",
+        "exampleZh": "工匠將數十枚竹簡依序編綴成冊，便於書院典藏。",
+        "exampleVi": "Người thợ xâu kết hàng chục thẻ tre theo thứ tự thành quyển để tiện lưu trữ tại thư viện."
+      }
+    },
+    {
+      "id": "w6_tg_12",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "簡冊",
+      "simp": "简册",
+      "pinyin": "jiǎn cè",
+      "meaning": "giản sách (cuốn sách hoàn chỉnh kết từ nhiều thẻ tre/gỗ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Giản sách",
+        "register": "Khảo cổ / Lịch sử",
+        "exampleZh": "這部漢代簡冊詳載了當時的曆法與醫方。",
+        "exampleVi": "Cuốn giản sách thời Hán này ghi chép tỉ mỉ lịch pháp và phương thuốc đương thời."
+      }
+    },
+    {
+      "id": "w6_tg_13",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "筆劃",
+      "simp": "笔划",
+      "pinyin": "bǐ huà",
+      "meaning": "nét bút, nét chữ (đơn vị cấu tạo cơ bản của chữ Hán hiện đại)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Bút hoạch",
+        "register": "Ngôn ngữ học",
+        "exampleZh": "經過隸變整理，原本曲折的線條化為平直分明的筆劃。",
+        "exampleVi": "Qua chỉnh lý của Lệ Biến, đường nét uốn lượn ban đầu hóa thành các nét bút thẳng rõ ràng."
+      }
+    },
+    {
+      "id": "w6_tg_14",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "平直",
+      "simp": "平直",
+      "pinyin": "píng zhí",
+      "meaning": "phẳng phiu, ngay thẳng (nét chữ hoặc đường nét)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Bình trực",
+        "register": "Miêu tả",
+        "exampleZh": "漢隸以平直方折取代篆書的圓轉，大幅提升書寫速度。",
+        "exampleVi": "Hán Lệ lấy nét phẳng thẳng vuông vức thay cho nét tròn của chữ Triện, nâng cao tốc độ viết vượt bậc."
+      }
+    },
+    {
+      "id": "w6_tg_15",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "寬扁",
+      "simp": "宽扁",
+      "pinyin": "kuān biǎn",
+      "meaning": "rộng ngang và hơi dẹt (dáng chữ đặc trưng của Hán Lệ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Khoan biển",
+        "register": "Thư pháp / Miêu tả",
+        "exampleZh": "相較於小篆的縱勢修長，漢隸字形多呈現寬扁舒朗之態。",
+        "exampleVi": "So với dáng dọc thon dài của Tiểu Triện, chữ Hán Lệ thường mang dáng rộng dẹt khoáng đạt."
+      }
+    },
+    {
+      "id": "w6_tg_16",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "舒展",
+      "simp": "舒展",
+      "pinyin": "shū zhǎn",
+      "meaning": "vươn mở khoan khoái, phóng khoáng không gò bó",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thư triển",
+        "register": "Thư pháp / Miêu tả",
+        "exampleZh": "這幅漢碑隸書左右捺畫極為舒展，氣勢開闊。",
+        "exampleVi": "Bức Hán Lệ bia này nét phết và nét mác hai bên vươn mở vô cùng phóng khoáng, khí thế rộng lớn."
+      }
+    },
+    {
+      "id": "w6_tg_17",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "提按",
+      "simp": "提按",
+      "pinyin": "tí àn",
+      "meaning": "nhấc bút và nhấn bút (kỹ thuật kiểm soát lực bút lông)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Đề án",
+        "register": "Thư pháp",
+        "exampleZh": "書家運筆講究提按分明，方能寫出粗細有致的線條。",
+        "exampleVi": "Thư pháp gia vận bút coi trọng việc nhấc nhấn rõ ràng mới tạo được đường nét thanh đậm hài hòa."
+      }
+    },
+    {
+      "id": "w6_tg_18",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "頓筆",
+      "simp": "顿笔",
+      "pinyin": "dùn bǐ",
+      "meaning": "dừng nhấn mũi bút (tạo điểm tụ lực ở đầu hoặc cuối nét chữ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Đốn bút",
+        "register": "Thư pháp",
+        "exampleZh": "起筆處稍作頓筆，再向右平拉，便成標準漢隸橫畫。",
+        "exampleVi": "Chỗ đặt bút hơi nhấn nhẹ rồi kéo ngang sang phải sẽ thành nét ngang Hán Lệ chuẩn mực."
+      }
+    },
+    {
+      "id": "w6_tg_19",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "運筆",
+      "simp": "运笔",
+      "pinyin": "yùn bǐ",
+      "meaning": "vận bút (cách điều khiển và di chuyển ngòi bút lông trên mặt chữ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Vận bút",
+        "register": "Thư pháp",
+        "exampleZh": "他的運筆沉穩從容，每一筆都透出漢代渾樸韻味。",
+        "exampleVi": "Cách vận bút của ông trầm ổn khoan thai, mỗi nét đều toát lên thần thái hồn phác thời Hán."
+      }
+    },
+    {
+      "id": "w6_tg_20",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "削改",
+      "simp": "削改",
+      "pinyin": "xuē gǎi",
+      "meaning": "gọt sửa (dùng dao gọt lớp chữ viết sai trên thẻ tre rồi viết lại)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tước cải",
+        "register": "Lịch sử / Văn hóa",
+        "exampleZh": "古代書吏寫錯字時，會以小書刀輕輕削改簡面。",
+        "exampleVi": "Thư lại cổ đại khi viết nhầm chữ sẽ dùng dao nhỏ nhẹ nhàng gọt mặt thẻ tre để sửa lại."
+      }
+    },
+    {
+      "id": "w6_tg_21",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "書刀",
+      "simp": "书刀",
+      "pinyin": "shū dāo",
+      "meaning": "thư đao (con dao nhỏ chuyên dùng gọt chữ sai trên thẻ tre)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thư đao",
+        "register": "Khảo cổ / Lịch sử",
+        "exampleZh": "腰間佩帶書刀與筆袋，是漢代文吏的標誌性裝束。",
+        "exampleVi": "Đeo thư đao và túi bút bên hông là trang phục đặc trưng của văn lại thời Hán."
+      }
+    },
+    {
+      "id": "w6_tg_22",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "松煙墨",
+      "simp": "松烟墨",
+      "pinyin": "sōng yān mò",
+      "meaning": "mực tùng yên (mực tàu cao cấp làm từ muội gỗ thông thời Hán)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tùng yên mặc",
+        "register": "Văn hóa / Thư pháp",
+        "exampleZh": "漢代書吏以松煙墨書寫簡牘，字色黝黑耐久不褪。",
+        "exampleVi": "Thư lại nhà Hán dùng mực tùng yên viết lên giản độc, sắc chữ đen nhánh bền màu không phai."
+      }
+    },
+    {
+      "id": "w6_tg_23",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "筆意",
+      "simp": "笔意",
+      "pinyin": "bǐ yì",
+      "meaning": "bút ý (thần thái, ý vị và khí chất ẩn sau từng nét bút)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Bút ý",
+        "register": "Thư pháp / Văn hóa",
+        "exampleZh": "這批居延漢簡雖為日常文書，卻蘊含瀟灑靈動的筆意。",
+        "exampleVi": "Lô thẻ tre Cư Diên thời Hán này tuy là công văn thường nhật nhưng ẩn chứa bút ý phóng khoáng linh động."
+      }
+    },
+    {
+      "id": "w6_tg_24",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "疾書",
+      "simp": "疾书",
+      "pinyin": "jí shū",
+      "meaning": "viết cực nhanh, thảo nhanh (đáp ứng công văn khẩn cấp)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tật thư",
+        "register": "Văn viết / Thư pháp",
+        "exampleZh": "面對堆積如山的公文，書吏只能加快節奏疾書不輟。",
+        "exampleVi": "Trước chồng công văn cao như núi, thư lại chỉ có thể tăng tốc viết nhanh không ngừng nghỉ."
+      }
+    },
+    {
+      "id": "w6_tg_25",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "演進",
+      "simp": "演进",
+      "pinyin": "yǎn jìn",
+      "meaning": "diễn tiến, phát triển từng bước qua nhiều giai đoạn lịch sử",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Diễn tiến",
+        "register": "Học thuật",
+        "exampleZh": "從古隸到漢隸的演進，徹底奠定了現代漢字的結構基礎。",
+        "exampleVi": "Sự diễn tiến từ Cổ Lệ đến Hán Lệ đã đặt nền móng kết cấu hoàn chỉnh cho chữ Hán hiện đại."
+      }
+    },
+    {
+      "id": "w6_tg_26",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "分水嶺",
+      "simp": "分水岭",
+      "pinyin": "fēn shuǐ lǐng",
+      "meaning": "đường phân thủy, bước ngoặt lịch sử chia tách hai thời kỳ lớn",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Phân thủy lĩnh",
+        "register": "Học thuật / Báo chí",
+        "exampleZh": "文字學界公認隸變是古今漢字的分水嶺。",
+        "exampleVi": "Giới văn tự học công nhận Lệ Biến là bước ngoặt chia tách chữ Hán cổ đại và hiện đại."
+      }
+    },
+    {
+      "id": "w6_tg_27",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "脫胎",
+      "simp": "脱胎",
+      "pinyin": "tuō tāi",
+      "meaning": "thoát thai, nảy sinh và phát triển từ một hình thái trước đó",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thoát thai",
+        "register": "Văn viết / Học thuật",
+        "exampleZh": "今日通行的楷書，正是直接脫胎於成熟的漢隸。",
+        "exampleVi": "Chữ Khải thông dụng ngày nay chính là thoát thai trực tiếp từ chữ Hán Lệ đã chín muồi."
+      }
+    },
+    {
+      "id": "w6_tg_28",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "象形性",
+      "simp": "象形性",
+      "pinyin": "xiàng xíng xìng",
+      "meaning": "tính tượng hình (mức độ mô phỏng hình dáng sự vật thật của nét chữ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tượng hình tính",
+        "register": "Ngôn ngữ học",
+        "exampleZh": "隸變之後，漢字的象形性大幅減弱，符號化特徵日益鮮明。",
+        "exampleVi": "Sau Lệ Biến, tính tượng hình của chữ Hán giảm mạnh, đặc trưng ký hiệu hóa ngày càng rõ rệt."
+      }
+    },
+    {
+      "id": "w6_tg_29",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "符號化",
+      "simp": "符号化",
+      "pinyin": "fú hào huà",
+      "meaning": "ký hiệu hóa (chuyển từ hình vẽ cụ thể sang ký hiệu trừu tượng chuẩn hóa)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Phù hiệu hóa",
+        "register": "Ngôn ngữ học",
+        "exampleZh": "高度符號化的筆劃系統，使漢字更適合大規模書寫與印刷。",
+        "exampleVi": "Hệ thống nét bút ký hiệu hóa cao giúp chữ Hán phù hợp hơn cho việc viết và in ấn quy mô lớn."
+      }
+    },
+    {
+      "id": "w6_tg_30",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "歸併",
+      "simp": "归并",
+      "pinyin": "guī bìng",
+      "meaning": "quy về một mối, gộp chung (các bộ thủ hoặc nét chữ gần giống nhau)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Quy tính",
+        "register": "Ngôn ngữ học / Quản trị",
+        "exampleZh": "隸變過程中，多個繁雜的篆書偏旁被歸併為簡潔部首。",
+        "exampleVi": "Trong quá trình Lệ Biến, nhiều thành phần chữ Triện rườm rà được gộp thành các bộ thủ gọn gàng."
+      }
+    },
+    {
+      "id": "w6_tg_31",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "定型",
+      "simp": "定型",
+      "pinyin": "dìng xíng",
+      "meaning": "định hình ổn định (không còn thay đổi nhiều về cấu trúc cơ bản)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Định hình",
+        "register": "Học thuật",
+        "exampleZh": "至東漢時期，漢隸的審美規範與字形結構已完全定型。",
+        "exampleVi": "Đến thời Đông Hán, chuẩn mực thẩm mỹ và kết cấu hình chữ của Hán Lệ đã hoàn toàn định hình."
+      }
+    },
+    {
+      "id": "w6_tg_32",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "漢碑",
+      "simp": "汉碑",
+      "pinyin": "hàn bēi",
+      "meaning": "Hán Bi (các bia đá khắc chữ Lệ kiệt tác thời nhà Hán)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Hán bi",
+        "register": "Khảo cổ / Thư pháp",
+        "exampleZh": "《曹全碑》與《禮器碑》皆為歷代書家推崇的漢碑名品。",
+        "exampleVi": "Tào Toàn Bi và Lễ Khí Bi đều là những kiệt tác Hán Bi được các thư pháp gia nhiều đời tôn sùng."
+      }
+    },
+    {
+      "id": "w6_tg_33",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "渾樸",
+      "simp": "浑朴",
+      "pinyin": "hún pǔ",
+      "meaning": "hồn phác, mộc mạc mà dày dặn trầm hùng mang hơi thở cổ xưa",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Hồn phác",
+        "register": "Thẩm mỹ / Miêu tả",
+        "exampleZh": "漢代簡牘上的墨書不事雕琢，散發出自然渾樸之美。",
+        "exampleVi": "Chữ mực trên giản độc thời Hán không cầu kỳ gọt giũa, toát lên vẻ đẹp hồn phác tự nhiên."
+      }
+    },
+    {
+      "id": "w6_tg_34",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "典藏",
+      "simp": "典藏",
+      "pinyin": "diǎn cáng",
+      "meaning": "lưu giữ trân trọng (báu vật, cổ thư tại bảo tàng hoặc thư viện)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Điển tàng",
+        "register": "Văn hóa / Trang trọng",
+        "exampleZh": "這批珍貴的漢代簡牘現正典藏於國家歷史博物館。",
+        "exampleVi": "Lô giản độc thời Hán quý giá này hiện đang được lưu giữ trân trọng tại Bảo tàng Lịch sử Quốc gia."
+      }
+    },
+    {
+      "id": "w6_tg_35",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "校勘",
+      "simp": "校勘",
+      "pinyin": "jiào kān",
+      "meaning": "hiệu khám (đối chiếu nhiều bản cổ thư để sửa lỗi sao chép)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Hiệu khám",
+        "register": "Học thuật",
+        "exampleZh": "漢代學者劉向奉詔校勘群書，為後世留下可靠定本。",
+        "exampleVi": "Học giả thời Hán Lưu Hướng vâng chiếu hiệu khám sách vở, để lại bản chuẩn đáng tin cậy cho đời sau."
+      }
+    },
+    {
+      "id": "w6_tg_36",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "傳抄",
+      "simp": "传抄",
+      "pinyin": "chuán chāo",
+      "meaning": "truyền tay sao chép (cách lưu truyền sách vở trước thời in ấn)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Truyền sao",
+        "register": "Lịch sử / Văn hóa",
+        "exampleZh": "經典著作在民間輾轉傳抄，難免出現個別文字異同。",
+        "exampleVi": "Các tác phẩm kinh điển lưu truyền sao chép trong dân gian khó tránh khỏi vài chỗ sai khác mặt chữ."
+      }
+    },
+    {
+      "id": "w6_tg_37",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "載體",
+      "simp": "载体",
+      "pinyin": "zài tǐ",
+      "meaning": "vật mang, phương tiện chuyên chở (văn tự, tri thức, văn hóa)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tái thể",
+        "register": "Học thuật / Công nghệ",
+        "exampleZh": "從龜甲、青銅到簡牘與紙張，文字載體的革新推動了文明飛躍。",
+        "exampleVi": "Từ mai rùa, đồng thanh tới giản độc và giấy, cuộc cách mạng vật mang văn tự thúc đẩy văn minh nhảy vọt."
+      }
+    },
+    {
+      "id": "w6_tg_38",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "煥然一新",
+      "simp": "焕然一新",
+      "pinyin": "huàn rán yī xīn",
+      "meaning": "đổi mới hoàn toàn, mang diện mạo tươi sáng rực rỡ",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Hoán nhiên nhất tân",
+        "register": "Thành ngữ",
+        "exampleZh": "隸變讓漢字擺脫了古篆束縛，整體面貌煥然一新。",
+        "exampleVi": "Lệ Biến giúp chữ Hán thoát khỏi sự ràng buộc của cổ triện, diện mạo tổng thể đổi mới hoàn toàn."
+      }
+    },
+    {
+      "id": "w6_tg_39",
+      "type": "idiom",
+      "lv": 6,
+      "trad": "去繁就簡",
+      "simp": "去繁就简",
+      "pinyin": "qù fán jiù jiǎn",
+      "meaning": "bỏ rườm rà lấy gọn gàng, tinh giản cho hiệu quả",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Khứ phồn tựu giản",
+        "register": "Thành ngữ / Học thuật",
+        "exampleZh": "漢字演變始終遵循去繁就簡、約定俗成的內在規律。",
+        "exampleVi": "Sự tiến hóa của chữ Hán luôn tuân theo quy luật nội tại: bỏ rườm rà lấy gọn gàng và ước định thành quen."
+      }
+    },
+    {
+      "id": "w6_tg_40",
+      "type": "idiom",
+      "lv": 6,
+      "trad": "汗牛充棟",
+      "simp": "汗牛充栋",
+      "pinyin": "hàn niú chōng dòng",
+      "meaning": "nhiều sách đến mức chở trâu toát mồ hôi, chất đầy tới nóc nhà",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Hãn ngưu sung đống",
+        "register": "Thành ngữ / Văn hóa",
+        "exampleZh": "漢代書院典藏簡牘浩繁，真可謂汗牛充棟。",
+        "exampleVi": "Thư viện nhà Hán lưu trữ giản độc đồ sộ, thực sự có thể gọi là hãn ngưu sung đống."
+      }
+    }
+  ]
+}

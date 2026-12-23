@@ -1,0 +1,807 @@
+{
+  "fileId": "w3_quyenthu",
+  "topic": "w3_quyenthu",
+  "examTag": "HSK3",
+  "items": [
+    {
+      "id": "w3_qt_01",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "後來",
+      "simp": "后来",
+      "pinyin": "hòulái",
+      "zhuyin": "ㄏㄡˋ ㄌㄞˊ",
+      "meaning": "Sau này, về sau",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "以前我不敢說中文，後來越說越流利了。",
+        "simp": "以前我不敢说中文，后来越说越流利了。",
+        "pinyin": "Yǐqián wǒ bù gǎn shuō Zhōngwén, hòulái yuè shuō yuè liúlì le.",
+        "meaning": "Trước đây tôi không dám nói tiếng Trung, sau này càng nói càng lưu loát."
+      }
+    },
+    {
+      "id": "w3_qt_02",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "當時",
+      "simp": "当时",
+      "pinyin": "dāngshí",
+      "zhuyin": "ㄉㄤ ㄕˊ",
+      "meaning": "Lúc ấy, khi đó",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "當時天空忽然亮起來，展開了一幅畫卷。",
+        "simp": "当时天空忽然亮起来，展开了一幅画卷。",
+        "pinyin": "Dāngshí tiānkōng hūrán liàng qǐlái, zhǎnkāi le yì fú huàjuàn.",
+        "meaning": "Lúc ấy bầu trời bỗng sáng rực lên, mở ra một cuộn tranh."
+      }
+    },
+    {
+      "id": "w3_qt_03",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "從前",
+      "simp": "从前",
+      "pinyin": "cóngqián",
+      "zhuyin": "ㄘㄨㄥˊ ㄑㄧㄢˊ",
+      "meaning": "Ngày xưa, trước kia",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "從前這座亭子裡住著一位愛畫畫的老先生。",
+        "simp": "从前这座亭子里住着一位爱画画的老先生。",
+        "pinyin": "Cóngqián zhè zuò tíngzi lǐ zhùzhe yí wèi ài huàhuà de lǎo xiānsheng.",
+        "meaning": "Ngày xưa trong ngôi đình này có một vị lão tiên sinh mê vẽ tranh."
+      }
+    },
+    {
+      "id": "w3_qt_04",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "過去",
+      "simp": "过去",
+      "pinyin": "guòqù",
+      "zhuyin": "ㄍㄨㄛˋ ㄑㄩˋ",
+      "meaning": "Quá khứ; đi qua",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "過去的點點滴滴，都記在這本日記裡了。",
+        "simp": "过去的点点滴滴，都记在这本日记里了。",
+        "pinyin": "Guòqù de diǎndiǎn dīdī, dōu jì zài zhè běn rìjì lǐ le.",
+        "meaning": "Từng khoảnh khắc của quá khứ đều đã được ghi trong cuốn nhật ký này."
+      }
+    },
+    {
+      "id": "w3_qt_05",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "記憶",
+      "simp": "记忆",
+      "pinyin": "jìyì",
+      "zhuyin": "ㄐㄧˋ ㄧˋ",
+      "meaning": "Ký ức, trí nhớ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "褪墨把人們昨天的記憶悄悄擦掉了。",
+        "simp": "褪墨把人们昨天的记忆悄悄擦掉了。",
+        "pinyin": "Tuìmò bǎ rénmen zuótiān de jìyì qiāoqiāo cādiào le.",
+        "meaning": "Phai Mực đã lặng lẽ xóa mất ký ức ngày hôm qua của mọi người."
+      }
+    },
+    {
+      "id": "w3_qt_06",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "回憶",
+      "simp": "回忆",
+      "pinyin": "huíyì",
+      "zhuyin": "ㄏㄨㄟˊ ㄧˋ",
+      "meaning": "Hồi ức; hồi tưởng lại",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這張老照片讓我回憶起很多快樂的事。",
+        "simp": "这张老照片让我回忆起很多快乐的事。",
+        "pinyin": "Zhè zhāng lǎo zhàopiàn ràng wǒ huíyì qǐ hěn duō kuàilè de shì.",
+        "meaning": "Tấm ảnh cũ này khiến tôi nhớ lại rất nhiều chuyện vui."
+      }
+    },
+    {
+      "id": "w3_qt_07",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "經歷",
+      "simp": "经历",
+      "pinyin": "jīnglì",
+      "zhuyin": "ㄐㄧㄥ ㄌㄧˋ",
+      "meaning": "Trải nghiệm, kinh qua",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "去年的旅行是我最寶貴的一次經歷。",
+        "simp": "去年的旅行是我最宝贵的一次经历。",
+        "pinyin": "Qùnián de lǚxíng shì wǒ zuì bǎoguì de yí cì jīnglì.",
+        "meaning": "Chuyến du lịch năm ngoái là một trải nghiệm quý giá nhất của tôi."
+      }
+    },
+    {
+      "id": "w3_qt_08",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "故事",
+      "simp": "故事",
+      "pinyin": "gùshi",
+      "zhuyin": "ㄍㄨˋ ㄕ˙",
+      "meaning": "Câu chuyện",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "你能幫我把這個故事從頭講一遍嗎？",
+        "simp": "你能帮我把这个故事从头讲一遍吗？",
+        "pinyin": "Nǐ néng bāng wǒ bǎ zhège gùshi cóngtóu jiǎng yí biàn ma?",
+        "meaning": "Bạn có thể giúp tôi kể lại câu chuyện này từ đầu một lượt không?"
+      }
+    },
+    {
+      "id": "w3_qt_09",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "過程",
+      "simp": "过程",
+      "pinyin": "guòchéng",
+      "zhuyin": "ㄍㄨㄛˋ ㄔㄥˊ",
+      "meaning": "Quá trình",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "學中文的過程雖然辛苦，但非常有趣。",
+        "simp": "学中文的过程虽然辛苦，但非常有趣。",
+        "pinyin": "Xué Zhōngwén de guòchéng suīrán xīnkǔ, dàn fēicháng yǒuqù.",
+        "meaning": "Quá trình học tiếng Trung tuy vất vả nhưng vô cùng thú vị."
+      }
+    },
+    {
+      "id": "w3_qt_10",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "變化",
+      "simp": "变化",
+      "pinyin": "biànhuà",
+      "zhuyin": "ㄅㄧㄢˋ ㄏㄨㄚˋ",
+      "meaning": "Sự thay đổi, biến hóa",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這幾年家鄉的變化真是太大了！",
+        "simp": "这几年家乡的变化真是太大了！",
+        "pinyin": "Zhè jǐ nián jiāxiāng de biànhuà zhēn shì tài dà le!",
+        "meaning": "Mấy năm nay sự thay đổi của quê hương thật sự quá lớn!"
+      }
+    },
+    {
+      "id": "w3_qt_11",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "成長",
+      "simp": "成长",
+      "pinyin": "chéngzhǎng",
+      "zhuyin": "ㄔㄥˊ ㄓㄤˇ",
+      "meaning": "Trưởng thành",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "每一次挑戰都讓我們慢慢成長起來。",
+        "simp": "每一次挑战都让我们慢慢成长起来。",
+        "pinyin": "Měi yí cì tiǎozhàn dōu ràng wǒmen mànmàn chéngzhǎng qǐlái.",
+        "meaning": "Mỗi một thử thách đều giúp chúng ta dần trưởng thành hơn."
+      }
+    },
+    {
+      "id": "w3_qt_12",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "印象",
+      "simp": "印象",
+      "pinyin": "yìnxiàng",
+      "zhuyin": "ㄧㄣˋ ㄒㄧㄤˋ",
+      "meaning": "Ấn tượng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "雲海群島的燈塔給我留下了深刻的印象。",
+        "simp": "云海群岛的灯塔给我留下了深刻的印象。",
+        "pinyin": "Yúnhǎi qúndǎo de dēngtǎ gěi wǒ liúxià le shēnkè de yìnxiàng.",
+        "meaning": "Những ngọn hải đăng ở Quần Đảo Vân Hải để lại cho tôi ấn tượng sâu sắc."
+      }
+    },
+    {
+      "id": "w3_qt_13",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "習慣",
+      "simp": "习惯",
+      "pinyin": "xíguàn",
+      "zhuyin": "ㄒㄧˊ ㄍㄨㄢˋ",
+      "meaning": "Thói quen; quen với",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我已經習慣每天睡前寫一段中文日記了。",
+        "simp": "我已经习惯每天睡前写一段中文日记了。",
+        "pinyin": "Wǒ yǐjīng xíguàn měitiān shuìqián xiě yí duàn Zhōngwén rìjì le.",
+        "meaning": "Tôi đã quen mỗi tối trước khi ngủ viết một đoạn nhật ký tiếng Trung rồi."
+      }
+    },
+    {
+      "id": "w3_qt_14",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "性格",
+      "simp": "性格",
+      "pinyin": "xìnggé",
+      "zhuyin": "ㄒㄧㄥˋ ㄍㄜˊ",
+      "meaning": "Tính cách",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "徐霞客的性格非常開朗，熱愛探索山河。",
+        "simp": "徐霞客的性格非常开朗，热爱探索山河。",
+        "pinyin": "Xú Xiákè de xìnggé fēicháng kāilǎng, rè'ài tànsuǒ shānhé.",
+        "meaning": "Tính cách Từ Hà Khách vô cùng cởi mở, yêu thích khám phá non sông."
+      }
+    },
+    {
+      "id": "w3_qt_15",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "背景",
+      "simp": "背景",
+      "pinyin": "bèijǐng",
+      "zhuyin": "ㄅㄟˋ ㄐㄧㄥˇ",
+      "meaning": "Bối cảnh, xuất thân",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "了解故事的背景後，我就完全明白原因了。",
+        "simp": "了解故事的背景后，我就完全明白原因了。",
+        "pinyin": "Liǎojiě gùshi de bèijǐng hòu, wǒ jiù wánquán míngbai yuányīn le.",
+        "meaning": "Sau khi hiểu bối cảnh câu chuyện, tôi đã hoàn toàn rõ nguyên nhân."
+      }
+    },
+    {
+      "id": "w3_qt_16",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "家鄉",
+      "simp": "家乡",
+      "pinyin": "jiāxiāng",
+      "zhuyin": "ㄐㄧㄚ ㄒㄧㄤ",
+      "meaning": "Quê hương",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "他離開家鄉很多年，卻一直忘不了那座小橋。",
+        "simp": "他离开家乡很多年，却一直忘不了那座小桥。",
+        "pinyin": "Tā líkāi jiāxiāng hěn duō nián, què yìzhí wàngbuliǎo nà zuò xiǎoqiáo.",
+        "meaning": "Ông rời quê hương nhiều năm nhưng mãi chẳng quên được cây cầu nhỏ ấy."
+      }
+    },
+    {
+      "id": "w3_qt_17",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "童年",
+      "simp": "童年",
+      "pinyin": "tóngnián",
+      "zhuyin": "ㄊㄨㄥˊ ㄋㄧㄢˊ",
+      "meaning": "Tuổi thơ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "童年時我常在山坡上放紙鳶。",
+        "simp": "童年时我常在山坡上放纸鸢。",
+        "pinyin": "Tóngnián shí wǒ cháng zài shānpō shàng fàng zhǐyuān.",
+        "meaning": "Thời thơ ấu tôi thường thả diều giấy trên sườn đồi."
+      }
+    },
+    {
+      "id": "w3_qt_18",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "記得",
+      "simp": "记得",
+      "pinyin": "jìde",
+      "zhuyin": "ㄐㄧˋ ㄉㄜ˙",
+      "meaning": "Nhớ, còn nhớ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "你還記得我們第一次見面是在哪裡嗎？",
+        "simp": "你还记得我们第一次见面是在哪里吗？",
+        "pinyin": "Nǐ hái jìde wǒmen dì yī cì jiànmiàn shì zài nǎlǐ ma?",
+        "meaning": "Bạn còn nhớ lần đầu chúng ta gặp nhau là ở đâu không?"
+      }
+    },
+    {
+      "id": "w3_qt_19",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "忘記",
+      "simp": "忘记",
+      "pinyin": "wàngjì",
+      "zhuyin": "ㄨㄤˋ ㄐㄧˋ",
+      "meaning": "Quên mất",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "別忘記把今天的見聞記進旅行日記裡。",
+        "simp": "别忘记把今天的见闻记进旅行日记里。",
+        "pinyin": "Bié wàngjì bǎ jīntiān de jiànwén jìjìn lǚxíng rìjì lǐ.",
+        "meaning": "Đừng quên ghi lại những điều tai nghe mắt thấy hôm nay vào nhật ký hành trình."
+      }
+    },
+    {
+      "id": "w3_qt_20",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "忽然",
+      "simp": "忽然",
+      "pinyin": "hūrán",
+      "zhuyin": "ㄏㄨ ㄖㄢˊ",
+      "meaning": "Bỗng nhiên, chợt",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "山間的雲霧忽然散開，露出了卷首亭。",
+        "simp": "山间的云雾忽然散开，露出了卷首亭。",
+        "pinyin": "Shānjiān de yúnwù hūrán sànkāi, lùchū le Juànshǒutíng.",
+        "meaning": "Mây mù giữa núi bỗng tan ra, để lộ Quyển Thủ Đình."
+      }
+    },
+    {
+      "id": "w3_qt_21",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "漸漸",
+      "simp": "渐渐",
+      "pinyin": "jiànjiàn",
+      "zhuyin": "ㄐㄧㄢˋ ㄐㄧㄢˋ",
+      "meaning": "Dần dần",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "學完這些詞以後，畫卷的色彩漸漸回來了。",
+        "simp": "学完这些词以后，画卷的色彩渐渐回来了。",
+        "pinyin": "Xuéwán zhèxiē cí yǐhòu, huàjuàn de sècǎi jiànjiàn huílái le.",
+        "meaning": "Sau khi học xong các từ này, màu sắc cuộn tranh dần dần quay trở lại."
+      }
+    },
+    {
+      "id": "w3_qt_22",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "不久",
+      "simp": "不久",
+      "pinyin": "bùjiǔ",
+      "zhuyin": "ㄅㄨˋ ㄐㄧㄡˇ",
+      "meaning": "Không lâu sau",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "離開雲海群島不久，我們就到了山河畫卷。",
+        "simp": "离开云海群岛不久，我们就到了山河画卷。",
+        "pinyin": "Líkāi Yúnhǎi qúndǎo bùjiǔ, wǒmen jiù dào le Shānhé Huàjuàn.",
+        "meaning": "Rời Quần Đảo Vân Hải không lâu, chúng tôi đã tới Sơn Hà Họa Quyển."
+      }
+    },
+    {
+      "id": "w3_qt_23",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "當初",
+      "simp": "当初",
+      "pinyin": "dāngchū",
+      "zhuyin": "ㄉㄤ ㄔㄨ",
+      "meaning": "Ban đầu, thuở ấy",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我還記得當初剛學第一個漢字的心情。",
+        "simp": "我还记得当初刚学第一个汉字的心情。",
+        "pinyin": "Wǒ hái jìde dāngchū gāng xué dì yī gè Hànzì de xīnqíng.",
+        "meaning": "Tôi vẫn nhớ tâm trạng thuở ban đầu mới học chữ Hán đầu tiên."
+      }
+    },
+    {
+      "id": "w3_qt_24",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "自從",
+      "simp": "自从",
+      "pinyin": "zìcóng",
+      "zhuyin": "ㄗˋ ㄘㄨㄥˊ",
+      "meaning": "Kể từ khi",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "自從開始寫中文日記，我的表達進步很快。",
+        "simp": "自从开始写中文日记，我的表达进步很快。",
+        "pinyin": "Zìcóng kāishǐ xiě Zhōngwén rìjì, wǒ de biǎodá jìnbù hěn kuài.",
+        "meaning": "Kể từ khi bắt đầu viết nhật ký tiếng Trung, khả năng diễn đạt của tôi tiến bộ rất nhanh."
+      }
+    },
+    {
+      "id": "w3_qt_25",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "經過",
+      "simp": "经过",
+      "pinyin": "jīngguò",
+      "zhuyin": "ㄐㄧㄥ ㄍㄨㄛˋ",
+      "meaning": "Đi qua; trải qua; diễn biến",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "請把事情的經過仔細告訴畫師吧。",
+        "simp": "请把事情的经过仔细告诉画师吧。",
+        "pinyin": "Qǐng bǎ shìqing de jīngguò zǐxì gàosu huàshī ba.",
+        "meaning": "Xin hãy kể tỉ mỉ diễn biến sự việc cho Họa Sư nghe nhé."
+      }
+    },
+    {
+      "id": "w3_qt_26",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "發生",
+      "simp": "发生",
+      "pinyin": "fāshēng",
+      "zhuyin": "ㄈㄚ ㄕㄥ",
+      "meaning": "Xảy ra, phát sinh",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這裡昨天到底發生了什麼奇怪的事？",
+        "simp": "这里昨天到底发生了什么奇怪的事？",
+        "pinyin": "Zhèlǐ zuótiān dàodǐ fāshēng le shénme qíguài de shì?",
+        "meaning": "Rốt cuộc hôm qua ở đây đã xảy ra chuyện kỳ lạ gì vậy?"
+      }
+    },
+    {
+      "id": "w3_qt_27",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "遇到",
+      "simp": "遇到",
+      "pinyin": "yùdào",
+      "zhuyin": "ㄩˋ ㄉㄠˋ",
+      "meaning": "Gặp phải, tình cờ gặp",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們在卷首亭遇到了一位熱心的旅行家。",
+        "simp": "我们在卷首亭遇到了一位热心的旅行家。",
+        "pinyin": "Wǒmen zài Juànshǒutíng yùdào le yí wèi rèxīn de lǚxíngjiā.",
+        "meaning": "Chúng tôi gặp một vị du hành gia nhiệt tình tại Quyển Thủ Đình."
+      }
+    },
+    {
+      "id": "w3_qt_28",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "難忘",
+      "simp": "难忘",
+      "pinyin": "nánwàng",
+      "zhuyin": "ㄋㄢˊ ㄨㄤˋ",
+      "meaning": "Khó quên",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "那場在古亭看日出的清晨真是令人難忘。",
+        "simp": "那场在古亭看日出的清晨真是令人难忘。",
+        "pinyin": "Nà chǎng zài gǔtíng kàn rìchū de qīngchén zhēn shì lìng rén nánwàng.",
+        "meaning": "Buổi sớm ngắm bình minh ở cổ đình hôm ấy thật khó quên."
+      }
+    },
+    {
+      "id": "w3_qt_29",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "熟悉",
+      "simp": "熟悉",
+      "pinyin": "shúxī",
+      "zhuyin": "ㄕㄨˊ ㄒㄧ",
+      "meaning": "Quen thuộc",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這幅山河畫卷的筆法看起來非常熟悉。",
+        "simp": "这幅山河画卷的笔法看起来非常熟悉。",
+        "pinyin": "Zhè fú Shānhé Huàjuàn de bǐfǎ kàn qǐlái fēicháng shúxī.",
+        "meaning": "Nét vẽ của bức Sơn Hà Họa Quyển này trông vô cùng quen thuộc."
+      }
+    },
+    {
+      "id": "w3_qt_30",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "陌生",
+      "simp": "陌生",
+      "pinyin": "mòshēng",
+      "zhuyin": "ㄇㄛˋ ㄕㄥ",
+      "meaning": "Xa lạ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "雖然剛到陌生的地方，但有靈獸陪著就不怕。",
+        "simp": "虽然刚到陌生的地方，但有灵兽陪着就不怕。",
+        "pinyin": "Suīrán gāng dào mòshēng de dìfang, dàn yǒu língshòu péizhe jiù bú pà.",
+        "meaning": "Tuy mới tới nơi xa lạ nhưng có Linh Thú đi cùng nên chẳng sợ gì."
+      }
+    },
+    {
+      "id": "w3_qt_31",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "日記",
+      "simp": "日记",
+      "pinyin": "rìjì",
+      "zhuyin": "ㄖˋ ㄐㄧˋ",
+      "meaning": "Nhật ký",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "徐霞客每天都會寫遊記和旅行日記。",
+        "simp": "徐霞客每天都会写游记和旅行日记。",
+        "pinyin": "Xú Xiákè měitiān dōu huì xiě yóujì hé lǚxíng rìjì.",
+        "meaning": "Từ Hà Khách mỗi ngày đều viết du ký và nhật ký hành trình."
+      }
+    },
+    {
+      "id": "w3_qt_32",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "記錄",
+      "simp": "记录",
+      "pinyin": "jìlù",
+      "zhuyin": "ㄐㄧˋ ㄌㄨˋ",
+      "meaning": "Ghi chép, lưu lại",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們用文字記錄下這段神奇的旅程。",
+        "simp": "我们用文字记录下这段神奇的旅程。",
+        "pinyin": "Wǒmen yòng wénzì jìlù xià zhè duàn shénqí de lǚchéng.",
+        "meaning": "Chúng ta dùng con chữ ghi lại hành trình kỳ diệu này."
+      }
+    },
+    {
+      "id": "w3_qt_33",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "描述",
+      "simp": "描述",
+      "pinyin": "miáoshù",
+      "zhuyin": "ㄇㄧㄠˊ ㄕㄨˋ",
+      "meaning": "Miêu tả",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "畫師試著描述他夢見的那座水鄉。",
+        "simp": "画师试着描述他梦见的那座水乡。",
+        "pinyin": "Huàshī shìzhe miáoshù tā mèngjiàn de nà zuò shuǐxiāng.",
+        "meaning": "Họa Sư cố gắng miêu tả vùng sông nước ông thấy trong mơ."
+      }
+    },
+    {
+      "id": "w3_qt_34",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "順序",
+      "simp": "顺序",
+      "pinyin": "shùnxù",
+      "zhuyin": "ㄕㄨㄣˋ ㄒㄩˋ",
+      "meaning": "Thứ tự, trình tự",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "請按照時間的順序把四句話排好。",
+        "simp": "请按照时间的顺序把四句话排好。",
+        "pinyin": "Qǐng ànzhào shíjiān de shùnxù bǎ sì jù huà páihǎo.",
+        "meaning": "Hãy sắp xếp bốn câu theo đúng trình tự thời gian."
+      }
+    },
+    {
+      "id": "w3_qt_35",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "開頭",
+      "simp": "开头",
+      "pinyin": "kāitóu",
+      "zhuyin": "ㄎㄞ ㄊㄡˊ",
+      "meaning": "Phần mở đầu, khúc dạo đầu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "卷首亭正是整幅山河畫卷的開頭。",
+        "simp": "卷首亭正是整幅山河画卷的开头。",
+        "pinyin": "Juànshǒutíng zhèng shì zhěng fú Shānhé Huàjuàn de kāitóu.",
+        "meaning": "Quyển Thủ Đình chính là phần mở đầu của cả cuộn Sơn Hà Họa Quyển."
+      }
+    },
+    {
+      "id": "w3_qt_36",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "結尾",
+      "simp": "结尾",
+      "pinyin": "jiéwěi",
+      "zhuyin": "ㄐㄧㄝˊ ㄨㄟˇ",
+      "meaning": "Phần kết thúc, đoạn kết",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這個故事的結尾被褪墨弄丟了。",
+        "simp": "这个故事的结尾被褪墨弄丢了。",
+        "pinyin": "Zhège gùshi de jiéwěi bèi Tuìmò nòngdiū le.",
+        "meaning": "Đoạn kết của câu chuyện này đã bị Phai Mực làm mất rồi."
+      }
+    },
+    {
+      "id": "w3_qt_37",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "片段",
+      "simp": "片段",
+      "pinyin": "piànduàn",
+      "zhuyin": "ㄆㄧㄢˋ ㄉㄨㄢˋ",
+      "meaning": "Đoạn trích, mảnh ký ức",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "他只記得幾個模糊的童年片段。",
+        "simp": "他只记得几个模糊的童年片段。",
+        "pinyin": "Tā zhǐ jìde jǐ gè móhu de tóngnián piànduàn.",
+        "meaning": "Ông chỉ nhớ được vài mảnh ký ức tuổi thơ mờ nhạt."
+      }
+    },
+    {
+      "id": "w3_qt_38",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "線索",
+      "simp": "线索",
+      "pinyin": "xiànsuǒ",
+      "zhuyin": "ㄒㄧㄢˋ ㄙㄨㄛˇ",
+      "meaning": "Manh mối",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "每修補一段畫卷，就能找到新的線索。",
+        "simp": "每修补一段画卷，就能找到新的线索。",
+        "pinyin": "Měi xiūbǔ yí duàn huàjuàn, jiù néng zhǎodào xīn de xiànsuǒ.",
+        "meaning": "Mỗi lần tu sửa một đoạn tranh, ta lại tìm thấy manh mối mới."
+      }
+    },
+    {
+      "id": "w3_qt_39",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "畫卷",
+      "simp": "画卷",
+      "pinyin": "huàjuàn",
+      "zhuyin": "ㄏㄨㄚˋ ㄐㄩㄢˋ",
+      "meaning": "Cuộn tranh",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這幅畫卷從右往左慢慢展開。",
+        "simp": "这幅画卷从右往左慢慢展开。",
+        "pinyin": "Zhè fú huàjuàn cóng yòu wǎng zuǒ mànmàn zhǎnkāi.",
+        "meaning": "Cuộn tranh này từ từ mở ra từ phải sang trái."
+      }
+    },
+    {
+      "id": "w3_qt_40",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "恢復",
+      "simp": "恢复",
+      "pinyin": "huīfù",
+      "zhuyin": "ㄏㄨㄟ ㄈㄨˋ",
+      "meaning": "Khôi phục, hồi phục",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "只要找回遺失的故事，畫卷就能恢復原來的色彩。",
+        "simp": "只要找回遗失的故事，画卷就能恢复原来的色彩。",
+        "pinyin": "Zhǐyào zhǎohuí yíshī de gùshi, huàjuàn jiù néng huīfù yuánlái de sècǎi.",
+        "meaning": "Chỉ cần tìm lại câu chuyện bị mất, cuộn tranh sẽ khôi phục sắc màu nguyên bản."
+      }
+    }
+  ]
+}

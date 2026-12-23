@@ -1,0 +1,84 @@
+{
+  "cosmetics": [
+    {
+      "id": "w6_title_dokhau",
+      "name": "Khảo Cổ Thời Quang",
+      "slot": "title",
+      "cssClass": "title-gold",
+      "description": "Danh hiệu mở màn Thế Giới VI dành cho người nắm vững 5 thể chữ Hán và phân biệt từ gần nghĩa HSK 6.",
+      "badge": "⏳ Khảo Cổ Thời Quang"
+    },
+    {
+      "id": "w6_aura_truy_nguyen",
+      "name": "Hào Quang Truy Nguyên Giáp Cốt",
+      "slot": "aura",
+      "cssClass": "aura-thanh-van",
+      "description": "Ánh sáng cổ tự Giáp Cốt – Kim Văn tỏa quanh linh thú, tôn vinh người thắp sáng Hải Đăng #1 Thời Quang Độ Khẩu.",
+      "badge": "🐢 Truy Nguyên Giáp Cốt"
+    },
+    {
+      "id": "w6_title_giapcot",
+      "name": "Học Giả Ân Khư",
+      "slot": "title",
+      "cssClass": "title-gold",
+      "description": "Danh hiệu trao cho nhà khảo cổ khai quật và nắm vững từ vựng Giáp Cốt Ân Khư HSK 6.",
+      "badge": "🐢 Học Giả Ân Khư"
+    },
+    {
+      "id": "w6_aura_giapcot",
+      "name": "Hào Quang Vết Nứt Mai Rùa",
+      "slot": "aura",
+      "cssClass": "aura-thanh-van",
+      "description": "Ánh sáng chữ Giáp Cốt vàng đồng bao quanh Linh Thú Văn Tự sau khi thắp sáng Hải Đăng #2.",
+      "badge": "✨ Mai Rùa Giáp Cốt"
+    },
+    {
+      "id": "w6_title_chungdinh",
+      "name": "Nhạc Sư Chung Đỉnh",
+      "slot": "title",
+      "cssClass": "title-gold",
+      "description": "Danh hiệu trao cho học giả tinh thông Kim Văn và lễ nhạc nhà Chu tại Chung Đỉnh Chu Miếu.",
+      "badge": "🔔 Nhạc Sư Chung Đỉnh"
+    },
+    {
+      "id": "w6_aura_chungdinh",
+      "name": "Hào Quang Kim Văn Thanh Đồng",
+      "slot": "aura",
+      "cssClass": "aura-thanh-van",
+      "description": "Ánh sáng xanh ngọc – vàng đồng của Mao Công Đỉnh bao quanh Linh Thú sau khi thắp sáng Hải Đăng #3.",
+      "badge": "🏺 Kim Văn Thanh Đồng"
+    },
+    {
+      "id": "w6_title_tantrien",
+      "name": "Danh Hiệu: Triện Văn Quốc Sư",
+      "slot": "title",
+      "cssClass": "title-gold",
+      "description": "Danh hiệu cao quý dành cho học giả thông thạo chuẩn mực Tiểu Triện và chính sách Thư Đồng Văn trên Tần Triện Đài.",
+      "badge": "🏛️ Triện Văn Quốc Sư"
+    },
+    {
+      "id": "w6_aura_tantrien",
+      "name": "Hào Quang Ngọc Tỷ Tiểu Triện",
+      "slot": "aura",
+      "cssClass": "aura-thanh-van",
+      "description": "Ánh sáng ngọc bích và triện son Chu Văn tỏa quanh Linh Thú sau khi vượt qua Hải Đăng #4 & 🏆 Boss 1 Đoán Quẻ Giáp Cốt.",
+      "badge": "🐉 Ngọc Tỷ Tiểu Triện"
+    },
+    {
+      "id": "w6_title_trucgian",
+      "name": "Danh Hiệu: Hán Lệ Hiệu Khám Sư",
+      "slot": "title",
+      "cssClass": "title-gold",
+      "description": "Danh hiệu dành cho học giả nắm vững bước ngoặt Lệ Biến và nghệ thuật Hán Lệ trên thẻ tre giản độc.",
+      "badge": "📜 Hán Lệ Hiệu Khám Sư"
+    },
+    {
+      "id": "w6_aura_trucgian",
+      "name": "Hào Quang Trúc Giản Ba Trạch",
+      "slot": "aura",
+      "cssClass": "aura-thanh-van",
+      "description": "Ánh sáng vàng tre và nét bút đầu tằm đuôi én tỏa quanh Linh Thú sau khi thắp sáng Hải Đăng #5.",
+      "badge": "🎋 Trúc Giản Ba Trạch"
+    }
+  ]
+}

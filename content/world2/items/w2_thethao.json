@@ -1,0 +1,694 @@
+{
+  "fileId": "w2_thethao",
+  "topic": "w2_thethao",
+  "items": [
+    {
+      "id": "w2_st_01",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "跑步",
+      "simp": "跑步",
+      "pinyin": "pǎobù",
+      "zhuyin": "ㄆㄠˇ ㄅㄨˋ",
+      "meaning": "Chạy bộ",
+      "example": {
+        "trad": "我每天早上都會去公園跑步半小時。",
+        "simp": "我每天早上都会去公园跑步半小时。",
+        "pinyin": "Wǒ měitiān zǎoshang dōu huì qù gōngyuán pǎobù bàn xiǎoshí.",
+        "meaning": "Mỗi sáng mình đều ra công viên chạy bộ nửa tiếng."
+      }
+    },
+    {
+      "id": "w2_st_02",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "籃球",
+      "simp": "篮球",
+      "pinyin": "lánqiú",
+      "zhuyin": "ㄌㄢˊ ㄑㄧㄡˊ",
+      "meaning": "Bóng rổ",
+      "example": {
+        "trad": "他非常喜歡打籃球，週末常跟朋友去球場。",
+        "simp": "他非常喜欢打篮球，周末常跟朋友去球场。",
+        "pinyin": "Tā fēicháng xǐhuan dǎ lánqiú, zhōumò cháng gēn péngyou qù qiúchǎng.",
+        "meaning": "Cậu ấy rất thích chơi bóng rổ, cuối tuần hay ra sân cùng bạn."
+      }
+    },
+    {
+      "id": "w2_st_03",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "足球",
+      "simp": "足球",
+      "pinyin": "zúqiú",
+      "zhuyin": "ㄗㄨˊ ㄑㄧㄡˊ",
+      "meaning": "Bóng đá",
+      "example": {
+        "trad": "這場足球比賽太精彩了，大家都在歡呼！",
+        "simp": "这场足球比赛太精彩了，大家都在欢呼！",
+        "pinyin": "Zhè chǎng zúqiú bǐsài tài jīngcǎi le, dàjiā dōu zài huānhū!",
+        "meaning": "Trận bóng đá này quá kịch tính, mọi người đều reo hò!"
+      }
+    },
+    {
+      "id": "w2_st_04",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "羽毛球",
+      "simp": "羽毛球",
+      "pinyin": "yǔmáoqiú",
+      "zhuyin": "ㄩˇ ㄇㄠˊ ㄑㄧㄡˊ",
+      "meaning": "Cầu lông",
+      "example": {
+        "trad": "台灣的羽毛球選手在國際賽表現非常厲害。",
+        "simp": "台湾的羽毛球选手在国际赛表现非常厉害。",
+        "pinyin": "Táiwān de yǔmáoqiú xuǎnshǒu zài guójìsài biǎoxiàn fēicháng lìhai.",
+        "meaning": "Vận động viên cầu lông Đài Loan thi đấu giải quốc tế cực kỳ xuất sắc."
+      }
+    },
+    {
+      "id": "w2_st_05",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "棒球",
+      "simp": "棒球",
+      "pinyin": "bàngqiú",
+      "zhuyin": "ㄅㄤˋ ㄑㄧㄡˊ",
+      "meaning": "Bóng chày",
+      "example": {
+        "trad": "棒球是台灣最受歡迎的國民運動之一。",
+        "simp": "棒球是台湾最受欢迎的国民运动之一。",
+        "pinyin": "Bàngqiú shì Táiwān zuì shòu huānyíng de guómín yùndòng zhī yī.",
+        "meaning": "Bóng chày là một trong những môn thể thao quốc dân được yêu thích nhất Đài Loan."
+      }
+    },
+    {
+      "id": "w2_st_06",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "乒乓球",
+      "simp": "乒乓球",
+      "pinyin": "pīngpāngqiú",
+      "zhuyin": "ㄆㄧㄥ ㄆㄤ ㄑㄧㄡˊ",
+      "meaning": "Bóng bàn",
+      "example": {
+        "trad": "他乒乓球打得很快，我差點接不到。",
+        "simp": "他乒乓球打得很快，我差点接不到。",
+        "pinyin": "Tā pīngpāngqiú dǎ de hěn kuài, wǒ chàdiǎn jiē bú dào.",
+        "meaning": "Cậu ấy đánh bóng bàn rất nhanh, mình suýt đỡ không kịp."
+      }
+    },
+    {
+      "id": "w2_st_07",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "比賽",
+      "simp": "比赛",
+      "pinyin": "bǐsài",
+      "zhuyin": "ㄅㄧˇ ㄙㄞˋ",
+      "meaning": "Cuộc thi, trận đấu",
+      "example": {
+        "trad": "下星期我們學校有一場籃球比賽。",
+        "simp": "下星期我们学校有一场篮球比赛。",
+        "pinyin": "Xià xīngqī wǒmen xuéxiào yǒu yì chǎng lánqiú bǐsài.",
+        "meaning": "Tuần sau trường tụi mình có một trận đấu bóng rổ."
+      }
+    },
+    {
+      "id": "w2_st_08",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "教練",
+      "simp": "教练",
+      "pinyin": "jiàoliàn",
+      "zhuyin": "ㄐㄧㄠˋ ㄌㄧㄢˋ",
+      "meaning": "Huấn luyện viên",
+      "example": {
+        "trad": "教練說比賽前一定要先做好熱身。",
+        "simp": "教练说比赛前一定要先做好热身。",
+        "pinyin": "Jiàoliàn shuō bǐsài qián yídìng yào xiān zuòhǎo rèshēn.",
+        "meaning": "Huấn luyện viên nói trước khi thi đấu nhất định phải khởi động kỹ."
+      }
+    },
+    {
+      "id": "w2_st_09",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "健身房",
+      "simp": "健身房",
+      "pinyin": "jiànshēnfáng",
+      "zhuyin": "ㄐㄧㄢˋ ㄕㄣ ㄈㄤˊ",
+      "meaning": "Phòng tập gym",
+      "example": {
+        "trad": "下班後我常去健身房鍛鍊身體。",
+        "simp": "下班后我常去健身房锻炼身体。",
+        "pinyin": "Xiàbān hòu wǒ cháng qù jiànshēnfáng duànliàn shēntǐ.",
+        "meaning": "Sau giờ làm mình hay tới phòng gym tập luyện."
+      }
+    },
+    {
+      "id": "w2_st_10",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "爬山",
+      "simp": "爬山",
+      "pinyin": "páshān",
+      "zhuyin": "ㄆㄚˊ ㄕㄢ",
+      "meaning": "Leo núi",
+      "example": {
+        "trad": "台北的象山非常適合週末去爬山看夜景。",
+        "simp": "台北的象山非常适合周末去爬山看夜景。",
+        "pinyin": "Táiběi de Xiàngshān fēicháng shìhé zhōumò qù páshān kàn yèjǐng.",
+        "meaning": "Núi Voi ở Đài Bắc cực hợp để cuối tuần leo núi ngắm cảnh đêm."
+      }
+    },
+    {
+      "id": "w2_st_11",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "散步",
+      "simp": "散步",
+      "pinyin": "sànbù",
+      "zhuyin": "ㄙㄢˋ ㄅㄨˋ",
+      "meaning": "Đi dạo, tản bộ",
+      "example": {
+        "trad": "吃完晚飯去河邊散步，感覺非常放鬆。",
+        "simp": "吃完晚饭去河边散步，感觉非常放松。",
+        "pinyin": "Chī wán wǎnfàn qù hébiān sànbù, gǎnjué fēicháng fàngsōng.",
+        "meaning": "Ăn tối xong ra bờ sông đi dạo, cảm giác rất thư giãn."
+      }
+    },
+    {
+      "id": "w2_st_12",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "畫畫",
+      "simp": "画画",
+      "pinyin": "huàhuà",
+      "zhuyin": "ㄏㄨㄚˋ ㄏㄨㄚˋ",
+      "meaning": "Vẽ tranh",
+      "example": {
+        "trad": "妹妹很有天分，她畫畫畫得特別好看。",
+        "simp": "妹妹很有天分，她画画画得特别好看。",
+        "pinyin": "Mèimei hěn yǒu tiānfèn, tā huàhuà huà de tèbié hǎokàn.",
+        "meaning": "Em gái rất có năng khiếu, bé vẽ tranh đẹp cực kỳ."
+      }
+    },
+    {
+      "id": "w2_st_13",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "拍照",
+      "simp": "拍照",
+      "pinyin": "pāizhào",
+      "zhuyin": "ㄆㄞ ㄓㄠˋ",
+      "meaning": "Chụp ảnh",
+      "example": {
+        "trad": "這裡的風景這麼美，我們一起拍照吧！",
+        "simp": "这里的风景这么美，我们一起拍照吧！",
+        "pinyin": "Zhèlǐ de fēngjǐng zhème měi, wǒmen yìqǐ pāizhào ba!",
+        "meaning": "Phong cảnh ở đây đẹp thế này, tụi mình chụp ảnh chung đi!"
+      }
+    },
+    {
+      "id": "w2_st_14",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "音樂",
+      "simp": "音乐",
+      "pinyin": "yīnyuè",
+      "zhuyin": "ㄧㄣ ㄩㄝˋ",
+      "meaning": "Âm nhạc",
+      "example": {
+        "trad": "我喜歡一邊跑步一邊聽音樂。",
+        "simp": "我喜欢一边跑步一边听音乐。",
+        "pinyin": "Wǒ xǐhuan yìbiān pǎobù yìbiān tīng yīnyuè.",
+        "meaning": "Mình thích vừa chạy bộ vừa nghe nhạc."
+      }
+    },
+    {
+      "id": "w2_st_15",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "興趣",
+      "simp": "兴趣",
+      "pinyin": "xìngqù",
+      "zhuyin": "ㄒㄧㄥˋ ㄑㄩˋ",
+      "meaning": "Hứng thú, sở thích",
+      "example": {
+        "trad": "我對學中文和台灣文化都很有興趣。",
+        "simp": "我对学中文和台湾文化都很有兴趣。",
+        "pinyin": "Wǒ duì xué Zhōngwén hé Táiwān wénhuà dōu hěn yǒu xìngqù.",
+        "meaning": "Mình đều rất có hứng thú với học tiếng Trung và văn hóa Đài Loan."
+      }
+    },
+    {
+      "id": "w2_st_16",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "愛好",
+      "simp": "爱好",
+      "pinyin": "àihào",
+      "zhuyin": "ㄞˋ ㄏㄠˋ",
+      "meaning": "Sở thích, thú vui",
+      "example": {
+        "trad": "你的課餘愛好是什麼？喜歡爬山還是拍照？",
+        "simp": "你的课余爱好是什么？喜欢爬山还是拍照？",
+        "pinyin": "Nǐ de kèyú àihào shì shénme? Xǐhuan páshān háishì pāizhào?",
+        "meaning": "Sở thích lúc rảnh của bạn là gì? Thích leo núi hay chụp ảnh?"
+      }
+    },
+    {
+      "id": "w2_st_17",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "練習",
+      "simp": "练习",
+      "pinyin": "liànxí",
+      "zhuyin": "ㄌㄧㄢˋ ㄒㄧˊ",
+      "meaning": "Luyện tập, thực hành",
+      "example": {
+        "trad": "每天練習說中文，你的口說一定會更流利。",
+        "simp": "每天练习说中文，你的口说一定会更流利。",
+        "pinyin": "Měitiān liànxí shuō Zhōngwén, nǐ de kǒushuō yídìng huì gèng liúlì.",
+        "meaning": "Mỗi ngày luyện nói tiếng Trung, kỹ năng nói của bạn chắc chắn sẽ trôi chảy hơn."
+      }
+    },
+    {
+      "id": "w2_st_18",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "加油",
+      "simp": "加油",
+      "pinyin": "jiāyóu",
+      "zhuyin": "ㄐㄧㄚ ㄧㄡˊ",
+      "meaning": "Cố lên!",
+      "example": {
+        "trad": "快到終點了，大家加油，不要放棄！",
+        "simp": "快到终点了，大家加油，不要放弃！",
+        "pinyin": "Kuài dào zhōngdiǎn le, dàjiā jiāyóu, búyào fàngqì!",
+        "meaning": "Sắp tới đích rồi, mọi người cố lên, đừng bỏ cuộc!"
+      }
+    },
+    {
+      "id": "w2_st_19",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "贏",
+      "simp": "赢",
+      "pinyin": "yíng",
+      "zhuyin": "ㄧㄥˊ",
+      "meaning": "Thắng, chiến thắng",
+      "example": {
+        "trad": "經過激烈比賽，我們隊終於贏了！",
+        "simp": "经过激烈比赛，我们队终于赢了！",
+        "pinyin": "Jīngguò jīliè bǐsài, wǒmen duì zhōngyú yíng le!",
+        "meaning": "Sau trận đấu gay cấn, đội tụi mình cuối cùng đã thắng!"
+      }
+    },
+    {
+      "id": "w2_st_20",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "冠軍",
+      "simp": "冠军",
+      "pinyin": "guànjūn",
+      "zhuyin": "ㄍㄨㄢˋ ㄐㄩㄣ",
+      "meaning": "Quán quân, vô địch",
+      "example": {
+        "trad": "他努力練習了一整年，今年順利拿到冠軍。",
+        "simp": "他努力练习了一整年，今年顺利拿到冠军。",
+        "pinyin": "Tā nǔlì liànxí le yì zhěng nián, jīnnián shùnlì nádào guànjūn.",
+        "meaning": "Cậu ấy chăm chỉ luyện tập cả năm, năm nay đã thuận lợi giành ngôi vô địch."
+      }
+    },
+    {
+      "id": "w2_st_21",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "堅持",
+      "simp": "坚持",
+      "pinyin": "jiānchí",
+      "zhuyin": "ㄐㄧㄢ ㄔˊ",
+      "meaning": "Kiên trì",
+      "example": {
+        "trad": "學語言和運動一樣，最重要的是每天堅持。",
+        "simp": "学语言和运动一样，最重要的是每天坚持。",
+        "pinyin": "Xué yǔyán hé yùndòng yíyàng, zuì zhòngyào de shì měitiān jiānchí.",
+        "meaning": "Học ngôn ngữ cũng giống tập thể thao, quan trọng nhất là kiên trì mỗi ngày."
+      }
+    },
+    {
+      "id": "w2_st_22",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "厲害",
+      "simp": "厉害",
+      "pinyin": "lìhai",
+      "zhuyin": "ㄌㄧˋ ˙ㄏㄞ",
+      "meaning": "Lợi hại, giỏi quá",
+      "example": {
+        "trad": "你才學三個月中文就說得這麼好，太厲害了！",
+        "simp": "你才学三个月中文就说得这么好，太厉害了！",
+        "pinyin": "Nǐ cái xué sān ge yuè Zhōngwén jiù shuō de zhème hǎo, tài lìhai le!",
+        "meaning": "Bạn mới học tiếng Trung ba tháng mà nói tốt thế này, quá lợi hại!"
+      }
+    },
+    {
+      "id": "w2_st_23",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "打籃球",
+      "simp": "打篮球",
+      "pinyin": "dǎ lánqiú",
+      "zhuyin": "ㄉㄚˇ ㄌㄢˊ ㄑㄧㄡˊ",
+      "meaning": "Chơi bóng rổ",
+      "example": {
+        "trad": "放學後，他們正在操場打籃球呢。",
+        "simp": "放学后，他们正在操场打篮球呢。",
+        "pinyin": "Fàngxué hòu, tāmen zhèngzài cāochǎng dǎ lánqiú ne.",
+        "meaning": "Sau giờ tan học, họ đang chơi bóng rổ ngoài sân tập."
+      }
+    },
+    {
+      "id": "w2_st_24",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "打羽毛球",
+      "simp": "打羽毛球",
+      "pinyin": "dǎ yǔmáoqiú",
+      "zhuyin": "ㄉㄚˇ ㄩˇ ㄇㄠˊ ㄑㄧㄡˊ",
+      "meaning": "Đánh cầu lông",
+      "example": {
+        "trad": "這週六下午要不要一起去體育館打羽毛球？",
+        "simp": "这周六下午要不要一起去体育馆打羽毛球？",
+        "pinyin": "Zhè zhōuliù xiàwǔ yào bú yào yìqǐ qù tǐyùguǎn dǎ yǔmáoqiú?",
+        "meaning": "Chiều thứ Bảy này có muốn đi nhà thi đấu đánh cầu lông cùng không?"
+      }
+    },
+    {
+      "id": "w2_st_25",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "鍛鍊身體",
+      "simp": "锻炼身体",
+      "pinyin": "duànliàn shēntǐ",
+      "zhuyin": "ㄉㄨㄢˋ ㄌㄧㄢˋ ㄕㄣ ㄊㄧˇ",
+      "meaning": "Rèn luyện sức khỏe",
+      "example": {
+        "trad": "多運動鍛鍊身體，比較不容易感冒。",
+        "simp": "多运动锻炼身体，比较不容易感冒。",
+        "pinyin": "Duō yùndòng duànliàn shēntǐ, bǐjiào bù róngyì gǎnmào.",
+        "meaning": "Chăm vận động rèn luyện sức khỏe sẽ ít bị cảm cúm hơn."
+      }
+    },
+    {
+      "id": "w2_st_26",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "參加比賽",
+      "simp": "参加比赛",
+      "pinyin": "cānjiā bǐsài",
+      "zhuyin": "ㄘㄢ ㄐㄧㄚ ㄅㄧˇ ㄙㄞˋ",
+      "meaning": "Tham gia thi đấu",
+      "example": {
+        "trad": "這是我第一次參加馬拉松比賽，好緊張！",
+        "simp": "这是我第一次参加马拉松比赛，好紧张！",
+        "pinyin": "Zhè shì wǒ dì yī cì cānjiā mǎlāsōng bǐsài, hǎo jǐnzhāng!",
+        "meaning": "Đây là lần đầu mình tham gia giải chạy marathon, hồi hộp quá!"
+      }
+    },
+    {
+      "id": "w2_st_27",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "跑得很快",
+      "simp": "跑得很快",
+      "pinyin": "pǎo de hěn kuài",
+      "zhuyin": "ㄆㄠˇ ˙ㄉㄜ ㄏㄣˇ ㄎㄨㄞˋ",
+      "meaning": "Chạy rất nhanh",
+      "example": {
+        "trad": "他是我們班的短跑選手，跑得很快！",
+        "simp": "他是我们班的短跑选手，跑得很快！",
+        "pinyin": "Tā shì wǒmen bān de duǎnpǎo xuǎnshǒu, pǎo de hěn kuài!",
+        "meaning": "Cậu ấy là vận động viên chạy nước rút của lớp mình, chạy nhanh lắm!"
+      }
+    },
+    {
+      "id": "w2_st_28",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "很有興趣",
+      "simp": "很有兴趣",
+      "pinyin": "hěn yǒu xìngqù",
+      "zhuyin": "ㄏㄣˇ ㄧㄡˇ ㄒㄧㄥˋ ㄑㄩˋ",
+      "meaning": "Rất có hứng thú",
+      "example": {
+        "trad": "我對攝影和爬山都很有興趣。",
+        "simp": "我对摄影和爬山都很有兴趣。",
+        "pinyin": "Wǒ duì shèyǐng hé páshān dōu hěn yǒu xìngqù.",
+        "meaning": "Mình đều rất có hứng thú với nhiếp ảnh và leo núi."
+      }
+    },
+    {
+      "id": "w2_st_29",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "聽音樂",
+      "simp": "听音乐",
+      "pinyin": "tīng yīnyuè",
+      "zhuyin": "ㄊㄧㄥ ㄧㄣ ㄩㄝˋ",
+      "meaning": "Nghe nhạc",
+      "example": {
+        "trad": "我坐捷運的時候習慣戴耳機聽音樂。",
+        "simp": "我坐捷运的时候习惯戴耳机听音乐。",
+        "pinyin": "Wǒ zuò Jiéyùn de shíhou xíguàn dài ěrjī tīng yīnyuè.",
+        "meaning": "Lúc đi tàu MRT mình có thói quen đeo tai nghe nghe nhạc."
+      }
+    },
+    {
+      "id": "w2_st_30",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "拍張照片",
+      "simp": "拍张照片",
+      "pinyin": "pāi zhāng zhàopiàn",
+      "zhuyin": "ㄆㄞ ㄓㄤ ㄓㄠˋ ㄆㄧㄢˋ",
+      "meaning": "Chụp một tấm ảnh",
+      "example": {
+        "trad": "不好意思，可以幫我們拍張照片嗎？",
+        "simp": "不好意思，可以帮我们拍张照片吗？",
+        "pinyin": "Bù hǎoyìsi, kěyǐ bāng wǒmen pāi zhāng zhàopiàn ma?",
+        "meaning": "Xin lỗi làm phiền, bạn có thể chụp giúp tụi mình một tấm ảnh được không?"
+      }
+    },
+    {
+      "id": "w2_st_31",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "拿到冠軍",
+      "simp": "拿到冠军",
+      "pinyin": "nádào guànjūn",
+      "zhuyin": "ㄋㄚˊ ㄉㄠˋ ㄍㄨㄢˋ ㄐㄩㄣ",
+      "meaning": "Giành chức vô địch",
+      "example": {
+        "trad": "恭喜你們隊在這次比賽拿到冠軍！",
+        "simp": "恭喜你们队在这次比赛拿到冠军！",
+        "pinyin": "Gōngxǐ nǐmen duì zài zhè cì bǐsài nádào guànjūn!",
+        "meaning": "Chúc mừng đội các bạn đã giành chức vô địch trong giải đấu lần này!"
+      }
+    },
+    {
+      "id": "w2_st_32",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "繼續加油",
+      "simp": "继续加油",
+      "pinyin": "jìxù jiāyóu",
+      "zhuyin": "ㄐㄧˋ ㄒㄩˋ ㄐㄧㄚ ㄧㄡˊ",
+      "meaning": "Tiếp tục cố lên",
+      "example": {
+        "trad": "這次成績進步很多，我們一起繼續加油吧！",
+        "simp": "这次成绩进步很多，我们一起继续加油吧！",
+        "pinyin": "Zhè cì chéngjì jìnbù hěn duō, wǒmen yìqǐ jìxù jiāyóu ba!",
+        "meaning": "Lần này thành tích tiến bộ nhiều lắm, tụi mình cùng tiếp tục cố lên nhé!"
+      }
+    },
+    {
+      "id": "w2_st_33",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "得",
+      "simp": "得",
+      "pinyin": "de",
+      "zhuyin": "˙ㄉㄜ",
+      "meaning": "Bổ ngữ trạng thái (V + 得 + Adj)",
+      "options": [
+        "得",
+        "把",
+        "比",
+        "被"
+      ],
+      "example": {
+        "trad": "他羽毛球打得非常好。",
+        "simp": "他羽毛球打得非常好。",
+        "pinyin": "Tā yǔmáoqiú dǎ de fēicháng hǎo.",
+        "meaning": "Cậu ấy đánh cầu lông cực kỳ giỏi."
+      }
+    },
+    {
+      "id": "w2_st_34",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "不了",
+      "simp": "不了",
+      "pinyin": "bùliǎo",
+      "zhuyin": "ㄅㄨˋ ㄌㄧㄠˇ",
+      "meaning": "Không thể làm nổi (V + 不了)",
+      "options": [
+        "不了",
+        "得了",
+        "完",
+        "起來"
+      ],
+      "example": {
+        "trad": "這座山太高了，我今天爬不了。",
+        "simp": "这座山太高了，我今天爬不了。",
+        "pinyin": "Zhè zuò shān tài gāo le, wǒ jīntiān pá bùliǎo.",
+        "meaning": "Ngọn núi này cao quá, hôm nay mình không leo nổi đâu."
+      }
+    },
+    {
+      "id": "w2_st_35",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "得了",
+      "simp": "得了",
+      "pinyin": "déliǎo",
+      "zhuyin": "ㄉㄜˊ ㄌㄧㄠˇ",
+      "meaning": "Có thể làm nổi (V + 得了)",
+      "options": [
+        "得了",
+        "不了",
+        "有點兒",
+        "千萬"
+      ],
+      "example": {
+        "trad": "每天跑三公里，我絕對堅持得了！",
+        "simp": "每天跑三公里，我绝对坚持得了！",
+        "pinyin": "Měitiān pǎo sān gōnglǐ, wǒ juéduì jiānchí déliǎo!",
+        "meaning": "Mỗi ngày chạy 3 cây số, mình tuyệt đối kiên trì nổi!"
+      }
+    },
+    {
+      "id": "w2_st_36",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "一邊",
+      "simp": "一边",
+      "pinyin": "yìbiān",
+      "zhuyin": "ㄧˋ ㄅㄧㄢ",
+      "meaning": "Vừa… vừa… (一邊…一邊…)",
+      "options": [
+        "一邊",
+        "雖然",
+        "如果",
+        "或者"
+      ],
+      "example": {
+        "trad": "他喜歡一邊跑步一邊聽音樂。",
+        "simp": "他喜欢一边跑步一边听音乐。",
+        "pinyin": "Tā xǐhuan yìbiān pǎobù yìbiān tīng yīnyuè.",
+        "meaning": "Cậu ấy thích vừa chạy bộ vừa nghe nhạc."
+      }
+    },
+    {
+      "id": "w2_st_37",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "遍",
+      "simp": "遍",
+      "pinyin": "biàn",
+      "zhuyin": "ㄅㄧㄢˋ",
+      "meaning": "Lượt, lần từ đầu đến cuối (V + số + 遍)",
+      "options": [
+        "遍",
+        "件",
+        "條",
+        "雙"
+      ],
+      "example": {
+        "trad": "這個動作教練已經示範了三遍。",
+        "simp": "这个动作教练已经示范了三遍。",
+        "pinyin": "Zhège dòngzuò jiàoliàn yǐjīng shìfàn le sān biàn.",
+        "meaning": "Động tác này huấn luyện viên đã làm mẫu ba lượt rồi."
+      }
+    },
+    {
+      "id": "w2_st_38",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "剛剛",
+      "simp": "刚刚",
+      "pinyin": "gānggāng",
+      "zhuyin": "ㄍㄤ ㄍㄤ",
+      "meaning": "Vừa mới (ngay lúc nãy)",
+      "options": [
+        "剛剛",
+        "快要",
+        "已經",
+        "必須"
+      ],
+      "example": {
+        "trad": "籃球比賽剛剛結束，我們隊贏了！",
+        "simp": "篮球比赛刚刚结束，我们队赢了！",
+        "pinyin": "Lánqiú bǐsài gānggāng jiéshù, wǒmen duì yíng le!",
+        "meaning": "Trận bóng rổ vừa mới kết thúc, đội tụi mình thắng rồi!"
+      }
+    },
+    {
+      "id": "w2_st_39",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "更",
+      "simp": "更",
+      "pinyin": "gèng",
+      "zhuyin": "ㄍㄥˋ",
+      "meaning": "Càng hơn nữa (A 比 B 更 + Adj)",
+      "options": [
+        "更",
+        "把",
+        "離",
+        "往"
+      ],
+      "example": {
+        "trad": "每天練習一點，明天一定會比今天更厲害！",
+        "simp": "每天练习一点，明天一定会比今天更厉害！",
+        "pinyin": "Měitiān liànxí yìdiǎn, míngtiān yídìng huì bǐ jīntiān gèng lìhai!",
+        "meaning": "Mỗi ngày luyện một chút, ngày mai chắc chắn sẽ giỏi hơn hôm nay!"
+      }
+    },
+    {
+      "id": "w2_st_40",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "正",
+      "simp": "正",
+      "pinyin": "zhèng",
+      "zhuyin": "ㄓㄥˋ",
+      "meaning": "Đang (正 + V + 呢)",
+      "options": [
+        "正",
+        "別",
+        "完",
+        "過"
+      ],
+      "example": {
+        "trad": "他們正準備參加羽毛球比賽呢！",
+        "simp": "他们正准备参加羽毛球比赛呢！",
+        "pinyin": "Tāmen zhèng zhǔnbèi cānjiā yǔmáoqiú bǐsài ne!",
+        "meaning": "Họ đang chuẩn bị tham gia giải đấu cầu lông đấy!"
+      }
+    }
+  ]
+}

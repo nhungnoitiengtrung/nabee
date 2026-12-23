@@ -1,0 +1,807 @@
+{
+  "fileId": "w3_giangnam",
+  "topic": "w3_giangnam",
+  "examTag": "HSK3",
+  "items": [
+    {
+      "id": "w3_gn_01",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "江南",
+      "simp": "江南",
+      "pinyin": "Jiāngnán",
+      "zhuyin": "ㄐㄧㄤ ㄋㄢˊ",
+      "meaning": "Giang Nam (vùng sông nước phía nam Trường Giang)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "春天到了，江南的風景美得像一幅水墨畫。",
+        "simp": "春天到了，江南的风景美得像一幅水墨画。",
+        "pinyin": "Chūntiān dào le, Jiāngnán de fēngjǐng měi de xiàng yì fú shuǐmòhuà.",
+        "meaning": "Mùa xuân đến rồi, phong cảnh Giang Nam đẹp như một bức tranh thủy mặc."
+      }
+    },
+    {
+      "id": "w3_gn_02",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "水鄉",
+      "simp": "水乡",
+      "pinyin": "shuǐxiāng",
+      "zhuyin": "ㄕㄨㄟˇ ㄒㄧㄤ",
+      "meaning": "Thủy hương (vùng sông nước, thị trấn ven kênh)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這座水鄉到處都是小河與古橋。",
+        "simp": "这座水乡到处都是小河与古桥。",
+        "pinyin": "Zhè zuò shuǐxiāng dàochù dōu shì xiǎohé yǔ gǔqiáo.",
+        "meaning": "Thị trấn sông nước này khắp nơi đều là kênh nhỏ và cầu cổ."
+      }
+    },
+    {
+      "id": "w3_gn_03",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "小船",
+      "simp": "小船",
+      "pinyin": "xiǎochuán",
+      "zhuyin": "ㄒㄧㄠˇ ㄔㄨㄢˊ",
+      "meaning": "Thuyền nhỏ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "船娘把小船慢慢划過了石橋。",
+        "simp": "船娘把小船慢慢划过了石桥。",
+        "pinyin": "Chuánniáng bǎ xiǎochuán mànmàn huáguò le shíqiáo.",
+        "meaning": "Thuyền nương từ từ chèo chiếc thuyền nhỏ đi qua cây cầu đá."
+      }
+    },
+    {
+      "id": "w3_gn_04",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "橋",
+      "simp": "桥",
+      "pinyin": "qiáo",
+      "zhuyin": "ㄑㄧㄠˊ",
+      "meaning": "Cây cầu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "茶館就在那座橋的對面。",
+        "simp": "茶馆就在那座桥的對面。",
+        "pinyin": "Cháguǎn jiù zài nà zuò qiáo de duìmiàn.",
+        "meaning": "Quán trà nằm ngay đối diện cây cầu kia."
+      }
+    },
+    {
+      "id": "w3_gn_05",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "石橋",
+      "simp": "石桥",
+      "pinyin": "shíqiáo",
+      "zhuyin": "ㄕˊ ㄑㄧㄠˊ",
+      "meaning": "Cầu đá",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們昨天把小船停在石橋下面。",
+        "simp": "我们昨天把小船停在石桥下面。",
+        "pinyin": "Wǒmen zuótiān bǎ xiǎochuán tíng zài shíqiáo xiàmiàn.",
+        "meaning": "Hôm qua chúng tôi đã neo thuyền nhỏ ở dưới cầu đá."
+      }
+    },
+    {
+      "id": "w3_gn_06",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "碼頭",
+      "simp": "码头",
+      "pinyin": "mǎtóu",
+      "zhuyin": "ㄇㄚˇ ㄊㄡˊ",
+      "meaning": "Bến thuyền, bến tàu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "早上八點，旅人們都在碼頭集合。",
+        "simp": "早上八点，旅人们都在碼头集合。",
+        "pinyin": "Zǎoshang bā diǎn, lǚrénmen dōu zài mǎtóu jíhé.",
+        "meaning": "Tám giờ sáng, các lữ khách đều tập trung ở bến thuyền."
+      }
+    },
+    {
+      "id": "w3_gn_07",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "岸邊",
+      "simp": "岸边",
+      "pinyin": "ànbiān",
+      "zhuyin": "ㄢˋ ㄅㄧㄢ",
+      "meaning": "Bờ sông, ven bờ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "岸邊種滿了綠色的垂柳。",
+        "simp": "岸邊種滿了綠色的垂柳。",
+        "pinyin": "Ànbiān zhòngmǎn le lǜsè de chuíliǔ.",
+        "meaning": "Ven bờ trồng đầy những rặng liễu rủ xanh mướt."
+      }
+    },
+    {
+      "id": "w3_gn_08",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "划船",
+      "simp": "划船",
+      "pinyin": "huáchuán",
+      "zhuyin": "ㄏㄨㄚˊ ㄔㄨㄢˊ",
+      "meaning": "Chèo thuyền",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "阿蓮每天都在河上划船接送客人。",
+        "simp": "阿蓮每天都在河上划船接送客人。",
+        "pinyin": "Ālián měitiān dōu zài héshàng huáchuán jiēsòng kèrén.",
+        "meaning": "A Liên ngày nào cũng chèo thuyền trên sông đưa đón khách."
+      }
+    },
+    {
+      "id": "w3_gn_09",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "船夫",
+      "simp": "船夫",
+      "pinyin": "chuánfū",
+      "zhuyin": "ㄔㄨㄢˊ ㄈㄨ",
+      "meaning": "Người chèo đò, lái đò",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "老船夫指了指東邊的那條小巷。",
+        "simp": "老船夫指了指東邊的那条小巷。",
+        "pinyin": "Lǎo chuánfū zhǐ le zhǐ dōngbiān de nà tiáo xiǎoxiàng.",
+        "meaning": "Bác lái đò già chỉ về phía con hẻm nhỏ ở đằng đông."
+      }
+    },
+    {
+      "id": "w3_gn_10",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "對面",
+      "simp": "对面",
+      "pinyin": "duìmiàn",
+      "zhuyin": "ㄉㄨㄟˋ ㄇㄧㄢˋ",
+      "meaning": "Đối diện",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "客棧就在碼頭的對面，走過去只要兩分鐘。",
+        "simp": "客栈就在碼头的對面，走过去只要兩分鐘。",
+        "pinyin": "Kèzhàn jiù zài mǎtóu de duìmiàn, zǒu guòqù zhǐyào liǎng fēnzhōng.",
+        "meaning": "Khách điếm nằm ngay đối diện bến thuyền, đi bộ qua chỉ mất hai phút."
+      }
+    },
+    {
+      "id": "w3_gn_11",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "附近",
+      "simp": "附近",
+      "pinyin": "fùjìn",
+      "zhuyin": "ㄈㄨˋ ㄐㄧㄣˋ",
+      "meaning": "Gần đây, vùng lân cận",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "石橋附近有一家非常安靜的茶館。",
+        "simp": "石桥附近有一家非常安静的茶馆。",
+        "pinyin": "Shíqiáo fùjìn yǒu yì jiā fēicháng ānjìng de cháguǎn.",
+        "meaning": "Gần cầu đá có một quán trà vô cùng yên tĩnh."
+      }
+    },
+    {
+      "id": "w3_gn_12",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "樓上",
+      "simp": "楼上",
+      "pinyin": "lóushàng",
+      "zhuyin": "ㄌㄡˊ ㄕㄤˋ",
+      "meaning": "Tầng trên, trên lầu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "請把行李搬到樓上的房間去吧。",
+        "simp": "請把行李搬到樓上的房间去吧。",
+        "pinyin": "Qǐng bǎ xínglǐ bāndào lóushàng de fángjiān qù ba.",
+        "meaning": "Xin hãy chuyển hành lý lên phòng ở tầng trên nhé."
+      }
+    },
+    {
+      "id": "w3_gn_13",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "樓下",
+      "simp": "楼下",
+      "pinyin": "lóuxià",
+      "zhuyin": "ㄌㄡˊ ㄒㄧㄚˋ",
+      "meaning": "Tầng dưới, dưới lầu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "樓下的大廳裡擺著一壺熱茶。",
+        "simp": "樓下的大廳里摆着一壶热茶。",
+        "pinyin": "Lóuxià de dàtīng lǐ bǎi zhe yì hú rèchá.",
+        "meaning": "Trong đại sảnh tầng dưới bày sẵn một ấm trà nóng."
+      }
+    },
+    {
+      "id": "w3_gn_14",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "東邊",
+      "simp": "东边",
+      "pinyin": "dōngbiān",
+      "zhuyin": "ㄉㄨㄥ ㄅㄧㄢ",
+      "meaning": "Phía đông",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "太陽從東邊的山後慢慢升起來了。",
+        "simp": "太阳从東邊的山后慢慢升起来了。",
+        "pinyin": "Tàiyáng cóng dōngbiān de shānhòu mànmàn shēng qǐlái le.",
+        "meaning": "Mặt trời từ phía sau ngọn núi đằng đông từ từ mọc lên."
+      }
+    },
+    {
+      "id": "w3_gn_15",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "西邊",
+      "simp": "西边",
+      "pinyin": "xībiān",
+      "zhuyin": "ㄒㄧ ㄅㄧㄢ",
+      "meaning": "Phía tây",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "沿著河往西邊走，就能看見古老的戲台。",
+        "simp": "沿着河往西邊走，就能看见古老的戏台。",
+        "pinyin": "Yánzhe hé wǎng xībiān zǒu, jiù néng kànjiàn gǔlǎo de xìtái.",
+        "meaning": "Đi dọc theo bờ sông về phía tây là sẽ thấy hí đài cổ."
+      }
+    },
+    {
+      "id": "w3_gn_16",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "南邊",
+      "simp": "南边",
+      "pinyin": "nánbiān",
+      "zhuyin": "ㄋㄢˊ ㄅㄧㄢ",
+      "meaning": "Phía nam",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "小船從南邊的碼頭出發，一路向北行駛。",
+        "simp": "小船从南邊的碼头出发，一路向北行驶。",
+        "pinyin": "Xiǎochuán cóng nánbiān de mǎtóu chūfā, yílù xiàng běi xíngshǐ.",
+        "meaning": "Thuyền nhỏ xuất phát từ bến phía nam, đi thẳng lên hướng bắc."
+      }
+    },
+    {
+      "id": "w3_gn_17",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "北邊",
+      "simp": "北边",
+      "pinyin": "běibiān",
+      "zhuyin": "ㄅㄟˇ ㄅㄧㄢ",
+      "meaning": "Phía bắc",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "畫師把速寫本留在了北邊的亭子裡。",
+        "simp": "画师把速写本留在了北邊的亭子里。",
+        "pinyin": "Huàshī bǎ sùxiěběn liú zài le běibiān de tíngzi lǐ.",
+        "meaning": "Họa sư đã để quên cuốn sổ ký họa ở đình phía bắc."
+      }
+    },
+    {
+      "id": "w3_gn_18",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "方向",
+      "simp": "方向",
+      "pinyin": "fāngxiàng",
+      "zhuyin": "ㄈㄤ ㄒㄧㄤˋ",
+      "meaning": "Phương hướng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "記住東、南、西、北的方向，就不會迷路了。",
+        "simp": "记住東、南、西、北的方向，就不会迷路了。",
+        "pinyin": "Jìzhù dōng, nán, xī, běi de fāngxiàng, jiù búhuì mílù le.",
+        "meaning": "Nhớ rõ phương hướng đông tây nam bắc thì sẽ không bị lạc nữa."
+      }
+    },
+    {
+      "id": "w3_gn_19",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "位置",
+      "simp": "位置",
+      "pinyin": "wèizhì",
+      "zhuyin": "ㄨㄟˋ ㄓˋ",
+      "meaning": "Vị trí",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我終於想起來昨天停船的位置了！",
+        "simp": "我終於想起来昨天停船的位置了！",
+        "pinyin": "Wǒ zhōngyú xiǎng qǐlái zuótiān tíngchuán de wèizhì le!",
+        "meaning": "Cuối cùng tôi cũng nhớ ra vị trí neo thuyền hôm qua rồi!"
+      }
+    },
+    {
+      "id": "w3_gn_20",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "距離",
+      "simp": "距离",
+      "pinyin": "jùlí",
+      "zhuyin": "ㄐㄩˋ ㄌㄧˊ",
+      "meaning": "Khoảng cách",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這裡距離下一個驛站還有十里路。",
+        "simp": "这里距离下一個驿站还有十里路。",
+        "pinyin": "Zhèlǐ jùlí xià yí gè yìzhàn háiyǒu shí lǐ lù.",
+        "meaning": "Khoảng cách từ đây tới dịch trạm tiếp theo còn mười dặm đường."
+      }
+    },
+    {
+      "id": "w3_gn_21",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "沿著",
+      "simp": "沿着",
+      "pinyin": "yánzhe",
+      "zhuyin": "ㄧㄢˊ ㄓㄜ˙",
+      "meaning": "Dọc theo",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們沿著青石街道一直往前走。",
+        "simp": "我们沿着青石街道一直往前走。",
+        "pinyin": "Wǒmen yánzhe qīngshí jiēdào yìzhí wǎng qián zǒu.",
+        "meaning": "Chúng tôi đi thẳng về phía trước dọc theo con phố đá xanh."
+      }
+    },
+    {
+      "id": "w3_gn_22",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "穿過",
+      "simp": "穿过",
+      "pinyin": "chuānguò",
+      "zhuyin": "ㄔㄨㄢ ㄍㄨㄛˋ",
+      "meaning": "Đi xuyên qua, băng qua",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "小船穿過石橋後，眼前出現了一片柳林。",
+        "simp": "小船穿过石桥后，眼前出現了一片柳林。",
+        "pinyin": "Xiǎochuán chuānguò shíqiáo hòu, yǎnqián chūxiàn le yí piàn liǔlín.",
+        "meaning": "Sau khi thuyền nhỏ chui qua cầu đá, trước mắt hiện ra một rặng liễu."
+      }
+    },
+    {
+      "id": "w3_gn_23",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "轉彎",
+      "simp": "转弯",
+      "pinyin": "zhuǎnwān",
+      "zhuyin": "ㄓㄨㄢˇ ㄨㄢ",
+      "meaning": "Rẽ, quẹo",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "前面路口向右轉彎，就能看見燈籠街。",
+        "simp": "前面路口向右轉弯，就能看见燈籠街。",
+        "pinyin": "Qiánmiàn lùkǒu xiàng yòu zhuǎnwān, jiù néng kànjiàn dēnglóng jiē.",
+        "meaning": "Đến ngã rẽ phía trước quẹo phải là thấy phố đèn lồng."
+      }
+    },
+    {
+      "id": "w3_gn_24",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "到達",
+      "simp": "到达",
+      "pinyin": "dàodá",
+      "zhuyin": "ㄉㄠˋ ㄉㄚˊ",
+      "meaning": "Đến nơi, cập bến",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "傍晚的時候，我們順利到達了江南水鄉。",
+        "simp": "傍晚的時候，我们顺利到达了江南水乡。",
+        "pinyin": "Bàngwǎn de shíhou, wǒmen shùnlì dàodá le Jiāngnán shuǐxiāng.",
+        "meaning": "Lúc chiều tà, chúng tôi đã thuận lợi cập bến Giang Nam Thủy Hương."
+      }
+    },
+    {
+      "id": "w3_gn_25",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "停留",
+      "simp": "停留",
+      "pinyin": "tíngliú",
+      "zhuyin": "ㄊㄧㄥˊ ㄌㄧㄡˊ",
+      "meaning": "Dừng chân, lưu lại",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "徐霞客在這座水鄉停留了三天。",
+        "simp": "徐霞客在这座水乡停留了三天。",
+        "pinyin": "Xú Xiákè zài zhè zuò shuǐxiāng tíngliú le sān tiān.",
+        "meaning": "Từ Hà Khách đã dừng chân ở thị trấn sông nước này ba ngày."
+      }
+    },
+    {
+      "id": "w3_gn_26",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "停",
+      "simp": "停",
+      "pinyin": "tíng",
+      "zhuyin": "ㄊㄧㄥˊ",
+      "meaning": "Dừng, đỗ, neo đậu (dùng với 把)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "船娘把小船穩穩地停在岸邊。",
+        "simp": "船娘把小船稳稳地停在岸邊。",
+        "pinyin": "Chuánniáng bǎ xiǎochuán wěnwěn de tíng zài ànbiān.",
+        "meaning": "Thuyền nương neo chiếc thuyền nhỏ thật vững bên bờ sông."
+      }
+    },
+    {
+      "id": "w3_gn_27",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "掛",
+      "simp": "挂",
+      "pinyin": "guà",
+      "zhuyin": "ㄍㄨㄚˋ",
+      "meaning": "Treo (dùng với 把)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "天快黑了，店家把紅燈籠掛在門前。",
+        "simp": "天快黑了，店家把紅燈籠挂在门前。",
+        "pinyin": "Tiān kuài hēi le, diànjiā bǎ hóng dēnglóng guà zài ménqián.",
+        "meaning": "Trời sắp tối, chủ quán treo đèn lồng đỏ trước cửa."
+      }
+    },
+    {
+      "id": "w3_gn_28",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "帶",
+      "simp": "带",
+      "pinyin": "dài",
+      "zhuyin": "ㄉㄞˋ",
+      "meaning": "Mang theo, dẫn theo (dùng với 把)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "出門前別忘了把雨傘和筆記帶上。",
+        "simp": "出门前别忘了把雨伞和笔记帶上。",
+        "pinyin": "Chūmén qián bié wàng le bǎ yǔsǎn hé bǐjì dài shàng.",
+        "meaning": "Trước khi ra ngoài đừng quên mang theo ô và sổ tay nhé."
+      }
+    },
+    {
+      "id": "w3_gn_29",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "搬",
+      "simp": "搬",
+      "pinyin": "bān",
+      "zhuyin": "ㄅㄢ",
+      "meaning": "Chuyển, dọn, khiêng (dùng với 把)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "大家一起幫忙把茶葉箱搬進客棧。",
+        "simp": "大家一起帮忙把茶叶箱搬进客栈。",
+        "pinyin": "Dàjiā yìqǐ bāngmáng bǎ cháyè xiāng bān jìn kèzhàn.",
+        "meaning": "Mọi người cùng nhau phụ khiêng thùng trà vào khách điếm."
+      }
+    },
+    {
+      "id": "w3_gn_30",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "擺",
+      "simp": "摆",
+      "pinyin": "bǎi",
+      "zhuyin": "ㄅㄞˇ",
+      "meaning": "Bày biện, đặt (dùng với 把)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "茶館老闆把茶杯整齊地擺在桌上。",
+        "simp": "茶馆老闆把茶杯整齐地摆在桌上。",
+        "pinyin": "Cháguǎn lǎobǎn bǎ chábēi zhěngqí de bǎi zài zhuōshàng.",
+        "meaning": "Ông chủ quán trà bày tách trà ngay ngắn trên bàn."
+      }
+    },
+    {
+      "id": "w3_gn_31",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "收",
+      "simp": "收",
+      "pinyin": "shōu",
+      "zhuyin": "ㄕㄡ",
+      "meaning": "Cất, thu dọn, nhận (dùng với 把)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "下雨了，快把桌上的畫卷收起來！",
+        "simp": "下雨了，快把桌上的画卷收起来！",
+        "pinyin": "Xiàyǔ le, kuài bǎ zhuōshàng de huàjuàn shōu qǐlái!",
+        "meaning": "Trời mưa rồi, mau cất cuộn tranh trên bàn vào đi!"
+      }
+    },
+    {
+      "id": "w3_gn_32",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "留",
+      "simp": "留",
+      "pinyin": "liú",
+      "zhuyin": "ㄌㄧㄡˊ",
+      "meaning": "Để lại, giữ lại (dùng với 把)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "她把這段珍貴的記憶留在了日記裡。",
+        "simp": "她把这段珍贵的记忆留在了日记里。",
+        "pinyin": "Tā bǎ zhè duàn zhēnguì de jìyì liú zài le rìjì lǐ.",
+        "meaning": "Cô ấy đã lưu giữ đoạn ký ức quý giá này vào trong nhật ký."
+      }
+    },
+    {
+      "id": "w3_gn_33",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "巷子",
+      "simp": "巷子",
+      "pinyin": "xiàngzi",
+      "zhuyin": "ㄒㄧㄤˋ ㄗ˙",
+      "meaning": "Con hẻm, ngõ nhỏ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這條古老的巷子安靜又乾淨。",
+        "simp": "这条古老的巷子安静又干净。",
+        "pinyin": "Zhè tiáo gǔlǎo de xiàngzi ānjìng yòu gānjìng.",
+        "meaning": "Con hẻm cổ này vừa yên tĩnh vừa sạch sẽ."
+      }
+    },
+    {
+      "id": "w3_gn_34",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "街道",
+      "simp": "街道",
+      "pinyin": "jiēdào",
+      "zhuyin": "ㄐㄧㄝ ㄉㄠˋ",
+      "meaning": "Đường phố, con phố",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "細雨過後，石板街道閃閃發亮。",
+        "simp": "细雨过后，石板街道闪闪发亮。",
+        "pinyin": "Xìyǔ guòhòu, shíbǎn jiēdào shǎnshǎn fāliàng.",
+        "meaning": "Sau cơn mưa bụi, con phố lát đá lấp lánh ánh sáng."
+      }
+    },
+    {
+      "id": "w3_gn_35",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "茶館",
+      "simp": "茶馆",
+      "pinyin": "cháguǎn",
+      "zhuyin": "ㄔㄚˊ ㄍㄨㄢˇ",
+      "meaning": "Quán trà",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們去河邊的茶館喝杯熱茶休息一下吧。",
+        "simp": "我们去河邊的茶馆喝杯热茶休息一下吧。",
+        "pinyin": "Wǒmen qù hébiān de cháguǎn hē bēi rèchá xiūxi yíxià ba.",
+        "meaning": "Chúng ta vào quán trà ven sông uống tách trà nóng nghỉ ngơi chút đi."
+      }
+    },
+    {
+      "id": "w3_gn_36",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "客棧",
+      "simp": "客栈",
+      "pinyin": "kèzhàn",
+      "zhuyin": "ㄎㄜˋ ㄓㄢˋ",
+      "meaning": "Khách điếm, quán trọ cổ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這家客棧的樓上可以看見整條小河。",
+        "simp": "这家客栈的樓上可以看见整条小河。",
+        "pinyin": "Zhè jiā kèzhàn de lóushàng kěyǐ kànjiàn zhěng tiáo xiǎohé.",
+        "meaning": "Từ trên lầu của khách điếm này có thể ngắm trọn con kênh."
+      }
+    },
+    {
+      "id": "w3_gn_37",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "屋頂",
+      "simp": "屋顶",
+      "pinyin": "wūdǐng",
+      "zhuyin": "ㄨ ㄉㄧㄥˇ",
+      "meaning": "Mái nhà",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "白牆和深灰色的屋頂是江南的特色。",
+        "simp": "白墙和深灰色的屋頂是江南的特色。",
+        "pinyin": "Báiqiáng hé shēnhuīsè de wūdǐng shì Jiāngnán de tèsè.",
+        "meaning": "Tường trắng và mái ngói xám đậm là nét đặc trưng của Giang Nam."
+      }
+    },
+    {
+      "id": "w3_gn_38",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "垂柳",
+      "simp": "垂柳",
+      "pinyin": "chuíliǔ",
+      "zhuyin": "ㄔㄨㄟˊ ㄌㄧㄡˇ",
+      "meaning": "Liễu rủ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "微風吹過，岸邊的垂柳輕輕擺動。",
+        "simp": "微风吹过，岸邊的垂柳輕輕摆动。",
+        "pinyin": "Wēifēng chuīguò, ànbiān de chuíliǔ qīngqīng bǎidòng.",
+        "meaning": "Gió nhẹ thổi qua, rặng liễu rủ ven bờ khẽ đung đưa."
+      }
+    },
+    {
+      "id": "w3_gn_39",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "安靜",
+      "simp": "安静",
+      "pinyin": "ānjìng",
+      "zhuyin": "ㄢ ㄐㄧㄥˋ",
+      "meaning": "Yên tĩnh",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "清晨的水鄉非常安靜，只聽見水聲。",
+        "simp": "清晨的水乡非常安静，只听见水声。",
+        "pinyin": "Qīngchén de shuǐxiāng fēicháng ānjìng, zhǐ tīngjiàn shuǐshēng.",
+        "meaning": "Thị trấn sông nước buổi sớm vô cùng yên tĩnh, chỉ nghe tiếng nước chảy."
+      }
+    },
+    {
+      "id": "w3_gn_40",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "乾淨",
+      "simp": "干净",
+      "pinyin": "gānjìng",
+      "zhuyin": "ㄍㄢ ㄐㄧㄥˋ",
+      "meaning": "Sạch sẽ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "船娘每天早上都把小船擦得很乾淨。",
+        "simp": "船娘每天早上都把小船擦得很干净。",
+        "pinyin": "Chuánniáng měitiān zǎoshang dōu bǎ xiǎochuán cā de hěn gānjìng.",
+        "meaning": "Thuyền nương sáng nào cũng lau chiếc thuyền nhỏ thật sạch sẽ."
+      }
+    }
+  ]
+}

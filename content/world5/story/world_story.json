@@ -1,0 +1,387 @@
+{
+  "chapters": [
+    {
+      "id": "w5_ch63",
+      "order": 63,
+      "title": "Chương 63: Tín Hiệu Dẫn Ra Biển Sách",
+      "speakerNpcId": "w5_thuyentruong",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_dothu"
+        }
+      ],
+      "rewardNote": "Lần theo sóng radio từ Quảng Bá Tháp cập bến Độ Thư Cảng (HSK 5 / TOCFL C1).",
+      "lines": [
+        {
+          "speaker": "Thuyền Trưởng Hải Văn Uyên",
+          "text": "Tín hiệu cuối cùng từ **Quảng Bá Tháp** đã dẫn bạn cập bến **Độ Thư Cảng (渡書港)** — cửa ngõ ra **Bách Gia Thư Hải**! Nhìn kìa, từng con sóng ngoài kia đều kết từ những trang **典籍 (điển tịch)** cổ."
+        },
+        {
+          "speaker": "Chưởng Quầy Lâm Nhã Thư",
+          "text": "Nhưng biển sách đang lâm nguy: **Thư Trùng Vương (書蟲王)** cùng bầy mọt sách đã gặm mất nghĩa của chữ, chỉ để lại cái vỏ rỗng! Người đọc vẫn đọc thuộc lòng được mặt chữ nhưng chẳng hiểu gì — đó chính là cái bẫy học vẹt."
+        },
+        {
+          "speaker": "Người Lái Đò Giấy A Mặc",
+          "text": "Tin cấp báo từ ngoài khơi: **Thi Tiên Lý Bạch** (người quen từ Mùa 1) ngoài **Thi Đảo** đã quên mất thơ của chính mình! Trước khi nhổ neo, bạn cần hiểu chữ trong đúng ngữ cảnh bằng **la bàn âm Hán-Việt** thay cho phiên âm!"
+        }
+      ]
+    },
+    {
+      "id": "w5_ch64",
+      "order": 64,
+      "title": "Chương 64: Bạn Đồng Hành Thần Thoại",
+      "speakerNpcId": "w5_dangkydoc",
+      "unlockConditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_dothu",
+          "count": 20
+        }
+      ],
+      "rewardNote": "Thuần thục chiến lược đọc lướt, đọc tìm & phân biệt văn phong 書面語 cùng Linh Thú Thần Thoại.",
+      "lines": [
+        {
+          "speaker": "Chưởng Quầy Lâm Nhã Thư",
+          "text": "Tuyệt lắm! Bạn cùng Linh Thú Thần Thoại đã nắm vững chiến lược **đọc lướt (概覽)** và **đọc tìm (檢索)** để dò đường trên hải đồ mà không bị sa lầy vào từng chữ lẻ."
+        },
+        {
+          "speaker": "Thuyền Trưởng Hải Văn Uyên",
+          "text": "Bạn cũng đã phân biệt rành mạch giữa **口語 (văn nói)** như *因為 / 但是 / 一定要 / 如果* với **書面語 (văn viết)** như *由於 / 然而 / 務必 / 倘若*. Như chim **Tinh Vệ** kiên trì ngậm từng viên sỏi lấp biển, hãy bước vào **Khảo Hạch Độ Thư Cảng (W5-DT)** để chính thức giương buồm tới **Thi Đảo**!"
+        }
+      ]
+    },
+    {
+      "id": "w5_ch65",
+      "order": 65,
+      "title": "Chương 65: Thi Tiên Quên Thơ",
+      "speakerNpcId": "w5_lybach",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_thidao"
+        }
+      ],
+      "rewardNote": "Đoàn tụ Thi Tiên Lý Bạch (từ Mùa 1) tại Thi Đảo & khôi phục ý cảnh thơ Đường.",
+      "lines": [
+        {
+          "speaker": "Thi Tiên Lý Bạch",
+          "text": "Gió trăng trùng phùng! Là bạn từ thuở Mặc Viên Cổ Tự sao? Thật xấu hổ — bầy mọt sách của **Thư Trùng Vương** vừa bay qua **Thi Đảo**, gặm rỗng cả ý cảnh trong đầu ta!"
+        },
+        {
+          "speaker": "Nữ Sử Chép Thơ Đỗ Thanh Loan",
+          "text": "Mặt chữ trên đèn lồng vẫn còn nguyên, nhưng không ai cảm nhận được **意象 (ý tượng)** và **言外之意 (ý ngoài lời)** nữa! Ngay cả bài *Tĩnh Dạ Tư* mà Lý Bạch cũng quên mất câu cuối."
+        },
+        {
+          "speaker": "Tiểu Đồng Đèn Lồng Thơ A Vận",
+          "text": "Bạn hãy dùng **La Bàn Hán-Việt**, cảm nhận hình ảnh ánh trăng, thác bay, thuyền cô độc và vượt qua thử thách **Cảm Thụ Thơ Đường** để trả lại hồn thơ bất hủ cho Thi Tiên nhé!"
+        }
+      ]
+    },
+    {
+      "id": "w5_ch66",
+      "order": 66,
+      "title": "Chương 66: Trang Sử Bị Gặm",
+      "speakerNpcId": "w5_tumathien",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_sudao"
+        }
+      ],
+      "rewardNote": "Gặp Thái Sử Công Tư Mã Thiên tại Sử Đảo & học cách tách sự kiện thật khỏi lời bình bị chèn vào.",
+      "lines": [
+        {
+          "speaker": "Thái Sử Công Tư Mã Thiên",
+          "text": "Chào vị khách vừa từ Thi Đảo sang! Trên **Sử Đảo** này, bầy mọt sách của Thư Trùng Vương dùng thủ đoạn còn tinh vi hơn: chúng không xóa trắng chữ, mà **篡改 (xuyên tạc)** bằng cách chèn lời bình thiên lệch vào giữa dòng **史實 (sự kiện thật)**!"
+        },
+        {
+          "speaker": "Nữ Quan Khảo Sử Ban Minh Nguyệt",
+          "text": "Người đọc nếu không tinh ý sẽ tin sái cổ những lời **臆測 (suy đoán vô căn cứ)** và **偏頗 (thiên lệch)** như thể là chân tướng lịch sử. Chúng ta phải đối chiếu bia đá, **核實 (xác minh)** từng mốc thời gian!"
+        },
+        {
+          "speaker": "Tiểu Đồng Xâu Thẻ Tre A Giản",
+          "text": "Hãy mở **HUD Bách Gia Thư Hải**, vượt qua thử thách **Tách Sự Kiện & Lời Bình** và xâu lại 40 thẻ tre Sử Đảo để giữ gìn sự thật cho hậu thế nhé!"
+        }
+      ]
+    },
+    {
+      "id": "w5_ch67",
+      "order": 67,
+      "title": "Chương 67: Giấc Mộng Hồ Điệp",
+      "speakerNpcId": "w5_trangtu",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_bachgia"
+        }
+      ],
+      "rewardNote": "Gặp triết gia Trang Tử & Huệ Thi tại Bách Gia Đảo, rèn kỹ năng giải mã ẩn dụ và vạch trần ngụy biện cổ đại.",
+      "lines": [
+        {
+          "speaker": "Triết Gia Trang Tử",
+          "text": "Chào vị lữ khách vừa rời Sử Đảo! Bước vào **Bách Gia Đảo**, bầy Thư Trùng Vương lại giở chiêu mới: chúng cắt bỏ tầng **隱喻 (ẩn dụ)** của các thiên **寓言 (ngụ ngôn)**, khiến người đọc chỉ còn nhìn thấy nghĩa mặt chữ khô cứng!"
+        },
+        {
+          "speaker": "Biện Luận Sư Huệ Thi",
+          "text": "Chưa hết đâu! Chúng còn trà trộn vào luận trường để tung ra đủ thứ **詭辯 (ngụy biện)** và lập luận **牽強 (khiên cưỡng)**. Muốn thắng chúng, bạn phải dùng **思辨 (tư biện)** sắc bén để tìm ra **盲點 (điểm mù)**!"
+        },
+        {
+          "speaker": "Tiểu Điệp Đồng",
+          "text": "Mở ngay **HUD Bách Gia Thư Hải**, vượt qua thử thách **Giải Mã Ẩn Dụ & Lập Luận Cổ** và thu thập 40 thẻ từ vựng Bách Gia để cùng Trang Tử đánh thức Giấc Mộng Hồ Điệp nhé!"
+        }
+      ]
+    },
+    {
+      "id": "w5_ch68",
+      "order": 68,
+      "title": "Chương 68: Ma Tôn Trở Lại",
+      "speakerNpcId": "w5_maton",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_loidai"
+        }
+      ],
+      "rewardNote": "Tái ngộ Ma Tôn Thành Ngữ từ Mùa 1 nay đã hoàn lương làm chủ Thành Ngữ Lôi Đài & mở màn Boss 1 Đấu Trường Nối Thành Ngữ.",
+      "lines": [
+        {
+          "speaker": "Ma Tôn Thành Ngữ",
+          "text": "Ha ha! Lâu ngày không gặp, người bạn cũ từ Mùa 1! Đừng vội rút kiếm — ta đã **改邪歸正 (cải tà quy chính)** rồi! Khi thấy bầy **Thư Trùng Vương** dám bẻ cong điển cố làm học giả **望文生義 (nhìn mặt chữ đoán bừa)**, ta liền dựng lên **Thành Ngữ Lôi Đài** này!"
+        },
+        {
+          "speaker": "Trọng Tài Mộc Bảng",
+          "text": "Chào mừng tuyển thủ tới trạm khảo hạch giữa chặng Thế Giới V! Trên lôi đài này, chỉ những ai thông thạo **40 thành ngữ HSK 5** và giữ vững mạch **成語接龍 (nối thành ngữ)** mới đủ sức vượt qua **🏆 Boss 1** của Ma Tôn."
+        },
+        {
+          "speaker": "Tiểu Trống Đài",
+          "text": "Tùng tùng tùng! Mở **HUD Bách Gia Thư Hải** khởi động vòng **Nối Thành Ngữ Lôi Đài**, luyện đủ 20 thành ngữ 3 sao+ rồi cùng Ma Tôn khai chiến **Boss 1 (W5-B1)** nhé!"
+        }
+      ]
+    },
+    {
+      "id": "w5_ch69",
+      "order": 69,
+      "title": "Chương 69: Vở Kịch Thiếu Một Vai",
+      "speakerNpcId": "w5_banzhu",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_hikhuc"
+        }
+      ],
+      "rewardNote": "Gặp Ban Chủ Quan Hán Khanh & Hoa Đán Thu Nguyệt tại Hí Khúc Đảo, rèn kỹ năng đọc thoại kịch và cảm thụ ngữ khí nhân vật.",
+      "lines": [
+        {
+          "speaker": "Ban Chủ Quan Hán Khanh",
+          "text": "Chào mừng vị khách vừa đại thắng Thành Ngữ Lôi Đài! Đêm nay trên **Hí Khúc Đảo**, vở đại kịch chuẩn bị khai màn thì bầy Thư Trùng lẻn vào **幕後 (hậu trường)** xóa sạch toàn bộ ghi chú **語氣 (ngữ khí)** và đánh cắp lời thoại của một **配角 (vai phụ)** then chốt!"
+        },
+        {
+          "speaker": "Hoa Đán Thu Nguyệt",
+          "text": "Nếu diễn viên đọc sai **潛台詞 (lời ngầm)**, câu **反諷 (phản phúng)** sẽ thành lời khen ngô nghê, cả màn **高潮 (cao trào)** sẽ đổ vỡ mất! Bạn hãy giúp thiếp phân tích lại từng sắc thái đối thoại nhé."
+        },
+        {
+          "speaker": "Tiểu Hậu Đài",
+          "text": "Mở ngay **HUD Bách Gia Thư Hải**, vượt qua thử thách **Cảm Thụ Ngữ Khí & Thoại Kịch** và thu thập đủ 40 thẻ từ vựng Hí Khúc để kịp giờ kéo rèm mở màn nha!"
+        }
+      ]
+    },
+    {
+      "id": "w5_ch70",
+      "order": 70,
+      "title": "Chương 70: Con Số Không Biết Nói",
+      "speakerNpcId": "w5_thamquat",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_khoapho"
+        }
+      ],
+      "rewardNote": "Gặp Đại Học Sĩ Thẩm Quát & Học Sĩ Lâm Tinh tại Khoa Phổ Đảo, rèn kỹ năng đọc biểu đồ số liệu và tách nhân quả khỏi tương quan.",
+      "lines": [
+        {
+          "speaker": "Đại Học Sĩ Thẩm Quát",
+          "text": "Chào mừng bạn tới **Khoa Phổ Đảo**! Bầy Thư Trùng Vương lần này không đốt sách nữa — chúng cắt xén thang chia **圖表 (biểu đồ)** và đánh tráo **相關性 (tương quan)** thành **因果 (nhân quả)** khiến cả học viện xôn xao!"
+        },
+        {
+          "speaker": "Học Sĩ Khảo Nghiệm Lâm Tinh",
+          "text": "Đúng vậy! Con số tự nó không biết nói dối, nhưng nếu bỏ qua **樣本 (cỡ mẫu)**, **對照組 (nhóm đối chứng)** và **偏差 (thiên lệch)**, bất kỳ kết luận **假說 (giả thuyết)** nào cũng dễ bị dẫn sai đường."
+        },
+        {
+          "speaker": "Tiểu Tinh Đồng",
+          "text": "Mở ngay **HUD Bách Gia Thư Hải**, vượt qua thử thách **Đọc Số Liệu & Tách Nhân Quả** và thu thập đủ 40 thuật ngữ khoa phổ để hiệu chỉnh lại đài Hỗn Thiên Nghi nhé!"
+        }
+      ]
+    },
+    {
+      "id": "w5_ch71",
+      "order": 71,
+      "title": "Chương 71: Hợp Đồng Ba Nghĩa",
+      "speakerNpcId": "w5_todongpha",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_thuongdao"
+        }
+      ],
+      "rewardNote": "Tái ngộ Học Sĩ Tô Đông Pha tại Thương Đạo Đảo, soi điều khoản hợp đồng thương mại và phá bẫy câu chữ mập mờ của Thư Trùng Vương.",
+      "lines": [
+        {
+          "speaker": "Học Sĩ Tô Đông Pha",
+          "text": "Ha ha! Cố nhân từ Mùa 1 cuối cùng cũng vượt sóng tới **Thương Đạo Đảo**! Nay ta không chỉ làm thơ mà còn giữ ấn cố vấn khế ước cho Tổng Thương Hội."
+        },
+        {
+          "speaker": "Nữ Hội Trưởng Thẩm Ngọc",
+          "text": "May mà có bạn tới kịp! Đám Thư Trùng Vương vừa gặm mất dấu câu và chèn những cụm từ **模糊 (mơ hồ)**, **歧義 (đa nghĩa)** vào bản hợp đồng vận tải biển, biến nó thành 'Hợp Đồng Ba Nghĩa'!"
+        },
+        {
+          "speaker": "Tiểu Kế Toán A Toán",
+          "text": "Chưa hết đâu! Chúng còn tráo **押金 (tiền cọc hoàn lại)** thành **定金 (cọc chốt đơn)** và giấu điều khoản **免責 (miễn trách)** **單方面 (đơn phương)** trong phần **備註 (ghi chú)** chữ nhỏ nữa!"
+        },
+        {
+          "speaker": "Học Sĩ Tô Đông Pha",
+          "text": "Chữ nghĩa trên thương trường sắc như gươm báu! Hãy nắm vững 40 thuật ngữ hợp đồng HSK 5, mở thanh **📚 Bách Gia Thư Hải** để **Soi Điều Khoản Hợp Đồng**, rồi cùng ta phá sạch **漏洞 (lỗ hổng)** trước khi tiến thẳng vào sào huyệt Thư Trùng!"
+        }
+      ]
+    },
+    {
+      "id": "w5_ch72",
+      "order": 72,
+      "title": "Chương 72: Ẩn Sĩ Lộ Mặt",
+      "speakerNpcId": "w5_macanh",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_thutrung"
+        }
+      ],
+      "rewardNote": "Lộ diện thân phận Mặc Ảnh — cựu học trò của Cô Nhung tại Thư Trùng Sào, mở khóa hành trình phục hồi cổ thư và hóa giải chấp niệm.",
+      "lines": [
+        {
+          "speaker": "Mặc Ảnh Ẩn Sĩ",
+          "text": "Dừng bước đi. Dưới ánh đèn đồng của **Thư Trùng Sào**, ta không cần **隱匿 (ẩn nấp)** nữa. Ta chính là **Mặc Ảnh** — người học trò cũ năm xưa từng rời bỏ lớp học của **Cô Nhung**."
+        },
+        {
+          "speaker": "Hộ Thư Sứ Thanh Nghiễn",
+          "text": "Thì ra mọi mảnh **殘卷 (sách rách)** đều dẫn về đây! Trên lề cuốn sổ tay này vẫn còn nét **批註 (lời phê)** đỏ của Cô Nhung — cô chưa từng trách anh, mà luôn mong anh **釋懷 (nhẹ lòng)**."
+        },
+        {
+          "speaker": "Mặc Ảnh Ẩn Sĩ",
+          "text": "Năm đó ta quá **偏執 (cố chấp)**, tưởng rằng xóa sạch mọi chữ nghĩa đa nghĩa sẽ khiến văn bản hoàn mỹ... nào ngờ **執念 (chấp niệm)** ấy lại đánh thức **Thư Trùng Vương**, gặm nát cả mạch văn của biển sách."
+        },
+        {
+          "speaker": "Mặc Ảnh Ẩn Sĩ",
+          "text": "Hãy dùng 40 từ ngữ mạch văn HSK 5 này cùng ta **補全 (bổ sung)** những trang sách bị **蟲蛀 (mọt gặm)**, để chứng minh sức mạnh thật sự của ngôn từ nằm ở **承上啟下 (nối ý trên mở ý dưới)** và **言外之意 (ý tại ngôn ngoại)**!"
+        }
+      ]
+    },
+    {
+      "id": "w5_ch73",
+      "order": 73,
+      "title": "Chương 73: 🏆 Boss 2 — Tổ Thư Trùng",
+      "speakerNpcId": "w5_thutrungvuong",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w5_lh_9"
+        }
+      ],
+      "rewardNote": "Đối đầu Boss 2 Thế Giới V — Thư Trùng Vương trong thử thách Phục Hồi Ngữ Cảnh (context_restore), mở đường tới Tàng Kinh Các (Map 10).",
+      "lines": [
+        {
+          "speaker": "🏆 Thư Trùng Vương",
+          "text": "Ha ha ha! Kẻ phàm trần mà dám bước sâu vào **Tổ Thư Trùng** sao? Ta đã nuốt chửng mọi liên từ **遞進 (tăng tiến)**, **呼應 (hô ứng)** và để lại toàn những **斷層 (đứt gãy)**!"
+        },
+        {
+          "speaker": "Hộ Thư Sứ Thanh Nghiễn",
+          "text": "Đừng nao núng! Bạn đã thắp sáng Hải Đăng #9 (`w5_lh_9`) rồi. Chỉ cần lần theo từng **蛛絲馬跡 (manh mối tinh vi)** trong mạch văn, mọi chỗ trống đều sẽ **貫通 (thông suốt)**!"
+        },
+        {
+          "speaker": "Mặc Ảnh Ẩn Sĩ",
+          "text": "Lần này ta đứng về phía bạn! Hãy đánh bại **Boss 2 Tổ Thư Trùng (`W5-B2`)**, thu hồi những trang kinh điển bị nuốt, rồi cùng ta tiến thẳng lên **Tàng Kinh Các** cho trận đại khảo cuối cùng của Thế Giới V!"
+        }
+      ]
+    },
+    {
+      "id": "w5_ch74",
+      "order": 74,
+      "title": "Chương 74: Tàng Kinh Các Khai Môn",
+      "speakerNpcId": "w5_caccchu",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w5_tangkinh"
+        }
+      ],
+      "rewardNote": "Bước lên Tàng Kinh Các ở bình minh Bách Gia Thư Hải, hội ngộ Các Chủ Tàng Kinh & Thủ Khố Văn Uyên trước ngưỡng cửa Đại Khảo.",
+      "lines": [
+        {
+          "speaker": "Các Chủ Tàng Kinh",
+          "text": "Hoan nghênh bậc lữ khách kiên định bước lên **Tàng Kinh Các**! Suốt chín hòn đảo từ **Độ Thư Cảng** tới **Thư Trùng Sào**, bạn đã chứng minh bản lĩnh **融會貫通 (dung hội quán thông)** trước mọi thử thách của biển sách."
+        },
+        {
+          "speaker": "Thủ Khố Văn Uyên",
+          "text": "Mặc Ảnh vừa gửi lại chiếc chìa khóa ngọc và bức thư tạ lỗi gửi tới **Cô Nhung**. Rương **孤本 (bản cổ độc nhất)** chứa **Trang 文** đã mở khóa một nửa — chỉ còn chờ ánh sáng của **Hải Đăng #10 (`w5_lh_10`)**!"
+        },
+        {
+          "speaker": "Tiểu Đồng Kinh Các",
+          "text": "Chỉ còn 40 từ tinh hoa cuối cùng để chạm mốc **400/400 từ Thế Giới V**! Hãy mở thanh **📚 Bách Gia Thư Hải** chinh phục thử thách **Tổng Hợp Bách Gia** để chuẩn bị cho Đại Khảo nhé!"
+        }
+      ]
+    },
+    {
+      "id": "w5_ch75",
+      "order": 75,
+      "title": "Chương 75: 🏆 Boss 3 — Đại Khảo Tàng Kinh Các",
+      "speakerNpcId": "w5_caccchu",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w5_lh_10"
+        }
+      ],
+      "rewardNote": "Khai mở kỳ Đại Khảo Tàng Kinh Các tối cao (W5-FINAL) tổng hợp toàn bộ 400 từ HSK 5 / C1 để thu hồi Trang 文.",
+      "lines": [
+        {
+          "speaker": "Các Chủ Tàng Kinh",
+          "text": "Mười ngọn Hải Đăng của **Bách Gia Thư Hải** đã đồng loạt rực sáng! Giờ đây, ta chính thức khai mở **🏆 Boss 3 — Đại Khảo Tàng Kinh Các (`W5-FINAL`)**!"
+        },
+        {
+          "speaker": "Thủ Khố Văn Uyên",
+          "text": "25 câu khảo hạch ẩn phiên âm hoàn toàn sẽ kiểm chứng độ **爐火純青 (chín muồi)** của bạn về **書面語**, **成語**, **語境** và tư duy học thuật C1."
+        },
+        {
+          "speaker": "Các Chủ Tàng Kinh",
+          "text": "Hãy bình tâm **厚積薄發 (tích lũy sâu phát tinh hoa)**! Vượt qua mốc 75%, **Trang 文** sẽ chính thức trở về tay bạn!"
+        }
+      ]
+    },
+    {
+      "id": "w5_ch76",
+      "order": 76,
+      "title": "Chương 76: Thu Hồi Trang 文 — Khai Mở Thế Giới VI",
+      "speakerNpcId": "w5_caccchu",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "world5_cleared"
+        }
+      ],
+      "rewardNote": "Khép lại trọn vẹn Mùa 5 Bách Gia Thư Hải, thu hồi Trang 文 (cờ world5_cleared) và hé mở cánh cổng tiến sang Thế Giới VI!",
+      "lines": [
+        {
+          "speaker": "Các Chủ Tàng Kinh",
+          "text": "Chúc mừng bạn đã **凱旋 (khải hoàn)**! **Trang 文 (`文頁`)** đã hoàn toàn hồi phục ánh kim, hòa cùng năm vị Thần Thú cổ điển (**Bạch Trạch, Côn Bằng, Kỳ Lân, Giải Trãi, Tinh Vệ**) thắp sáng cả bầu trời **Bách Gia Thư Hải**!"
+        },
+        {
+          "speaker": "Thủ Khố Văn Uyên",
+          "text": "400 từ vựng HSK 5 / TOCFL C1 đã trở thành **底蘊 (nền tảng)** vững chắc và là **里程碑 (cột mốc)** rực rỡ nhất trên hành trình Hán tự của bạn."
+        },
+        {
+          "speaker": "Tiểu Đồng Kinh Các",
+          "text": "Nhìn phía chân trời kìa! Ánh sáng từ **Trang 文** đang vẽ nên một cánh cổng **承前啟後 (thừa tiền khải hậu)** dẫn sang **Thế Giới VI** — một **新篇章 (chương mới)** đỉnh cao hơn nữa đang chờ bạn khám phá!"
+        }
+      ]
+    }
+  ]
+}

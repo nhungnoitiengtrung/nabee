@@ -1,0 +1,642 @@
+{
+  "fileId": "hsk1_p07_core_plus",
+  "topic": "w1_loban",
+  "examTag": "HSK1",
+  "items": [
+    {
+      "id": "w_hsk1_zhuozi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "桌子",
+      "simp": "桌子",
+      "pinyin": "zhuōzi",
+      "zhuyin": "ㄓㄨㄛ ˙ㄗ",
+      "meaning": "Cái bàn",
+      "hint": "Chữ Trác (桌) có bộ Mộc (木 - gỗ)",
+      "example": {
+        "trad": "桌子上有一本書",
+        "simp": "桌子上有一本书",
+        "pinyin": "zhuōzi shàng yǒu yì běn shū",
+        "meaning": "Trên bàn có một quyển sách"
+      }
+    },
+    {
+      "id": "w_hsk1_yizi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "椅子",
+      "simp": "椅子",
+      "pinyin": "yǐzi",
+      "zhuyin": "ㄧˇ ˙ㄗ",
+      "meaning": "Cái ghế",
+      "hint": "Bộ Mộc (木) chỉ ghế làm bằng gỗ",
+      "example": {
+        "trad": "請坐椅子",
+        "simp": "请坐椅子",
+        "pinyin": "qǐng zuò yǐzi",
+        "meaning": "Mời ngồi ghế"
+      }
+    },
+    {
+      "id": "w_hsk1_diannao",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "電腦",
+      "simp": "电脑",
+      "pinyin": "diànnǎo",
+      "zhuyin": "ㄉㄧㄢˋ ㄋㄠˇ",
+      "meaning": "Máy tính",
+      "hint": "Điện (電) + Não (腦 - bộ não)",
+      "example": {
+        "trad": "我用電腦學習",
+        "simp": "我用电脑学习",
+        "pinyin": "wǒ yòng diànnǎo xuéxí",
+        "meaning": "Tôi dùng máy tính học bài"
+      }
+    },
+    {
+      "id": "w_hsk1_dianshi",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "電視",
+      "simp": "电视",
+      "pinyin": "diànshì",
+      "zhuyin": "ㄉㄧㄢˋ ㄕˋ",
+      "meaning": "Ti vi / Truyền hình",
+      "hint": "Điện (電) + Thị (視 - nhìn)",
+      "example": {
+        "trad": "看電視",
+        "simp": "看电视",
+        "pinyin": "kàn diànshì",
+        "meaning": "Xem ti vi"
+      }
+    },
+    {
+      "id": "w_hsk1_dianying",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "電影",
+      "simp": "电影",
+      "pinyin": "diànyǐng",
+      "zhuyin": "ㄉㄧㄢˋ ㄧㄥˇ",
+      "meaning": "Phim điện ảnh",
+      "hint": "Điện (電) + Ảnh (影 - hình bóng)",
+      "example": {
+        "trad": "看電影",
+        "simp": "看电影",
+        "pinyin": "kàn diànyǐng",
+        "meaning": "Xem phim"
+      }
+    },
+    {
+      "id": "w_hsk1_shouji",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "手機",
+      "simp": "手机",
+      "pinyin": "shǒujī",
+      "zhuyin": "ㄕㄡˇ ㄐㄧ",
+      "meaning": "Điện thoại di động",
+      "example": {
+        "trad": "我的手機沒電了",
+        "simp": "我的手机没电了",
+        "pinyin": "wǒ de shǒujī méidiàn le",
+        "meaning": "Điện thoại của tôi hết pin rồi"
+      }
+    },
+    {
+      "id": "w_hsk1_yifu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "衣服",
+      "simp": "衣服",
+      "pinyin": "yīfú",
+      "zhuyin": "ㄧ ㄈㄨˊ",
+      "meaning": "Quần áo",
+      "hint": "Y (衣 - áo) + Phục (服 - trang phục)",
+      "example": {
+        "trad": "買新衣服",
+        "simp": "买新衣服",
+        "pinyin": "mǎi xīn yīfú",
+        "meaning": "Mua quần áo mới"
+      },
+      "pinyinSimp": "yīfu"
+    },
+    {
+      "id": "w_hsk1_piao",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "票",
+      "simp": "票",
+      "pinyin": "piào",
+      "zhuyin": "ㄆㄧㄠˋ",
+      "meaning": "Vé (tàu, xe, phim)",
+      "example": {
+        "trad": "我已經買好電影票了",
+        "simp": "我已经买好电影票了",
+        "pinyin": "wǒ yǐjīng mǎihǎo diànyǐngpiào le",
+        "meaning": "Tôi đã mua sẵn vé xem phim rồi"
+      }
+    },
+    {
+      "id": "w_hsk1_ge",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "個",
+      "simp": "个",
+      "pinyin": "gè",
+      "zhuyin": "ㄍㄜˋ",
+      "meaning": "Cái / Chiếc (lượng từ chung)",
+      "example": {
+        "trad": "我吃了三個蘋果",
+        "simp": "我吃了三个苹果",
+        "pinyin": "wǒ chī le sān ge píngguǒ",
+        "meaning": "Tôi đã ăn ba quả táo"
+      }
+    },
+    {
+      "id": "w_hsk1_xie_some",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "些",
+      "simp": "些",
+      "pinyin": "xiē",
+      "zhuyin": "ㄒㄧㄝ",
+      "meaning": "Một vài / Một ít",
+      "hint": "Thường đi với 一 (一些), 這 (這些), 那 (那些)",
+      "example": {
+        "trad": "桌上有些水果",
+        "simp": "桌上有些水果",
+        "pinyin": "zhuō shàng yǒu xiē shuǐguǒ",
+        "meaning": "Trên bàn có một ít trái cây"
+      }
+    },
+    {
+      "id": "w_hsk1_feiji",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "飛機",
+      "simp": "飞机",
+      "pinyin": "fēijī",
+      "zhuyin": "ㄈㄟ ㄐㄧ",
+      "meaning": "Máy bay",
+      "example": {
+        "trad": "飛機九點起飛",
+        "simp": "飞机九点起飞",
+        "pinyin": "fēijī jiǔ diǎn qǐfēi",
+        "meaning": "Máy bay cất cánh lúc chín giờ"
+      }
+    },
+    {
+      "id": "w_hsk1_huoche",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "火車",
+      "simp": "火车",
+      "pinyin": "huǒchē",
+      "zhuyin": "ㄏㄨㄛˇ ㄔㄜ",
+      "meaning": "Tàu hỏa",
+      "example": {
+        "trad": "坐火車看風景很棒",
+        "simp": "坐火车看风景很棒",
+        "pinyin": "zuò huǒchē kàn fēngjǐng hěn bàng",
+        "meaning": "Ngồi tàu hỏa ngắm cảnh rất tuyệt"
+      }
+    },
+    {
+      "id": "w_hsk1_huochezhan",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "火車站",
+      "simp": "火车站",
+      "pinyin": "huǒchēzhàn",
+      "zhuyin": "ㄏㄨㄛˇ ㄔㄜ ㄓㄢˋ",
+      "meaning": "Ga tàu hỏa",
+      "hint": "火車 (tàu hỏa) + 站 (trạm/ga)",
+      "example": {
+        "trad": "我們在火車站見面",
+        "simp": "我们在火车站见面",
+        "pinyin": "wǒmen zài huǒchēzhàn jiànmiàn",
+        "meaning": "Chúng ta gặp nhau ở ga tàu hỏa nhé"
+      }
+    },
+    {
+      "id": "w_hsk1_chuzu",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "出租車",
+      "simp": "出租车",
+      "pinyin": "chūzūchē",
+      "zhuyin": "ㄔㄨ ㄗㄨ ㄔㄜ",
+      "meaning": "Xe taxi",
+      "example": {
+        "trad": "我們坐出租車去吧",
+        "simp": "我们坐出租车去吧",
+        "pinyin": "wǒmen zuò chūzūchē qù ba",
+        "meaning": "Chúng ta bắt taxi đi nhé"
+      }
+    },
+    {
+      "id": "w_hsk1_jichengche",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "計程車",
+      "simp": "计程车",
+      "pinyin": "jìchéngchē",
+      "zhuyin": "ㄐㄧˋ ㄔㄥˊ ㄔㄜ",
+      "meaning": "Xe taxi (chuẩn Đài Loan)",
+      "hint": "Đài Loan gọi là 計程車 (xe tính cây số)",
+      "example": {
+        "trad": "下雨了，我們搭計程車吧",
+        "simp": "下雨了，我们搭计程车吧",
+        "pinyin": "xiàyǔ le, wǒmen dā jìchéngchē ba",
+        "meaning": "Trời mưa rồi, chúng ta đi taxi nhé"
+      }
+    },
+    {
+      "id": "w_hsk1_chezhan",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "車站",
+      "simp": "车站",
+      "pinyin": "chēzhàn",
+      "zhuyin": "ㄔㄜ ㄓㄢˋ",
+      "meaning": "Bến xe / Nhà ga",
+      "example": {
+        "trad": "車站離這裡很近",
+        "simp": "车站离这里很近",
+        "pinyin": "chēzhàn lí zhèlǐ hěn jìn",
+        "meaning": "Bến xe cách đây rất gần"
+      }
+    },
+    {
+      "id": "w_hsk1_jichang",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "機場",
+      "simp": "机场",
+      "pinyin": "jīchǎng",
+      "zhuyin": "ㄐㄧ ㄔㄤˇ",
+      "meaning": "Sân bay",
+      "example": {
+        "trad": "我們坐車去機場",
+        "simp": "我们坐车去机场",
+        "pinyin": "wǒmen zuòchē qù jīchǎng",
+        "meaning": "Chúng tôi đi xe ra sân bay"
+      }
+    },
+    {
+      "id": "w_hsk1_yiyuan",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "醫院",
+      "simp": "医院",
+      "pinyin": "yīyuàn",
+      "zhuyin": "ㄧ ㄩㄢˋ",
+      "meaning": "Bệnh viện",
+      "hint": "Y (醫) + Viện (院)",
+      "example": {
+        "trad": "他在醫院工作",
+        "simp": "他在医院工作",
+        "pinyin": "tā zài yīyuàn gōngzuò",
+        "meaning": "Anh ấy làm việc ở bệnh viện"
+      }
+    },
+    {
+      "id": "w_hsk1_yinhang",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "銀行",
+      "simp": "银行",
+      "pinyin": "yínháng",
+      "zhuyin": "ㄧㄣˊ ㄏㄤˊ",
+      "meaning": "Ngân hàng",
+      "example": {
+        "trad": "我要去銀行換錢",
+        "simp": "我要去银行换钱",
+        "pinyin": "wǒ yào qù yínháng huànqián",
+        "meaning": "Tôi muốn ra ngân hàng đổi tiền"
+      }
+    },
+    {
+      "id": "w_hsk1_gongsi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "公司",
+      "simp": "公司",
+      "pinyin": "gōngsī",
+      "zhuyin": "ㄍㄨㄥ ㄙ",
+      "meaning": "Công ty",
+      "example": {
+        "trad": "他在大公司上班",
+        "simp": "他在大公司上班",
+        "pinyin": "tā zài dà gōngsī shàngbān",
+        "meaning": "Anh ấy làm việc ở công ty lớn"
+      }
+    },
+    {
+      "id": "w_hsk1_gongyuan",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "公園",
+      "simp": "公园",
+      "pinyin": "gōngyuán",
+      "zhuyin": "ㄍㄨㄥ ㄩㄢˊ",
+      "meaning": "Công viên",
+      "example": {
+        "trad": "週末我們去公園散步",
+        "simp": "周末我们去公园散步",
+        "pinyin": "zhōumò wǒmen qù gōngyuán sànbù",
+        "meaning": "Cuối tuần chúng tôi đi dạo công viên"
+      }
+    },
+    {
+      "id": "w_hsk1_fangjian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "房間",
+      "simp": "房间",
+      "pinyin": "fángjiān",
+      "zhuyin": "ㄈㄤˊ ㄐㄧㄢ",
+      "meaning": "Căn phòng",
+      "example": {
+        "trad": "我的房間很乾淨",
+        "simp": "我的房间很干净",
+        "pinyin": "wǒ de fángjiān hěn gānjìng",
+        "meaning": "Phòng của tôi rất sạch sẽ"
+      }
+    },
+    {
+      "id": "w_hsk1_xishoujian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "洗手間",
+      "simp": "洗手间",
+      "pinyin": "xǐshǒujiān",
+      "zhuyin": "ㄒㄧˇ ㄕㄡˇ ㄐㄧㄢ",
+      "meaning": "Nhà vệ sinh",
+      "hint": "Cách nói lịch sự: phòng (間) rửa tay (洗手)",
+      "example": {
+        "trad": "請問洗手間在哪裡？",
+        "simp": "请问洗手间在哪里？",
+        "pinyin": "qǐngwèn xǐshǒujiān zài nǎlǐ?",
+        "meaning": "Xin hỏi nhà vệ sinh ở đâu ạ?"
+      }
+    },
+    {
+      "id": "w_hsk1_lu",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "路",
+      "simp": "路",
+      "pinyin": "lù",
+      "zhuyin": "ㄌㄨˋ",
+      "meaning": "Con đường",
+      "example": {
+        "trad": "這條路有很多樹",
+        "simp": "这条路有很多树",
+        "pinyin": "zhè tiáo lù yǒu hěn duō shù",
+        "meaning": "Con đường này có rất nhiều cây"
+      }
+    },
+    {
+      "id": "w_hsk1_zhu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "住",
+      "simp": "住",
+      "pinyin": "zhù",
+      "zhuyin": "ㄓㄨˋ",
+      "meaning": "Sống / Cư trú",
+      "hint": "Bộ Nhân (亻) + Chủ (主): chủ nhân ở nhà",
+      "example": {
+        "trad": "我住在河內",
+        "simp": "我住在河内",
+        "pinyin": "wǒ zhù zài Hénèi",
+        "meaning": "Tôi sống ở Hà Nội"
+      }
+    },
+    {
+      "id": "w_hsk1_kai",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "開",
+      "simp": "开",
+      "pinyin": "kāi",
+      "zhuyin": "ㄎㄞ",
+      "meaning": "Mở ra",
+      "hint": "Hai tay tháo thanh chốt trong khung cửa (門)",
+      "example": {
+        "trad": "開心",
+        "simp": "开心",
+        "pinyin": "kāixīn",
+        "meaning": "Vui vẻ (Mở lòng)"
+      }
+    },
+    {
+      "id": "w_hsk1_zuo_sit",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "坐",
+      "simp": "坐",
+      "pinyin": "zuò",
+      "zhuyin": "ㄗㄨㄛˋ",
+      "meaning": "Ngồi / Đi (xe)",
+      "hint": "Hai người (人人) ngồi trên mặt đất (土)",
+      "example": {
+        "trad": "請坐",
+        "simp": "请坐",
+        "pinyin": "qǐng zuò",
+        "meaning": "Mời ngồi"
+      }
+    },
+    {
+      "id": "w_hsk1_na",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "拿",
+      "simp": "拿",
+      "pinyin": "ná",
+      "zhuyin": "ㄋㄚˊ",
+      "meaning": "Cầm / Lấy",
+      "example": {
+        "trad": "請幫我拿那杯水",
+        "simp": "请帮我拿那杯水",
+        "pinyin": "qǐng bāng wǒ ná nà bēi shuǐ",
+        "meaning": "Xin lấy giúp tôi ly nước kia"
+      }
+    },
+    {
+      "id": "w_hsk1_fang",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "放",
+      "simp": "放",
+      "pinyin": "fàng",
+      "zhuyin": "ㄈㄤˋ",
+      "meaning": "Đặt / Để",
+      "example": {
+        "trad": "書放在桌子上",
+        "simp": "书放在桌子上",
+        "pinyin": "shū fàng zài zhuōzi shàng",
+        "meaning": "Sách để ở trên bàn"
+      }
+    },
+    {
+      "id": "w_hsk1_chuan",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "穿",
+      "simp": "穿",
+      "pinyin": "chuān",
+      "zhuyin": "ㄔㄨㄢ",
+      "meaning": "Mặc (quần áo) / Đi (giày)",
+      "example": {
+        "trad": "今天冷，多穿衣服",
+        "simp": "今天冷，多穿衣服",
+        "pinyin": "jīntiān lěng, duō chuān yīfú",
+        "meaning": "Hôm nay lạnh, mặc thêm áo nhé"
+      }
+    },
+    {
+      "id": "w_hsk1_xi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "洗",
+      "simp": "洗",
+      "pinyin": "xǐ",
+      "zhuyin": "ㄒㄧˇ",
+      "meaning": "Rửa / Giặt",
+      "example": {
+        "trad": "吃飯前要先洗手",
+        "simp": "吃饭前要先洗手",
+        "pinyin": "chīfàn qián yào xiān xǐshǒu",
+        "meaning": "Trước khi ăn cơm phải rửa tay trước"
+      }
+    },
+    {
+      "id": "w_hsk1_gei",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "給",
+      "simp": "给",
+      "pinyin": "gěi",
+      "zhuyin": "ㄍㄟˇ",
+      "meaning": "Cho / Đưa cho",
+      "example": {
+        "trad": "這杯茶是給你的",
+        "simp": "这杯茶是给你的",
+        "pinyin": "zhè bēi chá shì gěi nǐ de",
+        "meaning": "Ly trà này là dành cho bạn"
+      }
+    },
+    {
+      "id": "w_hsk1_song",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "送",
+      "simp": "送",
+      "pinyin": "sòng",
+      "zhuyin": "ㄙㄨㄥˋ",
+      "meaning": "Tặng / Tiễn / Giao",
+      "example": {
+        "trad": "朋友送我一本書",
+        "simp": "朋友送我一本书",
+        "pinyin": "péngyǒu sòng wǒ yì běn shū",
+        "meaning": "Bạn tặng tôi một quyển sách"
+      }
+    }
+  ]
+}

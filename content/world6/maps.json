@@ -1,0 +1,185 @@
+{
+  "title": "⏳ Bản Đồ Thời Quang Trường Hà",
+  "defaultMapId": "w6_dokhau",
+  "maps": {
+    "w6_dokhau": {
+      "name": "⛵ Thời Quang Độ Khẩu (時光渡口)",
+      "subtitle": "Thư Trùng Lái Đò • Ngược Dòng Lịch Sử Chữ Hán & Phân Biệt Từ Gần Nghĩa (HSK 6 / C2)",
+      "bg": "content/world6/assets/maps/w6_dokhau.webp",
+      "fxPreset": "w2_petals",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w6_dokhau": 1.0
+      },
+      "portals": [
+        {
+          "label": "🐢 Tới Giáp Cốt Ân Khư (Map 2)",
+          "x": 88,
+          "y": 86,
+          "targetMap": "w6_giapcot"
+        }
+      ],
+      "lighthouse": {
+        "index": 1,
+        "masteryPct": 70,
+        "chapterId": "w6_ch77",
+        "challengeNpcId": "w6_thudo"
+      },
+      "eventTags": [
+        "timeriver_origin"
+      ]
+    },
+    "w6_giapcot": {
+      "name": "🐢 Giáp Cốt Ân Khư (甲骨殷墟)",
+      "subtitle": "Chương 79 • Khai Quật Mai Rùa Nhà Thương & Giải Mã Chữ Tượng Hình (HSK 6 / C2)",
+      "bg": "content/world6/assets/maps/w6_giapcot.webp",
+      "fxPreset": "w2_petals",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w6_giapcot": 1.0
+      },
+      "portals": [
+        {
+          "label": "⛵ Về Thời Quang Độ Khẩu (Map 1)",
+          "x": 12,
+          "y": 86,
+          "targetMap": "w6_dokhau"
+        },
+        {
+          "label": "🔔 Tới Chung Đỉnh Chu Miếu (Map 3)",
+          "x": 88,
+          "y": 86,
+          "targetMap": "w6_chungdinh"
+        }
+      ],
+      "lighthouse": {
+        "index": 2,
+        "masteryPct": 70,
+        "chapterId": "w6_ch79",
+        "challengeNpcId": "w6_vuongydinh"
+      },
+      "eventTags": [
+        "timeriver_oracle_bones"
+      ]
+    },
+    "w6_chungdinh": {
+      "name": "🔔 Chung Đỉnh Chu Miếu (鐘鼎周廟)",
+      "subtitle": "Chương 80 • Kim Văn Đúc Trên Chuông Đỉnh Đồng Thanh & Lễ Nhạc Nhà Chu (HSK 6 / C2)",
+      "bg": "content/world6/assets/maps/w6_chungdinh.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w6_chungdinh": 1.0
+      },
+      "portals": [
+        {
+          "label": "🐢 Về Giáp Cốt Ân Khư (Map 2)",
+          "x": 12,
+          "y": 86,
+          "targetMap": "w6_giapcot"
+        },
+        {
+          "label": "🏛️ Tới Tần Triện Đài (Map 4 · Boss 1)",
+          "x": 88,
+          "y": 86,
+          "targetMap": "w6_tantrien"
+        }
+      ],
+      "lighthouse": {
+        "index": 3,
+        "masteryPct": 70,
+        "chapterId": "w6_ch80",
+        "challengeNpcId": "w6_chucuc"
+      },
+      "eventTags": [
+        "timeriver_bronze_script"
+      ]
+    },
+    "w6_tantrien": {
+      "name": "🏛️ Tần Triện Đài (秦篆臺)",
+      "subtitle": "Chương 81–82 • Thừa Tướng Lý Tư, Thư Đồng Văn (小篆) & 🏆 Boss 1 Đoán Quẻ Giáp Cốt (HSK 6 / C2)",
+      "bg": "content/world6/assets/maps/w6_tantrien.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 14,
+        "maxX": 86,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w6_tantrien": 1.0
+      },
+      "portals": [
+        {
+          "label": "🔔 Về Chung Đỉnh Chu Miếu (Map 3)",
+          "x": 12,
+          "y": 86,
+          "targetMap": "w6_chungdinh"
+        },
+        {
+          "label": "📜 Tới Hán Lệ Trúc Giản (Map 5)",
+          "x": 88,
+          "y": 86,
+          "targetMap": "w6_trucgian"
+        }
+      ],
+      "lighthouse": {
+        "index": 4,
+        "masteryPct": 70,
+        "chapterId": "w6_ch81",
+        "challengeNpcId": "w6_lytu"
+      },
+      "eventTags": [
+        "timeriver_seal_script",
+        "world6_boss1_etymology"
+      ]
+    },
+    "w6_trucgian": {
+      "name": "📜 Hán Lệ Trúc Giản (漢隸竹簡)",
+      "subtitle": "Chương 83 • Cuộc Cách Mạng Lệ Biến (隸變), Đầu Tằm Đuôi Én & Thẻ Tre Nhà Hán (HSK 6 / C2)",
+      "bg": "content/world6/assets/maps/w6_trucgian.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 14,
+        "maxX": 86,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w6_trucgian": 1.0
+      },
+      "portals": [
+        {
+          "label": "🏛️ Về Tần Triện Đài (Map 4)",
+          "x": 12,
+          "y": 86,
+          "targetMap": "w6_tantrien"
+        }
+      ],
+      "lighthouse": {
+        "index": 5,
+        "masteryPct": 70,
+        "chapterId": "w6_ch83",
+        "challengeNpcId": "w6_trinhmac"
+      },
+      "eventTags": [
+        "timeriver_clerical_script"
+      ]
+    }
+  }
+}

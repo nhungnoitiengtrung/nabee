@@ -1,0 +1,71 @@
+{
+  "prologue": {
+    "badge": "⏳ Chương 77–78 • Trang Thiên Thư 源 (Nguyên)",
+    "title": "Thời Quang Trường Hà",
+    "hanziTitle": "時光長河 · HSK 6 / TOCFL C2",
+    "backdrop": "content/world6/assets/maps/w6_dokhau.webp",
+    "ctaText": "🐢 Chọn Linh Thú Văn Tự →",
+    "introLines": [
+      "Tàng Kinh Các mở cánh cổng ngược dòng thời gian, đưa bạn tới Thời Quang Độ Khẩu — bến đò cổ bên bờ Thời Quang Trường Hà, nơi dòng sông phản chiếu 5 thể chữ Hán từ Giáp Cốt Văn nhà Thương đến Khải Thư nhà Đường.",
+      "Kẻ thù mới Vong Ngữ (忘語) đang làm phai nhạt gốc rễ lịch sử của chữ Hán, khiến thế gian quên mất vì sao từng nét chữ ra đời và lẫn lộn sắc thái các cặp từ gần nghĩa HSK 6. Đứng bên bến đò là Lão Thư Trùng Lái Đò — người bạn cũ từ Thế Giới V nay chèo thuyền đưa bạn ngược dòng!",
+      "Hãy chọn 1 trong 5 Linh Thú Văn Tự (Giáp Cốt Quy, Tiểu Thao Thiết, Triện Ấn Sư, Hoạt Tự Thử hoặc Bạch Thoại Yến) để khởi hành từ Thời Quang Độ Khẩu, truy nguyên gốc chữ, phân biệt từ gần nghĩa và thu hồi Trang Thiên Thư 源 (Nguyên)!"
+    ]
+  },
+  "characters": [
+    {
+      "id": "w6_giapcotquy",
+      "name": "Giáp Cốt Quy",
+      "hanziName": "甲骨龜",
+      "title": "Thần Quy Khảo Cổ • Sở trường Truy Nguyên Chữ & Bộ Thủ (+20% EXP Thời Quang Độ Khẩu & Giáp Cốt Ân Khư)",
+      "avatar": "content/world6/assets/sprites/w6_giapcotquy/lv1.webp",
+      "motto": "「龜甲刻字，溯源千年！」— Mai rùa khắc chữ, truy nguồn ngàn năm!",
+      "originStory": "Sinh ra từ ánh sáng ấm áp trên mai rùa bói cổ tại Ân Khư, Giáp Cốt Quy có thể đọc thấy hình ảnh tượng hình nguyên thủy ẩn sâu bên trong mọi chữ Hán hiện đại.",
+      "storyFlag": "pet_w6_giapcotquy",
+      "welcomeLine": "Giáp Cốt Quy đã sẵn sàng cùng bạn ngược dòng tìm gốc rễ ngàn năm của từng nét chữ Hán!"
+    },
+    {
+      "id": "w6_thaothiet",
+      "name": "Tiểu Thao Thiết",
+      "hanziName": "小饕餮",
+      "title": "Linh Thú Đồng Cổ • Sở trường Kim Văn & Từ Vựng Cổ Điển (+20% EXP Chung Đỉnh Chu Miếu & Văn Ngôn)",
+      "avatar": "content/world6/assets/sprites/w6_thaothiet/lv1.webp",
+      "motto": "「鐘鼎銘文，百代不滅！」— Văn khắc chuông đỉnh, trăm đời không phai!",
+      "originStory": "Bước ra từ hoa văn đồng thanh nhà Chu trên đỉnh cổ, Tiểu Thao Thiết tuy ham ăn chữ nhưng lại ghi nhớ tường tận từng điển cố và sắc thái trang trọng của từ HSK 6.",
+      "storyFlag": "pet_w6_thaothiet",
+      "welcomeLine": "Tiểu Thao Thiết đã sẵn sàng gõ vang chuông đồng, cùng bạn giải mã Kim Văn và điển cố cổ!"
+    },
+    {
+      "id": "w6_trienansu",
+      "name": "Triện Ấn Sư",
+      "hanziName": "篆印獅",
+      "title": "Thạch Sư Ấn Triện • Sở trường Cấu Trúc Chữ & Thống Nhất Nét (+20% EXP Tần Triện Đài & Đường Khải Bi Lâm)",
+      "avatar": "content/world6/assets/sprites/w6_trienansu/lv1.webp",
+      "motto": "「書同文字，印證古今！」— Thống nhất văn tự, ấn chứng cổ kim!",
+      "originStory": "Được chạm khắc từ ngọc ấn thời Tần với dấu chu sa đỏ rực trên trán, Triện Ấn Sư giúp bạn phân biệt rạch ròi từng cặp từ gần nghĩa dễ nhầm nhất.",
+      "storyFlag": "pet_w6_trienansu",
+      "welcomeLine": "Triện Ấn Sư sẽ đóng dấu chuẩn xác mọi sắc thái từ gần nghĩa cùng bạn trên Thời Quang Trường Hà!"
+    },
+    {
+      "id": "w6_hoattuthu",
+      "name": "Hoạt Tự Thử",
+      "hanziName": "活字鼠",
+      "title": "Linh Thử Bản In • Sở trường Sắp Chữ & Văn Bản Học Thuật (+20% EXP Hán Lệ Trúc Giản & Tống Bản Thư Phường)",
+      "avatar": "content/world6/assets/sprites/w6_hoattuthu/lv1.webp",
+      "motto": "「活字排篇，萬卷生輝！」— Sắp chữ thành thiên, vạn quyển tỏa sáng!",
+      "originStory": "Lớn lên giữa xưởng in chữ rời thời Tống, Hoạt Tự Thử nhanh nhẹn sắp xếp hàng ngàn con chữ rời, giúp bạn đọc lướt văn ngôn và bài luận dài chỉ trong chớp mắt.",
+      "storyFlag": "pet_w6_hoattuthu",
+      "welcomeLine": "Hoạt Tự Thử đã ôm sẵn khay chữ rời rồi, mình cùng xếp chữ và đọc xuyên cổ kim nhé!"
+    },
+    {
+      "id": "w6_bachthoaiyen",
+      "name": "Bạch Thoại Yến",
+      "hanziName": "白話燕",
+      "title": "Thanh Yến Tân Văn • Sở trường Diễn Đạt Hiện Đại & Hán-Việt (+20% EXP Bạch Thoại Tân Nhai & Văn Hóa Quyển)",
+      "avatar": "content/world6/assets/sprites/w6_bachthoaiyen/lv1.webp",
+      "motto": "「古韻今聲，飛燕傳文！」— Cổ vận kim thanh, chim én truyền văn!",
+      "originStory": "Đôi cánh ngọc lam mang theo nhịp cầu nối giữa văn ngôn cổ điển, bạch thoại hiện đại và chữ Nôm / Hán-Việt, giúp bạn làm chủ toàn diện trình độ C2.",
+      "storyFlag": "pet_w6_bachthoaiyen",
+      "welcomeLine": "Bạch Thoại Yến sẽ bay cùng bạn nối nhịp cầu từ cổ ngữ đến tiếng Trung hiện đại và âm Hán-Việt!"
+    }
+  ]
+}

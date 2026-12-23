@@ -1,0 +1,807 @@
+{
+  "fileId": "w4_quangcao",
+  "topic": "w4_quangcao",
+  "examTag": "HSK4",
+  "items": [
+    {
+      "id": "w4_qc_01",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "廣告",
+      "simp": "广告",
+      "pinyin": "guǎnggào",
+      "zhuyin": "ㄍㄨㄤˇ ㄍㄠˋ",
+      "meaning": "quảng cáo",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這條夜市街上的霓虹廣告看起來十分華麗，內容卻未必真實。",
+        "simp": "这条夜市街上的霓虹广告看起来十分华丽，内容却未必真实。",
+        "pinyin": "Zhè tiáo yèshìjiē shàng de níhóng guǎnggào kànqǐlái shífēn huálì, nèiróng què wèibì zhēnshí.",
+        "meaning": "Quảng cáo đèn neon trên con phố đêm này nhìn rất lộng lẫy, nhưng nội dung chưa chắc đã thật."
+      }
+    },
+    {
+      "id": "w4_qc_02",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "宣傳",
+      "simp": "宣传",
+      "pinyin": "xuānchuán",
+      "zhuyin": "ㄒㄩㄢ ㄔㄨㄢˊ",
+      "meaning": "tuyên truyền, quảng bá",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "商家進行產品宣傳時，應該誠實介紹功能而非吹牛。",
+        "simp": "商家进行产品宣传时，应该诚实介绍功能而非吹牛。",
+        "pinyin": "Shāngjiā jìnxíng chǎnpǐn xuānchuán shí, yīnggāi chéngshí jièshào gōngnéng ér fēi chuīniú.",
+        "meaning": "Khi quảng bá sản phẩm, người bán nên giới thiệu trung thực công dụng chứ không khoác lác."
+      }
+    },
+    {
+      "id": "w4_qc_03",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "行銷",
+      "simp": "行销",
+      "pinyin": "xíngxiāo",
+      "zhuyin": "ㄒㄧㄥˊ ㄒㄧㄠ",
+      "meaning": "tiếp thị (marketing)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "好的行銷能讓顧客看見商品價值，而不是製造焦慮。",
+        "simp": "好的行销能让顾客看见商品价值，而不是制造焦虑。",
+        "pinyin": "Hǎo de xíngxiāo néng ràng gùkè kànjiàn shāngpǐn jiàzhí, ér bùshì zhìzào jiāolǜ.",
+        "meaning": "Tiếp thị tốt giúp khách thấy giá trị sản phẩm, chứ không phải tạo nỗi lo lắng."
+      }
+    },
+    {
+      "id": "w4_qc_04",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "促銷",
+      "simp": "促销",
+      "pinyin": "cùxiāo",
+      "zhuyin": "ㄘㄨˋ ㄒㄧㄠ",
+      "meaning": "khuyến mãi",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "遇到大幅促銷活動時，先確認自己是否真的需要再購買。",
+        "simp": "遇到大幅促销活动时，先确认自己是否真的需要再购买。",
+        "pinyin": "Yùdào dàfú cùxiāo huódòng shí, xiān quèrèn zìjǐ shìfǒu zhēnde xūyào zài gòumǎi.",
+        "meaning": "Gặp đợt khuyến mãi lớn, hãy kiểm tra xem mình có thực sự cần không rồi mới mua."
+      }
+    },
+    {
+      "id": "w4_qc_05",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "折扣",
+      "simp": "折扣",
+      "pinyin": "zhékòu",
+      "zhuyin": "ㄓㄜˊ ㄎㄡˋ",
+      "meaning": "chiết khấu, giảm giá",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這家店號稱全館一折折扣，其實是先把定價故意抬高。",
+        "simp": "这家店号称全馆一折折扣，其实是先把定价故意抬高。",
+        "pinyin": "Zhè jiā diàn hàochēng quánguǎn yī zhé zhékòu, qíshí shì xiān bǎ dìngjià gùyì táigāo.",
+        "meaning": "Tiệm này rao giảm 90%, thực chất là cố tình nâng giá niêm yết lên trước."
+      }
+    },
+    {
+      "id": "w4_qc_06",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "原價",
+      "simp": "原价",
+      "pinyin": "yuánjià",
+      "zhuyin": "ㄩㄢˊ ㄐㄧㄚˋ",
+      "meaning": "giá gốc",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "買東西前最好查一下市面原價，才不會被假特價騙了。",
+        "simp": "买东西前最好查一下市面原价，才不会被假特价骗了。",
+        "pinyin": "Mǎi dōngxī qián zuìhǎo chá yīxià shìmiàn yuánjià, cái bùhuì bèi jiǎ tèjià piàn le.",
+        "meaning": "Trước khi mua nên tra giá gốc thị trường để không bị lừa bởi giảm giá ảo."
+      }
+    },
+    {
+      "id": "w4_qc_07",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "標價",
+      "simp": "标价",
+      "pinyin": "biāojià",
+      "zhuyin": "ㄅㄧㄠ ㄐㄧㄚˋ",
+      "meaning": "giá niêm yết",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "阿豪的小攤每樣商品都明碼標價，從不亂喊高價。",
+        "simp": "阿豪的小摊每样商品都明码标价，从不乱喊高价。",
+        "pinyin": "Āháo de xiǎotān měi yàng shāngpǐn dōu míngmǎ biāojià, cóng bù luàn hǎn gāojià.",
+        "meaning": "Quầy của A Hào món nào cũng niêm yết giá rõ ràng, không bao giờ hét giá."
+      }
+    },
+    {
+      "id": "w4_qc_08",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "限時",
+      "simp": "限时",
+      "pinyin": "xiànshí",
+      "zhuyin": "ㄒㄧㄢˋ ㄕˊ",
+      "meaning": "giới hạn thời gian",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "許多網路廣告喜歡寫「限時十分鐘」，刻意催促顧客下單。",
+        "simp": "许多网路广告喜欢写「限时十分钟」，刻意催促顾客下单。",
+        "pinyin": "Xǔduō wǎnglù guǎnggào xǐhuān xiě xiànshí shí fēnzhōng, kèyì cuīcù gùkè xiàdān.",
+        "meaning": "Nhiều quảng cáo mạng thích ghi 'chỉ trong 10 phút' để cố tình thúc ép khách đặt hàng."
+      }
+    },
+    {
+      "id": "w4_qc_09",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "搶購",
+      "simp": "抢购",
+      "pinyin": "qiǎnggòu",
+      "zhuyin": "ㄑㄧㄤˇ ㄍㄡˋ",
+      "meaning": "tranh mua, săn sale",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "與其跟著人潮盲目搶購，不如冷靜思考商品的實用性。",
+        "simp": "与其跟着人潮盲目抢购，不如冷静思考商品的实用性。",
+        "pinyin": "Yǔqí gēnzhe réncháo mángmù qiǎnggòu, bùrú lěngjìng sīkǎo shāngpǐn de shíyòngxìng.",
+        "meaning": "Thà bình tĩnh nghĩ xem món đồ có hữu dụng không còn hơn chạy theo đám đông tranh mua."
+      }
+    },
+    {
+      "id": "w4_qc_10",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "消費",
+      "simp": "消费",
+      "pinyin": "xiāofèi",
+      "zhuyin": "ㄒㄧㄠ ㄈㄟˋ",
+      "meaning": "tiêu dùng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "養成記帳習慣，能幫助我們更清楚掌握每月的消費明細。",
+        "simp": "养成记账习惯，能帮助我们更清楚掌握每月的消费明细。",
+        "pinyin": "Yǎngchéng jìzhàng xíguàn, néng bāngzhù wǒmen gèng qīngchǔ zhǎngwò měiyuè de xiāofèi míngxì.",
+        "meaning": "Tập thói quen ghi chép giúp ta nắm rõ chi tiết tiêu dùng hằng tháng."
+      }
+    },
+    {
+      "id": "w4_qc_11",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "理性",
+      "simp": "理性",
+      "pinyin": "lǐxìng",
+      "zhuyin": "ㄌㄧˇ ㄒㄧㄥˋ",
+      "meaning": "lý trí, tỉnh táo",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "面對花俏的廣告詞，唯有理性分析才能守住荷包。",
+        "simp": "面对花俏的广告词，唯有理性分析才能守住荷包。",
+        "pinyin": "Miànduì huāqiào de guǎnggàocí, wéiyǒu lǐxìng fēnxī cái néng shǒuzhù hébāo.",
+        "meaning": "Trước lời quảng cáo hoa mỹ, chỉ có phân tích lý trí mới giữ được ví tiền."
+      }
+    },
+    {
+      "id": "w4_qc_12",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "衝動",
+      "simp": "冲动",
+      "pinyin": "chōngdòng",
+      "zhuyin": "ㄔㄨㄥ ㄉㄨㄥˋ",
+      "meaning": "bốc đồng, nhất thời",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "昨晚我一時衝動買了能量手環，回家才發現根本沒用。",
+        "simp": "昨晚我一时冲动买了能量手环，回家才发现根本没用。",
+        "pinyin": "Zuówǎn wǒ yīshí chōngdòng mǎile néngliàng shǒuhuán, huíjiā cái fāxiàn gēnběn méiyòng.",
+        "meaning": "Tối qua tôi nhất thời bốc đồng mua vòng năng lượng, về nhà mới thấy chẳng có tác dụng gì."
+      }
+    },
+    {
+      "id": "w4_qc_13",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "盲目",
+      "simp": "盲目",
+      "pinyin": "mángmù",
+      "zhuyin": "ㄇㄤˊ ㄇㄨˋ",
+      "meaning": "mù quáng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "我們不該盲目跟風購買網紅推薦卻來路不明的產品。",
+        "simp": "我们不该盲目跟风购买网红推荐却来路不明的产品。",
+        "pinyin": "Wǒmen bù gāi mángmù gēnfēng gòumǎi wǎnghóng tuījiàn què láilù bùmíng de chǎnpǐn.",
+        "meaning": "Ta không nên mù quáng chạy theo mua sản phẩm không rõ nguồn gốc chỉ vì người nổi tiếng giới thiệu."
+      }
+    },
+    {
+      "id": "w4_qc_14",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "誇大",
+      "simp": "夸大",
+      "pinyin": "kuādà",
+      "zhuyin": "ㄎㄨㄚ ㄉㄚˋ",
+      "meaning": "phóng đại, thổi phồng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "消保官已經依法開罰那家誇大療效的保健品公司。",
+        "simp": "消保官已经依法开罚那家夸大疗效的保健品公司。",
+        "pinyin": "Xiāobǎoguān yǐjīng yīfǎ kāifá nà jiā kuādà liáoxiào de bǎojiànpǐn gōngsī.",
+        "meaning": "Chuyên viên bảo vệ người tiêu dùng đã xử phạt công ty thực phẩm chức năng phóng đại công dụng."
+      }
+    },
+    {
+      "id": "w4_qc_15",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "噱頭",
+      "simp": "噱头",
+      "pinyin": "xuétóu",
+      "zhuyin": "ㄒㄩㄝˊ ㄊㄡˊ",
+      "meaning": "chiêu trò, mánh khóe câu khách",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "所謂「太空科技織布」看起來很厲害，其實只是行銷噱頭。",
+        "simp": "所谓「太空科技织布」看起来很厉害，其实只是行销噱头。",
+        "pinyin": "Suǒwèi tàikōng kējì zhībù kànqǐlái hěn lìhài, qíshí zhǐshì xíngxiāo xuétóu.",
+        "meaning": "Cái gọi là 'vải công nghệ vũ trụ' nghe có vẻ ghê gớm, thực ra chỉ là chiêu trò tiếp thị."
+      }
+    },
+    {
+      "id": "w4_qc_16",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "陷阱",
+      "simp": "陷阱",
+      "pinyin": "xiànjǐng",
+      "zhuyin": "ㄒㄧㄢˋ ㄐㄧㄥˇ",
+      "meaning": "cái bẫy",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "簽署會員合約前要讀完小字，以免掉進自動扣款陷阱。",
+        "simp": "签署会员合约前要读完小字，以免掉进自动扣款陷阱。",
+        "pinyin": "Qiānshǔ huìyuán héyuē qián yào dúwán xiǎozì, yǐmiǎn diàojìn zìdòng kòukuǎn xiànjǐng.",
+        "meaning": "Trước khi ký hợp đồng hội viên cần đọc hết chữ nhỏ kẻo rơi vào bẫy tự động trừ tiền."
+      }
+    },
+    {
+      "id": "w4_qc_17",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "標語",
+      "simp": "标语",
+      "pinyin": "biāoyǔ",
+      "zhuyin": "ㄅㄧㄠ ㄩˇ",
+      "meaning": "khẩu hiệu, slogan",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這面燈箱上的廣告標語雖然順口，卻沒有任何數據支撐。",
+        "simp": "这面灯箱上的广告标语虽然顺口，却没有任何数据支撑。",
+        "pinyin": "Zhè miàn dēngxiāng shàng de guǎnggào biāoyǔ suīrán shùnkǒu, què méiyǒu rènhé shùjù zhīchēng.",
+        "meaning": "Khẩu hiệu quảng cáo trên hộp đèn này tuy xuôi tai nhưng không có số liệu nào chứng minh."
+      }
+    },
+    {
+      "id": "w4_qc_18",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "口號",
+      "simp": "口号",
+      "pinyin": "kǒuhào",
+      "zhuyin": "ㄎㄡˇ ㄏㄠˋ",
+      "meaning": "khẩu hiệu (hô hào)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "與其喊著「買到賺到」的口號，不如誠實說明商品材質。",
+        "simp": "与其喊着「买到赚到」的口号，不如诚实说明商品材质。",
+        "pinyin": "Yǔqí hǎnzhe mǎidào zhuàndào de kǒuhào, bùrú chéngshí shuōmíng shāngpǐn cáizhì.",
+        "meaning": "Thà nói rõ chất liệu sản phẩm còn hơn hô khẩu hiệu 'mua là lời'."
+      }
+    },
+    {
+      "id": "w4_qc_19",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "品牌",
+      "simp": "品牌",
+      "pinyin": "pǐnpái",
+      "zhuyin": "ㄆㄧㄣˇ ㄆㄞˊ",
+      "meaning": "thương hiệu",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "真正值得信賴的品牌，會把品質與售後服務放在第一位。",
+        "simp": "真正值得信赖的品牌，会把品质与售后服务放在第一位。",
+        "pinyin": "Zhēnzhèng zhídé xìnlài de pǐnpái, huì bǎ pǐnzhì yǔ shòuhòu fúwù fàngzài dìyīwèi.",
+        "meaning": "Thương hiệu thực sự đáng tin sẽ đặt chất lượng và hậu mãi lên hàng đầu."
+      }
+    },
+    {
+      "id": "w4_qc_20",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "代言",
+      "simp": "代言",
+      "pinyin": "dàiyán",
+      "zhuyin": "ㄉㄞˋ ㄧㄢˊ",
+      "meaning": "đại diện thương hiệu",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "即使有大明星代言，我們還是應該先看實際使用評價。",
+        "simp": "即使有大明星代言，我们还是应该先看实际使用评价。",
+        "pinyin": "Jíshǐ yǒu dà míngxīng dàiyán, wǒmen háishì yīnggāi xiān kàn shíjì shǐyòng píngjià.",
+        "meaning": "Dù có ngôi sao lớn làm đại diện, ta vẫn nên xem đánh giá sử dụng thực tế trước."
+      }
+    },
+    {
+      "id": "w4_qc_21",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "評價",
+      "simp": "评价",
+      "pinyin": "píngjià",
+      "zhuyin": "ㄆㄧㄥˊ ㄐㄧㄚˋ",
+      "meaning": "đánh giá, nhận xét",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "網購時別只看五星好評，多翻幾頁真實評價會更客觀。",
+        "simp": "网购时别只看五星好评，多翻几页真实评价会更客观。",
+        "pinyin": "Wǎnggòu shí bié zhǐ kàn wǔxīng hǎopíng, duō fān jǐ yè zhēnshí píngjià huì gèng kèguān.",
+        "meaning": "Mua hàng online đừng chỉ xem 5 sao, lật thêm vài trang đánh giá thật sẽ khách quan hơn."
+      }
+    },
+    {
+      "id": "w4_qc_22",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "口碑",
+      "simp": "口碑",
+      "pinyin": "kǒubēi",
+      "zhuyin": "ㄎㄡˇ ㄅㄟ",
+      "meaning": "tiếng tốt, uy tín truyền miệng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "阿豪靠著真材實料，在夜市累積了十年的好口碑。",
+        "simp": "阿豪靠着真材实料，在夜市累积了十年的好口碑。",
+        "pinyin": "Āháo kàozhe zhēncáishíliào, zài yèshì lěijī le shí nián de hǎo kǒubēi.",
+        "meaning": "A Hào nhờ nguyên liệu thật mà tích lũy mười năm uy tín truyền miệng ở chợ đêm."
+      }
+    },
+    {
+      "id": "w4_qc_23",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "誠信",
+      "simp": "诚信",
+      "pinyin": "chéngxìn",
+      "zhuyin": "ㄔㄥˊ ㄒㄧㄣˋ",
+      "meaning": "chữ tín, trung thực",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "商家一旦失去誠信，再怎麼花錢打廣告也挽回不了顧客。",
+        "simp": "商家一旦失去诚信，再怎么花钱打广告也挽回不了顾客。",
+        "pinyin": "Shāngjiā yīdàn shīqù chéngxìn, zài zěnme huāqián dǎ guǎnggào yě wǎnhuí bùliǎo gùkè.",
+        "meaning": "Người bán một khi đánh mất chữ tín, có chi bao nhiêu tiền quảng cáo cũng không kéo lại khách."
+      }
+    },
+    {
+      "id": "w4_qc_24",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "退款",
+      "simp": "退款",
+      "pinyin": "tuìkuǎn",
+      "zhuyin": "ㄊㄨㄟˋ ㄎㄨㄢˇ",
+      "meaning": "hoàn tiền",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "如果收到的商品與廣告嚴重不符，消費者有權要求退款。",
+        "simp": "如果收到的商品与广告严重不符，消费者有权要求退款。",
+        "pinyin": "Rúguǒ shōudào de shāngpǐn yǔ guǎnggào yánzhòng bùfú, xiāofèizhě yǒuquán yāoqiú tuìkuǎn.",
+        "meaning": "Nếu hàng nhận được khác xa quảng cáo, người tiêu dùng có quyền yêu cầu hoàn tiền."
+      }
+    },
+    {
+      "id": "w4_qc_25",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "保固",
+      "simp": "保固",
+      "pinyin": "bǎogù",
+      "zhuyin": "ㄅㄠˇ ㄍㄨˋ",
+      "meaning": "bảo hành",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "購買電器用品記得保留發票與保固卡，以免維修求助無門。",
+        "simp": "购买电器用品记得保留发票与保固卡，以免维修求助无门。",
+        "pinyin": "Gòumǎi diànqì yòngpǐn jìdé bǎoliú fāpiào yǔ bǎogùkǎ, yǐmiǎn wéixiū qiúzhù wúmén.",
+        "meaning": "Mua đồ điện nhớ giữ hóa đơn và phiếu bảo hành để tránh lúc sửa chữa không biết gọi ai."
+      }
+    },
+    {
+      "id": "w4_qc_26",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "標示",
+      "simp": "标示",
+      "pinyin": "biāoshì",
+      "zhuyin": "ㄅㄧㄠ ㄕˋ",
+      "meaning": "nhãn mác, ghi chú công khai",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "合法包裝上都會清楚標示製造日期、產地與注意事項。",
+        "simp": "合法包装上都会清楚标示制造日期、产地与注意事项。",
+        "pinyin": "Héfǎ bāozhuāng shàng dōu huì qīngchǔ biāoshì zhìzào rìqī, chǎndì yǔ zhùyì shìxiàng.",
+        "meaning": "Bao bì hợp pháp đều ghi rõ ngày sản xuất, xuất xứ và lưu ý sử dụng."
+      }
+    },
+    {
+      "id": "w4_qc_27",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "成分",
+      "simp": "成分",
+      "pinyin": "chéngfèn",
+      "zhuyin": "ㄔㄥˊ ㄈㄣˋ",
+      "meaning": "thành phần",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "挑選保養品或食品時，學會閱讀背面的成分表非常重要。",
+        "simp": "挑选保养品或食品时，学会阅读背面的成分表非常重要。",
+        "pinyin": "Tiāoxuǎn bǎoyǎngpǐn huò shípǐn shí, xuéhuì yuèdú bèimiàn de chéngfènbiǎo fēicháng zhòngyào.",
+        "meaning": "Khi chọn mỹ phẩm hay thực phẩm, biết đọc bảng thành phần mặt sau rất quan trọng."
+      }
+    },
+    {
+      "id": "w4_qc_28",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "權益",
+      "simp": "权益",
+      "pinyin": "quányì",
+      "zhuyin": "ㄑㄩㄢˊ ㄧˋ",
+      "meaning": "quyền lợi",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "了解相關消費法規，才能在發生糾紛時保障自身權益。",
+        "simp": "了解相关消费法规，才能在发生纠纷时保障自身权益。",
+        "pinyin": "Liǎojiě xiāngguān xiāofèi fǎguī, cái néng zài fāshēng jiūfēn shí bǎozhàng zìshēn quányì.",
+        "meaning": "Hiểu rõ quy định tiêu dùng mới bảo vệ được quyền lợi bản thân khi xảy ra tranh chấp."
+      }
+    },
+    {
+      "id": "w4_qc_29",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "申訴",
+      "simp": "申诉",
+      "pinyin": "shēnsù",
+      "zhuyin": "ㄕㄣ ㄙㄨˋ",
+      "meaning": "khiếu nại",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "遇到惡意拒絕退費的黑心業者，可以向消保官正式申訴。",
+        "simp": "遇到恶意拒绝退费的黑心业者，可以向消保官正式申诉。",
+        "pinyin": "Yùdào èyì jùjué tuìfèi de hēixīn yèzhě, kěyǐ xiàng xiāobǎoguān zhèngshì shēnsù.",
+        "meaning": "Gặp đơn vị làm ăn gian dối cố tình từ chối hoàn tiền, có thể khiếu nại chính thức tới cơ quan bảo vệ người tiêu dùng."
+      }
+    },
+    {
+      "id": "w4_qc_30",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "划算",
+      "simp": "划算",
+      "pinyin": "huásuàn",
+      "zhuyin": "ㄏㄨㄚˊ ㄙㄨㄢˋ",
+      "meaning": "hời, đáng tiền",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這個組合包看起來很划算，其實單買需要的品項更省錢。",
+        "simp": "这个组合包看起来很划算，其实单买需要的品项更省钱。",
+        "pinyin": "Zhège zǔhébāo kànqǐlái hěn huásuàn, qíshí dānmǎi xūyào de pǐnxiàng gèng shěngqián.",
+        "meaning": "Combo này nhìn có vẻ hời, thực ra mua lẻ đúng món cần còn tiết kiệm hơn."
+      }
+    },
+    {
+      "id": "w4_qc_31",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "性價比",
+      "simp": "性价比",
+      "pinyin": "xìngjiàbǐ",
+      "zhuyin": "ㄒㄧㄥˋ ㄐㄧㄚˋ ㄅㄧˇ",
+      "meaning": "tỷ lệ hiệu năng/giá (đáng giá)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "挑選實用商品時，多比較各家規格就能找到高性價比好物。",
+        "simp": "挑选实用商品时，多比较各家规格就能找到高性价比好物。",
+        "pinyin": "Tiāoxuǎn shíyòng shāngpǐn shí, duō bǐjiào gèjiā guīgé jiù néng zhǎodào gāo xìngjiàbǐ hǎowù.",
+        "meaning": "Khi chọn đồ dùng thực tế, so sánh thông số các hãng sẽ tìm được món rất đáng giá."
+      }
+    },
+    {
+      "id": "w4_qc_32",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "與其",
+      "simp": "与其",
+      "pinyin": "yǔqí",
+      "zhuyin": "ㄩˇ ㄑㄧˊ",
+      "meaning": "thà rằng... (dùng với 不如)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "與其買一堆便宜卻容易壞的雜物，不如投資一件耐用的好物。",
+        "simp": "与其买一堆便宜却容易坏的杂物，不如投资一件耐用的好物。",
+        "pinyin": "Yǔqí mǎi yīduī piányí què róngyì huài de záwù, bùrú tóuzī yī jiàn nàiyòng de hǎowù.",
+        "meaning": "Thà đầu tư một món bền tốt còn hơn mua cả đống đồ rẻ mau hỏng."
+      }
+    },
+    {
+      "id": "w4_qc_33",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "不如",
+      "simp": "不如",
+      "pinyin": "bùrú",
+      "zhuyin": "ㄅㄨˋ ㄖㄨˊ",
+      "meaning": "chi bằng, không bằng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "聽信誇張廣告不如親自查證檢驗報告來得安心。",
+        "simp": "听信夸张广告不如亲自查证检验报告来得安心。",
+        "pinyin": "Tīngxìn kuāzhāng guǎnggào bùrú qīnzì cházhèng jiǎnyàn bàogào láide ānxīn.",
+        "meaning": "Tin lời quảng cáo phóng đại không bằng tự mình kiểm chứng báo cáo kiểm định cho yên tâm."
+      }
+    },
+    {
+      "id": "w4_qc_34",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "商家",
+      "simp": "商家",
+      "pinyin": "shāngjiā",
+      "zhuyin": "ㄕㄤ ㄐㄧㄚ",
+      "meaning": "nhà bán hàng, thương nhân",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "夜市委員會定期表揚誠實經營的優良商家。",
+        "simp": "夜市委员会定期表扬诚实经营的优良商家。",
+        "pinyin": "Yèshì wěiyuánhuì dìngqí biǎoyáng chéngshí jīngyíng de yōuliáng shāngjiā.",
+        "meaning": "Ban quản lý chợ đêm định kỳ tuyên dương những nhà bán hàng kinh doanh trung thực."
+      }
+    },
+    {
+      "id": "w4_qc_35",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "消費券",
+      "simp": "消费券",
+      "pinyin": "xiāofèiquàn",
+      "zhuyin": "ㄒㄧㄠ ㄈㄟˋ ㄑㄩㄢˋ",
+      "meaning": "phiếu tiêu dùng / voucher",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "使用政府發放的消費券時，記得留意有效期限與適用店家。",
+        "simp": "使用政府发放的消费券时，记得留意有效期限与适用店家。",
+        "pinyin": "Shǐyòng zhèngfǔ fāfàng de xiāofèiquàn shí, jìdé liúyì yǒuxiào qīxiàn yǔ shìyòng diànjiā.",
+        "meaning": "Khi dùng phiếu tiêu dùng, nhớ để ý hạn sử dụng và cửa hàng áp dụng."
+      }
+    },
+    {
+      "id": "w4_qc_36",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "折扣碼",
+      "simp": "折扣码",
+      "pinyin": "zhékòumǎ",
+      "zhuyin": "ㄓㄜˊ ㄎㄡˋ ㄇㄚˇ",
+      "meaning": "mã giảm giá",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "結帳前輸入折扣碼雖然方便，但要看清楚是否有最低門檻。",
+        "simp": "结账前输入折扣码虽然方便，但要看清楚是否有最低门槛。",
+        "pinyin": "Jiézhàng qián shūrù zhékòumǎ suīrán fāngbiàn, dàn yào kànqīngchǔ shìfǒu yǒu zuìdī ménkǎn.",
+        "meaning": "Nhập mã giảm giá trước khi thanh toán tuy tiện nhưng cần xem rõ điều kiện đơn tối thiểu."
+      }
+    },
+    {
+      "id": "w4_qc_37",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "正品",
+      "simp": "正品",
+      "pinyin": "zhèngpǐn",
+      "zhuyin": "ㄓㄥˋ ㄆㄧㄣˇ",
+      "meaning": "hàng chính hãng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "請透過官方授權管道購買正品，品質與售後服務才有保障。",
+        "simp": "请透过官方授权管道购买正品，品质与售后服务才有保障。",
+        "pinyin": "Qǐng tòuguò guānfāng shòuquán guǎndào gòumǎi zhèngpǐn, pǐnzhì yǔ shòuhòu fúwù cái yǒu bǎozhàng.",
+        "meaning": "Hãy mua hàng chính hãng qua kênh ủy quyền chính thức để được đảm bảo chất lượng và hậu mãi."
+      }
+    },
+    {
+      "id": "w4_qc_38",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "仿冒",
+      "simp": "仿冒",
+      "pinyin": "fǎngmào",
+      "zhuyin": "ㄈㄤˇ ㄇㄠˋ",
+      "meaning": "hàng giả, làm nhái",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這批低價名牌包其實全是仿冒品，連車線都十分粗糙。",
+        "simp": "这批低价名牌包其实全是仿冒品，连车线都十分粗糙。",
+        "pinyin": "Zhè pī dījià míngpáibāo qíshí quánshì fǎngmàopǐn, lián chēxiàn dōu shífēn cūcāo.",
+        "meaning": "Lô túi hiệu giá rẻ này thực chất toàn hàng nhái, đến đường may cũng rất thô."
+      }
+    },
+    {
+      "id": "w4_qc_39",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "贈品",
+      "simp": "赠品",
+      "pinyin": "zèngpǐn",
+      "zhuyin": "ㄗㄥˋ ㄆㄧㄣˇ",
+      "meaning": "quà tặng kèm",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "別為了拿到免費贈品而多買一堆根本用不到的商品。",
+        "simp": "别为了拿到免费赠品而多买一堆根本用不到的商品。",
+        "pinyin": "Bié wèile nádào miǎnfèi zèngpǐn ér duō mǎi yīduī gēnběn yòng bùdào de shāngpǐn.",
+        "meaning": "Đừng vì lấy quà tặng kèm miễn phí mà mua thêm cả đống đồ chẳng dùng tới."
+      }
+    },
+    {
+      "id": "w4_qc_40",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "試用",
+      "simp": "试用",
+      "pinyin": "shìyòng",
+      "zhuyin": "ㄕˋ ㄩㄥˋ",
+      "meaning": "dùng thử",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這款護手霜提供現場試用，覺得適合自己再決定購買。",
+        "simp": "这款护手霜提供现场试用，觉得适合自己再决定购买。",
+        "pinyin": "Zhè kuǎn hùshǒushuāng tígōng xiànchǎng shìyòng, juédé shìhé zìjǐ zài juédìng gòumǎi.",
+        "meaning": "Kem dưỡng tay này cho dùng thử tại chỗ, thấy hợp với mình rồi hãy quyết định mua."
+      }
+    }
+  ]
+}

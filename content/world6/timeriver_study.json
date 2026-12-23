@@ -1,0 +1,449 @@
+{
+  "islands": {
+    "w6_dokhau": {
+      "flag": "w6_lh_1",
+      "title": "⏳ Truy Nguyên Chữ & Phân Biệt Gần Nghĩa (Thời Quang Độ Khẩu)",
+      "hanziTitle": "時光渡口 • 漢字演變與近義詞辨析",
+      "guide": "Trên Thời Quang Trường Hà (HSK 6 / C2), hai kỹ năng sống còn để chống Vong Ngữ là: (1) nắm trục lịch sử chữ Hán 甲骨文 → 金文 → 篆書 → 隸書 → 楷書 cùng 4 phép tạo chữ (象形·指事·會意·形聲), và (2) phân biệt sắc thái vi tế của các cặp từ gần nghĩa (近義詞辨析)!",
+      "timeline": [
+        "甲骨文 (Thương)",
+        "金文 (Chu)",
+        "篆書 (Tần)",
+        "隸書 (Hán)",
+        "楷書 (Đường)"
+      ],
+      "synonymPairs": [
+        {
+          "a": "揭示 (Yết Thị)",
+          "b": "揭露 (Yết Lộ)",
+          "diff": "Làm sáng tỏ chân lý/quy luật ↔ Vạch trần âm mưu/sai trái"
+        },
+        {
+          "a": "發掘 (Phát Quật)",
+          "b": "發覺 (Phát Giác)",
+          "diff": "Khai quật di vật/tiềm năng ↔ Chợt cảm thấy, nhận ra điều ẩn kín"
+        },
+        {
+          "a": "推敲 (Thôi Xao)",
+          "b": "揣摩 (Sủy Ma)",
+          "diff": "Gọt giũa câu chữ văn chương ↔ Suy đoán, nghiền ngẫm tâm ý"
+        }
+      ],
+      "questions": [
+        {
+          "tag": "⏳ Trục Lịch Sử 5 Thể Chữ Hán",
+          "prompt": "Thứ tự diễn tiến CHUẨN XÁC theo dòng lịch sử của 5 thể chữ Hán chính là gì?",
+          "options": [
+            "甲骨文 (Giáp Cốt) → 金文 (Kim Văn) → 篆書 (Triện) → 隸書 (Lệ) → 楷書 (Khải)",
+            "金文 → 甲骨文 → 楷書 → 隸書 → 篆書",
+            "篆書 → 甲骨文 → 隸書 → 金文 → 楷書"
+          ],
+          "answer": 0,
+          "explain": "Chuẩn lịch sử: Nhà Thương (甲骨文) → Nhà Chu (金文) → Nhà Tần thống nhất (篆書) → Nhà Hán hóa tròn thành vuông (隸書) → Nhà Đường định chuẩn (楷書)!"
+        },
+        {
+          "tag": "🔍 Bốn Phép Tạo Chữ (象形 · 指事 · 會意 · 形聲)",
+          "prompt": "Chữ 「休」 (ghép 人 người tựa bên 木 cây = nghỉ ngơi) và chữ 「河」 (ghép 氵 chỉ nước + 可 chỉ âm) lần lượt thuộc phép tạo chữ nào?",
+          "options": [
+            "休 là 會意 (Hội Ý), còn 河 là 形聲 (Hình Thanh)",
+            "休 là 象形 (Tượng Hình), còn 河 là 指事 (Chỉ Sự)",
+            "Cả hai đều là 象形 (Tượng Hình)"
+          ],
+          "answer": 0,
+          "explain": "休 kết hợp ý hai bộ (人 + 木) nên là 會意; 河 gồm bộ ý (氵) + bộ âm (可) nên là 形聲 — nhóm chiếm hơn 80% chữ Hán hiện đại!"
+        },
+        {
+          "tag": "⚖️ Phân Biệt Gần Nghĩa 1 — 揭示 vs 揭露",
+          "prompt": "Chọn từ đúng điền vào câu: 「這項考古研究為後人【＿＿】了商代文字演變的內在規律。」",
+          "options": [
+            "揭示 (jiēshì — làm sáng tỏ quy luật, sắc thái trung tính/tích cực)",
+            "揭露 (jiēlù — vạch trần âm mưu, sắc thái tiêu cực)",
+            "侵蝕 (qīnshí — bào mòn, gặm nhấm)"
+          ],
+          "answer": 0,
+          "explain": "Với 'quy luật nội tại' (內在規律) phải dùng 揭示; còn 揭露 chỉ dùng cho điều xấu như âm mưu (陰謀) hay sai trái!"
+        },
+        {
+          "tag": "⚖️ Phân Biệt Gần Nghĩa 2 — 發掘 vs 發覺",
+          "prompt": "Hoàn thiện câu khảo cổ: 「研究團隊在古墓中【＿＿】出一批竹簡，這才【＿＿】史書裡漏記了一段關鍵往事。」",
+          "options": [
+            "發掘 …… 發覺 (khai quật di vật …… chợt nhận ra điều ẩn kín)",
+            "發覺 …… 發掘",
+            "消逝 …… 彰顯"
+          ],
+          "answer": 0,
+          "explain": "發掘 dùng cho hành động đào bới/khai quật cổ vật; 發覺 dùng cho cảm nhận, chợt phát hiện điều vốn ẩn giấu!"
+        },
+        {
+          "tag": "⚖️ Nghĩa Gốc Cổ Ngữ (本義) — Chữ 「走」",
+          "prompt": "Thủ Độ Thời Quang hỏi: Trong Hán ngữ cổ (văn ngôn), 本義 (nghĩa gốc) của chữ 「走」 là gì?",
+          "options": [
+            "Chạy nhanh (còn đi bộ chậm ngày xưa dùng chữ 行)",
+            "Ngồi nghỉ ngơi dưới gốc cây",
+            "Chèo thuyền ngược dòng sông"
+          ],
+          "answer": 0,
+          "explain": "Trong cổ văn, 走 nghĩa gốc là 'chạy' (như thành ngữ 走馬看花 — cưỡi ngựa chạy xem hoa), còn 'đi bộ' xưa là 行!"
+        }
+      ]
+    },
+    "w6_giapcot": {
+      "flag": "w6_lh_2",
+      "title": "🐢 Giải Mã Giáp Cốt & Chữ Tượng Hình (Giáp Cốt Ân Khư)",
+      "hanziTitle": "甲骨殷墟 • 象形指事與卜辭破譯",
+      "guide": "Chào mừng tới kinh đô cổ nhà Thương! Tại Giáp Cốt Ân Khư, Vong Ngữ đang làm mờ các vết khắc trên mai rùa. Hãy nắm chắc phép tạo chữ 象形 (Tượng Hình) — 指事 (Chỉ Sự) và các cặp từ khảo cổ HSK 6 để giải mã 5 mảnh giáp cốt!",
+      "timeline": [
+        "灼龜 (Hơ mai rùa)",
+        "裂紋 (Xem vết nứt)",
+        "契刻 (Khắc bốc từ)",
+        "出土 (Khai quật)",
+        "破譯 (Giải mã)"
+      ],
+      "synonymPairs": [
+        {
+          "a": "考釋 (Khảo Thích)",
+          "b": "鑒定 (Giám Định)",
+          "diff": "Khảo cứu, giải thích nghĩa chữ cổ ↔ Thẩm định thật giả, niên đại hiện vật"
+        },
+        {
+          "a": "殘片 (Tàn Phiến)",
+          "b": "綴合 (Xuyết Hợp)",
+          "diff": "Mảnh giáp cốt bị vỡ rời rạc ↔ Ghép nối các mảnh vỡ thành bản hoàn chỉnh"
+        },
+        {
+          "a": "象形字 (Tượng Hình)",
+          "b": "指事字 (Chỉ Sự)",
+          "diff": "Vẽ hình sự vật cụ thể (日·月·山) ↔ Thêm nét ký hiệu chỉ ý trừu tượng (上·下·本·末)"
+        }
+      ],
+      "questions": [
+        {
+          "tag": "🐢 Lịch Sử Phát Hiện Giáp Cốt",
+          "prompt": "Học giả Vương Ý Vinh (王懿榮) năm 1899 đã tình cờ phát hiện ra chữ Giáp Cốt khắc trên loại vật phẩm nào?",
+          "options": [
+            "Vị thuốc cổ truyền gọi là 'Long Cốt' (龍骨 — thực chất là mai rùa & xương thú cổ)",
+            "Những viên gạch nung lót đường ở kinh thành Trường An",
+            "Cuộn giấy lụa chôn trong thư viện triều Tống"
+          ],
+          "answer": 0,
+          "explain": "Năm 1899, Vương Ý Vinh mua thuốc 'Long Cốt' chữa bệnh và nhận ra các vết khắc trên xương chính là văn tự cổ nhà Thương!"
+        },
+        {
+          "tag": "🔍 Phân Biệt 象形字 & 指事字",
+          "prompt": "Trong Giáp Cốt Văn, chữ 「本」 (thêm một nét ngang ở gốc cây 木 chỉ 'rễ/gốc') thuộc phép tạo chữ nào?",
+          "options": [
+            "指事字 (Chỉ Sự Tự — dùng ký hiệu trừu tượng chỉ vị trí gốc rễ)",
+            "象形字 (Tượng Hình Tự — vẽ nguyên hình một cái cây)",
+            "形聲字 (Hình Thanh Tự — ghép bộ chỉ âm và bộ chỉ nghĩa)"
+          ],
+          "answer": 0,
+          "explain": "木 (cây) là 象形字, còn thêm nét chỉ vị trí gốc ở dưới thành 本 (gốc) hoặc ở ngọn thành 末 (ngọn) chính là 指事字!"
+        },
+        {
+          "tag": "📜 Giải Mã Chữ Cổ 「年」",
+          "prompt": "Hình dạng gốc trong Giáp Cốt Văn của chữ 「年」 (niên / năm) vẽ hình ảnh gì?",
+          "options": [
+            "Một người (人) đang vác bông lúa chín (禾) trên lưng — tượng trưng một vụ mùa bội thu",
+            "Mặt trời mọc lên sau đỉnh núi cao",
+            "Chiếc đồng hồ cát đang chảy ngược dòng"
+          ],
+          "answer": 0,
+          "explain": "Chữ 年 gốc Giáp Cốt gồm 人 (người) + 禾 (lúa) — vì mỗi năm thu hoạch lúa một lần nên mượn nghĩa làm 'năm'!"
+        },
+        {
+          "tag": "⚖️ Phân Biệt Từ Khảo Cổ HSK 6",
+          "prompt": "Nhà khảo cổ dùng động từ nào để chỉ việc ghép nhiều mảnh giáp cốt vỡ rời rạc (殘片) lại thành một bản nguyên vẹn?",
+          "options": [
+            "綴合 (zhuìhé — Xuyết Hợp)",
+            "契刻 (qìkè — Khế Khắc)",
+            "征伐 (zhēngfá — Chinh Phạt)"
+          ],
+          "answer": 0,
+          "explain": "綴合 (Xuyết Hợp) là thuật ngữ chuẩn chỉ việc ghép nối các mảnh giáp cốt vỡ lại khớp với nhau!"
+        },
+        {
+          "tag": "🌟 Thành Ngữ Cốt Lõi HSK 6",
+          "prompt": "Thành ngữ nào mang nghĩa 'truy tìm tận gốc rễ, nguồn cội' — tinh thần cốt lõi của Thời Quang Trường Hà?",
+          "options": [
+            "追本溯源 (zhuīběn-sùyuán — Truy Bản Tố Nguyên)",
+            "五穀豐登 (wǔgǔ-fēngdēng — Ngũ Cốc Phong Đăng)",
+            "半途而廢 (bàntú-érfèi — Bỏ Dở Giữa Chừng)"
+          ],
+          "answer": 0,
+          "explain": "追本溯源 (Truy Bản Tố Nguyên) nghĩa là lần theo nguồn nước tìm về tận gốc rễ!"
+        }
+      ]
+    },
+    "w6_chungdinh": {
+      "flag": "w6_lh_3",
+      "title": "🔔 Giải Mã Kim Văn & Thành Ngữ Đỉnh Đồng (Chung Đỉnh Chu Miếu)",
+      "hanziTitle": "鐘鼎周廟 • 金文鑄造與禮樂成語",
+      "guide": "Bước vào thời Tây Chu, chữ Hán chuyển từ nét khắc mảnh của Giáp Cốt Văn sang nét đúc tròn đầy, quy củ của Kim Văn (鐘鼎文) trên chuông đỉnh đồng thanh. Hãy giải mã 5 câu hỏi về Kim Văn, lễ nhạc và thành ngữ Đỉnh Đồng để thắp sáng Hải Đăng #3!",
+      "timeline": [
+        "陶範 (Khuôn đất)",
+        "熔煉 (Nấu đồng)",
+        "澆鑄 (Rót khuôn)",
+        "銘文 (Đúc Kim Văn)",
+        "禮樂 (Hòa âm)"
+      ],
+      "synonymPairs": [
+        {
+          "a": "鑄造 (Chú Tạo)",
+          "b": "契刻 (Khế Khắc)",
+          "diff": "Đúc kim loại lỏng vào khuôn (Kim Văn) ↔ Dùng dao khắc trực tiếp lên xương/mai rùa (Giáp Cốt)"
+        },
+        {
+          "a": "一言九鼎 (Nhất Ngôn Cửu Đỉnh)",
+          "b": "問鼎中原 (Vấn Đỉnh Trung Nguyên)",
+          "diff": "Lời nói cực kỳ uy tín, có trọng lượng ↔ Tranh đoạt ngôi vị đứng đầu, vị trí quán quân"
+        },
+        {
+          "a": "銘刻 (Minh Khắc)",
+          "b": "鐫刻 (Tuyên Khắc)",
+          "diff": "Khắc sâu lên kim loại/tâm khảm ↔ Chạm khắc sâu vào đá, đồng hoặc ký ức"
+        }
+      ],
+      "questions": [
+        {
+          "tag": "🔔 Đặc Trưng Nét Chữ Kim Văn",
+          "prompt": "Vì sao nét chữ Kim Văn (金文 / 鐘鼎文) thời Chu lại tròn trịa, dày dặn (圓潤・渾厚) hơn hẳn nét mảnh thẳng của Giáp Cốt Văn?",
+          "options": [
+            "Vì Kim Văn được tạo khuôn đất (陶範) rồi rót đồng lỏng đúc thành (鑄造), không bị cứng góc như dao khắc trên xương",
+            "Vì người nhà Chu viết Kim Văn bằng bút lông trên giấy trúc",
+            "Vì Kim Văn chỉ dùng để vẽ hoa văn trang trí, không ghi chép sự kiện"
+          ],
+          "answer": 0,
+          "explain": "Chất liệu và kỹ thuật tạo nên phong cách chữ: dao khắc xương → nét mảnh nhọn (Giáp Cốt); khuôn đất đúc đồng → nét tròn đầy uy nghiêm (Kim Văn)!"
+        },
+        {
+          "tag": "🏺 Quốc Bảo Kim Văn Tây Chu",
+          "prompt": "Chiếc đỉnh đồng Tây Chu nổi tiếng nào lưu giữ bài Kim Văn dài nhất gần 500 chữ, được mệnh danh là 'bộ sử thư bằng đồng'?",
+          "options": [
+            "毛公鼎 (Mao Công Đỉnh)",
+            "司母戊鼎 (Tư Mẫu Mậu Đỉnh)",
+            "四羊方尊 (Tứ Dương Phương Tôn)"
+          ],
+          "answer": 0,
+          "explain": "毛公鼎 (Mao Công Đỉnh) có 499 chữ Kim Văn đúc trong lòng đỉnh, hiện là một trong ba quốc bảo lừng danh nhất tại Bảo tàng Cố Cung Đài Bắc!"
+        },
+        {
+          "tag": "🎵 Kỳ Tích Âm Học Biên Chung",
+          "prompt": "Đặc điểm âm học độc đáo nhất của bộ chuông đồng cổ 編鐘 (Biên Chung) thời Tiên Tần là gì?",
+          "options": [
+            "Mỗi quả chuông hình bầu dục phát ra hai cao độ khác nhau khi gõ chính diện và gõ bên cạnh (一鐘雙音)",
+            "Chuông làm bằng gốm nung nên chỉ phát ra một âm trầm duy nhất",
+            "Chuông phải đổ nước vào bên trong mới vang lên được"
+          ],
+          "answer": 0,
+          "explain": "Nhờ thiết kế mặt cắt hình bầu dục hạnh nhân, mỗi quả 編鐘 có thể phát ra đúng hai nốt nhạc cách nhau quãng ba (一鐘雙音)!"
+        },
+        {
+          "tag": "⚖️ Thành Ngữ Đỉnh Đồng HSK 6",
+          "prompt": "Khi muốn khen một người giữ chữ tín, nói một lời có sức nặng và uy tín tuyệt đối, ta dùng thành ngữ nào?",
+          "options": [
+            "一言九鼎 (yīyán-jiǔdǐng — Nhất Ngôn Cửu Đỉnh)",
+            "鐘鳴鼎食 (zhōngmíng-dǐngshí — Chung Minh Đỉnh Thực)",
+            "革故鼎新 (gégù-dǐngxīn — Cách Cố Đỉnh Tân)"
+          ],
+          "answer": 0,
+          "explain": "一言九鼎 (một lời nặng tựa chín đỉnh đồng) diễn tả lời nói cực kỳ có trọng lượng và đáng tin cậy!"
+        },
+        {
+          "tag": "🌟 Thành Ngữ Đổi Mới HSK 6",
+          "prompt": "Thành ngữ 「革故鼎新」 (Cách Cố Đỉnh Tân) mang ý nghĩa chuẩn xác nào trong văn phong HSK 6?",
+          "options": [
+            "Bỏ cái cũ lạc hậu, thiết lập cái mới tốt đẹp hơn (đổi mới sáng tạo)",
+            "Đúc lại một chiếc đỉnh đồng mới thay cho đỉnh bị nứt",
+            "Gõ chuông mở tiệc linh đình trong tông miếu"
+          ],
+          "answer": 0,
+          "explain": "革 (cách bỏ) + 故 (cũ) + 鼎 (dựng lập) + 新 (mới) = bỏ cũ lập mới, thường dùng cho cải cách văn hóa, công nghệ và tư duy!"
+        }
+      ]
+    },
+    "w6_tantrien": {
+      "flag": "w6_lh_4",
+      "title": "🏛️ Thư Đồng Văn & Truy Nguyên Tiểu Triện (Tần Triện Đài)",
+      "hanziTitle": "秦篆臺 • 書同文與小篆溯源",
+      "guide": "Tại Tần Triện Đài, Thừa tướng Lý Tư chuẩn hóa chữ viết sáu nước thành Tiểu Triện (小篆) — đường nét thon dài, cân đối, đặt nền móng cho toàn bộ văn tự Hán thống nhất. Hãy vượt qua 5 câu hỏi truy nguyên & phân biệt sắc thái để thắp sáng Hải Đăng #4 (w6_lh_4)!",
+      "timeline": [
+        "六國異體 (Dị thể 6 nước)",
+        "書同文 (Thư Đồng Văn)",
+        "省簡大篆 (Giản hóa Đại Triện)",
+        "小篆刻石 (Tiểu Triện khắc bia)",
+        "一脈相承 (Truyền thừa)"
+      ],
+      "synonymPairs": [
+        {
+          "a": "朱文 (Chu Văn)",
+          "b": "白文 (Bạch Văn)",
+          "diff": "Chữ khắc nổi, đóng ra nét chữ màu đỏ son thanh mảnh ↔ Chữ khắc chìm, đóng ra chữ trắng trên nền đỏ uy nghiêm"
+        },
+        {
+          "a": "頒行 (Ban Hành)",
+          "b": "貫徹 (Quán Triệt)",
+          "diff": "Công bố và cho thi hành pháp lệnh/chuẩn mực từ trung ương ↔ Thực thi triệt để, xuyên suốt từ trên xuống tận cơ sở"
+        },
+        {
+          "a": "考據 (Khảo Cứ)",
+          "b": "釋讀 (Thích Độc)",
+          "diff": "Tra cứu, kiểm chứng bằng nhiều sử liệu và văn bản cổ ↔ Giải đọc, phiên chuyển văn tự cổ sang chữ hiện đại"
+        }
+      ],
+      "questions": [
+        {
+          "tag": "🏛️ Chính Sách Thư Đồng Văn",
+          "prompt": "Mục tiêu cốt lõi của cải cách 書同文 (Thư Đồng Văn) do Thừa tướng Lý Tư chủ trì thời nhà Tần là gì?",
+          "options": [
+            "Xóa bỏ tình trạng 異體字 (chữ dị thể) rối rắm của sáu nước Chiến Quốc, lấy Tiểu Triện (小篆) làm chuẩn thống nhất toàn quốc.",
+            "Bắt toàn dân bỏ chữ viết, chỉ dùng lời nói truyền miệng để gửi chính lệnh.",
+            "Giữ nguyên cả 6 bộ chữ địa phương và cấm khắc chữ lên bia đá.",
+            "Thay toàn bộ chữ Hán bằng hình vẽ màu nước trên lụa."
+          ],
+          "answer": 0,
+          "explain": "Chuẩn xác! 書同文 chấm dứt cảnh 'văn tự dị hình' của sáu nước, giúp 政令 (chính lệnh) và văn hóa thống nhất trên toàn đế quốc."
+        },
+        {
+          "tag": "🔍 Truy Nguyên Nét Chữ (Etymology)",
+          "prompt": "So với Đại Triện (大篆) thời Chu, chữ Tiểu Triện (小篆) có đặc trưng tạo hình nào nổi bật nhất?",
+          "options": [
+            "Nét vẽ bị đứt đoạn, nghiêng ngả tùy hứng theo từng vùng miền.",
+            "Tỉnh giản nét rườm rà (省簡繁複), dáng chữ thon dài cân đối (修長勻稱), nét bút đều đặn và chỉnh tề (整飭端莊).",
+            "Chỉ gồm đúng 3 nét ngang dọc cho mọi chữ Hán.",
+            "Bỏ hoàn toàn 6 quy tắc cấu tạo chữ Lục Thư (六書)."
+          ],
+          "answer": 1,
+          "explain": "Chính xác! Tiểu Triện vừa bảo toàn mạch nguồn Lục Thư (一脈相承) vừa chuẩn hóa tỉ lệ 修長・勻稱・整飭."
+        },
+        {
+          "tag": "🪨 Nghệ Thuật Triện Khắc",
+          "prompt": "Khi đóng một con dấu lên giấy tuyên, làm sao phân biệt ấn 朱文 (Chu Văn) với ấn 白文 (Bạch Văn)?",
+          "options": [
+            "朱文 là ấn làm bằng gỗ, còn 白文 là ấn làm bằng đồng.",
+            "朱文 là chữ khắc nổi nên đóng ra nét chữ màu đỏ son trên nền giấy trắng; 白文 là chữ khắc chìm nên đóng ra nét chữ trắng trên nền đỏ son.",
+            "朱文 chỉ dùng cho thư lại, còn 白文 chỉ dùng cho thương nhân.",
+            "Cả hai giống hệt nhau, chỉ khác kích thước to nhỏ."
+          ],
+          "answer": 1,
+          "explain": "Tuyệt vời! 朱 (đỏ son) = nét chữ đỏ nổi; 白 (trắng) = nét chữ trắng chìm trên nền son dày dặn."
+        },
+        {
+          "tag": "📜 Sắc Thái Từ Gần Nghĩa",
+          "prompt": "Chọn cặp từ điền đúng ngữ cảnh: '朝廷正式＿＿新字書，要求各郡縣徹底＿＿執行。'",
+          "options": [
+            "頒行 (ban hành) ... 貫徹 (quán triệt thực thi)",
+            "拓本 (bản dập bia) ... 訛變 (biến dạng sai lệch)",
+            "鈐印 (đóng dấu son) ... 繁複 (rườm rà)",
+            "考據 (khảo cứu) ... 異體字 (chữ dị thể)"
+          ],
+          "answer": 0,
+          "explain": "Chuẩn! Triều đình 頒行 (ban hành) tự thư chuẩn, còn quận huyện 貫徹 (quán triệt thực thi) triệt để."
+        },
+        {
+          "tag": "⏳ Bước Chuyển Sang Kỷ Nguyên Mới",
+          "prompt": "Vì sao công việc sao chép công văn hằng ngày của các 書吏 (thư lại) thời Tần lại vô tình thúc đẩy bước chuyển từ Tiểu Triện sang chữ Lệ?",
+          "options": [
+            "Vì họ làm mất toàn bộ bia đá khắc Tiểu Triện.",
+            "Vì viết nét cong tròn của Tiểu Triện quá chậm khi chép hàng trăm thẻ tre, nên họ kéo thẳng và gọn nét lại (tạo tiền đề cho Lệ Biến).",
+            "Vì nhà Tần cấm dùng bút lông để viết Tiểu Triện.",
+            "Vì chữ Lệ có nhiều nét uốn lượn phức tạp hơn Tiểu Triện."
+          ],
+          "answer": 1,
+          "explain": "Chính xác! Nhu cầu tốc độ của giới 書吏 (thư lại) đã biến nét cong của Tiểu Triện thành nét thẳng gãy gọn — mở màn cho Map 5 Hán Lệ Trúc Giản!"
+        }
+      ]
+    },
+    "w6_trucgian": {
+      "flag": "w6_lh_5",
+      "title": "📜 Cuộc Cách Mạng Lệ Biến & Trúc Giản (Hán Lệ Trúc Giản)",
+      "hanziTitle": "漢隸竹簡 • 隸變與古今漢字分水嶺",
+      "guide": "Bước sang thời Hán, cuộc cách mạng Lệ Biến (隸變) biến nét cong tròn Tiểu Triện thành nét ngang gãy gọn (平直・寬扁・蠶頭燕尾) trên thẻ tre giản độc, đặt nền móng cho chữ Hán hiện đại. Hoàn thành 5 câu hỏi dưới đây để thắp sáng Hải Đăng #5 (w6_lh_5)!",
+      "timeline": [
+        "小篆圓轉 (Tiểu Triện cong tròn)",
+        "書吏疾書 (Thư lại viết nhanh)",
+        "隸變破圓 (Lệ Biến phá tròn)",
+        "蠶頭燕尾 (Đầu tằm đuôi én)",
+        "今文字定型 (Chữ hiện đại định hình)"
+      ],
+      "synonymPairs": [
+        {
+          "a": "簡牘 (Giản Độc)",
+          "b": "縑帛 (Kiêm Bạch)",
+          "diff": "Thẻ tre và thẻ gỗ hơ lửa sát thanh, xâu dây thành tập (phổ biến, bền rẻ) ↔ Lụa trắng mịn dùng viết kinh sách, vẽ bản đồ (quý giá, nhẹ)"
+        },
+        {
+          "a": "殺青 (Sát Thanh)",
+          "b": "校勘 (Hiệu Khám)",
+          "diff": "Hơ lửa khử nhựa xanh hoàn thiện thẻ tre / hoàn tất tác phẩm ↔ Đối chiếu nhiều bản sách cổ để soát và sửa lỗi sao chép"
+        },
+        {
+          "a": "去繁就簡 (Khứ Phồn Tựu Giản)",
+          "b": "脫胎 (Thoát Thai)",
+          "diff": "Bỏ nét rườm rà lấy sự gọn gàng hiệu quả ↔ Nảy sinh và kế thừa trực tiếp từ một hình thái chữ trước đó"
+        }
+      ],
+      "questions": [
+        {
+          "tag": "📜 Bước Ngoặt Lệ Biến",
+          "prompt": "Vì sao giới văn tự học gọi 隸變 (Lệ Biến) thời Tần–Hán là 分水嶺 (đường phân thủy) giữa chữ Hán cổ đại và chữ Hán hiện đại?",
+          "options": [
+            "Vì Lệ Biến phá nét cong tròn tượng hình của Tiểu Triện thành hệ thống nét thẳng gãy gọn (平直・符號化), định hình cấu trúc chữ Hán dùng tới ngày nay.",
+            "Vì nhà Hán cấm hoàn toàn việc viết chữ lên thẻ tre và chỉ cho khắc lên mai rùa.",
+            "Vì chữ Lệ hoàn toàn bỏ dấu thanh và chỉ viết bằng một nét duy nhất.",
+            "Vì chữ Lệ phức tạp và nhiều nét cong hơn hẳn Đại Triện."
+          ],
+          "answer": 0,
+          "explain": "Chuẩn xác! 隸變 làm giảm mạnh tính tượng hình (象形性), tăng tính ký hiệu hóa (符號化) và khai sinh hệ thống nét bút (筆劃) hiện đại."
+        },
+        {
+          "tag": "🖌️ Thẩm Mỹ Hán Lệ",
+          "prompt": "Cụm từ 蠶頭燕尾 (đầu tằm đuôi én) miêu tả đặc trưng nào nổi bật nhất của chữ Hán Lệ (漢隸)?",
+          "options": [
+            "Cách khắc chữ chìm màu trắng trên con dấu ngọc.",
+            "Nét ngang chủ đạo (波磔) có phần đặt bút tròn đầy như đầu tằm và phần kết nét hất nhẹ xòe ra như đuôi chim én.",
+            "Dáng chữ thon dài hẹp ngang giống hệt bia đá Tiểu Triện.",
+            "Cách buộc thẻ tre bằng dây tơ tằm trắng."
+          ],
+          "answer": 1,
+          "explain": "Tuyệt vời! 蠶頭燕尾 kết hợp dáng chữ 寬扁 (rộng dẹt) và nét 舒展 (vươn mở) là dấu ấn nhận diện kinh điển của Hán Lệ."
+        },
+        {
+          "tag": "🎋 Công Nghệ Thẻ Tre Cổ",
+          "prompt": "Trong chế tác 簡牘 (giản độc), công đoạn 殺青 (sát thanh) có tác dụng gì?",
+          "options": [
+            "Nhuộm thẻ tre thành màu xanh lục đậm bằng mực.",
+            "Dùng lửa nhỏ hơ sấy thẻ tre để khử hơi ẩm và nhựa xanh, giúp thẻ tre không bị cong vênh hay mối mọt.",
+            "Dùng dao nhỏ gọt bỏ chữ viết sai trên thẻ tre.",
+            "Dập mực đen từ bia đá lên giấy tuyên."
+          ],
+          "answer": 1,
+          "explain": "Chính xác! 殺青 là sấy khô khử nhựa tre (còn gọt chữ viết sai gọi là 削改 bằng 書刀)."
+        },
+        {
+          "tag": "📚 Thành Ngữ Kinh Điển",
+          "prompt": "Thành ngữ 韋編三絕 (Vi biên tam tuyệt) bắt nguồn từ thời đại thẻ tre mang ý nghĩa gì?",
+          "options": [
+            "Viết quá nhanh khiến ngòi bút lông bị gãy ba lần.",
+            "Đọc và nghiền ngẫm sách vở cực kỳ cần mẫn đến mức dây da buộc thẻ tre bị đứt tới ba lần.",
+            "Sách nhiều đến mức chất đầy tới nóc nhà.",
+            "Bỏ nét rườm rà lấy nét gọn gàng."
+          ],
+          "answer": 1,
+          "explain": "Chuẩn! 韋編 là dây da buộc thẻ tre; 三絕 là đứt ba lần — điển tích về Khổng Tử nghiền ngẫm Chu Dịch."
+        },
+        {
+          "tag": "🔎 Vật Mang Văn Tự (載體)",
+          "prompt": "Nếu một học giả thời Hán muốn đối chiếu nhiều bản thẻ tre 傳抄 (truyền sao) để sửa lỗi chép sai và lập bản chuẩn, việc đó gọi là gì?",
+          "options": [
+            "校勘 (Hiệu khám)",
+            "頓筆 (Đốn bút)",
+            "波磔 (Ba trạch)",
+            "寬扁 (Khoan biển)"
+          ],
+          "answer": 0,
+          "explain": "Chính xác! 校勘 là công việc đối chiếu cổ thư để hiệu đính bản chuẩn — công lao lớn của các học giả Hán viện."
+        }
+      ]
+    }
+  }
+}

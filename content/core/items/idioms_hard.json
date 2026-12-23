@@ -1,0 +1,382 @@
+{
+  "fileId": "idioms_hard",
+  "topic": "idiom_abyss",
+  "examTag": "HSK1",
+  "items": [
+    {
+      "id": "id_001",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "太",
+      "simp": "太",
+      "pinyin": "tài",
+      "zhuyin": "ㄊㄞˋ",
+      "meaning": "Quá, rất (太好了)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 大 (dà - to lớn), chữ 太 có thêm 1 chấm ở dưới!"
+    },
+    {
+      "id": "id_002",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "天",
+      "simp": "天",
+      "pinyin": "tiān",
+      "zhuyin": "ㄊㄧㄢ",
+      "meaning": "Trời, ngày (今天)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 夫 (fū - chồng), nét trên của 天 không thò đầu lên!"
+    },
+    {
+      "id": "id_003",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "入",
+      "simp": "入",
+      "pinyin": "rù",
+      "zhuyin": "ㄖㄨˋ",
+      "meaning": "Vào, nhập (入口)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 人 (rén - người), 人 phẩy dài bên trái còn 入 mác cao bên phải!"
+    },
+    {
+      "id": "id_004",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "八",
+      "simp": "八",
+      "pinyin": "bā",
+      "zhuyin": "ㄅㄚ",
+      "meaning": "Số tám (八個)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 人 / 入 — hai nét của chữ 八 tách rời nhau!"
+    },
+    {
+      "id": "id_005",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "買",
+      "simp": "买",
+      "pinyin": "mǎi",
+      "zhuyin": "ㄇㄞˇ",
+      "meaning": "Mua (買東西)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 賣 (mài - bán) — chữ 賣 có thêm bộ 士 trên đầu!"
+    },
+    {
+      "id": "id_006",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "賣",
+      "simp": "卖",
+      "pinyin": "mài",
+      "zhuyin": "ㄇㄞˋ",
+      "meaning": "Bán (賣水果)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 買 (mǎi - mua) — 賣 thanh 4, có bộ 士 trên đầu như đội nón đi bán!"
+    },
+    {
+      "id": "id_007",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "兩",
+      "simp": "两",
+      "pinyin": "liǎng",
+      "zhuyin": "ㄌㄧㄤˇ",
+      "meaning": "Hai (dùng trước lượng từ)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 二 (èr) — đếm số dùng 二, có lượng từ dùng 兩 (兩個人)!"
+    },
+    {
+      "id": "id_008",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "沒",
+      "simp": "没",
+      "pinyin": "méi",
+      "zhuyin": "ㄇㄟˊ",
+      "meaning": "Không có / chưa (沒有)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 不 (bù) — đi với 有 luôn dùng 沒有, không nói 不有!"
+    },
+    {
+      "id": "id_009",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "再",
+      "simp": "再",
+      "pinyin": "zài",
+      "zhuyin": "ㄗㄞˋ",
+      "meaning": "Lại, lần nữa (再見)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 在 (zài - ở tại) — cùng âm zài nhưng 再見 là hẹn gặp lại!"
+    },
+    {
+      "id": "id_010",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "幾",
+      "simp": "几",
+      "pinyin": "jǐ",
+      "zhuyin": "ㄐㄧˇ",
+      "meaning": "Mấy (hỏi số nhỏ < 10)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 多少 — 幾 hỏi số nhỏ và cần lượng từ đi kèm (幾個人)!"
+    },
+    {
+      "id": "id_011",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "多少",
+      "simp": "多少",
+      "pinyin": "duōshǎo",
+      "zhuyin": "ㄉㄨㄛ ㄕㄠˇ",
+      "meaning": "Bao nhiêu (多少錢)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 幾 — 多少 hỏi số lớn, hỏi giá tiền và có thể bỏ lượng từ!"
+    },
+    {
+      "id": "id_012",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "請",
+      "simp": "请",
+      "pinyin": "qǐng",
+      "zhuyin": "ㄑㄧㄥˇ",
+      "meaning": "Xin mời, nhờ (請問)",
+      "hint": "⚔️ Bẫy Ma Vương: Bộ Ngôn 言 (lời nói) là mời/hỏi! Đừng nhầm với 清 (trong sạch) hay 情 (tình cảm)!"
+    },
+    {
+      "id": "id_013",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "清",
+      "simp": "清",
+      "pinyin": "qīng",
+      "zhuyin": "ㄑㄧㄥ",
+      "meaning": "Trong sạch, rõ ràng (清楚)",
+      "hint": "⚔️ Bẫy Ma Vương: Bộ Thủy 氵(nước) là nước trong! Đừng nhầm với 請 (xin mời)!"
+    },
+    {
+      "id": "id_014",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "午",
+      "simp": "午",
+      "pinyin": "wǔ",
+      "zhuyin": "ㄨˇ",
+      "meaning": "Buổi trưa (中午)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 牛 (niú - con bò) — nét sổ của 午 không thò lên trên!"
+    },
+    {
+      "id": "id_015",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "牛",
+      "simp": "牛",
+      "pinyin": "niú",
+      "zhuyin": "ㄋㄧㄡˊ",
+      "meaning": "Con bò (牛奶 sữa bò)",
+      "hint": "⚔️ Bẫy Ma Vương: Nét sổ thò lên trên như sừng bò! Đừng nhầm với 午 (buổi trưa)!"
+    },
+    {
+      "id": "id_016",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "目",
+      "simp": "目",
+      "pinyin": "mù",
+      "zhuyin": "ㄇㄨˋ",
+      "meaning": "Con mắt, đề mục (題目)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 日 (rì - mặt trời) — chữ 目 có 2 nét ngang bên trong!"
+    },
+    {
+      "id": "id_017",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "白",
+      "simp": "白",
+      "pinyin": "bái",
+      "zhuyin": "ㄅㄞˊ",
+      "meaning": "Màu trắng (白色)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 日 (rì - mặt trời) — chữ 白 có thêm 1 nét phẩy trên đỉnh!"
+    },
+    {
+      "id": "id_018",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "本",
+      "simp": "本",
+      "pinyin": "běn",
+      "zhuyin": "ㄅㄣˇ",
+      "meaning": "Quyển, gốc (一本書)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 木 (mù - cây) — chữ 本 có thêm 1 gạch ngang ở gốc cây!"
+    },
+    {
+      "id": "id_019",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "王",
+      "simp": "王",
+      "pinyin": "wáng",
+      "zhuyin": "ㄨㄤˊ",
+      "meaning": "Vua, họ Vương (王老師)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 玉 (yù - ngọc) — chữ 玉 có thêm 1 chấm ngọc bên phải!"
+    },
+    {
+      "id": "id_020",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "玉",
+      "simp": "玉",
+      "pinyin": "yù",
+      "zhuyin": "ㄩˋ",
+      "meaning": "Ngọc bích (玉石)",
+      "hint": "⚔️ Bẫy Ma Vương: Đừng nhầm với 王 (wáng - vua) — thêm 1 chấm nhỏ thành viên ngọc quý!"
+    },
+    {
+      "id": "id_021",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "問",
+      "simp": "问",
+      "pinyin": "wèn",
+      "zhuyin": "ㄨㄣˋ",
+      "meaning": "Hỏi (請問)",
+      "hint": "⚔️ Bẫy Ma Vương: Miệng 口 trong cửa 門 là hỏi! Đừng nhầm với 間 (ở giữa) có mặt trời 日!"
+    },
+    {
+      "id": "id_022",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "間",
+      "simp": "间",
+      "pinyin": "jiān",
+      "zhuyin": "ㄐㄧㄢ",
+      "meaning": "Ở giữa, phòng, thời gian (時間)",
+      "hint": "⚔️ Bẫy Ma Vương: Mặt trời 日 trong cửa 門 là 時間 (thời gian)! Đừng nhầm với 問 (hỏi)!"
+    },
+    {
+      "id": "id_023",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "喝",
+      "simp": "喝",
+      "pinyin": "hē",
+      "zhuyin": "ㄏㄜ",
+      "meaning": "Uống (喝茶)",
+      "hint": "⚔️ Bẫy Ma Vương: Bộ Khẩu 口 (miệng) là uống! Đừng nhầm với 渴 (khát) có bộ Thủy 氵!"
+    },
+    {
+      "id": "id_024",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "渴",
+      "simp": "渴",
+      "pinyin": "kě",
+      "zhuyin": "ㄎㄜˇ",
+      "meaning": "Khát nước (口渴)",
+      "hint": "⚔️ Bẫy Ma Vương: Bộ Thủy 氵(nước) là khát cần nước! Đừng nhầm với 喝 (uống)!"
+    },
+    {
+      "id": "id_025",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "她",
+      "simp": "她",
+      "pinyin": "tā",
+      "zhuyin": "ㄊㄚ",
+      "meaning": "Cô ấy, chị ấy",
+      "hint": "⚔️ Bẫy Ma Vương: Bộ Nữ 女 là cô ấy! Đừng nhầm với 他 (anh ấy - bộ Nhân 亻)!"
+    }
+  ]
+}

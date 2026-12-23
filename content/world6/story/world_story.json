@@ -1,0 +1,201 @@
+{
+  "chapters": [
+    {
+      "id": "w6_ch77",
+      "order": 77,
+      "title": "Chương 77: Con Mọt Dẫn Đường",
+      "speakerNpcId": "w6_thutrung_laido",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w6_dokhau"
+        }
+      ],
+      "rewardNote": "Bước vào Thế Giới VI — Thời Quang Trường Hà cùng Thư Trùng Lái Đò, khám phá mối đe dọa Vong Ngữ đang xóa chữ từ thượng nguồn.",
+      "lines": [
+        {
+          "speaker": "Thư Trùng Lái Đò",
+          "text": "Chào mừng tới **Thời Quang Độ Khẩu (`時光渡口`)**! Sau khi bạn thu hồi **Trang 文**, ta đã buông bỏ thói gặm chữ và tình nguyện chèo thuyền đưa bạn **逆流 (ngược dòng)** dòng sông lịch sử chữ Hán."
+        },
+        {
+          "speaker": "Thủ Độ Thời Quang",
+          "text": "Nhìn mặt nước phía thượng nguồn kìa! **Vong Ngữ (`忘語`)** — thực thể sinh ra từ sự quên lãng — đang **侵蝕 (bào mòn)** từng chữ cổ từ thời nhà Thương. Chữ gốc ở thượng nguồn bị xóa, chữ ở hạ nguồn cũng dần **消逝 (tan biến)**!"
+        },
+        {
+          "speaker": "Tiểu Khảo Cổ Khê Nhi",
+          "text": "May mà bạn đã tới kịp! Hãy dùng **La Bàn Nguồn Chữ** trên thanh HUD để **溯源 (truy nguyên)** 40 thuật ngữ tự nguyên & từ gần nghĩa HSK 6 đầu tiên trước khi nhổ neo ngược dòng!"
+        }
+      ]
+    },
+    {
+      "id": "w6_ch78",
+      "order": 78,
+      "title": "Chương 78: Bạn Đồng Hành Văn Tự",
+      "speakerNpcId": "w6_thudo",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w6_lh_1"
+        }
+      ],
+      "rewardNote": "Đồng hành cùng Linh Thú Văn Tự thắp sáng Hải Đăng #1 Thời Quang Độ Khẩu, sẵn sàng ngược dòng tới Giáp Cốt Ân Khư (Map 2).",
+      "lines": [
+        {
+          "speaker": "Thủ Độ Thời Quang",
+          "text": "Xuất sắc! Bạn cùng **Linh Thú Văn Tự** đã thắp sáng **Hải Đăng #1 (`w6_lh_1`)**, nắm trọn trục diễn tiến **甲骨文 → 金文 → 篆書 → 隸書 → 楷書** và phân biệt sắc bén các cặp **近義詞 (từ gần nghĩa)**!"
+        },
+        {
+          "speaker": "Thư Trùng Lái Đò",
+          "text": "Đèn trên mũi thuyền đã rực sáng rồi! Hãy vượt qua **Khảo Hạch Thời Quang Độ Khẩu (`W6-DK`)** — khúc sông tiếp theo đang chờ chúng ta chính là **Giáp Cốt Ân Khư** thời nhà Thương, nơi Vong Ngữ vừa chạm tay vào chữ **人**!"
+        }
+      ]
+    },
+    {
+      "id": "w6_ch79",
+      "order": 79,
+      "title": "Chương 79: Vết Nứt Trên Mai Rùa",
+      "speakerNpcId": "w6_vuongydinh",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w6_giapcot"
+        }
+      ],
+      "rewardNote": "Cập bến Giáp Cốt Ân Khư nhà Thương hơn 3.000 năm trước, cùng Học Giả Vương Ý Vinh và Trinh Nhân giải mã vết nứt trên mai rùa và chữ tượng hình đầu tiên.",
+      "lines": [
+        {
+          "speaker": "Học Giả Vương Ý Vinh",
+          "text": "Mau nhìn mảnh **龜甲 (mai rùa)** vừa **出土 (khai quật)** ở hố số 2! Vong Ngữ đang làm phai những đường khắc chữ **象形字 (Tượng Hình)** cổ nhất của nền văn minh Hoa Hạ!"
+        },
+        {
+          "speaker": "Trinh Nhân Cổ Thương",
+          "text": "Khi ta hơ lửa mai rùa tạo **裂紋 (vết nứt)** và dùng dao đồng **契刻 (chạm khắc)** **卜辭 (bốc từ)**, mỗi nét chữ đều vẽ lại dáng hình vạn vật: mặt trời tròn, vầng trăng khuyết, người vác bông lúa làm chữ **年**."
+        },
+        {
+          "speaker": "Tiểu Thám Cổ A Hiên",
+          "text": "Chỉ cần nắm chắc 40 từ khảo cổ HSK 6 và **綴合 (ghép nối)** các **殘片 (mảnh vỡ)** qua thử thách Hải Đăng #2, ánh sáng của Giáp Cốt Ân Khư sẽ bừng sáng trở lại!"
+        }
+      ]
+    },
+    {
+      "id": "w6_ch80",
+      "order": 80,
+      "title": "Chương 80: Tiếng Chuông Đỉnh Đồng",
+      "speakerNpcId": "w6_chucuc",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w6_chungdinh"
+        }
+      ],
+      "rewardNote": "Bước vào Chung Đỉnh Chu Miếu thời Tây Chu, cùng Nhạc Sư, Đúc Đỉnh Đại Sư và Tiểu Chung lắng nghe Biên Chung và giải mã Kim Văn đúc trong lòng đỉnh đồng.",
+      "lines": [
+        {
+          "speaker": "Nhạc Sư Chu Công",
+          "text": "Nghe kìa! Tiếng **編鐘 (biên chung)** đang ngân lên giữa **宗廟 (tông miếu)**, nhưng Vong Ngữ đang khiến những dòng **鐘鼎文 (Kim Văn)** trên lòng **毛公鼎 (Mao Công Đỉnh)** mờ dần!"
+        },
+        {
+          "speaker": "Đúc Đỉnh Đại Sư",
+          "text": "Mỗi nét Kim Văn đều được nặn từ **陶範 (khuôn đất)** rồi **澆鑄 (rót đồng lỏng)** mà thành — vì vậy nét chữ mới **圓潤 (tròn trịa)** và **莊重 (trang trọng)** qua hàng ngàn năm!"
+        },
+        {
+          "speaker": "Nhạc Đồng Tiểu Chung",
+          "text": "Chỉ cần nắm vững 40 từ lễ nhạc – đỉnh đồng HSK 6 và thắp sáng Hải Đăng #3, tiếng chuông lễ nhạc sẽ đánh tan sương mù Vong Ngữ và mở đường tới Tần Triện Đài!"
+        }
+      ]
+    },
+    {
+      "id": "w6_ch81",
+      "order": 81,
+      "title": "Chương 81: Thư Đồng Văn — Thừa Tướng Lý Tư",
+      "speakerNpcId": "w6_lytu",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w6_tantrien"
+        }
+      ],
+      "rewardNote": "Đặt chân lên Tần Triện Đài thời Đại Tần, chứng kiến Thừa tướng Lý Tư chuẩn hóa văn tự sáu nước thành Tiểu Triện (小篆) qua chính sách Thư Đồng Văn.",
+      "lines": [
+        {
+          "speaker": "Thừa Tướng Lý Tư",
+          "text": "Nhìn xuống chân đài đi! Sáu nước Đông Chu mỗi nơi viết một kiểu **異體字 (chữ dị thể)** — một chữ 'Mã' mà có tới bảy cách viết, **政令 (chính lệnh)** làm sao thông suốt?"
+        },
+        {
+          "speaker": "Triện Khắc Nghệ Nhân",
+          "text": "Bởi vậy ta đang khắc từng nét **小篆 (Tiểu Triện)** thật **勻稱 (cân đối)** và **端莊 (đoan trang)** lên **刻石 (bia đá)** để ban **範本 (bản mẫu)** cho khắp thiên hạ!"
+        },
+        {
+          "speaker": "Tiểu Thư Lại A Mục",
+          "text": "Nhưng nguy rồi Thừa tướng ơi! Bóng đen **忘語 (Vong Ngữ)** vừa lướt qua kho **拓本 (bản dập bia)**, khiến nhiều chữ bị **訛變 (biến dạng sai lệch)** mất gốc!"
+        },
+        {
+          "speaker": "Thừa Tướng Lý Tư",
+          "text": "Lữ khách phương xa! Hãy dùng la bàn **⏳ Thời Quang Trường Hà** thắp sáng Hải Đăng #4 (`w6_lh_4`), giữ vững mạch **一脈相承 (nhất mạch tương thừa)** của chữ Hán!"
+        }
+      ]
+    },
+    {
+      "id": "w6_ch82",
+      "order": 82,
+      "title": "Chương 82: 🏆 Boss 1 — Đoán Quẻ Giáp Cốt",
+      "speakerNpcId": "w6_lytu",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w6_lh_4"
+        }
+      ],
+      "rewardNote": "Đối diện đại khảo Boss 1 Thế Giới VI — Đoán Quẻ Giáp Cốt (W6-BOSS1): tổng hợp mạch truy nguyên từ Giáp Cốt → Kim Văn → Tiểu Triện để phá giải phép làm mờ chữ của Vong Ngữ!",
+      "lines": [
+        {
+          "speaker": "Thừa Tướng Lý Tư",
+          "text": "Khá lắm! Ngươi đã thắp sáng Hải Đăng #4 trên Tần Triện Đài. Giờ là lúc bước vào **🏆 Boss 1 Thế Giới VI — Đoán Quẻ Giáp Cốt (Etymology)**!"
+        },
+        {
+          "speaker": "Triện Khắc Nghệ Nhân",
+          "text": "Vong Ngữ đã trộn lẫn các mảnh chữ từ Ân Khư, Chu Miếu đến Tần Đài, che kín phiên âm để thử xem ngươi có thực sự nhìn thấu **六書 (Lục Thư)** và **源流 (nguyên lưu)** chữ Hán hay không!"
+        },
+        {
+          "speaker": "Tiểu Thư Lại A Mục",
+          "text": "Chỉ cần nắm chắc 40 từ HSK 6 Map 4 và phân biệt rõ **朱文 ↔ 白文**, **頒行 ↔ 貫徹**, bạn chắc chắn vượt qua đại khảo **W6-BOSS1**!"
+        },
+        {
+          "speaker": "Thừa Tướng Lý Tư",
+          "text": "Hãy nâng **玉璽 (ngọc tỷ)** lên và mở Đấu Trường Boss! Vượt qua **W6-BOSS1**, con đường xuôi dòng tới thời Hán — **Hán Lệ Trúc Giản** sẽ rộng mở trước mắt ngươi!"
+        }
+      ]
+    },
+    {
+      "id": "w6_ch83",
+      "order": 83,
+      "title": "Chương 83: Cuộc Cách Mạng Lệ Biến Trên Thẻ Tre",
+      "speakerNpcId": "w6_trinhmac",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w6_trucgian"
+        }
+      ],
+      "rewardNote": "Xuôi dòng sang Hán Lệ Trúc Giản, cùng Trình Mạc, Nghệ Nhân Biên Giản và Tiểu Hán chứng kiến cuộc cách mạng Lệ Biến (隸變) hóa nét cong Tiểu Triện thành nét ngang đầu tằm đuôi én.",
+      "lines": [
+        {
+          "speaker": "Lệ Thư Bác Sĩ Trình Mạc",
+          "text": "Từ Tần Triện Đài xuôi dòng tới đây, ngươi có thấy dáng chữ đã **煥然一新 (hoán nhiên nhất tân)** không? Đó chính là cuộc cách mạng **隸變 (Lệ Biến)** — phá nét tròn thành nét vuông!"
+        },
+        {
+          "speaker": "Nghệ Nhân Biên Giản",
+          "text": "Công văn nhà Hán nhiều đến mức **汗牛充棟 (hãn ngưu sung đống)**! Ta hơ **殺青 (sát thanh)** hàng ngàn thanh **簡牘 (giản độc)** mỗi tháng mà thư lại vẫn chép không xuể bằng Tiểu Triện!"
+        },
+        {
+          "speaker": "Tiểu Thư Đồng Tiểu Hán",
+          "text": "Nên khi kéo thẳng nét thành **平直 (bình trực)**, thêm điểm nhấn **蠶頭燕尾 (đầu tằm đuôi én)**, bọn mình **疾書 (viết nhanh)** vù vù luôn! Nhưng Vong Ngữ đang làm đứt dây **編綴 (biên chuyết)** khiến thẻ tre xáo trộn hết rồi!"
+        },
+        {
+          "speaker": "Lệ Thư Bác Sĩ Trình Mạc",
+          "text": "Hãy mở thanh **⏳ Thời Quang Trường Hà** để thắp sáng Hải Đăng #5 (`w6_lh_5`) và giúp chúng ta **校勘 (hiệu khám)** lại kho giản sách nhà Hán!"
+        }
+      ]
+    }
+  ]
+}

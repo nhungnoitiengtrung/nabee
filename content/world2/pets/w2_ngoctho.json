@@ -1,0 +1,103 @@
+{
+  "id": "w2_ngoctho",
+  "name": "Ngọc Thỏ Suối Nóng",
+  "hanziName": "溫泉玉兔",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w2_tramay",
+    "w2_amthuc"
+  ],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w2_ngoctho_vi",
+      "lang": "vi-VN",
+      "text": "Ấm quá đi thôi! Ngọc Thỏ Suối Nóng đã pha sẵn chén trà thảo mộc thơm lừng cho chủ nhân học tiếng Trung rồi nè!"
+    },
+    {
+      "id": "studio_pet_w2_ngoctho_zh",
+      "lang": "zh-TW",
+      "text": "溫泉玉兔來囉！泡完溫泉喝杯熱茶，我們一起輕鬆學中文吧！",
+      "pinyin": "Wēnquán yùtù lái luō! Pào wán wēnquán hē bēi rè chá, wǒmen yìqǐ qīngsōng xué Zhōngwén ba!"
+    },
+    {
+      "id": "studio_pet_w2_ngoctho_enc",
+      "lang": "vi-VN",
+      "text": "Chủ nhân giỏi quá chừng luôn! Nghỉ một nhịp uống ngụm trà ấm rồi mình cùng chinh phục thêm từ mới nha!"
+    }
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Thùng Gỗ Suối Nóng",
+      "hanziName": "溫泉木桶",
+      "rank": "Mùa 2 · Khởi Đầu",
+      "sprite": "content/world2/assets/sprites/w2_ngoctho/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Thỏ Trắng Đội Cam",
+      "hanziName": "頂橘小白兔",
+      "rank": "Mùa 2 · Nhập Môn",
+      "sprite": "content/world2/assets/sprites/w2_ngoctho/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 150,
+      "minSeen": 15,
+      "minBox4": 0
+    },
+    {
+      "lv": 3,
+      "name": "Thỏ Hái Thảo Dược",
+      "hanziName": "採藥玉兔",
+      "rank": "Mùa 2 · Phiêu Lưu",
+      "sprite": "content/world2/assets/sprites/w2_ngoctho/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 500,
+      "minSeen": 60,
+      "minBox4": 0
+    },
+    {
+      "lv": 4,
+      "name": "Bích Ngọc Linh Thỏ",
+      "hanziName": "碧玉靈兔",
+      "rank": "HSK 2 · TOCFL A2",
+      "sprite": "content/world2/assets/sprites/w2_ngoctho/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 1300,
+      "minSeen": 140,
+      "minBox4": 0
+    },
+    {
+      "lv": 5,
+      "name": "Vân Hương Tiên Thỏ",
+      "hanziName": "雲香仙兔",
+      "rank": "Vân Hải Tinh Thông",
+      "sprite": "content/world2/assets/sprites/w2_ngoctho/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 2400,
+      "minSeen": 230,
+      "minBox4": 0
+    },
+    {
+      "lv": 6,
+      "name": "Dược Tiên Nguyệt Thỏ",
+      "hanziName": "藥仙月兔",
+      "rank": "Thần Thú Vân Hải",
+      "sprite": "content/world2/assets/sprites/w2_ngoctho/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 3800,
+      "minSeen": 320,
+      "minBox4": 0
+    }
+  ],
+  "skins": []
+}

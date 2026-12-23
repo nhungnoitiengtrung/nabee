@@ -1,0 +1,767 @@
+{
+  "fileId": "w6_giapcot",
+  "topic": "w6_giapcot",
+  "examTag": "HSK6",
+  "items": [
+    {
+      "id": "w6_gc_01",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "甲骨學",
+      "simp": "甲骨学",
+      "pinyin": "jiǎgǔxué",
+      "meaning": "Giáp Cốt Học (ngành khoa học nghiên cứu chữ Giáp Cốt)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Giáp Cốt Học",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "甲骨學是一門跨越語言、歷史與考古的顯學。",
+        "exampleVi": "Giáp Cốt Học là môn học lớn giao thoa giữa ngôn ngữ, lịch sử và khảo cổ."
+      }
+    },
+    {
+      "id": "w6_gc_02",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "殷墟",
+      "simp": "殷墟",
+      "pinyin": "Yīnxū",
+      "meaning": "Ân Khư (di chỉ kinh đô cuối nhà Thương tại An Dương)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Ân Khư",
+        "register": "專名 · HSK 6",
+        "exampleZh": "考古隊在殷墟發掘出大量珍貴遺物。",
+        "exampleVi": "Đội khảo cổ đã khai quật được rất nhiều di vật quý giá tại Ân Khư."
+      }
+    },
+    {
+      "id": "w6_gc_03",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "象形字",
+      "simp": "象形字",
+      "pinyin": "xiàngxíngzì",
+      "meaning": "chữ tượng hình (vẽ mô phỏng hình dáng sự vật)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tượng Hình Tự",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "日、月、山、水都是最典型的象形字。",
+        "exampleVi": "Nhật, Nguyệt, Sơn, Thủy đều là những chữ tượng hình điển hình nhất."
+      }
+    },
+    {
+      "id": "w6_gc_04",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "指事字",
+      "simp": "指事字",
+      "pinyin": "zhǐshìzì",
+      "meaning": "chữ chỉ sự (dùng ký hiệu trừu tượng biểu thị ý nghĩa)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Chỉ Sự Tự",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "上、下、本、末皆屬於巧妙的指事字。",
+        "exampleVi": "Thượng, Hạ, Bản, Mạt đều thuộc nhóm chữ chỉ sự tinh tế."
+      }
+    },
+    {
+      "id": "w6_gc_05",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "占卜",
+      "simp": "占卜",
+      "pinyin": "zhānbǔ",
+      "meaning": "bói toán, chiêm bốc (thời cổ dùng mai rùa hỏi trời)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Chiêm Bốc",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "商代王室遇有大事，往往先以龜甲占卜。",
+        "exampleVi": "Hoàng thất nhà Thương mỗi khi gặp đại sự thường lấy mai rùa chiêm bốc trước."
+      }
+    },
+    {
+      "id": "w6_gc_06",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "龜甲",
+      "simp": "龟甲",
+      "pinyin": "guījiǎ",
+      "meaning": "mai rùa (vật liệu khắc chữ Giáp Cốt)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Quy Giáp",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "這片龜甲上清晰刻著祈求豐收的卜辭。",
+        "exampleVi": "Trên mảnh mai rùa này khắc rõ lời bói cầu mùa màng bội thu."
+      }
+    },
+    {
+      "id": "w6_gc_07",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "獸骨",
+      "simp": "兽骨",
+      "pinyin": "shòugǔ",
+      "meaning": "xương thú (xương vai bò dùng khắc Giáp Cốt Văn)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thú Cốt",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "商代貞人常在龜甲與獸骨上契刻文字。",
+        "exampleVi": "Trinh nhân nhà Thương thường khắc chữ lên mai rùa và xương thú."
+      }
+    },
+    {
+      "id": "w6_gc_08",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "卜辭",
+      "simp": "卜辞",
+      "pinyin": "bǔcí",
+      "meaning": "bốc từ (văn khắc ghi lời bói trên giáp cốt)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Bốc Từ",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "從卜辭中可窺見三千年前的社會生活。",
+        "exampleVi": "Qua bốc từ có thể nhìn thấy đời sống xã hội ba ngàn năm trước."
+      }
+    },
+    {
+      "id": "w6_gc_09",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "契刻",
+      "simp": "契刻",
+      "pinyin": "qìkè",
+      "meaning": "chạm khắc (dùng dao đồng khắc chữ lên xương/mai rùa)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Khế Khắc",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "青銅刻刀在硬骨上契刻出剛勁的筆畫。",
+        "exampleVi": "Dao khắc đồng thanh chạm nên những nét chữ cứng cáp trên xương cứng."
+      }
+    },
+    {
+      "id": "w6_gc_10",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "裂紋",
+      "simp": "裂纹",
+      "pinyin": "lièwén",
+      "meaning": "vết nứt (vết rạn trên mai rùa khi hơ lửa bói quẻ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Liệt Văn",
+        "register": "中性 · HSK 6",
+        "exampleZh": "貞人依龜甲受熱後的裂紋來判斷吉凶。",
+        "exampleVi": "Trinh nhân dựa vào vết nứt trên mai rùa sau khi hơ nóng để đoán cát hung."
+      }
+    },
+    {
+      "id": "w6_gc_11",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "破譯",
+      "simp": "破译",
+      "pinyin": "pòyì",
+      "meaning": "giải mã (văn tự cổ, mật mã)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Phá Dịch",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "學者們耗費數十年才破譯出上千個甲骨文字。",
+        "exampleVi": "Các học giả mất hàng chục năm mới giải mã được hơn ngàn chữ Giáp Cốt."
+      }
+    },
+    {
+      "id": "w6_gc_12",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "考釋",
+      "simp": "考释",
+      "pinyin": "kǎoshì",
+      "meaning": "khảo thích (khảo cứu và giải thích chữ cổ, cổ văn)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Khảo Thích",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "這篇古文字考釋論據嚴密，備受學界推崇。",
+        "exampleVi": "Bài khảo thích cổ văn tự này luận cứ chặt chẽ, được giới học thuật đề cao."
+      }
+    },
+    {
+      "id": "w6_gc_13",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "出土",
+      "simp": "出土",
+      "pinyin": "chūtǔ",
+      "meaning": "đào lên từ lòng đất, khai quật được",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Xuất Thổ",
+        "register": "中性 · HSK 6",
+        "exampleZh": "這批青銅器與甲骨均於安陽小屯村出土。",
+        "exampleVi": "Lô đồ đồng và giáp cốt này đều được khai quật tại thôn Tiểu Truân, An Dương."
+      }
+    },
+    {
+      "id": "w6_gc_14",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "遺址",
+      "simp": "遗址",
+      "pinyin": "yízhǐ",
+      "meaning": "di chỉ khảo cổ, phế tích cổ đại",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Di Chỉ",
+        "register": "中性 · HSK 6",
+        "exampleZh": "殷墟遺址已被列入世界文化遺產名錄。",
+        "exampleVi": "Di chỉ Ân Khư đã được đưa vào danh mục Di sản Văn hóa Thế giới."
+      }
+    },
+    {
+      "id": "w6_gc_15",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "文物",
+      "simp": "文物",
+      "pinyin": "wénwù",
+      "meaning": "cổ vật, di vật văn hóa lịch sử",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Văn Vật",
+        "register": "中性 · HSK 6",
+        "exampleZh": "保護珍貴文物是每一代人的共同責任。",
+        "exampleVi": "Bảo vệ cổ vật quý giá là trách nhiệm chung của mỗi thế hệ."
+      }
+    },
+    {
+      "id": "w6_gc_16",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "探坑",
+      "simp": "探坑",
+      "pinyin": "tànkēng",
+      "meaning": "hố thám sát khảo cổ, hố khai quật",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thám Khanh",
+        "register": "專名 · HSK 6",
+        "exampleZh": "工作人員在三號探坑中發現了一整塊完整牛肩胛骨。",
+        "exampleVi": "Nhân viên phát hiện trọn vẹn một mảnh xương vai bò ở hố khai quật số 3."
+      }
+    },
+    {
+      "id": "w6_gc_17",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "地層",
+      "simp": "地层",
+      "pinyin": "dìcéng",
+      "meaning": "địa tầng (tầng đất xác định niên đại khảo cổ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Địa Tầng",
+        "register": "中性 · HSK 6",
+        "exampleZh": "透過分析地層結構，考古學家能推算器物年代。",
+        "exampleVi": "Nhờ phân tích cấu trúc địa tầng, nhà khảo cổ tính được niên đại hiện vật."
+      }
+    },
+    {
+      "id": "w6_gc_18",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "鑒定",
+      "simp": "鉴定",
+      "pinyin": "jiàndìng",
+      "meaning": "giám định, thẩm định thật giả & niên đại",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Giám Định",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "經專家仔細鑒定，這片龍骨確為商代真品。",
+        "exampleVi": "Qua chuyên gia giám định kỹ lưỡng, mảnh long cốt này đích thực là đồ thật nhà Thương."
+      }
+    },
+    {
+      "id": "w6_gc_19",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "真偽",
+      "simp": "真伪",
+      "pinyin": "zhēnwěi",
+      "meaning": "thật giả, chân ngụy",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Chân Ngụy",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "辨別古籍與文物的真偽需要深厚學識。",
+        "exampleVi": "Phân biệt thật giả của cổ tịch và cổ vật đòi hỏi học thức sâu dày."
+      }
+    },
+    {
+      "id": "w6_gc_20",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "殘片",
+      "simp": "残片",
+      "pinyin": "cánpiàn",
+      "meaning": "mảnh vỡ, mảnh khuyết còn sót lại",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tàn Phiến",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "研究員正將數十塊甲骨殘片逐一綴合。",
+        "exampleVi": "Nghiên cứu viên đang ghép nối từng mảnh vỡ giáp cốt lại với nhau."
+      }
+    },
+    {
+      "id": "w6_gc_21",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "綴合",
+      "simp": "缀合",
+      "pinyin": "zhuìhé",
+      "meaning": "ghép nối lại (các mảnh giáp cốt vỡ thành bản hoàn chỉnh)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Xuyết Hợp",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "這兩塊看似無關的甲骨殘片竟然完美綴合。",
+        "exampleVi": "Hai mảnh vỡ giáp cốt tưởng như không liên quan lại ghép khít hoàn hảo."
+      }
+    },
+    {
+      "id": "w6_gc_22",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "摹本",
+      "simp": "摹本",
+      "pinyin": "móběn",
+      "meaning": "mô bản (bản sao/đồ lại chuẩn xác từ văn khắc cổ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Mô Bản",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "這份甲骨摹本忠實保留了原刻的刀鋒韻味。",
+        "exampleVi": "Bản sao giáp cốt này giữ trọn vẹn thần thái nét dao khắc nguyên bản."
+      }
+    },
+    {
+      "id": "w6_gc_23",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "線條",
+      "simp": "线条",
+      "pinyin": "xiàntiáo",
+      "meaning": "đường nét, nét vẽ/nét khắc",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tuyến Điều",
+        "register": "中性 · HSK 6",
+        "exampleZh": "甲骨文的線條瘦硬挺拔，別具古樸美感。",
+        "exampleVi": "Đường nét Giáp Cốt Văn mảnh cứng thanh thoát, mang vẻ đẹp cổ phác riêng."
+      }
+    },
+    {
+      "id": "w6_gc_24",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "輪廓",
+      "simp": "轮廓",
+      "pinyin": "lúnkuò",
+      "meaning": "đường viền, hình dáng đại thể",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Luân Quách",
+        "register": "中性 · HSK 6",
+        "exampleZh": "從這個古字的輪廓一眼便能看出是奔跑的鹿。",
+        "exampleVi": "Nhìn đường viền của chữ cổ này là nhận ra ngay hình con hươu đang chạy."
+      }
+    },
+    {
+      "id": "w6_gc_25",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "筆畫",
+      "simp": "笔画",
+      "pinyin": "bǐhuà",
+      "meaning": "nét bút, nét chữ Hán",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Bút Họa",
+        "register": "中性 · HSK 6",
+        "exampleZh": "歷經數千年演變，漢字筆畫由曲折趨於平直。",
+        "exampleVi": "Trải qua hàng ngàn năm diễn biến, nét chữ Hán từ uốn lượn dần trở nên phẳng thẳng."
+      }
+    },
+    {
+      "id": "w6_gc_26",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "結構",
+      "simp": "结构",
+      "pinyin": "jiégòu",
+      "meaning": "kết cấu, cấu trúc (của chữ Hán hoặc sự vật)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Kết Cấu",
+        "register": "中性 · HSK 6",
+        "exampleZh": "掌握偏旁與結構規律，記住繁體字事半功倍。",
+        "exampleVi": "Nắm vững quy luật bộ thủ và kết cấu thì nhớ chữ phồn thể nhẹ nhàng gấp bội."
+      }
+    },
+    {
+      "id": "w6_gc_27",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "符號",
+      "simp": "符号",
+      "pinyin": "fúhào",
+      "meaning": "ký hiệu, biểu tượng",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Phù Hiệu",
+        "register": "中性 · HSK 6",
+        "exampleZh": "文字是人類記錄思想與歷史最重要的符號系統。",
+        "exampleVi": "Văn tự là hệ thống ký hiệu quan trọng nhất để nhân loại ghi chép tư tưởng và lịch sử."
+      }
+    },
+    {
+      "id": "w6_gc_28",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "圖畫",
+      "simp": "图画",
+      "pinyin": "túhuà",
+      "meaning": "tranh vẽ, hình vẽ (tiền thân của chữ tượng hình)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Đồ Họa",
+        "register": "中性 · HSK 6",
+        "exampleZh": "早期象形字尚未脫離生動的圖畫特徵。",
+        "exampleVi": "Chữ tượng hình sơ khai vẫn chưa tách rời đặc trưng sinh động của tranh vẽ."
+      }
+    },
+    {
+      "id": "w6_gc_29",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "簡化",
+      "simp": "简化",
+      "pinyin": "jiǎnhuà",
+      "meaning": "giản lược, đơn giản hóa (nét chữ qua các thời kỳ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Giản Hóa",
+        "register": "中性 · HSK 6",
+        "exampleZh": "由圖畫演變為文字的過程伴隨著線條的簡化。",
+        "exampleVi": "Quá trình từ tranh vẽ biến thành chữ viết đi kèm sự giản lược đường nét."
+      }
+    },
+    {
+      "id": "w6_gc_30",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "抽象",
+      "simp": "抽象",
+      "pinyin": "chōuxiàng",
+      "meaning": "trừu tượng (khái niệm không có hình thể cụ thể)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Trừu Tượng",
+        "register": "中性 · HSK 6",
+        "exampleZh": "古人善用指事字來表達抽象的方位與概念。",
+        "exampleVi": "Người xưa khéo dùng chữ chỉ sự để biểu đạt phương vị và khái niệm trừu tượng."
+      }
+    },
+    {
+      "id": "w6_gc_31",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "祭祀",
+      "simp": "祭祀",
+      "pinyin": "jìsì",
+      "meaning": "tế tự, cúng tế tổ tiên và trời đất",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tế Tự",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "商代卜辭中有極大比例記載著王室祭祀活動。",
+        "exampleVi": "Trong bốc từ nhà Thương có tỷ lệ rất lớn ghi chép nghi lễ tế tự của hoàng thất."
+      }
+    },
+    {
+      "id": "w6_gc_32",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "祈禱",
+      "simp": "祈祷",
+      "pinyin": "qídǎo",
+      "meaning": "cầu nguyện, khấn nguyện",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Kỳ Đảo",
+        "register": "中性 · HSK 6",
+        "exampleZh": "先民在旱季刻辭祈禱上天降下甘霖。",
+        "exampleVi": "Người xưa vào mùa hạn khắc chữ cầu nguyện trời ban mưa lành."
+      }
+    },
+    {
+      "id": "w6_gc_33",
+      "type": "idiom",
+      "lv": 6,
+      "trad": "五穀豐登",
+      "simp": "五谷丰登",
+      "pinyin": "wǔgǔ-fēngdēng",
+      "meaning": "ngũ cốc phong đăng (mùa màng bội thu)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Ngũ Cốc Phong Đăng",
+        "register": "成語 · HSK 6",
+        "exampleZh": "卜辭中屢見祈求來年五穀豐登的誠摯祝願。",
+        "exampleVi": "Trong bốc từ thường thấy lời khấn nguyện chân thành cầu năm tới mùa màng bội thu."
+      }
+    },
+    {
+      "id": "w6_gc_34",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "狩獵",
+      "simp": "狩猎",
+      "pinyin": "shòuliè",
+      "meaning": "săn bắn (đề tài phổ biến trong bốc từ nhà Thương)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thú Liệp",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "許多商王田獵卜辭詳細記錄了狩獵的收穫。",
+        "exampleVi": "Nhiều bốc từ đi săn của vua Thương ghi chép tỉ mỉ chiến lợi phẩm săn bắn."
+      }
+    },
+    {
+      "id": "w6_gc_35",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "征伐",
+      "simp": "征伐",
+      "pinyin": "zhēngfá",
+      "meaning": "chinh phạt, xuất quân đánh dẹp",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Chinh Phạt",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "商王出兵征伐前必先命貞人占問吉凶。",
+        "exampleVi": "Vua Thương trước khi xuất quân chinh phạt tất phải sai trinh nhân bói hỏi cát hung."
+      }
+    },
+    {
+      "id": "w6_gc_36",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "氣象",
+      "simp": "气象",
+      "pinyin": "qìxiàng",
+      "meaning": "khí tượng, thời tiết (mưa gió sấm chớp trong bốc từ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Khí Tượng",
+        "register": "中性 · HSK 6",
+        "exampleZh": "殷墟甲骨保存了世界上最早的連續氣象記錄。",
+        "exampleVi": "Giáp cốt Ân Khư lưu giữ bộ ghi chép khí tượng liên tục sớm nhất thế giới."
+      }
+    },
+    {
+      "id": "w6_gc_37",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "曆法",
+      "simp": "历法",
+      "pinyin": "lìfǎ",
+      "meaning": "lịch pháp (cách tính năm tháng, can chi thời Thương)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Lịch Pháp",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "商代曆法已成熟運用天干地支紀日。",
+        "exampleVi": "Lịch pháp nhà Thương đã vận dụng thuần thục thiên can địa chi để ghi ngày."
+      }
+    },
+    {
+      "id": "w6_gc_38",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "干支",
+      "simp": "干支",
+      "pinyin": "gānzhī",
+      "meaning": "Can Chi (10 Thiên Can & 12 Địa Chi ghép thành 60 chu kỳ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Can Chi",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "完整的六十干支表曾被整齊刻在牛肩胛骨上。",
+        "exampleVi": "Bảng 60 Can Chi hoàn chỉnh từng được khắc ngay ngắn trên xương vai bò."
+      }
+    },
+    {
+      "id": "w6_gc_39",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "發軔",
+      "simp": "发轫",
+      "pinyin": "fārèn",
+      "meaning": "phát nhận (mở đầu, khởi nguyên của một nền văn minh/sự nghiệp)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Phát Nhận",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "殷墟甲骨的出土標誌著中國現代考古學的發軔。",
+        "exampleVi": "Việc khai quật giáp cốt Ân Khư đánh dấu sự khởi nguyên của khảo cổ học hiện đại Trung Quốc."
+      }
+    },
+    {
+      "id": "w6_gc_40",
+      "type": "idiom",
+      "lv": 6,
+      "trad": "追本溯源",
+      "simp": "追本溯源",
+      "pinyin": "zhuīběn-sùyuán",
+      "meaning": "truy bản tố nguyên (truy tìm tận gốc rễ, nguồn cội)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Truy Bản Tố Nguyên",
+        "register": "成語 · HSK 6",
+        "exampleZh": "學習漢字若能追本溯源，便能洞悉古人造字智慧。",
+        "exampleVi": "Học chữ Hán nếu biết truy tìm tận gốc rễ thì sẽ thấu hiểu trí tuệ tạo chữ của người xưa."
+      }
+    }
+  ]
+}

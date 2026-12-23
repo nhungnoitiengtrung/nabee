@@ -1,0 +1,1047 @@
+{
+  "fileId": "w5_thuongdao",
+  "topic": "w5_thuongdao",
+  "examTag": "HSK5",
+  "items": [
+    {
+      "id": "w5_cm_01",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "簽署",
+      "simp": "签署",
+      "pinyin": "qiānshǔ",
+      "zhuyin": "ㄑㄧㄢ ㄕㄨˇ",
+      "meaning": "ký kết, ký tên (văn bản chính thức)",
+      "hint": "Hán-Việt: Ký Thự • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ký Thự",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "雙方代表已正式簽署這份長期貿易合約。",
+        "simp": "双方代表已正式签署这份长期贸易合约。",
+        "pinyin": "Shuāngfāng dàibiǎo yǐ zhèngshì qiānshǔ zhè fèn chángqī màoyì héyuē.",
+        "meaning": "Đại diện hai bên đã chính thức ký kết bản hợp đồng thương mại dài hạn này."
+      }
+    },
+    {
+      "id": "w5_cm_02",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "履行",
+      "simp": "履行",
+      "pinyin": "lǚxíng",
+      "zhuyin": "ㄌㄩˇ ㄒㄧㄥˊ",
+      "meaning": "thi hành, thực hiện (nghĩa vụ, hợp đồng)",
+      "hint": "Hán-Việt: Lý Hành • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Lý Hành",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "簽字後雙方都必須嚴格履行合約規定的義務。",
+        "simp": "签字后双方都必须严格履行合约规定的义务。",
+        "pinyin": "Qiānzì hòu shuāngfāng dōu bìxū yángé lǚxíng héyuē guīdìng de yìwù.",
+        "meaning": "Sau khi ký tên, cả hai bên đều phải nghiêm túc thực hiện nghĩa vụ quy định trong hợp đồng."
+      }
+    },
+    {
+      "id": "w5_cm_03",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "違約",
+      "simp": "违约",
+      "pinyin": "wéiyuē",
+      "zhuyin": "ㄨㄟˊ ㄩㄝ",
+      "meaning": "vi phạm hợp đồng, bội ước",
+      "hint": "Hán-Việt: Vi Ước • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Vi Ước",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "任何一方無故延遲交貨，都將被視為違約。",
+        "simp": "任何一方无故延迟交货，都将被视为违约。",
+        "pinyin": "Rènhé yìfāng wúgù yánchí jiāohuò, dōu jiāng bèi shìwéi wéiyuē.",
+        "meaning": "Bất kỳ bên nào vô cớ giao hàng trễ đều sẽ bị coi là vi phạm hợp đồng."
+      }
+    },
+    {
+      "id": "w5_cm_04",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "賠償",
+      "simp": "赔偿",
+      "pinyin": "péicháng",
+      "zhuyin": "ㄆㄟˊ ㄔㄤˊ",
+      "meaning": "bồi thường thiệt hại",
+      "hint": "Hán-Việt: Bồi Thường • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bồi Thường",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "若因包裝不當造成貨物受損，賣方應全額賠償。",
+        "simp": "若因包装不当造成货物受损，卖方应全额赔偿。",
+        "pinyin": "Ruò yīn bāozhuāng búdàng zàochéng huòwù shòusǔn, màifāng yīng quán'é péicháng.",
+        "meaning": "Nếu đóng gói không đúng cách gây hư hại hàng hóa, bên bán phải bồi thường toàn bộ."
+      }
+    },
+    {
+      "id": "w5_cm_05",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "仲裁",
+      "simp": "仲裁",
+      "pinyin": "zhòngcái",
+      "zhuyin": "ㄓㄨㄥˋ ㄘㄞˊ",
+      "meaning": "trọng tài thương mại, phân xử",
+      "hint": "Hán-Việt: Trọng Tài • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Trọng Tài",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "雙方同意若發生爭議，優先提交商會仲裁機構處理。",
+        "simp": "双方同意若发生争议，优先提交商会仲裁机构处理。",
+        "pinyin": "Shuāngfāng tóngyì ruò fāshēng zhēngyì, yōuxiān tíjiāo shānghuì zhòngcái jīgòu chǔlǐ.",
+        "meaning": "Hai bên đồng ý nếu phát sinh tranh chấp sẽ ưu tiên đưa ra cơ quan trọng tài thương hội xử lý."
+      }
+    },
+    {
+      "id": "w5_cm_06",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "訴訟",
+      "simp": "诉讼",
+      "pinyin": "sùsòng",
+      "zhuyin": "ㄙㄨˋ ㄙㄨㄥˋ",
+      "meaning": "kiện tụng, tố tụng pháp lý",
+      "hint": "Hán-Việt: Tố Tụng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tố Tụng",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "為免陷入漫長的法律訴訟，條款必須寫得清清楚楚。",
+        "simp": "为免陷入漫长的法律诉讼，条款必须写得清清楚楚。",
+        "pinyin": "Wèimiǎn xiànrù màncháng de fǎlǜ sùsòng, tiáokuǎn bìxū xiě de qīngqīng-chǔchǔ.",
+        "meaning": "Để tránh rơi vào vụ kiện tụng kéo dài, điều khoản phải viết thật rõ ràng."
+      }
+    },
+    {
+      "id": "w5_cm_07",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "生效",
+      "simp": "生效",
+      "pinyin": "shēngxiào",
+      "zhuyin": "ㄕㄥ ㄒㄧㄠˋ",
+      "meaning": "có hiệu lực, bắt đầu áp dụng",
+      "hint": "Hán-Việt: Sinh Hiệu • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Sinh Hiệu",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "本協議自雙方蓋章並支付定金之日起正式生效。",
+        "simp": "本协议自双方盖章并支付定金之日起正式生效。",
+        "pinyin": "Běn xiéyì zì shuāngfāng gàizhāng bìng zhīfù dìngjīn zhī rì qǐ zhèngshì shēngxiào.",
+        "meaning": "Thỏa thuận này chính thức có hiệu lực kể từ ngày hai bên đóng dấu và thanh toán tiền đặt cọc."
+      }
+    },
+    {
+      "id": "w5_cm_08",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "失效",
+      "simp": "失效",
+      "pinyin": "shīxiào",
+      "zhuyin": "ㄕ ㄒㄧㄠˋ",
+      "meaning": "mất hiệu lực, hết hạn sử dụng",
+      "hint": "Hán-Việt: Thất Hiệu • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thất Hiệu",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "這張報價單超過七天未回覆就會自動失效。",
+        "simp": "这张报价单超过七天未回复就会自动失效。",
+        "pinyin": "Zhè zhāng bàojiàdān chāoguò qī tiān wèi huífù jiù huì zìdòng shīxiào.",
+        "meaning": "Bản báo giá này quá bảy ngày không phản hồi sẽ tự động mất hiệu lực."
+      }
+    },
+    {
+      "id": "w5_cm_09",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "終止",
+      "simp": "终止",
+      "pinyin": "zhōngzhǐ",
+      "zhuyin": "ㄓㄨㄥ ㄓˇ",
+      "meaning": "chấm dứt, kết thúc (hợp đồng)",
+      "hint": "Hán-Việt: Chung Chỉ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Chung Chỉ",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "如一方嚴重違規，另一方有權單方面終止合約。",
+        "simp": "如一方严重违规，另一方有权单方面终止合约。",
+        "pinyin": "Rú yìfāng yánzhòng wéiguī, lìng yìfāng yǒuquán dānfāngmiàn zhōngzhǐ héyuē.",
+        "meaning": "Nếu một bên vi phạm nghiêm trọng, bên kia có quyền đơn phương chấm dứt hợp đồng."
+      }
+    },
+    {
+      "id": "w5_cm_10",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "續約",
+      "simp": "续约",
+      "pinyin": "xùyuē",
+      "zhuyin": "ㄒㄩˋ ㄩㄝ",
+      "meaning": "gia hạn hợp đồng, ký tiếp",
+      "hint": "Hán-Việt: Tục Ước • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tục Ước",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "合作滿一年後，若雙方滿意可按原價優先續約。",
+        "simp": "合作满一年后，若双方满意可按原价优先续约。",
+        "pinyin": "Hézuò mǎn yì nián hòu, ruò shuāngfāng mǎnyì kě àn yuánjià yōuxiān xùyuē.",
+        "meaning": "Sau khi hợp tác tròn một năm, nếu hai bên hài lòng có thể ưu tiên gia hạn theo giá cũ."
+      }
+    },
+    {
+      "id": "w5_cm_11",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "期限",
+      "simp": "期限",
+      "pinyin": "qīxiàn",
+      "zhuyin": "ㄑㄧ ㄒㄧㄢˋ",
+      "meaning": "thời hạn, kỳ hạn",
+      "hint": "Hán-Việt: Kỳ Hạn • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Kỳ Hạn",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "請務必確認交貨期限，以免錯過旺季銷售。",
+        "simp": "请务必确认交货期限，以免错过旺季销售。",
+        "pinyin": "Qǐng wùbì quèrèn jiāohuò qīxiàn, yǐmiǎn cuòguò wàngjì xiāoshòu.",
+        "meaning": "Xin nhất định phải xác nhận thời hạn giao hàng để tránh lỡ mùa bán cao điểm."
+      }
+    },
+    {
+      "id": "w5_cm_12",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "免責",
+      "simp": "免责",
+      "pinyin": "miǎnzé",
+      "zhuyin": "ㄇㄧㄢˇ ㄗㄜˊ",
+      "meaning": "miễn trừ trách nhiệm",
+      "hint": "Hán-Việt: Miễn Trách • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Miễn Trách",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "這份合約藏了一段過寬的免責條款，對買方極為不利。",
+        "simp": "这份合约藏了一段过宽的免责条款，对买方极为不利。",
+        "pinyin": "Zhè fèn héyuē cáng le yí duàn guòkuān de miǎnzé tiáokuǎn, duì mǎifāng jíwéi búlì.",
+        "meaning": "Bản hợp đồng này giấu một đoạn điều khoản miễn trách quá rộng, cực kỳ bất lợi cho bên mua."
+      }
+    },
+    {
+      "id": "w5_cm_13",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "擔保",
+      "simp": "担保",
+      "pinyin": "dānbǎo",
+      "zhuyin": "ㄉㄢ ㄅㄠˇ",
+      "meaning": "bảo lãnh, đảm bảo",
+      "hint": "Hán-Việt: Đảm Bảo • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đảm Bảo",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "大額融資交易通常需要可靠的資產作為擔保。",
+        "simp": "大额融资交易通常需要可靠的资产作为担保。",
+        "pinyin": "Dà'é róngzī jiāoyì tōngcháng xūyào kěkào de zīchǎn zuòwéi dānbǎo.",
+        "meaning": "Giao dịch huy động vốn lớn thường cần tài sản đáng tin cậy làm bảo lãnh."
+      }
+    },
+    {
+      "id": "w5_cm_14",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "押金",
+      "simp": "押金",
+      "pinyin": "yājīn",
+      "zhuyin": "ㄧㄚ ㄐㄧㄣ",
+      "meaning": "tiền đặt cọc (sẽ hoàn lại khi hết hạn)",
+      "hint": "Hán-Việt: Áp Kim • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Áp Kim",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "退租時只要倉庫設備完好，押金會全數退還。",
+        "simp": "退租时只要仓库设备完好，押金会全数退还。",
+        "pinyin": "Tuìzū shí zhǐyào cāngkù shèbèi wánhǎo, yājīn huì quánshù tuìhuán.",
+        "meaning": "Khi trả mặt bằng, chỉ cần thiết bị kho bãi nguyên vẹn, tiền đặt cọc sẽ được hoàn trả toàn bộ."
+      }
+    },
+    {
+      "id": "w5_cm_15",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "定金",
+      "simp": "定金",
+      "pinyin": "dìngjīn",
+      "zhuyin": "ㄉㄧㄥˋ ㄐㄧㄣ",
+      "meaning": "tiền cọc chốt đơn (bội ước sẽ mất)",
+      "hint": "Hán-Việt: Định Kim • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Định Kim",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "合約寫明收到三成定金後，工廠才正式排單生產。",
+        "simp": "合约写明收到三成定金后，工厂才正式排单生产。",
+        "pinyin": "Héyuē xiěmíng shōudào sānchéng dìngjīn hòu, gōngchǎng cái zhèngshì páidān shēngchǎn.",
+        "meaning": "Hợp đồng ghi rõ sau khi nhận 30% tiền cọc, nhà máy mới chính thức xếp lịch sản xuất."
+      }
+    },
+    {
+      "id": "w5_cm_16",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "尾款",
+      "simp": "尾款",
+      "pinyin": "wěikuǎn",
+      "zhuyin": "ㄨㄟˇ ㄎㄨㄢˇ",
+      "meaning": "khoản thanh toán còn lại (tiền đợt cuối)",
+      "hint": "Hán-Việt: Vĩ Khoản • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Vĩ Khoản",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "貨物經檢驗合格後，買方須於七日內結清尾款。",
+        "simp": "货物经检验合格后，买方须于七日内结清尾款。",
+        "pinyin": "Huòwù jīng jiǎnyàn hégé hòu, mǎifāng xū yú qī rì nèi jiéqīng wěikuǎn.",
+        "meaning": "Sau khi hàng hóa kiểm định đạt chuẩn, bên mua phải thanh toán nốt khoản tiền còn lại trong 7 ngày."
+      }
+    },
+    {
+      "id": "w5_cm_17",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "結算",
+      "simp": "结算",
+      "pinyin": "jiésuàn",
+      "zhuyin": "ㄐㄧㄝˊ ㄙㄨㄢˋ",
+      "meaning": "quyết toán, thanh toán chốt sổ",
+      "hint": "Hán-Việt: Kết Toán • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Kết Toán",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "商會每月底都會核對帳目並完成貨款結算。",
+        "simp": "商会每月底都会核对账目并完成货款结算。",
+        "pinyin": "Shānghuì měi yuèdǐ dōu huì héduì zhàngmù bìng wánchéng huòkuǎn jiésuàn.",
+        "meaning": "Thương hội cuối mỗi tháng đều đối chiếu sổ sách và hoàn tất quyết toán tiền hàng."
+      }
+    },
+    {
+      "id": "w5_cm_18",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "逾期",
+      "simp": "逾期",
+      "pinyin": "yúqī",
+      "zhuyin": "ㄩˊ ㄑㄧ",
+      "meaning": "quá hạn, trễ hạn",
+      "hint": "Hán-Việt: Du Kỳ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Du Kỳ",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "若逾期未付款，每日將加收千分之二的滯納費。",
+        "simp": "若逾期未付款，每日将加收千分之二的滞纳费。",
+        "pinyin": "Ruò yúqī wèi fùkuǎn, měirì jiāng jiāshōu qiānfēn zhī èr de zhìnàfèi.",
+        "meaning": "Nếu quá hạn chưa thanh toán, mỗi ngày sẽ tính thêm phí trả chậm 0,2%."
+      }
+    },
+    {
+      "id": "w5_cm_19",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "罰則",
+      "simp": "罚则",
+      "pinyin": "fázé",
+      "zhuyin": "ㄈㄚˊ ㄗㄜˊ",
+      "meaning": "điều khoản chế tài, quy định xử phạt",
+      "hint": "Hán-Việt: Phạt Tắc • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Phạt Tắc",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "一份只寫獎勵卻不寫違約罰則的合約，執行力往往很弱。",
+        "simp": "一份只写奖励却不写违约罚则的合约，执行力往往很弱。",
+        "pinyin": "Yí fèn zhǐ xiě jiǎnglì què bù xiě wéiyuē fázé de héyuē, zhíxínglì wǎngwǎng hěn ruò.",
+        "meaning": "Một bản hợp đồng chỉ ghi thưởng mà không ghi chế tài vi phạm thường rất yếu về tính thực thi."
+      }
+    },
+    {
+      "id": "w5_cm_20",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "違約金",
+      "simp": "违约金",
+      "pinyin": "wéiyuējīn",
+      "zhuyin": "ㄨㄟˊ ㄩㄝ ㄐㄧㄣ",
+      "meaning": "tiền phạt vi phạm hợp đồng",
+      "hint": "Hán-Việt: Vi Ước Kim • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Vi Ước Kim",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "提前解約的一方必須支付總金額百分之十的違約金。",
+        "simp": "提前解约的一方必须支付总金额百分之十的违约金。",
+        "pinyin": "Tíqián jiěyuē de yìfāng bìxū zhīfù zǒng jīn'é bǎifēn zhī shí de wéiyuējīn.",
+        "meaning": "Bên chấm dứt hợp đồng trước hạn phải trả tiền phạt vi phạm bằng 10% tổng giá trị."
+      }
+    },
+    {
+      "id": "w5_cm_21",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "模糊",
+      "simp": "模糊",
+      "pinyin": "móhu",
+      "zhuyin": "ㄇㄛˊ ㄏㄨˊ",
+      "meaning": "mơ hồ, mập mờ, không rõ ràng",
+      "hint": "Hán-Việt: Mô Hồ • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Mô Hồ",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "「儘快交貨」這種模糊措辭最容易引發商業糾紛。",
+        "simp": "「尽快交货」这种模糊措辞最容易引发商业纠纷。",
+        "pinyin": "'Jǐnkuài jiāohuò' zhè zhǒng móhu cuòcí zuì róngyì yǐnfā shāngyè jiūfēn.",
+        "meaning": "Cách diễn đạt mập mờ như 'giao hàng sớm nhất có thể' rất dễ gây ra tranh chấp thương mại."
+      }
+    },
+    {
+      "id": "w5_cm_22",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "歧義",
+      "simp": "歧义",
+      "pinyin": "qíyì",
+      "zhuyin": "ㄑㄧˊ ㄧˋ",
+      "meaning": "đa nghĩa, dễ hiểu lầm theo nhiều nghĩa",
+      "hint": "Hán-Việt: Kỳ Nghĩa • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Kỳ Nghĩa",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "這句話標點放錯位置，整段條款立刻產生了歧義。",
+        "simp": "这句话标点放错位置，整段条款立刻产生了歧义。",
+        "pinyin": "Zhè jù huà biāodiǎn fàngcuò wèizhì, zhěng duàn tiáokuǎn lìkè chǎnshēng le qíyì.",
+        "meaning": "Câu này đặt sai vị trí dấu câu nên cả đoạn điều khoản lập tức nảy sinh đa nghĩa."
+      }
+    },
+    {
+      "id": "w5_cm_23",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "漏洞",
+      "simp": "漏洞",
+      "pinyin": "lòudòng",
+      "zhuyin": "ㄌㄡˋ ㄉㄨㄥˋ",
+      "meaning": "lỗ hổng, kẽ hở (trong hợp đồng/quy định)",
+      "hint": "Hán-Việt: Lậu Động • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Lậu Động",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "蘇東坡一眼就看穿了這份合資契約裡的三大漏洞。",
+        "simp": "苏东坡一眼就看穿了这份合资契约里的三大漏洞。",
+        "pinyin": "Sū Dōngpō yìyǎn jiù kànchuān le zhè fèn hézī qìyuē lǐ de sāndà lòudòng.",
+        "meaning": "Tô Đông Pha liếc mắt đã nhìn thấu ba lỗ hổng lớn trong bản khế ước liên doanh này."
+      }
+    },
+    {
+      "id": "w5_cm_24",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "備註",
+      "simp": "备注",
+      "pinyin": "bèizhù",
+      "zhuyin": "ㄅㄟˋ ㄓㄨˋ",
+      "meaning": "ghi chú, chú thích bổ sung",
+      "hint": "Hán-Việt: Bị Chú • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bị Chú",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "簽名之前別只看正文，小字備註裡常藏著關鍵限制。",
+        "simp": "签名之前别只看正文，小字备注里常藏着关键限制。",
+        "pinyin": "Qiānmíng zhīqián bié zhǐ kàn zhèngwén, xiǎozì bèizhù lǐ cháng cángzhe guānjiàn xiànzhì.",
+        "meaning": "Trước khi ký đừng chỉ xem nội dung chính, phần ghi chú chữ nhỏ thường giấu giới hạn then chốt."
+      }
+    },
+    {
+      "id": "w5_cm_25",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "細則",
+      "simp": "细则",
+      "pinyin": "xìzé",
+      "zhuyin": "ㄒㄧˋ ㄗㄜˊ",
+      "meaning": "quy định chi tiết, điều lệ cụ thể",
+      "hint": "Hán-Việt: Tế Tắc • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tế Tắc",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "關於退換貨的具體流程，請參照本合約附件的實施細則。",
+        "simp": "关于退换货的具体流程，请参照本合约附件的实施细则。",
+        "pinyin": "Guānyú tuìhuànhuò de jùtǐ liúchéng, qǐng cānzhào běn héyuē fùjiàn de shíshī xìzé.",
+        "meaning": "Về quy trình đổi trả hàng cụ thể, xin tham khảo quy định chi tiết trong phụ lục hợp đồng."
+      }
+    },
+    {
+      "id": "w5_cm_26",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "公證",
+      "simp": "公证",
+      "pinyin": "gōngzhèng",
+      "zhuyin": "ㄍㄨㄥ ㄓㄥˋ",
+      "meaning": "công chứng, chứng thực pháp lý",
+      "hint": "Hán-Việt: Công Chứng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Công Chứng",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "為了保障雙方權益，這份產權轉讓書已送交機構公證。",
+        "simp": "为了保障双方权益，这份产权转让书已送交机构公证。",
+        "pinyin": "Wèile bǎozhàng shuāngfāng quányì, zhè fèn chǎnquán zhuǎnràngshū yǐ sòngjiāo jīgòu gōngzhèng.",
+        "meaning": "Để bảo vệ quyền lợi hai bên, giấy chuyển nhượng tài sản này đã được gửi đi công chứng."
+      }
+    },
+    {
+      "id": "w5_cm_27",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "洩露",
+      "simp": "泄露",
+      "pinyin": "xièlòu",
+      "zhuyin": "ㄒㄧㄝˋ ㄌㄡˋ",
+      "meaning": "tiết lộ, làm rò rỉ (bí mật thương mại)",
+      "hint": "Hán-Việt: Tiết Lậu • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tiết Lậu",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "保密協議嚴禁任何員工向競爭對手洩露客戶名單。",
+        "simp": "保密协议严禁任何员工向竞争对手泄露客户名单。",
+        "pinyin": "Bǎomì xiéyì yánjìn rènhé yuángōng xiàng jìngzhēng duìshǒu xièlòu kèhù míngdān.",
+        "meaning": "Thỏa thuận bảo mật nghiêm cấm mọi nhân viên tiết lộ danh sách khách hàng cho đối thủ."
+      }
+    },
+    {
+      "id": "w5_cm_28",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "專利",
+      "simp": "专利",
+      "pinyin": "zhuānlì",
+      "zhuyin": "ㄓㄨㄢ ㄌㄧˋ",
+      "meaning": "bằng sáng chế, độc quyền phát minh",
+      "hint": "Hán-Việt: Chuyên Lợi • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Chuyên Lợi",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "未經許可擅自使用他人專利技術，將面臨高額索賠。",
+        "simp": "未经许可擅自使用他人专利技术，将面临高额索赔。",
+        "pinyin": "Wèijīng xǔkě shànzì shǐyòng tārén zhuānlì jìshù, jiāng miànlín gāo'é suǒpéi.",
+        "meaning": "Tự ý sử dụng công nghệ có bằng sáng chế của người khác khi chưa được phép sẽ đối mặt mức đòi bồi thường cao."
+      }
+    },
+    {
+      "id": "w5_cm_29",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "版權",
+      "simp": "版权",
+      "pinyin": "bǎnquán",
+      "zhuyin": "ㄅㄢˇ ㄑㄩㄢˊ",
+      "meaning": "bản quyền, quyền tác giả",
+      "hint": "Hán-Việt: Bản Quyền • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bản Quyền",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "出版商必須先取得作者的書面授權，才擁有該書版權。",
+        "simp": "出版商必须先取得作者的书面授权，才拥有该书版权。",
+        "pinyin": "Chūbǎnshāng bìxū xiān qǔdé zuòzhě de shūmiàn shòuquán, cái yōngyǒu gāishū bǎnquán.",
+        "meaning": "Nhà xuất bản phải có ủy quyền bằng văn bản của tác giả trước mới sở hữu bản quyền cuốn sách."
+      }
+    },
+    {
+      "id": "w5_cm_30",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "洽談",
+      "simp": "洽谈",
+      "pinyin": "qiàtán",
+      "zhuyin": "ㄑㄧㄚˋ ㄊㄢˊ",
+      "meaning": "đàm phán, thương thảo",
+      "hint": "Hán-Việt: Hiệp Đàm • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hiệp Đàm",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "會長明天將赴港口與外商洽談新一季的絲綢訂單。",
+        "simp": "会长明天将赴港口与外商洽谈新一季的丝绸订单。",
+        "pinyin": "Huìzhǎng míngtiān jiāng fù gǎngkǒu yǔ wàishāng qiàtán xīn yí jì de sīchóu dìngdān.",
+        "meaning": "Hội trưởng ngày mai sẽ ra cảng đàm phán đơn hàng tơ lụa mùa mới với thương nhân nước ngoài."
+      }
+    },
+    {
+      "id": "w5_cm_31",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "報價",
+      "simp": "报价",
+      "pinyin": "bàojià",
+      "zhuyin": "ㄅㄠˋ ㄐㄧㄚˋ",
+      "meaning": "báo giá, đưa ra mức giá",
+      "hint": "Hán-Việt: Báo Giá • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Báo Giá",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "請確認這份報價是否已經包含運費與關稅。",
+        "simp": "请确认这份报价是否已经包含运费与关税。",
+        "pinyin": "Qǐng quèrèn zhè fèn bàojià shìfǒu yǐjīng bāohán yùnfèi yǔ guānshuì.",
+        "meaning": "Xin xác nhận bản báo giá này đã bao gồm phí vận chuyển và thuế hải quan chưa."
+      }
+    },
+    {
+      "id": "w5_cm_32",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "利潤",
+      "simp": "利润",
+      "pinyin": "lìrùn",
+      "zhuyin": "ㄌㄧˋ ㄖㄨㄣˋ",
+      "meaning": "lợi nhuận, tiền lãi",
+      "hint": "Hán-Việt: Lợi Nhuận • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Lợi Nhuận",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "壓低採購成本固然能提高利潤，但絕不能犧牲品質。",
+        "simp": "压低采购成本固然能提高利润，但绝不能牺牲品质。",
+        "pinyin": "Yādī cǎigòu chéngběn gùrán néng tígāo lìrùn, dàn jué bù néng xīshēng pǐnzhì.",
+        "meaning": "Ép giảm chi phí thu mua tất nhiên nâng được lợi nhuận, nhưng tuyệt đối không được hy sinh chất lượng."
+      }
+    },
+    {
+      "id": "w5_cm_33",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "虧損",
+      "simp": "亏损",
+      "pinyin": "kuīsǔn",
+      "zhuyin": "ㄎㄨㄟ ㄙㄨㄣˇ",
+      "meaning": "thua lỗ, thâm hụt",
+      "hint": "Hán-Việt: Khuy Tổn • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khuy Tổn",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "由於錯估匯率波動，這筆跨海買賣反而出現虧損。",
+        "simp": "由于错估汇率波动，这笔跨海买卖反而出现亏损。",
+        "pinyin": "Yóuyú cuògū huìlǜ bōdòng, zhè bǐ kuàhǎi mǎimai fǎn'ér chūxiàn kuīsǔn.",
+        "meaning": "Do dự đoán sai biến động tỷ giá, thương vụ vượt biển này ngược lại bị thua lỗ."
+      }
+    },
+    {
+      "id": "w5_cm_34",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "風險",
+      "simp": "风险",
+      "pinyin": "fēngxiǎn",
+      "zhuyin": "ㄈㄥ ㄒㄧㄢˇ",
+      "meaning": "rủi ro, nguy cơ",
+      "hint": "Hán-Việt: Phong Hiểm • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Phong Hiểm",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "投資前應先做好風險評估，不要只聽口頭承諾。",
+        "simp": "投资前应先做好风险评估，不要只听口头承诺。",
+        "pinyin": "Tóuzī qián yīng xiān zuòhǎo fēngxiǎn pínggū, búyào zhǐ tīng kǒutóu chéngnuò.",
+        "meaning": "Trước khi đầu tư nên đánh giá rủi ro kỹ lưỡng, đừng chỉ nghe lời hứa miệng."
+      }
+    },
+    {
+      "id": "w5_cm_35",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "核對",
+      "simp": "核对",
+      "pinyin": "héduì",
+      "zhuyin": "ㄏㄜˊ ㄉㄨㄟˋ",
+      "meaning": "đối chiếu, kiểm tra khớp số liệu",
+      "hint": "Hán-Việt: Hạch Đối • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hạch Đối",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "會計阿算逐筆核對了發票金額與入庫清單。",
+        "simp": "会计阿算逐笔核对了发票金额与入库清单。",
+        "pinyin": "Kuàijì Āsuàn zhúbǐ héduì le fāpiào jīn'é yǔ rùkù qīngdān.",
+        "meaning": "Kế toán A Toán đối chiếu từng khoản giữa số tiền hóa đơn và danh sách nhập kho."
+      }
+    },
+    {
+      "id": "w5_cm_36",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "驗收",
+      "simp": "验收",
+      "pinyin": "yànshōu",
+      "zhuyin": "ㄧㄢˋ ㄕㄡ",
+      "meaning": "nghiệm thu, kiểm tra nhận hàng",
+      "hint": "Hán-Việt: Nghiệm Thu • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Nghiệm Thu",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "所有茶葉必須通過品質驗收，商會才會簽發憑證。",
+        "simp": "所有茶叶必须通过品质验收，商会才会签发凭证。",
+        "pinyin": "Suǒyǒu cháyè bìxū tōngguò pǐnzhì yànshōu, shānghuì cái huì qiānfā píngzhèng.",
+        "meaning": "Toàn bộ trà lá phải vượt qua nghiệm thu chất lượng thì thương hội mới ký phát chứng từ."
+      }
+    },
+    {
+      "id": "w5_cm_37",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "交付",
+      "simp": "交付",
+      "pinyin": "jiāofù",
+      "zhuyin": "ㄐㄧㄠ ㄈㄨˋ",
+      "meaning": "bàn giao, giao nộp (hàng hóa/hồ sơ)",
+      "hint": "Hán-Việt: Giao Phó • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Giao Phó",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "賣方承諾在十月十五日前將全部貨品交付至指定碼頭。",
+        "simp": "卖方承诺在十月十五日前将全部货品交付至指定码头。",
+        "pinyin": "Màifāng chéngnuò zài shíyuè shíwǔ rì qián jiāng quánbù huòpǐn jiāofù zhì zhǐdìng mǎtóu.",
+        "meaning": "Bên bán cam kết bàn giao toàn bộ hàng hóa tới bến cảng chỉ định trước ngày 15 tháng 10."
+      }
+    },
+    {
+      "id": "w5_cm_38",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "索賠",
+      "simp": "索赔",
+      "pinyin": "suǒpéi",
+      "zhuyin": "ㄙㄨㄛˇ ㄆㄟˊ",
+      "meaning": "đòi bồi thường, yêu cầu đền bù",
+      "hint": "Hán-Việt: Sách Bồi • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Sách Bồi",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "保留完整的物流單據，貨物損壞時才能依法索賠。",
+        "simp": "保留完整的物流单据，货物损坏时才能依法索赔。",
+        "pinyin": "Bǎoliú wánzhěng de wùliú dānjù, huòwù sǔnhuài shí cái néng yīfǎ suǒpéi.",
+        "meaning": "Giữ lại đầy đủ chứng từ vận chuyển thì khi hàng hư hỏng mới có thể đòi bồi thường theo luật."
+      }
+    },
+    {
+      "id": "w5_cm_39",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "不可抗力",
+      "simp": "不可抗力",
+      "pinyin": "bùkě kànglì",
+      "zhuyin": "ㄅㄨˋ ㄎㄜˇ ㄎㄤˋ ㄌㄧˋ",
+      "meaning": "bất khả kháng (thiên tai, chiến tranh...)",
+      "hint": "Hán-Việt: Bất Khả Kháng Lực • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bất Khả Kháng Lực",
+        "register": "書面語",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "颱風封港屬於不可抗力，因此延誤交貨不構成違約。",
+        "simp": "台风封港属于不可抗力，因此延误交货不构成违约。",
+        "pinyin": "Táifēng fēnggǎng shǔyú bùkě kànglì, yīncǐ yánwù jiāohuò bù gòuchéng wéiyuē.",
+        "meaning": "Bão lớn đóng cảng thuộc trường hợp bất khả kháng, nên giao hàng trễ không cấu thành vi phạm hợp đồng."
+      }
+    },
+    {
+      "id": "w5_cm_40",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "單方面",
+      "simp": "单方面",
+      "pinyin": "dānfāngmiàn",
+      "zhuyin": "ㄉㄢ ㄈㄤ ㄇㄧㄢˋ",
+      "meaning": "đơn phương, chỉ từ một phía",
+      "hint": "Hán-Việt: Đơn Phương Diện • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đơn Phương Diện",
+        "register": "中性",
+        "topic": "w5_thuongdao"
+      },
+      "example": {
+        "trad": "未經雙方書面同意，任何一方不得單方面修改價格。",
+        "simp": "未经双方书面同意，任何一方不得单方面修改价格。",
+        "pinyin": "Wèijīng shuāngfāng shūmiàn tóngyì, rènhé yìfāng bùdé dānfāngmiàn xiūgǎi jiàgé.",
+        "meaning": "Nếu chưa có sự đồng ý bằng văn bản của cả hai bên, không bên nào được đơn phương sửa giá."
+      }
+    }
+  ]
+}

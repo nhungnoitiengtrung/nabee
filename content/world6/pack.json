@@ -1,0 +1,54 @@
+{
+  "packId": "world6",
+  "world": 6,
+  "name": "Nabee Thế Giới VI — Thời Quang Trường Hà",
+  "title": "⏳ Bản Đồ Thời Quang Trường Hà",
+  "version": "6.0.0",
+  "creator": "Nhung nói tiếng Trung",
+  "handle": "@Nhungnoitiengtrung",
+  "topics": [
+    "w6_dokhau",
+    "w6_giapcot",
+    "w6_chungdinh",
+    "w6_tantrien",
+    "w6_trucgian"
+  ],
+  "itemFiles": [
+    "items/w6_dokhau.json",
+    "items/w6_giapcot.json",
+    "items/w6_chungdinh.json",
+    "items/w6_tantrien.json",
+    "items/w6_trucgian.json"
+  ],
+  "pets": [
+    "w6_giapcotquy",
+    "w6_thaothiet",
+    "w6_trienansu",
+    "w6_hoattuthu",
+    "w6_bachthoaiyen"
+  ],
+  "unlock": [
+    {
+      "type": "has_flag",
+      "flag": "world5_cleared"
+    }
+  ],
+  "card": {
+    "name": "⏳ Thời Quang Trường Hà (Thế Giới VI)",
+    "subtitle": "HSK 6 / TOCFL C2 • Trang Thiên Thư 源 (Nguồn) · Truy Nguyên Chữ, Văn Ngôn & Từ Gần Nghĩa",
+    "bg": "content/world6/assets/maps/w6_dokhau.webp",
+    "lockedText": "Đậu Đại Khảo Tàng Kinh Các (Thế Giới V, W5-FINAL) để thu hồi Trang 文 và ngược dòng Thời Quang Trường Hà!"
+  },
+  "rules": {
+    "itemPrefix": "w6_",
+    "phoneticPolicy": "hidden",
+    "allowedQuestionTypes": [
+      "meaning_choice",
+      "hanzi_from_meaning",
+      "grammar_fill",
+      "listen_pick_hanzi"
+    ],
+    "petExpMode": "since_entry",
+    "hintCostCoins": 32
+  }
+}

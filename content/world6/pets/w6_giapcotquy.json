@@ -1,0 +1,99 @@
+{
+  "id": "w6_giapcotquy",
+  "name": "Giáp Cốt Quy",
+  "hanziName": "甲骨龜",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w6_dokhau",
+    "w6_giapcot",
+    "w6_nguyendau"
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Giáp Cốt Ấu Quy",
+      "hanziName": "甲骨幼龜",
+      "rank": "Mùa 6 · Khởi Đầu",
+      "sprite": "content/world6/assets/sprites/w6_giapcotquy/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Bốc Văn Tiểu Quy",
+      "hanziName": "卜文小龜",
+      "rank": "Mùa 6 · Tầm Nguyên",
+      "sprite": "content/world6/assets/sprites/w6_giapcotquy/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 450,
+      "minSeen": 15,
+      "minBox4": 5
+    },
+    {
+      "lv": 3,
+      "name": "Cổ Tự Linh Quy",
+      "hanziName": "古字靈龜",
+      "rank": "Mùa 6 · Khảo Cổ",
+      "sprite": "content/world6/assets/sprites/w6_giapcotquy/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 1200,
+      "minSeen": 45,
+      "minBox4": 18
+    },
+    {
+      "lv": 4,
+      "name": "Thanh Đồng Thụy Quy",
+      "hanziName": "青銅瑞龜",
+      "rank": "Mùa 6 · Thông Nguồn",
+      "sprite": "content/world6/assets/sprites/w6_giapcotquy/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 2200,
+      "minSeen": 90,
+      "minBox4": 40
+    },
+    {
+      "lv": 5,
+      "name": "Thái Cổ Mặc Quy",
+      "hanziName": "太古墨龜",
+      "rank": "Mùa 6 · Cổ Văn",
+      "sprite": "content/world6/assets/sprites/w6_giapcotquy/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "celestial_glow",
+      "minTotalExp": 3600,
+      "minSeen": 160,
+      "minBox4": 80
+    },
+    {
+      "lv": 6,
+      "name": "Huyền Bốc Thần Quy",
+      "hanziName": "玄卜神龜",
+      "rank": "Mùa 6 · Thần Thú",
+      "sprite": "content/world6/assets/sprites/w6_giapcotquy/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "celestial_glow",
+      "minTotalExp": 5400,
+      "minSeen": 250,
+      "minBox4": 140
+    }
+  ],
+  "skins": [],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w6_giapcotquy_vi",
+      "lang": "vi-VN",
+      "text": "Chào chủ nhân! Ta là Giáp Cốt Quy, thần quy khảo cổ mang mai rùa khắc chữ ngàn năm. Hãy cùng ta ngược dòng Thời Quang Trường Hà tìm về gốc rễ của từng nét chữ Hán nhé!"
+    },
+    {
+      "id": "studio_pet_w6_giapcotquy_zh",
+      "lang": "zh-TW",
+      "text": "龜甲刻字，溯源千年！跟我一起探尋漢字最古老的起源吧！",
+      "pinyin": "Guījiǎ kèzì, sùyuán qiānnián! Gēn wǒ yìqǐ tànxún Hànzì zuì gǔlǎo de qǐyuán ba!"
+    }
+  ]
+}

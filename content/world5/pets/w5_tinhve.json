@@ -1,0 +1,99 @@
+{
+  "id": "w5_tinhve",
+  "name": "Tinh Vệ",
+  "hanziName": "精衛",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w5_dothu",
+    "w5_loidai",
+    "w5_thutrung"
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Tinh Vệ Ấu Điểu",
+      "hanziName": "精衛幼鳥",
+      "rank": "Mùa 5 · Khởi Đầu",
+      "sprite": "content/world5/assets/sprites/w5_tinhve/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Hàm Thạch Tiểu Điểu",
+      "hanziName": "銜石小鳥",
+      "rank": "Mùa 5 · Giương Buồm",
+      "sprite": "content/world5/assets/sprites/w5_tinhve/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 400,
+      "minSeen": 15,
+      "minBox4": 5
+    },
+    {
+      "lv": 3,
+      "name": "Tự Hải Linh Điểu",
+      "hanziName": "字海靈鳥",
+      "rank": "Mùa 5 · Đọc Rộng",
+      "sprite": "content/world5/assets/sprites/w5_tinhve/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 1100,
+      "minSeen": 45,
+      "minBox4": 18
+    },
+    {
+      "lv": 4,
+      "name": "Thành Ngữ Xích Điểu",
+      "hanziName": "成語赤鳥",
+      "rank": "Mùa 5 · Thông Văn",
+      "sprite": "content/world5/assets/sprites/w5_tinhve/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 2200,
+      "minSeen": 90,
+      "minBox4": 40
+    },
+    {
+      "lv": 5,
+      "name": "Kiên Tâm Thần Điểu",
+      "hanziName": "堅心神鳥",
+      "rank": "Mùa 5 · Bách Gia",
+      "sprite": "content/world5/assets/sprites/w5_tinhve/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "phoenix_aura",
+      "minTotalExp": 3800,
+      "minSeen": 160,
+      "minBox4": 80
+    },
+    {
+      "lv": 6,
+      "name": "Bất Khuất Tinh Vệ",
+      "hanziName": "不屈精衛",
+      "rank": "Mùa 5 · Thần Thoại",
+      "sprite": "content/world5/assets/sprites/w5_tinhve/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "phoenix_aura",
+      "minTotalExp": 6000,
+      "minSeen": 260,
+      "minBox4": 150
+    }
+  ],
+  "skins": [],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w5_tinhve_vi",
+      "lang": "vi-VN",
+      "text": "Chíu chíu! Mình là Tinh Vệ, tuy nhỏ bé nhưng ngày nào cũng kiên trì ngậm từng viên sỏi lấp biển! Học HSK năm cũng vậy, kiên trì mỗi ngày một chút là tụi mình sẽ chinh phục trọn Bách Gia Thư Hải!"
+    },
+    {
+      "id": "studio_pet_w5_tinhve_zh",
+      "lang": "zh-TW",
+      "text": "銜石填海，百折不撓！只要每天堅持閱讀，就一定能守護這片書海！",
+      "pinyin": "Xiánshí tiánhǎi, bǎizhé bùnáo! Zhǐyào měitiān jiānchí yuèdú, jiù yídìng néng shǒuhù zhè piàn shūhǎi!"
+    }
+  ]
+}

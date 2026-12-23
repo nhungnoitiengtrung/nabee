@@ -1,0 +1,221 @@
+{
+  "chapters": [
+    {
+      "id": "w2_ch23",
+      "order": 23,
+      "title": "Chương 23: Chuyến Tàu Mây Khởi Hành",
+      "speakerNpcId": "w2_nabee_travel",
+      "unlockConditions": [],
+      "rewardNote": "Mở đầu hành trình Quần Đảo Vân Hải (HSK 2 / A2).",
+      "lines": [
+        {
+          "speaker": "Cô Nhung (Bản Du Hành)",
+          "text": "Chào mừng học trò đã vượt Cổng Phá Giới đặt chân tới Ga Tàu Mây Vân Kiều — cửa ngõ Quần Đảo Vân Hải (HSK 2 / TOCFL A2)!"
+        },
+        {
+          "speaker": "Tiểu Miên",
+          "text": "Ở vùng biển mây này có Sương Mù Quên Lãng: từ 2 sao trở lên, Pinyin sẽ ẩn đi lúc hỏi để mắt bạn đọc thẳng chữ Hán. Cần trợ giúp cứ bấm 🏮 Đèn Lồng Gợi Ý nhé!"
+        },
+        {
+          "speaker": "Cô Nhung (Bản Du Hành)",
+          "text": "Năm Linh Thú Vân Hải vốn ẩn mình trong biển sương mù — bé {PET} vừa thức giấc đầu tiên để đón bạn, còn 4 Linh Thú khác đang ngủ say sau các ngọn Hải Đăng chờ bạn thắp sáng để cùng thức tỉnh!"
+        }
+      ]
+    },
+    {
+      "id": "w2_ch24_tieumien",
+      "order": 24,
+      "title": "Chương 24A: Bí Kíp Hỏi Đường Không Bao Giờ Lạc",
+      "speakerNpcId": "w2_tieumien",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w2_vankieu"
+        }
+      ],
+      "rewardNote": "Học mẫu câu hỏi đường HSK 2 thực chiến cùng Tiểu Miên.",
+      "lines": [
+        {
+          "speaker": "Tiểu Miên",
+          "text": "Này bạn ơi! Sương mù ở ga hôm nay dày quá, nếu du khách hỏi: 「請問，地鐵站離這裡遠嗎？」 (Xin hỏi, ga tàu điện ngầm cách đây có xa không?), bạn sẽ trả lời sao nào?"
+        },
+        {
+          "speaker": "Tiểu Miên",
+          "text": "Rất đơn giản theo chuẩn HSK 2: 「不遠！往前走五分鐘，看到紅綠燈往右轉就到了！」 (Không xa đâu! Đi thẳng 5 phút, thấy đèn giao thông rẽ phải là tới!)"
+        },
+        {
+          "speaker": "Tiểu Miên",
+          "text": "Nhớ 3 chìa khóa 【離 (cách) • 往 (hướng về) • 轉 (rẽ)】 này nhé — sang Đài Loan hay Trung Quốc du lịch là đi đâu cũng tự tin 100%!"
+        }
+      ]
+    },
+    {
+      "id": "w2_ch24",
+      "order": 25,
+      "title": "Chương 24B: Chuyến Tàu Đúng Từng Giây & Hải Đăng #1",
+      "speakerNpcId": "w2_thietvan",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w2_lh_1"
+        }
+      ],
+      "rewardNote": "Mục tiêu thắp sáng Hải Đăng #1 (28/40 từ vững).",
+      "lines": [
+        {
+          "speaker": "Trưởng Ga Thiết Vân",
+          "text": "Tích tắc... Khá lắm, hành khách mới từ Mặc Viên sang đây à? Đồng hồ quả quýt của ta không bao giờ sai một giây — tàu mây sắp rời ga rồi!"
+        },
+        {
+          "speaker": "Trưởng Ga Thiết Vân",
+          "text": "Trên tàu cao tốc HSK 2, bạn phải phân biệt rạch ròi 坐火車 (đi tàu), 換車 (đổi tuyến) và 遲到 (trễ giờ). Đọc chậm biển báo là lỡ chuyến sang Phố Cẩm Tú ngay!"
+        },
+        {
+          "speaker": "Trưởng Ga Thiết Vân",
+          "text": "Ánh sáng Hải Đăng #1 đã xua tan sương mù quanh sân ga! Đường tàu mây sang Phố Thương Hội Cẩm Tú đã sẵn sàng đón bước chân bạn!"
+        }
+      ]
+    },
+    {
+      "id": "w2_ch25_camtu",
+      "order": 26,
+      "title": "Chương 25A: Kèo Mặc Cả Phố Cẩm Tú",
+      "speakerNpcId": "w2_hoanuong",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w2_camtu"
+        }
+      ],
+      "rewardNote": "Khám phá Phố Thương Hội Cẩm Tú & đón bé Tiểu Kình Mây.",
+      "lines": [
+        {
+          "speaker": "Hoa Nương Chưởng Quầy",
+          "text": "Ôi chao, khách quý từ Ga Vân Kiều mới tới! Ánh đèn lồng Cẩm Tú rực rỡ quá phải không? Dưới tầng mây kia, bé 🐳 Tiểu Kình Mây vừa thức giấc đang đeo ba lô đợi bạn đó!"
+        },
+        {
+          "speaker": "Hoa Nương Chưởng Quầy",
+          "text": "Ở Phố Cẩm Tú này muốn mua được áo khoác (外套), giày mới (鞋子) giá hời thì phải thuộc lòng bí kíp HSK 2: 【比 (so sánh) • 件/條/雙 (lượng từ) • 打八折 (giảm 20%)】!"
+        },
+        {
+          "speaker": "Hoa Nương Chưởng Quầy",
+          "text": "Nhớ bấm vào mục 🐾 Linh thú để đổi sang Tiểu Kình Mây hưởng +20% EXP Sở Trường khi học từ Mua sắm ở đây nha!"
+        }
+      ]
+    },
+    {
+      "id": "w2_ch25",
+      "order": 27,
+      "title": "Chương 25B: Hải Đăng #2 Bừng Sáng Đêm Hội",
+      "speakerNpcId": "w2_hoanuong",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w2_lh_2"
+        }
+      ],
+      "rewardNote": "Thắp sáng Hải Đăng #2 tại Phố Thương Hội Cẩm Tú.",
+      "lines": [
+        {
+          "speaker": "Hoa Nương Chưởng Quầy",
+          "text": "Tuyệt đỉnh! Bạn mặc cả bằng tiếng Trung mượt hơn cả khách quen đất Đài Bắc rồi! Ngọn 🏮 Hải Đăng #2 trên mái ngói Phố Cẩm Tú đã bừng sáng rực rỡ!"
+        },
+        {
+          "speaker": "Hoa Nương Chưởng Quầy",
+          "text": "Phía trước chính là hương trà sữa thơm lừng từ Quán Trà Mây Chín Tầng (Map 3) — chuẩn bị tinh thần đối đầu thử thách ẩm thực nhé!"
+        }
+      ]
+    },
+    {
+      "id": "w2_ch26_tramay",
+      "title": "Chương 26A: Hương Trà Chín Tầng Mây",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w2_tramay"
+        }
+      ],
+      "rewardNote": "Đặt chân tới Quán Trà Mây Chín Tầng để mở khóa.",
+      "lines": [
+        {
+          "speaker": "Trà Sư Bạch Vân",
+          "text": "Chào mừng tới Quán Trà Mây Chín Tầng! Mùi trà ô long và trân châu đường đen thơm lừng cả biển mây rồi nè!"
+        },
+        {
+          "speaker": "Cô Nhung",
+          "text": "Từ đây trở đi, nhớ khẩu quyết 半糖少冰 (nửa đường ít đá) và luyện gọi món không cần nhìn Pinyin nhé!"
+        }
+      ],
+      "order": 28,
+      "speakerNpcId": "w2_tranhuong"
+    },
+    {
+      "id": "w2_ch26",
+      "title": "Chương 26B: Ngọc Thỏ Thức Tỉnh & Lối Lên Suối Khoáng",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w2_lh_3"
+        }
+      ],
+      "rewardNote": "Thắp sáng Hải Đăng #3 tại Quán Trà Mây (28/40 từ đạt 3 sao+) để mở.",
+      "lines": [
+        {
+          "speaker": "Trà Sư Bạch Vân",
+          "text": "Hải Đăng #3 bừng sáng! Làn khói trà ấm đã đánh thức Ngọc Thỏ Suối Nóng (溫泉玉兔) đang ngủ say!"
+        },
+        {
+          "speaker": "Ngọc Thỏ Suối Nóng",
+          "text": "Ấm quá đi thôi! Mình có thể đồng hành cùng bạn trong Bảng Linh Thú và mở đường lên Làng Suối Khoáng Vân Sơn rồi!"
+        }
+      ],
+      "order": 29,
+      "speakerNpcId": "w2_tranhuong"
+    },
+    {
+      "id": "w2_ch27_suoinong",
+      "order": 30,
+      "title": "Chương 27A: Hơi Ấm Giữa Sương Mù Vân Sơn",
+      "speakerNpcId": "w2_onmy",
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w2_suoinong"
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Quản Gia Ôn Mỹ",
+          "text": "Chào mừng đến Làng Suối Khoáng Vân Sơn! Nơi đây làn khói ấm bốc lên giữa tiết trời se lạnh và lá phong đỏ rực."
+        },
+        {
+          "speaker": "Quản Gia Ôn Mỹ",
+          "text": "Bốn mùa trên đảo đổi thay trong chớp mắt — nắm vững từ vựng Thời tiết & giữ ấm là chìa khóa vượt qua Chặng 2!"
+        }
+      ]
+    },
+    {
+      "id": "w2_ch27",
+      "order": 31,
+      "title": "Chương 27B: Hải Đăng #4 & Đường Tới Dược Quán",
+      "speakerNpcId": "w2_onmy",
+      "unlockConditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w2_suoinong",
+          "count": 15
+        }
+      ],
+      "lines": [
+        {
+          "speaker": "Quản Gia Ôn Mỹ",
+          "text": "Hải Đăng #4 trên đỉnh thác suối khoáng đã bừng sáng màu ngọc lam, xua tan lớp sương mù dày đặc phía chân núi!"
+        },
+        {
+          "speaker": "Quản Gia Ôn Mỹ",
+          "text": "Con đường sang Dược Quán Liên Hoa (Map 5) đã mở — đừng quên ghé Lão Tôn luyện xong 6 chiêu ngữ pháp thời tiết trước khi lên đường nhé!"
+        }
+      ]
+    }
+  ]
+}

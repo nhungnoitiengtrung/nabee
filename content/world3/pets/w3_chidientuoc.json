@@ -1,0 +1,98 @@
+{
+  "id": "w3_chidientuoc",
+  "name": "Chỉ Diên Tước",
+  "hanziName": "紙鳶雀",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w3_quyenthu",
+    "w3_dichtram"
+  ],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w3_chidientuoc_vi",
+      "lang": "vi-VN",
+      "text": "Chíu chíu! Chỉ Diên Tước đây! Đón gió mở cuộn Sơn Hà Họa Quyển cùng chủ nhân nào!"
+    },
+    {
+      "id": "studio_pet_w3_chidientuoc_zh",
+      "lang": "zh-TW",
+      "text": "啾啾！乘著春風，我們一起把褪色的畫卷塗回色彩吧！",
+      "pinyin": "Jiū jiū! Chéngzhe chūnfēng, wǒmen yìqǐ bǎ tuìsè de huàjuàn túhuí sècǎi ba!"
+    }
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Chim Sẻ Diều Giấy",
+      "hanziName": "紙鳶小雀",
+      "rank": "Mùa 3 · Khởi Đầu",
+      "sprite": "content/world3/assets/sprites/w3_chidientuoc/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Diều Nhỏ Gió Xuân",
+      "hanziName": "春風小鳶",
+      "rank": "Mùa 3 · Nhập Môn",
+      "sprite": "content/world3/assets/sprites/w3_chidientuoc/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 150,
+      "minSeen": 15,
+      "minBox4": 0
+    },
+    {
+      "lv": 3,
+      "name": "Thanh Diên Lướt Mây",
+      "hanziName": "凌雲青鳶",
+      "rank": "Mùa 3 · Du Ký",
+      "sprite": "content/world3/assets/sprites/w3_chidientuoc/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 500,
+      "minSeen": 60,
+      "minBox4": 0
+    },
+    {
+      "lv": 4,
+      "name": "Họa Diên Lữ Khách",
+      "hanziName": "畫卷旅鳶",
+      "rank": "HSK 3 · TOCFL B1",
+      "sprite": "content/world3/assets/sprites/w3_chidientuoc/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 1300,
+      "minSeen": 140,
+      "minBox4": 0
+    },
+    {
+      "lv": 5,
+      "name": "Sơn Hà Phong Diên",
+      "hanziName": "山河風鳶",
+      "rank": "Họa Quyển Tinh Thông",
+      "sprite": "content/world3/assets/sprites/w3_chidientuoc/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 2400,
+      "minSeen": 230,
+      "minBox4": 0
+    },
+    {
+      "lv": 6,
+      "name": "Vạn Lý Phong Diên",
+      "hanziName": "萬里風鳶",
+      "rank": "Thần Thú Sơn Hà",
+      "sprite": "content/world3/assets/sprites/w3_chidientuoc/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 3800,
+      "minSeen": 320,
+      "minBox4": 0
+    }
+  ],
+  "skins": []
+}

@@ -1,0 +1,103 @@
+{
+  "id": "w2_haita",
+  "name": "Hải Thát Hải Đăng",
+  "hanziName": "燈塔海獺",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w2_suckhoe",
+    "w2_lehoi"
+  ],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w2_haita_vi",
+      "lang": "vi-VN",
+      "text": "Tách tách! Hải Thát Hải Đăng mang theo ngọn đèn bão lấp lánh đây! Chữ Hán có khó mấy cũng sáng tỏ ngay khi tụi mình học cùng nhau!"
+    },
+    {
+      "id": "studio_pet_w2_haita_zh",
+      "lang": "zh-TW",
+      "text": "燈塔海獺報到！點亮心裡的小燈塔，再難的漢字我們都不怕！",
+      "pinyin": "Dēngtǎ hǎitǎ bàodào! Diǎnliàng xīnlǐ de xiǎo dēngtǎ, zài nán de Hànzì wǒmen dōu bú pà!"
+    },
+    {
+      "id": "studio_pet_w2_haita_enc",
+      "lang": "vi-VN",
+      "text": "Hoan hô chủ nhân! Mỗi chữ bạn nhớ vững là thêm một ngôi sao sáng rực trên Vịnh Tinh Hải đó nha!"
+    }
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Vỏ Sò Ngọc Trai",
+      "hanziName": "珍珠貝殼",
+      "rank": "Mùa 2 · Khởi Đầu",
+      "sprite": "content/world2/assets/sprites/w2_haita/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Rái Cá Ôm Châu",
+      "hanziName": "抱珠小海獺",
+      "rank": "Mùa 2 · Nhập Môn",
+      "sprite": "content/world2/assets/sprites/w2_haita/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 150,
+      "minSeen": 15,
+      "minBox4": 0
+    },
+    {
+      "lv": 3,
+      "name": "Tiểu Thủ Hải Đăng",
+      "hanziName": "提燈海獺",
+      "rank": "Mùa 2 · Phiêu Lưu",
+      "sprite": "content/world2/assets/sprites/w2_haita/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 500,
+      "minSeen": 60,
+      "minBox4": 0
+    },
+    {
+      "lv": 4,
+      "name": "Bích Ba Linh Thát",
+      "hanziName": "碧波靈獺",
+      "rank": "HSK 2 · TOCFL A2",
+      "sprite": "content/world2/assets/sprites/w2_haita/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 1300,
+      "minSeen": 140,
+      "minBox4": 0
+    },
+    {
+      "lv": 5,
+      "name": "San Hô Hải Sứ",
+      "hanziName": "珊瑚海使",
+      "rank": "Vân Hải Tinh Thông",
+      "sprite": "content/world2/assets/sprites/w2_haita/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 2400,
+      "minSeen": 230,
+      "minBox4": 0
+    },
+    {
+      "lv": 6,
+      "name": "Tinh Hải Đăng Vương",
+      "hanziName": "星海燈王",
+      "rank": "Thần Thú Vân Hải",
+      "sprite": "content/world2/assets/sprites/w2_haita/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 3800,
+      "minSeen": 320,
+      "minBox4": 0
+    }
+  ],
+  "skins": []
+}

@@ -1,0 +1,1047 @@
+{
+  "fileId": "w5_thidao",
+  "topic": "w5_thidao",
+  "examTag": "HSK5",
+  "items": [
+    {
+      "id": "w5_td_01",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "詩詞",
+      "simp": "诗词",
+      "pinyin": "shīcí",
+      "zhuyin": "ㄕ ㄘˊ",
+      "meaning": "thơ ca, thi từ cổ điển",
+      "hint": "Hán-Việt: Thi từ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thi từ",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "李白的詩詞氣勢磅礴，流傳千古。",
+        "simp": "李白的诗词气势磅礴，流传千古。",
+        "pinyin": "Lǐ Bái de shīcí qìshì pángbó, liúchuán qiāngǔ.",
+        "meaning": "Thơ ca của Lý Bạch khí thế hùng vĩ, lưu truyền ngàn đời."
+      }
+    },
+    {
+      "id": "w5_td_02",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "詩篇",
+      "simp": "诗篇",
+      "pinyin": "shīpiān",
+      "zhuyin": "ㄕ ㄆㄧㄢ",
+      "meaning": "bài thơ, thiên thơ",
+      "hint": "Hán-Việt: Thi thiên • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thi thiên",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "這些不朽的詩篇承載著盛唐的文化記憶。",
+        "simp": "这些不朽的诗篇承载着盛唐的文化记忆。",
+        "pinyin": "Zhèxiē bùxiǔ de shīpiān chéngzài zhe Shèngtáng de wénhuà jìyì.",
+        "meaning": "Những thi thiên bất hủ này chuyên chở ký ức văn hóa Thịnh Đường."
+      }
+    },
+    {
+      "id": "w5_td_03",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "絕句",
+      "simp": "绝句",
+      "pinyin": "juéjù",
+      "zhuyin": "ㄐㄩㄝˊ ㄐㄩˋ",
+      "meaning": "thơ tuyệt cú (4 câu)",
+      "hint": "Hán-Việt: Tuyệt cú • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tuyệt cú",
+        "register": "中性",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "《靜夜思》是一首家喻戶曉的五言絕句。",
+        "simp": "《静夜思》是一首家喻户晓的五言绝句。",
+        "pinyin": "《Jìngyèsī》 shì yì shǒu jiāyù hùxiǎo de wǔyán juéjù.",
+        "meaning": "Tĩnh Dạ Tư là một bài ngũ ngôn tuyệt cú ai ai cũng thuộc."
+      }
+    },
+    {
+      "id": "w5_td_04",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "韻律",
+      "simp": "韵律",
+      "pinyin": "yùnlǜ",
+      "zhuyin": "ㄩㄣˋ ㄌㄩˋ",
+      "meaning": "vần luật, nhịp điệu thơ ca",
+      "hint": "Hán-Việt: Vận luật • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Vận luật",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "朗誦古詩時，細心體察其韻律格外重要。",
+        "simp": "朗诵古诗时，细心体察其韵律格外重要。",
+        "pinyin": "Lǎngsòng gǔshī shí, xìxīn tǐchá qí yùnlǜ géwài zhòngyào.",
+        "meaning": "Khi ngâm thơ cổ, tinh tế cảm nhận vần luật là điều đặc biệt quan trọng."
+      }
+    },
+    {
+      "id": "w5_td_05",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "押韻",
+      "simp": "押韵",
+      "pinyin": "yāyùn",
+      "zhuyin": "ㄧㄚ ㄩㄣˋ",
+      "meaning": "gieo vần, hiệp vần",
+      "hint": "Hán-Việt: Áp vận • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Áp vận",
+        "register": "中性",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "詩句末尾押韻和諧，讀起來格外朗朗上口。",
+        "simp": "诗句末尾押韵和谐，读起来格外朗朗上口。",
+        "pinyin": "Shījù mòwěi yāyùn héxié, dú qǐlái géwài lǎnglǎng shàngkǒu.",
+        "meaning": "Cuối câu thơ gieo vần hài hòa, đọc lên vô cùng trôi chảy dễ thuộc."
+      }
+    },
+    {
+      "id": "w5_td_06",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "對仗",
+      "simp": "对仗",
+      "pinyin": "duìzhàng",
+      "zhuyin": "ㄉㄨㄟˋ ㄓㄤˋ",
+      "meaning": "phép đối ngẫu trong thơ",
+      "hint": "Hán-Việt: Đối trượng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đối trượng",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "律詩講究對仗工整，詞性與平仄相互呼應。",
+        "simp": "律诗讲究对仗工整，词性与平仄相互呼应。",
+        "pinyin": "Lǜshī jiǎngjiu duìzhàng gōngzhěng, cíxìng yǔ píngzè xiānghù hūyìng.",
+        "meaning": "Thơ luật coi trọng phép đối chỉnh tề, từ loại và bằng trắc hô ứng nhau."
+      }
+    },
+    {
+      "id": "w5_td_07",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "意境",
+      "simp": "意境",
+      "pinyin": "yìjìng",
+      "zhuyin": "ㄧˋ ㄐㄧㄥˋ",
+      "meaning": "ý cảnh, cảnh giới nghệ thuật thơ",
+      "hint": "Hán-Việt: Ý cảnh • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ý cảnh",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "寥寥二十字便勾勒出深遠動人的意境。",
+        "simp": "寥寥二十字便勾勒出深远动人的意境。",
+        "pinyin": "Liáoliáo èrshí zì biàn gōulè chū shēnyuǎn dòngrén de yìjìng.",
+        "meaning": "Chỉ vỏn vẹn hai mươi chữ đã phác họa nên ý cảnh sâu lắng lay động lòng người."
+      }
+    },
+    {
+      "id": "w5_td_08",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "意象",
+      "simp": "意象",
+      "pinyin": "yìxiàng",
+      "zhuyin": "ㄧˋ ㄒㄧㄤˋ",
+      "meaning": "hình tượng nghệ thuật mang ẩn ý",
+      "hint": "Hán-Việt: Ý tượng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ý tượng",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "明月與孤舟都是唐詩中極具代表性的意象。",
+        "simp": "明月与孤舟都是唐诗中极具代表性的意象。",
+        "pinyin": "Míngyuè yǔ gūzhōu dōu shì Tángshī zhōng jí jù dàibiǎoxìng de yìxiàng.",
+        "meaning": "Trăng sáng và thuyền cô độc đều là những ý tượng tiêu biểu trong thơ Đường."
+      }
+    },
+    {
+      "id": "w5_td_09",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "情懷",
+      "simp": "情怀",
+      "pinyin": "qínghuái",
+      "zhuyin": "ㄑㄧㄥˊ ㄏㄨㄞˊ",
+      "meaning": "tâm tư, tình cảm sâu lắng",
+      "hint": "Hán-Việt: Tình hoài • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tình hoài",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "字裡行間流露出詩人真摯的家國情懷。",
+        "simp": "字里行间流露出诗人真挚的家国情怀。",
+        "pinyin": "Zìlǐ hángjiān liúlù chū shīrén zhēnzhì de jiāguó qínghuái.",
+        "meaning": "Giữa từng dòng chữ toát lên tình hoài sâu nặng với quê hương đất nước."
+      }
+    },
+    {
+      "id": "w5_td_10",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "豪放",
+      "simp": "豪放",
+      "pinyin": "háofàng",
+      "zhuyin": "ㄏㄠˊ ㄈㄤˋ",
+      "meaning": "hào sảng, phóng khoáng mạnh mẽ",
+      "hint": "Hán-Việt: Hào phóng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hào phóng",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "李白詩風豪放不羈，充滿浪漫的想像力。",
+        "simp": "李白诗风豪放不羁，充满浪漫的想像力。",
+        "pinyin": "Lǐ Bái shīfēng háofàng bùjī, chōngmǎn làngmàn de xiǎngxiànglì.",
+        "meaning": "Phong cách thơ Lý Bạch hào phóng bất kham, tràn đầy trí tưởng tượng lãng mạn."
+      }
+    },
+    {
+      "id": "w5_td_11",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "婉約",
+      "simp": "婉约",
+      "pinyin": "wǎnyuē",
+      "zhuyin": "ㄨㄢˇ ㄩㄝ",
+      "meaning": "nhẹ nhàng, tinh tế, dịu dàng",
+      "hint": "Hán-Việt: Uyển ước • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Uyển ước",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "這首詞筆調婉約細膩，讀後令人回味無窮。",
+        "simp": "这首词笔调婉约细腻，读后令人回味无穷。",
+        "pinyin": "Zhè shǒu cí bǐdiào wǎnyuē xìnì, dúhòu lìngrén huíwèi wúqióng.",
+        "meaning": "Bài từ này bút pháp uyển ước tinh tế, đọc xong khiến người ta dư vị khôn nguôi."
+      }
+    },
+    {
+      "id": "w5_td_12",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "灑脫",
+      "simp": "洒脱",
+      "pinyin": "sǎtuō",
+      "zhuyin": "ㄙㄚˇ ㄊㄨㄛ",
+      "meaning": "phóng khoáng, tự tại, không gò bó",
+      "hint": "Hán-Việt: Sái thoát • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Sái thoát",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "他舉止灑脫，面對逆境仍能保持樂觀。",
+        "simp": "他举止洒脱，面对逆境仍能保持乐观。",
+        "pinyin": "Tā jǔzhǐ sǎtuō, miànduì nìjìng réng néng bǎochí lèguān.",
+        "meaning": "Phong thái anh ấy phóng khoáng tự tại, đối diện nghịch cảnh vẫn lạc quan."
+      }
+    },
+    {
+      "id": "w5_td_13",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "飄逸",
+      "simp": "飘逸",
+      "pinyin": "piāoyì",
+      "zhuyin": "ㄆㄧㄠ ㄧˋ",
+      "meaning": "thanh thoát, bay bổng siêu thoát",
+      "hint": "Hán-Việt: Phiêu dật • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Phiêu dật",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "白衣飄逸的詩仙站在月下石橋旁吟詩。",
+        "simp": "白衣飘逸的诗仙站在月下石桥旁吟诗。",
+        "pinyin": "Báiyī piāoyì de Shīxiān zhàn zài yuèxià shíqiáo páng yínshī.",
+        "meaning": "Thi Tiên áo trắng phiêu dật đứng bên cầu đá dưới trăng ngâm thơ."
+      }
+    },
+    {
+      "id": "w5_td_14",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "幽靜",
+      "simp": "幽静",
+      "pinyin": "yōujìng",
+      "zhuyin": "ㄧㄡ ㄐㄧㄥˋ",
+      "meaning": "yên tĩnh sâu lắng, thanh u",
+      "hint": "Hán-Việt: U tĩnh • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "U tĩnh",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "夜深人靜時，整座詩島顯得格外幽靜。",
+        "simp": "夜深人静时，整座诗岛显得格外幽静。",
+        "pinyin": "Yèshēn rénjìng shí, zhěng zuò Shīdǎo xiǎnde géwài yōujìng.",
+        "meaning": "Khi đêm khuya thanh vắng, cả Thi Đảo trở nên vô cùng u tĩnh."
+      }
+    },
+    {
+      "id": "w5_td_15",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "空靈",
+      "simp": "空灵",
+      "pinyin": "kōnglíng",
+      "zhuyin": "ㄎㄨㄥ ㄌㄧㄥˊ",
+      "meaning": "thanh thoát, huyền ảo, linh diệu",
+      "hint": "Hán-Việt: Không linh • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Không linh",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "山間清泉與月色交織出一種空靈之美。",
+        "simp": "山间清泉与月色交织出一种空灵之美。",
+        "pinyin": "Shānjiān qīngquán yǔ yuèsè jiāozhī chū yì zhǒng kōnglíng zhī měi.",
+        "meaning": "Suối trong giữa núi và ánh trăng đan dệt nên vẻ đẹp thanh thoát không linh."
+      }
+    },
+    {
+      "id": "w5_td_16",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "澄澈",
+      "simp": "澄澈",
+      "pinyin": "chéngchè",
+      "zhuyin": "ㄔㄥˊ ㄔㄜˋ",
+      "meaning": "trong vắt, tinh khiết",
+      "hint": "Hán-Việt: Trừng triệt • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Trừng triệt",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "秋夜的月光灑在澄澈的水面上閃閃發亮。",
+        "simp": "秋夜的月光洒在澄澈的水面上闪闪发亮。",
+        "pinyin": "Qiūyè de yuèguāng sǎ zài chéngchè de shuǐmiàn shàng shǎnshǎn fāliàng.",
+        "meaning": "Ánh trăng đêm thu rọi xuống mặt nước trong vắt lấp lánh."
+      }
+    },
+    {
+      "id": "w5_td_17",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "磅礴",
+      "simp": "磅礴",
+      "pinyin": "pángbó",
+      "zhuyin": "ㄆㄤˊ ㄅㄛˊ",
+      "meaning": "hùng vĩ, mênh mông cuồn cuộn",
+      "hint": "Hán-Việt: Bàng bạc • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bàng bạc",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "飛流直下的瀑布展現出磅礴的自然氣勢。",
+        "simp": "飞流直下的瀑布展现出磅礴的自然气势。",
+        "pinyin": "Fēiliú zhíxià de pùbù zhǎnxiàn chū pángbó de zìrán qìshì.",
+        "meaning": "Thác nước đổ thẳng từ trên cao thể hiện khí thế tự nhiên hùng vĩ bàng bạc."
+      }
+    },
+    {
+      "id": "w5_td_18",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "飛瀑",
+      "simp": "飞瀑",
+      "pinyin": "fēipù",
+      "zhuyin": "ㄈㄟ ㄆㄨˋ",
+      "meaning": "thác nước tuôn bay từ vách núi",
+      "hint": "Hán-Việt: Phi bộc • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Phi bộc",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "遠望崖壁間一道飛瀑如銀河落入海中。",
+        "simp": "远望崖壁间一道飞瀑如银河落入海中。",
+        "pinyin": "Yuǎnwàng yábì jiān yí dào fēipù rú yínhé luòrù hǎizhōng.",
+        "meaning": "Nhìn xa giữa vách đá một dòng thác bay như dải ngân hà đổ xuống biển."
+      }
+    },
+    {
+      "id": "w5_td_19",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "明月",
+      "simp": "明月",
+      "pinyin": "míngyuè",
+      "zhuyin": "ㄇㄧㄥˊ ㄩㄝˋ",
+      "meaning": "trăng sáng, vầng trăng vằng vặc",
+      "hint": "Hán-Việt: Minh nguyệt • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Minh nguyệt",
+        "register": "中性",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "舉頭望明月，低頭思故鄉。",
+        "simp": "举头望明月，低头思故乡。",
+        "pinyin": "Jǔtóu wàng míngyuè, dītóu sī gùxiāng.",
+        "meaning": "Ngẩng đầu ngắm trăng sáng, cúi đầu nhớ cố hương."
+      }
+    },
+    {
+      "id": "w5_td_20",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "孤舟",
+      "simp": "孤舟",
+      "pinyin": "gūzhōu",
+      "zhuyin": "ㄍㄨ ㄓㄡ",
+      "meaning": "con thuyền lẻ loi, chiếc thuyền đơn độc",
+      "hint": "Hán-Việt: Cô chu • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Cô chu",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "一葉孤舟順流而下，穿過兩岸猿聲。",
+        "simp": "一叶孤舟顺流而下，穿过两岸猿声。",
+        "pinyin": "Yí yè gūzhōu shùnliú ér xià, chuānguò liǎng'àn yuánshēng.",
+        "meaning": "Một chiếc thuyền nhỏ xuôi dòng lao đi, xuyên qua tiếng vượn hai bờ."
+      }
+    },
+    {
+      "id": "w5_td_21",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "清風",
+      "simp": "清风",
+      "pinyin": "qīngfēng",
+      "zhuyin": "ㄑㄧㄥ ㄈㄥ",
+      "meaning": "làn gió mát trong lành",
+      "hint": "Hán-Việt: Thanh phong • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thanh phong",
+        "register": "中性",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "清風拂過柳枝，帶來陣陣淡淡花香。",
+        "simp": "清风拂过柳枝，带来阵阵淡淡花香。",
+        "pinyin": "Qīngfēng fúguò liǔzhī, dàilái zhènzhèn dàndàn huāxiāng.",
+        "meaning": "Gió mát lướt qua cành liễu, mang theo từng đợt hương hoa thoang thoảng."
+      }
+    },
+    {
+      "id": "w5_td_22",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "鄉愁",
+      "simp": "乡愁",
+      "pinyin": "xiāngchóu",
+      "zhuyin": "ㄒㄧㄤ ㄔㄡˊ",
+      "meaning": "nỗi nhớ quê hương da diết",
+      "hint": "Hán-Việt: Hương sầu • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hương sầu",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "皎潔的月光總能勾起遊子深沉的鄉愁。",
+        "simp": "皎洁的月光总能勾起游子深沉的乡愁。",
+        "pinyin": "Jiǎojié de yuèguāng zǒng néng gōuqǐ yóuzǐ shēnchén de xiāngchóu.",
+        "meaning": "Ánh trăng vằng vặc luôn khơi dậy nỗi nhớ quê sâu lắng nơi lữ khách."
+      }
+    },
+    {
+      "id": "w5_td_23",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "眷戀",
+      "simp": "眷恋",
+      "pinyin": "juànliàn",
+      "zhuyin": "ㄐㄩㄢˋ ㄌㄧㄢˋ",
+      "meaning": "lưu luyến, gắn bó khôn nguôi",
+      "hint": "Hán-Việt: Quyến luyến • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Quyến luyến",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "詩中蘊含著對故土與舊友的無限眷戀。",
+        "simp": "诗中蕴含着对故土与旧友的无限眷恋。",
+        "pinyin": "Shīzhōng yùnhán zhe duì gùtǔ yǔ jiùyǒu de wúxiàn juànliàn.",
+        "meaning": "Trong bài thơ ẩn chứa niềm lưu luyến vô hạn với cố hương và bạn cũ."
+      }
+    },
+    {
+      "id": "w5_td_24",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "感懷",
+      "simp": "感怀",
+      "pinyin": "gǎnhuái",
+      "zhuyin": "ㄍㄢˇ ㄏㄨㄞˊ",
+      "meaning": "xúc động hoài niệm, cảm khái trong lòng",
+      "hint": "Hán-Việt: Cảm hoài • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Cảm hoài",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "重遊舊地，他不禁生出許多人生感懷。",
+        "simp": "重游旧地，他不禁生出许多人生感怀。",
+        "pinyin": "Chóngyóu jiùdì, tā bùjīn shēngchū xǔduō rénshēng gǎnhuái.",
+        "meaning": "Thăm lại chốn cũ, ông không khỏi dâng lên bao niềm cảm hoài nhân sinh."
+      }
+    },
+    {
+      "id": "w5_td_25",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "慨嘆",
+      "simp": "慨叹",
+      "pinyin": "kǎitàn",
+      "zhuyin": "ㄎㄞˇ ㄊㄢˋ",
+      "meaning": "cảm thán, thở dài cảm khái",
+      "hint": "Hán-Việt: Khái thán • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khái thán",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "面對時光流逝，古人常在詩中發出慨嘆。",
+        "simp": "面对时光流逝，古人常在诗中发出慨叹。",
+        "pinyin": "Miànduì shíguāng liúshì, gǔrén cháng zài shīzhōng fāchū kǎitàn.",
+        "meaning": "Trước dòng thời gian trôi mau, người xưa thường thốt lên lời cảm khái trong thơ."
+      }
+    },
+    {
+      "id": "w5_td_26",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "吟誦",
+      "simp": "吟诵",
+      "pinyin": "yínsòng",
+      "zhuyin": "ㄧㄣˊ ㄙㄨㄥˋ",
+      "meaning": "ngâm thơ, đọc có nhịp điệu truyền cảm",
+      "hint": "Hán-Việt: Ngâm tụng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ngâm tụng",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "月色下，大家齊聲吟誦起李白的經典名篇。",
+        "simp": "月色下，大家齐声吟诵起李白的经典名篇。",
+        "pinyin": "Yuèsè xià, dàjiā qíshēng yínsòng qǐ Lǐ Bái de jīngdiǎn míngpiān.",
+        "meaning": "Dưới ánh trăng, mọi người đồng thanh ngâm vang tuyệt tác của Lý Bạch."
+      }
+    },
+    {
+      "id": "w5_td_27",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "賞析",
+      "simp": "赏析",
+      "pinyin": "shǎngxī",
+      "zhuyin": "ㄕㄤˇ ㄒㄧ",
+      "meaning": "thưởng thức và phân tích văn học",
+      "hint": "Hán-Việt: Thưởng tích • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thưởng tích",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "杜青鸞善於引導讀者深入賞析唐詩之美。",
+        "simp": "杜青鸾善于引导读者深入赏析唐诗之美。",
+        "pinyin": "Dù Qīngluán shànyú yǐndǎo dúzhě shēnrù shǎngxī Tángshī zhī měi.",
+        "meaning": "Đỗ Thanh Loan giỏi dẫn dắt độc giả thưởng tích sâu vẻ đẹp thơ Đường."
+      }
+    },
+    {
+      "id": "w5_td_28",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "品味",
+      "simp": "品味",
+      "pinyin": "pǐnwèi",
+      "zhuyin": "ㄆㄧㄣˇ ㄨㄟˋ",
+      "meaning": "nghiền ngẫm thưởng thức tinh tế",
+      "hint": "Hán-Việt: Phẩm vị • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Phẩm vị",
+        "register": "中性",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "好詩值得反覆閱讀，細細品味其中深意。",
+        "simp": "好诗值得反复阅读，细细品味其中深意。",
+        "pinyin": "Hǎoshī zhídé fǎnfù yuèdú, xìxì pǐnwèi qízhōng shēnyì.",
+        "meaning": "Thơ hay đáng đọc đi đọc lại, nhấm nháp kỹ ý nghĩa sâu xa bên trong."
+      }
+    },
+    {
+      "id": "w5_td_29",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "陶醉",
+      "simp": "陶醉",
+      "pinyin": "táozuì",
+      "zhuyin": "ㄊㄠˊ ㄗㄨㄟˋ",
+      "meaning": "say mê, đắm say ngây ngất",
+      "hint": "Hán-Việt: Đào túy • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đào túy",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "聽著悠揚的吟詩聲，旅人們全都陶醉其中。",
+        "simp": "听着悠扬的吟诗声，旅人们全都陶醉其中。",
+        "pinyin": "Tīngzhe yōuyáng de yínshīshēng, lǚrénmen quándōu táozuì qízhōng.",
+        "meaning": "Nghe tiếng ngâm thơ du dương, lữ khách ai nấy đều say đắm."
+      }
+    },
+    {
+      "id": "w5_td_30",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "共鳴",
+      "simp": "共鸣",
+      "pinyin": "gòngmíng",
+      "zhuyin": "ㄍㄨㄥˋ ㄇㄧㄥˊ",
+      "meaning": "đồng cảm sâu sắc, tiếng lòng chung",
+      "hint": "Hán-Việt: Cộng minh • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Cộng minh",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "跨越千年，這份思鄉之情依然引發強烈共鳴。",
+        "simp": "跨越千年，这份思乡之情依然引发强烈共鸣。",
+        "pinyin": "Kuàyuè qiānnián, zhè fèn sīxiāng zhī qíng yīrán yǐnfā qiángliè gòngmíng.",
+        "meaning": "Vượt qua ngàn năm, nỗi nhớ quê ấy vẫn khơi dậy sự đồng cảm mãnh liệt."
+      }
+    },
+    {
+      "id": "w5_td_31",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "渲染",
+      "simp": "渲染",
+      "pinyin": "xuànrǎn",
+      "zhuyin": "ㄒㄩㄢˋ ㄖㄢˇ",
+      "meaning": "tô đậm, khắc họa không khí cảm xúc",
+      "hint": "Hán-Việt: Tuyến nhiễm • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tuyến nhiễm",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "詩人用霜色渲染出秋夜清冷孤寂的氛圍。",
+        "simp": "诗人用霜色渲染出秋夜清冷孤寂的氛围。",
+        "pinyin": "Shīrén yòng shuāngsè xuànrǎn chū qiūyè qīnglěng gūjì de fēnwéi.",
+        "meaning": "Thi nhân dùng sắc sương tô đậm bầu không khí lạnh lẽo cô tịch của đêm thu."
+      }
+    },
+    {
+      "id": "w5_td_32",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "烘托",
+      "simp": "烘托",
+      "pinyin": "hōngtuō",
+      "zhuyin": "ㄏㄨㄥ ㄊㄨㄛ",
+      "meaning": "làm nền tôn bật hình ảnh chính",
+      "hint": "Hán-Việt: Hồng thác • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hồng thác",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "兩岸的猿聲更烘托出輕舟疾駛的輕快。",
+        "simp": "两岸的猿声更烘托出轻舟疾驶的轻快。",
+        "pinyin": "Liǎng'àn de yuánshēng gèng hōngtuō chū qīngzhōu jíshǐ de qīngkuài.",
+        "meaning": "Tiếng vượn hai bờ càng tôn bật sự nhẹ bẫng lướt nhanh của con thuyền."
+      }
+    },
+    {
+      "id": "w5_td_33",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "抒情",
+      "simp": "抒情",
+      "pinyin": "shūqíng",
+      "zhuyin": "ㄕㄨ ㄑㄧㄥˊ",
+      "meaning": "bộc lộ cảm xúc, trữ tình",
+      "hint": "Hán-Việt: Trữ tình • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Trữ tình",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "借景抒情是中國古典詩歌最常見的表現手法。",
+        "simp": "借景抒情是中国古典诗歌最常见的表现手法。",
+        "pinyin": "Jièjǐng shūqíng shì Zhōngguó gǔdiǎn shīgē zuì chángjiàn de biǎoxiàn shǒufǎ.",
+        "meaning": "Tả cảnh ngụ tình là thủ pháp biểu hiện phổ biến nhất của thơ cổ điển Trung Hoa."
+      }
+    },
+    {
+      "id": "w5_td_34",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "含蓄",
+      "simp": "含蓄",
+      "pinyin": "hánxù",
+      "zhuyin": "ㄏㄢˊ ㄒㄩˋ",
+      "meaning": "kín đáo, sâu sắc, giàu ý ngầm",
+      "hint": "Hán-Việt: Hàm súc • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hàm súc",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "這兩句詩表達含蓄，卻藏著無窮的言外之意。",
+        "simp": "这两句诗表达含蓄，却藏着无穷的言外之意。",
+        "pinyin": "Zhè liǎng jù shī biǎodá hánxù, què cángzhe wúqióng de yánwài zhī yì.",
+        "meaning": "Hai câu thơ này diễn đạt hàm súc mà ẩn chứa ý ngoài lời vô tận."
+      }
+    },
+    {
+      "id": "w5_td_35",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "留白",
+      "simp": "留白",
+      "pinyin": "liúbái",
+      "zhuyin": "ㄌㄧㄡˊ ㄅㄞˊ",
+      "meaning": "khoảng trống gợi mở trí tưởng tượng",
+      "hint": "Hán-Việt: Lưu bạch • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Lưu bạch",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "詩畫相通，恰到好處的留白能給人無限遐想。",
+        "simp": "诗画相通，恰到好处的留白能给人无限遐想。",
+        "pinyin": "Shīhuà xiāngtōng, qiàdào hǎochù de liúbái néng gěi rén wúxiàn xiáxiǎng.",
+        "meaning": "Thơ họa tương thông, khoảng trống đúng mực mở ra trí tưởng tượng vô biên."
+      }
+    },
+    {
+      "id": "w5_td_36",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "餘韻",
+      "simp": "余韵",
+      "pinyin": "yúyùn",
+      "zhuyin": "ㄩˊ ㄩㄣˋ",
+      "meaning": "dư âm, dư vị ngân vang sau khi đọc",
+      "hint": "Hán-Việt: Dư vận • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Dư vận",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "全詩結尾餘韻悠長，令人掩卷難忘。",
+        "simp": "全诗结尾余韵悠长，令人掩卷难忘。",
+        "pinyin": "Quánshī jiéwěi yúyùn yōucháng, lìngrén yǎnjuàn nánwàng.",
+        "meaning": "Phần kết cả bài thơ dư âm dài lâu, gấp sách lại vẫn khó quên."
+      }
+    },
+    {
+      "id": "w5_td_37",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "傳世",
+      "simp": "传世",
+      "pinyin": "chuánshì",
+      "zhuyin": "ㄔㄨㄢˊ ㄕˋ",
+      "meaning": "lưu truyền hậu thế, bất hủ qua nhiều đời",
+      "hint": "Hán-Việt: Truyền thế • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Truyền thế",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "唯有真情實感的作品，才能成為傳世佳作。",
+        "simp": "唯有真情实感的作品，才能成为传世佳作。",
+        "pinyin": "Wéiyǒu zhēnqíng shígǎn de zuòpǐn, cáinéng chéngwéi chuánshì jiāzuò.",
+        "meaning": "Chỉ những tác phẩm giàu chân tình mới có thể trở thành kiệt tác truyền đời."
+      }
+    },
+    {
+      "id": "w5_td_38",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "不朽",
+      "simp": "不朽",
+      "pinyin": "bùxiǔ",
+      "zhuyin": "ㄅㄨˋ ㄒㄧㄡˇ",
+      "meaning": "bất diệt, sống mãi với thời gian",
+      "hint": "Hán-Việt: Bất hủ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bất hủ",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "詩仙的浪漫精神早已化為文學史上的不朽傳奇。",
+        "simp": "诗仙的浪漫精神早已化为文学史上的不朽传奇。",
+        "pinyin": "Shīxiān de làngmàn jīngshén zǎoyǐ huàwéi wénxuéshǐ shàng de bùxiǔ chuánqí.",
+        "meaning": "Tinh thần lãng mạn của Thi Tiên đã hóa thành huyền thoại bất hủ trong văn học sử."
+      }
+    },
+    {
+      "id": "w5_td_39",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "靈感",
+      "simp": "灵感",
+      "pinyin": "línggǎn",
+      "zhuyin": "ㄌㄧㄥˊ ㄍㄢˇ",
+      "meaning": "nguồn cảm hứng sáng tạo",
+      "hint": "Hán-Việt: Linh cảm • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Linh cảm",
+        "register": "中性",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "月下的海浪與瀑布激發了詩人源源不斷的靈感。",
+        "simp": "月下的海浪与瀑布激发了诗人源源不断的灵感。",
+        "pinyin": "Yuèxià de hǎilàng yǔ pùbù jīfā le shīrén yuányuán búduàn de línggǎn.",
+        "meaning": "Sóng biển và thác nước dưới trăng khơi nguồn cảm hứng bất tận cho thi nhân."
+      }
+    },
+    {
+      "id": "w5_td_40",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "重逢",
+      "simp": "重逢",
+      "pinyin": "chóngféng",
+      "zhuyin": "ㄔㄨㄥˊ ㄈㄥˊ",
+      "meaning": "gặp lại nhau sau thời gian xa cách",
+      "hint": "Hán-Việt: Trùng phùng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Trùng phùng",
+        "register": "書面語",
+        "topic": "w5_thidao"
+      },
+      "example": {
+        "trad": "能在百家書海與舊友重逢，實在令人欣喜。",
+        "simp": "能在百家书海与旧友重逢，实在令人欣喜。",
+        "pinyin": "Néng zài Bǎijiā Shūhǎi yǔ jiùyǒu chóngféng, shízài lìngrén xīnxǐ.",
+        "meaning": "Có thể gặp lại người bạn cũ giữa Bách Gia Thư Hải thật khiến lòng vui khôn xiết."
+      }
+    }
+  ]
+}

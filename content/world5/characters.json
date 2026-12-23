@@ -1,0 +1,71 @@
+{
+  "prologue": {
+    "badge": "📚 Chương 63–64 • Trang Thiên Thư 文 (Văn)",
+    "title": "Bách Gia Thư Hải",
+    "hanziTitle": "百家書海 · HSK 5 / TOCFL C1",
+    "backdrop": "content/world5/assets/maps/w5_dothu.webp",
+    "ctaText": "🐉 Chọn Linh Thú Thần Thoại →",
+    "introLines": [
+      "Tín hiệu cuối cùng từ Quảng Bá Tháp của Vạn Thanh Thành dẫn bạn tới Bách Gia Thư Hải — một đại dương kỳ diệu có sóng là những trang sách cổ, nơi mỗi hòn đảo là một thể loại văn bản: thơ Đường, sử ký, triết học, hí khúc, khoa học phổ thông và thương đạo.",
+      "Nhưng Thư Trùng Vương (書蟲王) cùng bầy mọt sách đang gặm mất nghĩa của chữ, chỉ để lại cái vỏ rỗng khiến người đọc thuộc lòng mà không hiểu — hình ảnh của kiểu học vẹt. Phiên âm ẩn hoàn toàn; từ mùa này, âm Hán-Việt sẽ thay cho phiên âm làm la bàn gợi ý!",
+      "Hãy chọn 1 trong 5 Linh Thú Thần Thoại (trong đó Tinh Vệ là biểu tượng kiên trì của cả mùa) để bắt đầu từ Độ Thư Cảng, học chiến lược đọc lướt & đọc tìm, khôi phục nghĩa chữ trong ngữ cảnh và thu hồi Trang Thiên Thư 文 (Văn)!"
+    ]
+  },
+  "characters": [
+    {
+      "id": "w5_bachtrach",
+      "name": "Bạch Trạch",
+      "hanziName": "白澤",
+      "title": "Thần Thú Thông Tuệ • Sở trường Kiến Thức & Khoa Học Phổ Thông (+20% EXP Độ Thư Cảng & Khoa Phổ Đảo)",
+      "avatar": "content/world5/assets/sprites/w5_bachtrach/lv1.webp",
+      "motto": "「博覽群書，通曉萬物！」— Đọc rộng muôn sách, thông tỏ vạn vật!",
+      "originStory": "Sinh ra từ ánh sáng của bộ điển tịch cổ nhất Độ Thư Cảng, Bạch Trạch có thể đọc hiểu vạn vật và ghi nhớ hàng ngàn âm Hán-Việt chỉ sau một lần lướt qua.",
+      "storyFlag": "pet_w5_bachtrach",
+      "welcomeLine": "Cùng Bạch Trạch giương buồm đọc rộng muôn sách và giải mã mọi từ ghép HSK 5 nhé!"
+    },
+    {
+      "id": "w5_con",
+      "name": "Côn",
+      "hanziName": "鯤",
+      "title": "Cá Thần Biển Sách • Sở trường Triết Lý & Tưởng Tượng (+20% EXP Độ Thư Cảng & Bách Gia Đảo)",
+      "avatar": "content/world5/assets/sprites/w5_con/lv1.webp",
+      "motto": "「扶搖直上，書海無涯！」— Cưỡi gió vút cao, biển sách vô bờ!",
+      "originStory": "Chú cá thần nhỏ bơi lội giữa những con sóng mực của Bách Gia Thư Hải, mang trong mình giấc mơ hóa thành Đại Bằng sải cánh chín vạn dặm.",
+      "storyFlag": "pet_w5_con",
+      "welcomeLine": "Sóng sách đã lên! Cùng Côn vượt Bách Gia Thư Hải và chạm tới những tầng triết lý sâu xa nào!"
+    },
+    {
+      "id": "w5_kylan",
+      "name": "Tiểu Kỳ Lân",
+      "hanziName": "麒麟",
+      "title": "Thánh Thú Lễ Nghi • Sở trường Văn Phong Trang Trọng 書面語 (+20% EXP Độ Thư Cảng & Thi Đảo)",
+      "avatar": "content/world5/assets/sprites/w5_kylan/lv1.webp",
+      "motto": "「辭藻典雅，禮潤千秋！」— Từ ngữ trang nhã, lễ nghĩa ngàn thu!",
+      "originStory": "Linh thú giữ gìn lễ nghi và vẻ đẹp điển nhã của chữ nghĩa, luôn nhận ra ngay sự khác biệt tinh tế giữa khẩu ngữ đời thường và văn phong trang trọng.",
+      "storyFlag": "pet_w5_kylan",
+      "welcomeLine": "Tiểu Kỳ Lân sẵn sàng đồng hành cùng bạn chinh phục văn phong 書面語 thật tao nhã!"
+    },
+    {
+      "id": "w5_giaitrai",
+      "name": "Giải Trãi",
+      "hanziName": "獬豸",
+      "title": "Thần Thú Chính Pháp • Sở trường Lý Lẽ, Pháp Lý & Phân Tích (+20% EXP Độ Thư Cảng & Sử Đảo)",
+      "avatar": "content/world5/assets/sprites/w5_giaitrai/lv1.webp",
+      "motto": "「明辨是非，字字如磐！」— Phân rõ đúng sai, từng chữ vững như đá!",
+      "originStory": "Thần thú độc giác của công lý và lập luận sắc bén, chuyên giúp các học giả mổ xẻ mạch văn, đọc tìm bằng chứng và phân định đúng sai trong tích tắc.",
+      "storyFlag": "pet_w5_giaitrai",
+      "welcomeLine": "Mọi mạch văn phức tạp đều sẽ sáng tỏ khi có Giải Trãi sát cánh bên bạn!"
+    },
+    {
+      "id": "w5_tinhve",
+      "name": "Tinh Vệ",
+      "hanziName": "精衛",
+      "title": "Thần Điểu Lấp Biển • Sở trường Thành Ngữ & Bền Bỉ (+20% EXP Độ Thư Cảng & Thành Ngữ Lôi Đài)",
+      "avatar": "content/world5/assets/sprites/w5_tinhve/lv1.webp",
+      "motto": "「銜石填海，百折不撓！」— Ngậm sỏi lấp biển, trăm lần không nản!",
+      "originStory": "Chú chim thần kiên cường từng ngày ngậm sỏi lấp biển, biểu tượng của lòng bền bỉ chinh phục từng câu thành ngữ và đẩy lùi sương mù Thư Trùng Vương.",
+      "storyFlag": "pet_w5_tinhve",
+      "welcomeLine": "Dù biển sách có rộng bao nhiêu, Tinh Vệ sẽ cùng bạn kiên trì từng chữ một cho đến ngày toàn thắng!"
+    }
+  ]
+}

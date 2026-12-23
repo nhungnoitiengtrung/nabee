@@ -1,0 +1,294 @@
+{
+  "quests": [
+    {
+      "id": "w5_q_dothu_10",
+      "title": "La Bàn Hán-Việt Đầu Tiên",
+      "description": "Đạt 3 sao+ cho 10 từ vựng HSK 5 đầu tiên tại Độ Thư Cảng (không phiên âm!) cùng Chưởng Quầy Lâm Nhã Thư.",
+      "giverNpcId": "w5_dangkydoc",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_dothu",
+          "count": 10
+        }
+      ],
+      "rewardExp": 280,
+      "rewardCosmeticId": "w5_title_dothu"
+    },
+    {
+      "id": "w5_q_dothu_style",
+      "title": "Thông Hiểu Văn Phong 書面語",
+      "description": "Mở thanh 📚 Bách Gia Thư Hải phía trên và vượt qua thử thách Phân Biệt Văn Phong & Đọc Lướt tại Độ Thư Cảng.",
+      "giverNpcId": "w5_thuyentruong",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w5_lh_1"
+        }
+      ],
+      "rewardExp": 320,
+      "rewardCosmeticId": "w5_aura_thuhai"
+    },
+    {
+      "id": "w5_q_thidao_10",
+      "title": "Thắp Sáng Đèn Lồng Thơ Đường",
+      "description": "Đạt 3 sao+ cho 10 từ vựng HSK 5 về thi ca & cảm thụ tại Thi Đảo cùng Tiểu Đồng A Vận.",
+      "giverNpcId": "w5_tieuhoatho",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_thidao",
+          "count": 10
+        }
+      ],
+      "rewardExp": 300,
+      "rewardCosmeticId": "w5_title_thidao"
+    },
+    {
+      "id": "w5_q_thidao_poem",
+      "title": "Trả Lại Hồn Thơ Cho Lý Bạch",
+      "description": "Mở thanh 📚 Bách Gia Thư Hải trên Thi Đảo và hoàn thành thử thách Cảm Thụ Thơ Đường & Ý Tượng cùng Đỗ Thanh Loan.",
+      "giverNpcId": "w5_duphuc",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w5_lh_2"
+        }
+      ],
+      "rewardExp": 340,
+      "rewardCosmeticId": "w5_aura_tranganh"
+    },
+    {
+      "id": "w5_q_sudao_10",
+      "title": "Xâu Lại Thẻ Tre Sử Ký",
+      "description": "Đạt 3 sao+ cho 10 từ vựng HSK 5 về lịch sử & khảo chứng tại Sử Đảo cùng Tiểu Đồng A Giản.",
+      "giverNpcId": "w5_thuoctre",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_sudao",
+          "count": 10
+        }
+      ],
+      "rewardExp": 320,
+      "rewardCosmeticId": "w5_title_sudao"
+    },
+    {
+      "id": "w5_q_sudao_fact",
+      "title": "Bút Pháp Công Tâm Của Sử Gia",
+      "description": "Mở thanh 📚 Bách Gia Thư Hải trên Sử Đảo và hoàn thành thử thách Tách Sự Kiện & Lời Bình cùng Ban Minh Nguyệt.",
+      "giverNpcId": "w5_khacvan",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w5_lh_3"
+        }
+      ],
+      "rewardExp": 360,
+      "rewardCosmeticId": "w5_aura_trucgian"
+    },
+    {
+      "id": "w5_q_bachgia_10",
+      "title": "Thu Thập Thẻ Ngụ Ngôn Hồ Điệp",
+      "description": "Đạt 3 sao+ cho 10 từ vựng HSK 5 về ẩn dụ, triết lý & tư biện tại Bách Gia Đảo cùng Tiểu Điệp Đồng.",
+      "giverNpcId": "w5_hodiepdong",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_bachgia",
+          "count": 10
+        }
+      ],
+      "rewardExp": 340,
+      "rewardCosmeticId": "w5_title_bachgia"
+    },
+    {
+      "id": "w5_q_bachgia_logic",
+      "title": "Phá Trận Ngụy Biện Cầu Hào Lương",
+      "description": "Mở thanh 📚 Bách Gia Thư Hải trên Bách Gia Đảo và hoàn thành thử thách Giải Mã Ẩn Dụ & Lập Luận cùng Huệ Thi.",
+      "giverNpcId": "w5_biensi",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w5_lh_4"
+        }
+      ],
+      "rewardExp": 380,
+      "rewardCosmeticId": "w5_aura_hodiep"
+    },
+    {
+      "id": "w5_q_loidai_10",
+      "title": "Luyện Bút Khai Trận Thành Ngữ",
+      "description": "Đạt 3 sao+ cho 10 thành ngữ HSK 5 tại Thành Ngữ Lôi Đài cùng Tiểu Trống Đài.",
+      "giverNpcId": "w5_tieutrong",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_loidai",
+          "count": 10
+        }
+      ],
+      "rewardExp": 360,
+      "rewardCosmeticId": "w5_title_loidai"
+    },
+    {
+      "id": "w5_q_loidai_chain",
+      "title": "Khai Mạch Nối Thành Ngữ Lôi Đài",
+      "description": "Mở thanh 📚 Bách Gia Thư Hải trên Thành Ngữ Lôi Đài và hoàn thành thử thách Nối Thành Ngữ (chengyu_chain) cùng Trọng Tài Mộc Bảng.",
+      "giverNpcId": "w5_trongtai",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w5_lh_5"
+        }
+      ],
+      "rewardExp": 400,
+      "rewardCosmeticId": "w5_aura_loidai"
+    },
+    {
+      "id": "w5_q_hikhuc_10",
+      "title": "Sắp Xếp Đạo Cụ Cánh Gà",
+      "description": "Đạt 3 sao+ cho 10 từ vựng HSK 5 về sân khấu & thoại kịch tại Hí Khúc Đảo cùng Tiểu Hậu Đài.",
+      "giverNpcId": "w5_tiendoi",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_hikhuc",
+          "count": 10
+        }
+      ],
+      "rewardExp": 360,
+      "rewardCosmeticId": "w5_title_hikhuc"
+    },
+    {
+      "id": "w5_q_hikhuc_tone",
+      "title": "Bắt Nhịp Thủy Tụ & Ngữ Khí",
+      "description": "Mở thanh 📚 Bách Gia Thư Hải trên Hí Khúc Đảo và hoàn thành thử thách Cảm Thụ Ngữ Khí & Thoại Kịch cùng Hoa Đán Thu Nguyệt.",
+      "giverNpcId": "w5_daokep",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w5_lh_6"
+        }
+      ],
+      "rewardExp": 400,
+      "rewardCosmeticId": "w5_aura_thuy_tu"
+    },
+    {
+      "id": "w5_q_khoapho_10",
+      "title": "Hiệu Chuẩn Hỗn Thiên Nghi",
+      "description": "Đạt 3 sao+ cho 10 thuật ngữ HSK 5 về khoa học phổ thông & số liệu tại Khoa Phổ Đảo cùng Tiểu Tinh Đồng.",
+      "giverNpcId": "w5_tinhdong",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_khoapho",
+          "count": 10
+        }
+      ],
+      "rewardExp": 380,
+      "rewardCosmeticId": "w5_title_khoapho"
+    },
+    {
+      "id": "w5_q_khoapho_data",
+      "title": "Phá Bẫy Tương Quan & Nhân Quả",
+      "description": "Mở thanh 📚 Bách Gia Thư Hải trên Khoa Phổ Đảo và hoàn thành thử thách Đọc Số Liệu & Tách Nhân Quả cùng Học Sĩ Lâm Tinh.",
+      "giverNpcId": "w5_lamtinh",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w5_lh_7"
+        }
+      ],
+      "rewardExp": 420,
+      "rewardCosmeticId": "w5_aura_tinh_ban"
+    },
+    {
+      "id": "w5_q_thuongdao_10",
+      "title": "Tinh Thông Ngôn Ngữ Khế Ước",
+      "description": "Đạt 3 sao trở lên cho 10 thuật ngữ thương mại & hợp đồng HSK 5 tại Thương Đạo Đảo cùng Tiểu Kế Toán A Toán.",
+      "giverNpcId": "w5_atoan",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_thuongdao",
+          "count": 10
+        }
+      ],
+      "rewardExp": 320,
+      "rewardCosmeticId": "w5_title_thuongdao"
+    },
+    {
+      "id": "w5_q_thuongdao_contract",
+      "title": "Phá Bẫy Hợp Đồng Ba Nghĩa",
+      "description": "Mở thanh 📚 Bách Gia Thư Hải trên Thương Đạo Đảo và hoàn thành thử thách Soi Điều Khoản Hợp Đồng cùng Nữ Hội Trưởng Thẩm Ngọc.",
+      "giverNpcId": "w5_thamngoc",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w5_lh_8"
+        }
+      ],
+      "rewardExp": 440,
+      "rewardCosmeticId": "w5_aura_kim_an"
+    },
+    {
+      "id": "w5_q_thutrung_10",
+      "title": "Tu Bổ Cổ Thư Thư Trùng Sào",
+      "description": "Đạt 3 sao+ cho 10 từ HSK 5 về mạch văn & phục hồi ngữ cảnh tại Thư Trùng Sào cùng Hộ Thư Sứ Thanh Nghiễn.",
+      "giverNpcId": "w5_hothu",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_thutrung",
+          "count": 10
+        }
+      ],
+      "rewardExp": 350,
+      "rewardCosmeticId": "w5_title_thutrung"
+    },
+    {
+      "id": "w5_q_thutrung_restore",
+      "title": "Phá Bẫy Ngữ Cảnh Của Mặc Ảnh",
+      "description": "Mở thanh 📚 Bách Gia Thư Hải tại Thư Trùng Sào và hoàn thành thử thách Phục Hồi Ngữ Cảnh (context_restore) để thắp sáng Hải Đăng #9 (w5_lh_9).",
+      "giverNpcId": "w5_macanh",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w5_lh_9"
+        }
+      ],
+      "rewardExp": 480,
+      "rewardCosmeticId": "w5_aura_ho_thu"
+    },
+    {
+      "id": "w5_q_tangkinh_10",
+      "title": "Tinh Hoa Tàng Kinh Các",
+      "description": "Đạt 3 sao+ cho 10 từ tinh hoa học thuật HSK 5/C1 tại Tàng Kinh Các cùng Tiểu Đồng Kinh Các.",
+      "giverNpcId": "w5_dongtu_kinhcac",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w5_tangkinh",
+          "count": 10
+        }
+      ],
+      "rewardExp": 400,
+      "rewardCosmeticId": "w5_title_tangkinh"
+    },
+    {
+      "id": "w5_q_tangkinh_finale",
+      "title": "Thắp Sáng Hải Đăng Thứ Mười",
+      "description": "Mở thanh 📚 Bách Gia Thư Hải tại Tàng Kinh Các và hoàn thành thử thách Tổng Hợp Bách Gia (w5_lh_10) cùng Thủ Khố Văn Uyên.",
+      "giverNpcId": "w5_thukho",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w5_lh_10"
+        }
+      ],
+      "rewardExp": 550,
+      "rewardCosmeticId": "w5_aura_trang_van"
+    }
+  ]
+}

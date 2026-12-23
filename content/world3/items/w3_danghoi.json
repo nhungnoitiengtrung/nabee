@@ -1,0 +1,807 @@
+{
+  "fileId": "w3_danghoi",
+  "topic": "w3_danghoi",
+  "examTag": "HSK3",
+  "items": [
+    {
+      "id": "w3_dh_01",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "另外",
+      "simp": "另外",
+      "pinyin": "lìngwài",
+      "zhuyin": "ㄌㄧㄥˋ ㄨㄞˋ",
+      "meaning": "Ngoài ra, thêm nữa",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "除了花燈以外，廣場上另外還有猜燈謎和吹笛表演。",
+        "simp": "除了花灯以外，广场上另外还有猜灯谜和吹笛表演。",
+        "pinyin": "Chúle huādēng yǐwài, guǎngchǎng shàng lìngwài hái yǒu cāi dēngmí hé chuīdí biǎoyǎn.",
+        "meaning": "Ngoài hoa đăng ra, trên quảng trường còn có thêm đố đèn và biểu diễn thổi sáo."
+      }
+    },
+    {
+      "id": "w3_dh_02",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "此外",
+      "simp": "此外",
+      "pinyin": "cǐwài",
+      "zhuyin": "ㄘˇ ㄨㄞˋ",
+      "meaning": "Ngoài ra, bên cạnh đó",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "古城的夜景非常迷人，此外這裡的傳統小吃也很有名。",
+        "simp": "古城的夜景非常迷人，此外这里的传统小吃也很有名。",
+        "pinyin": "Gǔchéng de yèjǐng fēicháng mírén, cǐwài zhèlǐ de chuántǒng xiǎochī yě hěn yǒumíng.",
+        "meaning": "Cảnh đêm cổ thành vô cùng quyến rũ, ngoài ra món ăn vặt truyền thống ở đây cũng rất nổi tiếng."
+      }
+    },
+    {
+      "id": "w3_dh_03",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "並且",
+      "simp": "并且",
+      "pinyin": "bìngqiě",
+      "zhuyin": "ㄅㄧㄥˋ ㄑㄧㄝˇ",
+      "meaning": "Hơn nữa, đồng thời",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "陸師傅親手製作花燈，並且在燈面上畫了精緻的山水。",
+        "simp": "陆师傅亲手制作花灯，并且在灯面上画了精致的山水。",
+        "pinyin": "Lù shīfu qīnshǒu zhìzuò huādēng, bìngqiě zài dēngmiàn shàng huàle jīngzhì de shānshuǐ.",
+        "meaning": "Thầy Lục tự tay làm hoa đăng, đồng thời vẽ tranh sơn thủy tinh xảo lên mặt đèn."
+      }
+    },
+    {
+      "id": "w3_dh_04",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "甚至",
+      "simp": "甚至",
+      "pinyin": "shènzhì",
+      "zhuyin": "ㄕㄣˋ ㄓˋ",
+      "meaning": "Thậm chí, đến nỗi",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "今晚的燈會太熱鬧了，甚至連遠方的旅人都慕名而來。",
+        "simp": "今晚的灯会太热闹了，甚至连远方的旅人都慕名而来。",
+        "pinyin": "Jīnwǎn de dēnghuì tài rènào le, shènzhì lián yuǎnfāng de lǚrén dōu mùmíng ér lái.",
+        "meaning": "Hội đèn tối nay náo nhiệt quá, thậm chí cả lữ khách phương xa cũng tìm đến."
+      }
+    },
+    {
+      "id": "w3_dh_05",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "燈會",
+      "simp": "灯会",
+      "pinyin": "dēnghuì",
+      "zhuyin": "ㄉㄥ ㄏㄨㄟˋ",
+      "meaning": "Lễ hội đèn lồng, hội hoa đăng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "古城的燈會不但規模盛大，而且每年都有新花樣。",
+        "simp": "古城的灯会不但规模盛大，而且每年都有新花样。",
+        "pinyin": "Gǔchéng de dēnghuì búdàn guīmó shèngdà, érqiě měinián dōu yǒu xīn huāyàng.",
+        "meaning": "Hội hoa đăng cổ thành không những quy mô hoành tráng mà năm nào cũng có nét mới."
+      }
+    },
+    {
+      "id": "w3_dh_06",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "古城",
+      "simp": "古城",
+      "pinyin": "gǔchéng",
+      "zhuyin": "ㄍㄨˇ ㄔㄥˊ",
+      "meaning": "Cổ thành, thành cổ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "走進燈火通明的古城，彷彿回到了熱鬧的古代元宵夜。",
+        "simp": "走进灯火通明的古城，仿佛回到了热闹的古代元宵夜。",
+        "pinyin": "Zǒujìn dēnghuǒ tōngmíng de gǔchéng, fǎngfú huídàole rènào de gǔdài Yuánxiāo yè.",
+        "meaning": "Bước vào cổ thành sáng rực ánh đèn, ngỡ như trở về đêm Nguyên Tiêu náo nhiệt xưa."
+      }
+    },
+    {
+      "id": "w3_dh_07",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "花燈",
+      "simp": "花灯",
+      "pinyin": "huādēng",
+      "zhuyin": "ㄏㄨㄚ ㄉㄥ",
+      "meaning": "Hoa đăng, đèn lồng vẽ hoa",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "街上掛滿了五彩花燈，不但造型精美，而且光線柔和。",
+        "simp": "街上挂满了五彩花灯，不但造型精美，而且光线柔和。",
+        "pinyin": "Jiē shàng guàmǎn le wǔcǎi huādēng, búdàn zàoxíng jīngměi, érqiě guāngxiàn róuhé.",
+        "meaning": "Phố xá treo kín hoa đăng ngũ sắc, không những tạo hình tinh xảo mà ánh sáng còn dịu êm."
+      }
+    },
+    {
+      "id": "w3_dh_08",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "燈謎",
+      "simp": "灯谜",
+      "pinyin": "dēngmí",
+      "zhuyin": "ㄉㄥ ㄇㄧˊ",
+      "meaning": "Câu đố đèn lồng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "除了賞燈以外，宋青蘭攤位上的燈謎也吸引了許多人。",
+        "simp": "除了赏灯以外，宋青兰摊位上的灯谜也吸引了许多人。",
+        "pinyin": "Chúle shǎngdēng yǐwài, Sòng Qīnglán tānwèi shàng de dēngmí yě xīyǐn le xǔduō rén.",
+        "meaning": "Ngoài ngắm đèn ra, câu đố đèn lồng ở gian hàng Tống Thanh Lan cũng thu hút rất nhiều người."
+      }
+    },
+    {
+      "id": "w3_dh_09",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "猜謎",
+      "simp": "猜谜",
+      "pinyin": "cāimí",
+      "zhuyin": "ㄘㄞ ㄇㄧˊ",
+      "meaning": "Đoán câu đố",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "大家圍在花燈下一起猜謎，現場充滿了歡樂的笑聲。",
+        "simp": "大家围在花灯下一起猜谜，现场充满了欢乐的笑声。",
+        "pinyin": "Dàjiā wéi zài huādēng xià yìqǐ cāimí, xiànchǎng chōngmǎn le huānlè de xiàoshēng.",
+        "meaning": "Mọi người quây quần dưới hoa đăng cùng đoán đố, không gian ngập tràn tiếng cười vui vẻ."
+      }
+    },
+    {
+      "id": "w3_dh_10",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "謎底",
+      "simp": "谜底",
+      "pinyin": "mídǐ",
+      "zhuyin": "ㄇㄧˊ ㄉㄧˇ",
+      "meaning": "Đáp án câu đố",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這個燈謎不但很有趣，而且揭開謎底時讓人恍然大悟。",
+        "simp": "这个灯谜不但很有趣，而且揭开谜底时让人恍然大悟。",
+        "pinyin": "Zhège dēngmí búdàn hěn yǒuqù, érqiě jiēkāi mídǐ shí ràng rén huǎngrán dàwù.",
+        "meaning": "Câu đố đèn lồng này không những thú vị mà khi mở đáp án còn khiến ai nấy vỡ òa."
+      }
+    },
+    {
+      "id": "w3_dh_11",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "元宵",
+      "simp": "元宵",
+      "pinyin": "yuánxiāo",
+      "zhuyin": "ㄩㄢˊ ㄒㄧㄠ",
+      "meaning": "Tết Nguyên Tiêu / bánh trôi",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "除了賞花燈以外，我們元宵夜還吃了一碗熱騰騰的甜湯圓。",
+        "simp": "除了赏花灯以外，我们元宵夜还吃了一碗热腾腾的甜汤圆。",
+        "pinyin": "Chúle shǎng huādēng yǐwài, wǒmen Yuánxiāo yè hái chīle yì wǎn rèténgténg de tián tāngyuán.",
+        "meaning": "Ngoài ngắm hoa đăng ra, đêm Nguyên Tiêu chúng tôi còn ăn một bát bánh trôi ngọt nóng hổi."
+      }
+    },
+    {
+      "id": "w3_dh_12",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "歡樂",
+      "simp": "欢乐",
+      "pinyin": "huānlè",
+      "zhuyin": "ㄏㄨㄢ ㄌㄜˋ",
+      "meaning": "Vui vẻ, hân hoan",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "燈會廣場上洋溢著歡樂的氣氛，連靈獸也開心地跳起來。",
+        "simp": "灯会广场上洋溢着欢乐的气氛，连灵兽也开心地跳起来。",
+        "pinyin": "Dēnghuì guǎngchǎng shàng yángyì zhe huānlè de qìfēn, lián língshòu yě kāixīn de tiào qǐlái.",
+        "meaning": "Quảng trường hội đèn tràn ngập bầu không khí hân hoan, đến linh thú cũng vui mừng nhảy lên."
+      }
+    },
+    {
+      "id": "w3_dh_13",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "喜慶",
+      "simp": "喜庆",
+      "pinyin": "xǐqìng",
+      "zhuyin": "ㄒㄧˇ ㄑㄧㄥˋ",
+      "meaning": "Vui mừng, rộn ràng lễ hội",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "紅通通的宮燈讓整條古街看起來格外喜慶熱鬧。",
+        "simp": "红通通的宫灯让整条古街看起来格外喜庆热闹。",
+        "pinyin": "Hóngtōngtōng de gōngdēng ràng zhěng tiáo gǔjiē kàn qǐlái géwài xǐqìng rènào.",
+        "meaning": "Những chiếc đèn cung đình đỏ rực khiến cả con phố cổ trông vô cùng rộn ràng lễ hội."
+      }
+    },
+    {
+      "id": "w3_dh_14",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "吉祥",
+      "simp": "吉祥",
+      "pinyin": "jíxiáng",
+      "zhuyin": "ㄐㄧˊ ㄒㄧㄤˊ",
+      "meaning": "Cát tường, may mắn tốt lành",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這盞蓮花燈不但顏色華麗，而且象徵平安與吉祥。",
+        "simp": "这盏莲花灯不但颜色华丽，而且象征平安与吉祥。",
+        "pinyin": "Zhè zhǎn liánhuādēng búdàn yánsè huálì, érqiě xiàngzhēng píng'ān yǔ jíxiáng.",
+        "meaning": "Chiếc đèn hoa sen này không những màu sắc lộng lẫy mà còn tượng trưng cho bình an và cát tường."
+      }
+    },
+    {
+      "id": "w3_dh_15",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "許願",
+      "simp": "许愿",
+      "pinyin": "xǔyuàn",
+      "zhuyin": "ㄒㄩˇ ㄩㄢˋ",
+      "meaning": "Ước nguyện, cầu ước",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們站在拱橋邊點亮水燈，誠心地向明月許願。",
+        "simp": "我们站在拱桥边点亮水灯，诚心地向明月许愿。",
+        "pinyin": "Wǒmen zhàn zài gǒngqiáo biān diǎnliàng shuǐdēng, chéngxīn de xiàng míngyuè xǔyuàn.",
+        "meaning": "Chúng tôi đứng bên cầu vòm thắp đèn hoa đăng thả nước, thành tâm ước nguyện dưới trăng sáng."
+      }
+    },
+    {
+      "id": "w3_dh_16",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "心願",
+      "simp": "心愿",
+      "pinyin": "xīnyuàn",
+      "zhuyin": "ㄒㄧㄣ ㄩㄢˋ",
+      "meaning": "Tâm nguyện, ước mong",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "除了完成畫卷以外，我最大的心願就是和朋友平安團圓。",
+        "simp": "除了完成画卷以外，我最大的心愿就是和朋友平安团圆。",
+        "pinyin": "Chúle wánchéng huàjuàn yǐwài, wǒ zuìdà de xīnyuàn jiùshì hé péngyou píng'ān tuányuán.",
+        "meaning": "Ngoài hoàn thành họa quyển ra, tâm nguyện lớn nhất của tôi là được bình an đoàn viên cùng bạn bè."
+      }
+    },
+    {
+      "id": "w3_dh_17",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "燦爛",
+      "simp": "灿烂",
+      "pinyin": "cànlàn",
+      "zhuyin": "ㄘㄢˋ ㄌㄢˋ",
+      "meaning": "Rực rỡ, chói lọi",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "千百盞花燈同時點亮，古城夜空顯得無比燦爛。",
+        "simp": "千百盏花灯同时点亮，古城夜空显得无比灿烂。",
+        "pinyin": "Qiānbǎi zhǎn huādēng tóngshí diǎnliàng, gǔchéng yèkōng xiǎnde wúbǐ cànlàn.",
+        "meaning": "Hàng trăm ngàn hoa đăng cùng lúc thắp sáng, bầu trời đêm cổ thành trở nên rực rỡ vô cùng."
+      }
+    },
+    {
+      "id": "w3_dh_18",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "照亮",
+      "simp": "照亮",
+      "pinyin": "zhàoliàng",
+      "zhuyin": "ㄓㄠˋ ㄌㄧㄤˋ",
+      "meaning": "Chiếu sáng, soi rạng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "溫暖的燈火不但照亮了石板路，而且也溫暖了旅人的心。",
+        "simp": "温暖的灯火不但照亮了石板路，而且也温暖了旅人的心。",
+        "pinyin": "Wēnnuǎn de dēnghuǒ búdàn zhàoliàng le shíbǎnlù, érqiě yě wēnnuǎn le lǚrén de xīn.",
+        "meaning": "Ánh đèn ấm áp không những soi sáng con đường lát đá mà còn sưởi ấm trái tim lữ khách."
+      }
+    },
+    {
+      "id": "w3_dh_19",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "明亮",
+      "simp": "明亮",
+      "pinyin": "míngliàng",
+      "zhuyin": "ㄇㄧㄥˊ ㄌㄧㄤˋ",
+      "meaning": "Sáng sủa, sáng rõ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "恢復色彩之後，整座古城的燈籠都變得清晰又明亮。",
+        "simp": "恢复色彩之后，整座古城的灯笼都变得清晰又明亮。",
+        "pinyin": "Huīfù sècǎi zhīhòu, zhěng zuò gǔchéng de dēnglong dōu biànde qīngxī yòu míngliàng.",
+        "meaning": "Sau khi khôi phục sắc màu, đèn lồng khắp cả cổ thành đều trở nên rõ nét và sáng bừng."
+      }
+    },
+    {
+      "id": "w3_dh_20",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "五彩",
+      "simp": "五彩",
+      "pinyin": "wǔcǎi",
+      "zhuyin": "ㄨˇ ㄘㄞˇ",
+      "meaning": "Ngũ sắc, nhiều màu rực rỡ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "礦石顏料讓這排五彩花燈重新綻放出動人的光芒。",
+        "simp": "矿石颜料让这排五彩花灯重新绽放出动人的光芒。",
+        "pinyin": "Kuàngshí yánliào ràng zhè pái wǔcǎi huādēng chóngxīn zhànfàng chū dòngrén de guāngmáng.",
+        "meaning": "Khoáng sắc đã giúp hàng hoa đăng ngũ sắc này tỏa sáng trở lại rạng rỡ lòng người."
+      }
+    },
+    {
+      "id": "w3_dh_21",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "繽紛",
+      "simp": "缤纷",
+      "pinyin": "bīnfēn",
+      "zhuyin": "ㄅㄧㄣ ㄈㄣ",
+      "meaning": "Rực rỡ muôn màu, phong phú",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "燈會的裝飾色彩繽紛，讓人看一眼就捨不得離開。",
+        "simp": "灯会的装饰色彩缤纷，让人看一眼就舍不得离开。",
+        "pinyin": "Dēnghuì de zhuāngshì sècǎi bīnfēn, ràng rén kàn yì yǎn jiù shěbude líkāi.",
+        "meaning": "Trang trí lễ hội đèn lồng rực rỡ muôn màu, khiến ai nhìn một lần cũng chẳng nỡ rời đi."
+      }
+    },
+    {
+      "id": "w3_dh_22",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "華麗",
+      "simp": "华丽",
+      "pinyin": "huálì",
+      "zhuyin": "ㄏㄨㄚˊ ㄌㄧˋ",
+      "meaning": "Hoa lệ, lộng lẫy",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "城樓上掛著一盞華麗的大宮燈，成為全場最亮的焦點。",
+        "simp": "城楼上挂着一盏华丽的大宫灯，成为全场最亮的焦点。",
+        "pinyin": "Chénglóu shàng guàzhe yì zhǎn huálì de dà gōngdēng, chéngwéi quánchǎng zuì liàng de jiāodiǎn.",
+        "meaning": "Trên lầu thành treo một chiếc đèn cung đình lớn lộng lẫy, trở thành tâm điểm sáng nhất hội."
+      }
+    },
+    {
+      "id": "w3_dh_23",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "壯觀",
+      "simp": "壮观",
+      "pinyin": "zhuàngguān",
+      "zhuyin": "ㄓㄨㄤˋ ㄍㄨㄢ",
+      "meaning": "Hùng vĩ, ngoạn mục",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "從城牆上往下看，整片古城燈海的景色十分壯觀。",
+        "simp": "从城墙上往下看，整片古城灯海的景色十分壮观。",
+        "pinyin": "Cóng chéngqiáng shàng wǎng xià kàn, zhěng piàn gǔchéng dēnghǎi de jǐngsè shífēn zhuàngguān.",
+        "meaning": "Từ trên tường thành nhìn xuống, cảnh biển đèn cả cổ thành thật vô cùng ngoạn mục."
+      }
+    },
+    {
+      "id": "w3_dh_24",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "精美",
+      "simp": "精美",
+      "pinyin": "jīngměi",
+      "zhuyin": "ㄐㄧㄥ ㄇㄟˇ",
+      "meaning": "Tinh xảo, đẹp mắt",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "陸師傅做的竹編花燈不但結實耐用，而且手工非常精美。",
+        "simp": "陆师傅做的竹编花灯不但结实耐用，而且手工非常精美。",
+        "pinyin": "Lù shīfu zuò de zhúbiān huādēng búdàn jiēshi nàiyòng, érqiě shǒugōng fēicháng jīngměi.",
+        "meaning": "Hoa đăng đan tre thầy Lục làm không những chắc bền mà thủ công còn vô cùng tinh xảo."
+      }
+    },
+    {
+      "id": "w3_dh_25",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "廣場",
+      "simp": "广场",
+      "pinyin": "guǎngchǎng",
+      "zhuyin": "ㄍㄨㄤˇ ㄔㄤˇ",
+      "meaning": "Quảng trường",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "傍晚時分，古城中心的石板廣場上聚集了前來賞燈的人潮。",
+        "simp": "傍晚时分，古城中心的石板广场上聚集了前来赏灯的人潮。",
+        "pinyin": "Bàngwǎn shífēn, gǔchéng zhōngxīn de shíbǎn guǎngchǎng shàng jùjí le qiánlái shǎngdēng de réncháo.",
+        "meaning": "Lúc chạng vạng, quảng trường lát đá giữa cổ thành quy tụ dòng người đến ngắm đèn."
+      }
+    },
+    {
+      "id": "w3_dh_26",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "城牆",
+      "simp": "城墙",
+      "pinyin": "chéngqiáng",
+      "zhuyin": "ㄔㄥˊ ㄑㄧㄤˊ",
+      "meaning": "Tường thành",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "除了古街和橋頭以外，古老的城牆上也點滿了紅燈籠。",
+        "simp": "除了古街和桥头以外，古老的城墙上也点满了红灯笼。",
+        "pinyin": "Chúle gǔjiē hé qiáotóu yǐwài, gǔlǎo de chéngqiáng shàng yě diǎnmǎn le hóng dēnglong.",
+        "meaning": "Ngoài phố cổ và đầu cầu ra, trên tường thành cổ cũng thắp kín đèn lồng đỏ."
+      }
+    },
+    {
+      "id": "w3_dh_27",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "拱橋",
+      "simp": "拱桥",
+      "pinyin": "gǒngqiáo",
+      "zhuyin": "ㄍㄨㄥˇ ㄑㄧㄠˊ",
+      "meaning": "Cầu vòm, cầu đá cong",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "那座彎彎的石頭拱橋倒映在河水中，美得像一幅畫。",
+        "simp": "那座弯弯的石头拱桥倒映在河水中，美得像一幅画。",
+        "pinyin": "Nà zuò wānwān de shítou gǒngqiáo dàoyìng zài héshuǐ zhōng, měi de xiàng yì fú huà.",
+        "meaning": "Cây cầu đá vòm cong ấy in bóng xuống dòng sông, đẹp tựa một bức tranh."
+      }
+    },
+    {
+      "id": "w3_dh_28",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "倒影",
+      "simp": "倒影",
+      "pinyin": "dàoyǐng",
+      "zhuyin": "ㄉㄠˋ ㄧㄥˇ",
+      "meaning": "Bóng phản chiếu dưới nước",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "河面上漂浮著五彩燈籠的倒影，隨著微風輕輕搖曳。",
+        "simp": "河面上漂浮着五彩灯笼的倒影，随着微风轻轻摇曳。",
+        "pinyin": "Hémiàn shàng piāofú zhe wǔcǎi dēnglong de dàoyǐng, suízhe wēifēng qīngqīng yáoyè.",
+        "meaning": "Trên mặt sông lấp lánh bóng phản chiếu của đèn lồng ngũ sắc, khẽ đung đưa theo làn gió nhẹ."
+      }
+    },
+    {
+      "id": "w3_dh_29",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "笛聲",
+      "simp": "笛声",
+      "pinyin": "díshēng",
+      "zhuyin": "ㄉㄧˊ ㄕㄥ",
+      "meaning": "Tiếng sáo trúc",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "夜風送來林雲溪清脆的笛聲，讓整座燈會更有詩意。",
+        "simp": "夜风送来林云溪清脆的笛声，让整座灯会更有诗意。",
+        "pinyin": "Yèfēng sònglái Lín Yúnxī qīngcuì de díshēng, ràng zhěng zuò dēnghuì gèng yǒu shīyì.",
+        "meaning": "Gió đêm đưa tới tiếng sáo trúc trong trẻo của Lâm Vân Khê, khiến hội đèn thêm phần thi vị."
+      }
+    },
+    {
+      "id": "w3_dh_30",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "悠揚",
+      "simp": "悠扬",
+      "pinyin": "yōuyáng",
+      "zhuyin": "ㄧㄡ ㄧㄤˊ",
+      "meaning": "Du dương, trầm bổng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這首古曲的旋律不但非常悠揚，而且能讓人心情平靜。",
+        "simp": "这首古曲的旋律不但非常悠扬，而且能让人心情平静。",
+        "pinyin": "Zhè shǒu gǔqǔ de xuánlǜ búdàn fēicháng yōuyáng, érqiě néng ràng rén xīnqíng píngjìng.",
+        "meaning": "Giai điệu bản cổ cầm khúc này không những vô cùng du dương mà còn giúp lòng người lắng dịu."
+      }
+    },
+    {
+      "id": "w3_dh_31",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "演奏",
+      "simp": "演奏",
+      "pinyin": "yǎnzòu",
+      "zhuyin": "ㄧㄢˇ ㄗㄡˋ",
+      "meaning": "Biểu diễn nhạc cụ, hòa tấu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "除了在橋邊演奏竹笛以外，林雲溪還會教小朋友認識音符。",
+        "simp": "除了在桥边演奏竹笛以外，林云溪还会教小朋友认识音符。",
+        "pinyin": "Chúle zài qiáobiān yǎnzòu zhúdí yǐwài, Lín Yúnxī hái huì jiāo xiǎopéngyou rènshi yīnfú.",
+        "meaning": "Ngoài biểu diễn sáo trúc bên cầu ra, Lâm Vân Khê còn dạy trẻ nhỏ nhận biết nốt nhạc."
+      }
+    },
+    {
+      "id": "w3_dh_32",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "讚嘆",
+      "simp": "赞叹",
+      "pinyin": "zàntàn",
+      "zhuyin": "ㄗㄢˋ ㄊㄢˋ",
+      "meaning": "Trầm trồ, khen ngợi",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "看到花燈瞬間恢復絢麗色彩，圍觀的遊客都忍不住讚嘆。",
+        "simp": "看到花灯瞬间恢复绚丽色彩，围观的游客都忍不住赞叹。",
+        "pinyin": "Kàndào huādēng shùnjiān huīfù xuànlì sècǎi, wéiguān de yóukè dōu rěnbuzhù zàntàn.",
+        "meaning": "Thấy hoa đăng trong chớp mắt lấy lại sắc màu rực rỡ, du khách đứng xem đều không nhịn được trầm trồ."
+      }
+    },
+    {
+      "id": "w3_dh_33",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "驚喜",
+      "simp": "惊喜",
+      "pinyin": "jīngxǐ",
+      "zhuyin": "ㄐㄧㄥ ㄒㄧˇ",
+      "meaning": "Bất ngờ thú vị, ngạc nhiên vui sướng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "猜對最後一道燈謎後，宋青蘭送了我們一份意外的驚喜。",
+        "simp": "猜对最后一道灯谜后，宋青兰送了我们一份意外的惊喜。",
+        "pinyin": "Cāiduì zuìhòu yí dào dēngmí hòu, Sòng Qīnglán sòngle wǒmen yí fèn yìwài de jīngxǐ.",
+        "meaning": "Sau khi đoán trúng câu đố đèn lồng cuối cùng, Tống Thanh Lan tặng chúng tôi một bất ngờ thú vị."
+      }
+    },
+    {
+      "id": "w3_dh_34",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "團圓",
+      "simp": "团圆",
+      "pinyin": "tuányuán",
+      "zhuyin": "ㄊㄨㄢˊ ㄩㄢˊ",
+      "meaning": "Đoàn viên, sum họp",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "元宵燈會象徵著家人團圓，每盞燈火都寄託著祝福。",
+        "simp": "元宵灯会象征着家人团圆，每盏灯火都寄托着祝福。",
+        "pinyin": "Yuánxiāo dēnghuì xiàngzhēng zhe jiārén tuányuán, měi zhǎn dēnghuǒ dōu jìtuō zhe zhùfú.",
+        "meaning": "Hội đèn Nguyên Tiêu tượng trưng cho gia đình đoàn viên, mỗi ngọn đèn đều gửi gắm lời chúc."
+      }
+    },
+    {
+      "id": "w3_dh_35",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "相聚",
+      "simp": "相聚",
+      "pinyin": "xiāngjù",
+      "zhuyin": "ㄒㄧㄤ ㄐㄩˋ",
+      "meaning": "Gặp gỡ, tụ họp",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "難得在古城燈會與老朋友相聚，我們聊得非常開心。",
+        "simp": "难得在古城灯会与老朋友相聚，我们聊得非常开心。",
+        "pinyin": "Nándé zài gǔchéng dēnghuì yǔ lǎo péngyou xiāngjù, wǒmen liáo de fēicháng kāixīn.",
+        "meaning": "Hiếm dịp hội ngộ bạn cũ tại lễ hội đèn cổ thành, chúng tôi trò chuyện vô cùng vui vẻ."
+      }
+    },
+    {
+      "id": "w3_dh_36",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "笑容",
+      "simp": "笑容",
+      "pinyin": "xiàoróng",
+      "zhuyin": "ㄒㄧㄠˋ ㄖㄨㄥˊ",
+      "meaning": "Nụ cười",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "暖黃的燈光照在每個人的臉上，映出最真誠的笑容。",
+        "simp": "暖黄的灯光照在每个人的脸上，映出最真诚的笑容。",
+        "pinyin": "Nuǎnhuáng de dēngguāng zhào zài měi ge rén de liǎn shàng, yìngchū zuì zhēnchéng de xiàoróng.",
+        "meaning": "Ánh đèn vàng ấm chiếu lên gương mặt mỗi người, phản chiếu nụ cười chân thành nhất."
+      }
+    },
+    {
+      "id": "w3_dh_37",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "夜市",
+      "simp": "夜市",
+      "pinyin": "yèshì",
+      "zhuyin": "ㄧㄝˋ ㄕˋ",
+      "meaning": "Chợ đêm",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這條古城夜市不但有精美的工藝品，而且有各種熱騰騰的小吃。",
+        "simp": "这条古城夜市不但有精美的工艺品，而且有各种热腾腾的小吃。",
+        "pinyin": "Zhè tiáo gǔchéng yèshì búdàn yǒu jīngměi de gōngyìpǐn, érqiě yǒu gèzhǒng rèténgténg de xiǎochī.",
+        "meaning": "Khu chợ đêm cổ thành này không những có đồ thủ công tinh xảo mà còn có đủ món ăn vặt nóng hổi."
+      }
+    },
+    {
+      "id": "w3_dh_38",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "小吃",
+      "simp": "小吃",
+      "pinyin": "xiǎochī",
+      "zhuyin": "ㄒㄧㄠˇ ㄔ",
+      "meaning": "Đồ ăn vặt, món ăn nhẹ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "除了賞燈猜謎以外，品嚐在地小吃也是逛夜市的一大樂趣。",
+        "simp": "除了赏灯猜谜以外，品尝在地小吃也是逛夜市的一大乐趣。",
+        "pinyin": "Chúle shǎngdēng cāimí yǐwài, pǐncháng zàidì xiǎochī yě shì guàng yèshì de yí dà lèqù.",
+        "meaning": "Ngoài ngắm đèn đoán đố ra, thưởng thức đồ ăn vặt địa phương cũng là niềm vui lớn khi dạo chợ đêm."
+      }
+    },
+    {
+      "id": "w3_dh_39",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "氣氛",
+      "simp": "气氛",
+      "pinyin": "qìfēn",
+      "zhuyin": "ㄑㄧˋ ㄈㄣ",
+      "meaning": "Không khí, bầu không khí",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "在燈火與笛聲的交織下，今晚古城的節慶氣氛格外迷人。",
+        "simp": "在灯火与笛声的交织下，今晚古城的节庆气氛格外迷人。",
+        "pinyin": "Zài dēnghuǒ yǔ díshēng de jiāozhī xià, jīnwǎn gǔchéng de jiéqìng qìfēn géwài mírén.",
+        "meaning": "Trong sự hòa quyện của ánh đèn và tiếng sáo, bầu không khí lễ hội cổ thành tối nay đặc biệt cuốn hút."
+      }
+    },
+    {
+      "id": "w3_dh_40",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "分享",
+      "simp": "分享",
+      "pinyin": "fēnxiǎng",
+      "zhuyin": "ㄈㄣ ㄒㄧㄤˇ",
+      "meaning": "Chia sẻ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們把一路上的旅行故事分享給古城居民，大家聽得津津有味。",
+        "simp": "我们把一路上的旅行故事分享给古城居民，大家听得津津有味。",
+        "pinyin": "Wǒmen bǎ yílù shàng de lǚxíng gùshi fēnxiǎng gěi gǔchéng jūmín, dàjiā tīng de jīnjīn yǒuwèi.",
+        "meaning": "Chúng tôi chia sẻ câu chuyện hành trình dọc đường cho cư dân cổ thành, ai nấy đều nghe say sưa."
+      }
+    }
+  ]
+}

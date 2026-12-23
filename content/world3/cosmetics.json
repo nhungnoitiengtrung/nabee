@@ -1,0 +1,156 @@
+{
+  "cosmetics": [
+    {
+      "id": "w3_title_hoaquyen_khach",
+      "name": "Du Khách Họa Quyển",
+      "slot": "title",
+      "description": "Danh hiệu kỷ niệm bước vào Sơn Hà Họa Quyển (HSK 3 / TOCFL B1).",
+      "badge": "📜 Du Khách Họa Quyển"
+    },
+    {
+      "id": "w3_aura_thuymac",
+      "name": "Hào Quang Thủy Mặc Sơn Hà",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Làn mây ngọc bích và ánh mực vàng của cuộn tranh sơn thủy bao quanh Linh Thú.",
+      "badge": "🎨 Thủy Mặc Sơn Hà"
+    },
+    {
+      "id": "w3_title_giangnam_khach",
+      "name": "Lữ Khách Giang Nam",
+      "slot": "title",
+      "description": "Danh hiệu dành cho người du hành trên dòng kênh thủy mặc Giang Nam Thủy Hương.",
+      "badge": "🚣 Lữ Khách Giang Nam"
+    },
+    {
+      "id": "w3_aura_thuyhuong",
+      "name": "Hào Quang Thủy Hương",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Sóng nước ngọc bích và ánh đèn lồng Giang Nam tỏa sáng quanh Linh Thú.",
+      "badge": "🏮 Hào Quang Thủy Hương"
+    },
+    {
+      "id": "w3_title_dichtram_su",
+      "name": "Sứ Giả Cổ Đạo",
+      "slot": "title",
+      "description": "Danh hiệu trao cho lữ khách giải mã Lá Thư Không Người Gửi tại Dịch Trạm.",
+      "badge": "📮 Sứ Giả Cổ Đạo"
+    },
+    {
+      "id": "w3_aura_buudien",
+      "name": "Hào Quang Lá Phong Cổ Đạo",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Ánh dấu son và sắc lá phong thu Dịch Trạm tỏa sáng quanh Linh Thú.",
+      "badge": "🍁 Lá Phong Cổ Đạo"
+    },
+    {
+      "id": "w3_title_bianh_su",
+      "name": "Nghệ Nhân Bì Ảnh",
+      "slot": "title",
+      "description": "Danh hiệu trao cho lữ khách thắp sáng màn vải và viết tiếp đoạn kết tại Bì Ảnh Hí Đài.",
+      "badge": "🎭 Nghệ Nhân Bì Ảnh"
+    },
+    {
+      "id": "w3_aura_bianh",
+      "name": "Hào Quang Ánh Đèn Bì Ảnh",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Ánh đèn dầu ấm áp và hương hoa quế đêm thu Bì Ảnh Hí Đài tỏa sáng quanh Linh Thú.",
+      "badge": "🏮 Ánh Đèn Bì Ảnh"
+    },
+    {
+      "id": "w3_title_trason_su",
+      "name": "Trà Nghệ Sư Sơn Đạo",
+      "slot": "title",
+      "description": "Danh hiệu trao cho lữ khách nắm trọn quy trình sao trà cổ trên Trà Sơn Thê Điền.",
+      "badge": "🍃 Trà Nghệ Sư"
+    },
+    {
+      "id": "w3_aura_trason",
+      "name": "Hào Quang Sương Mai Trà Sơn",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Làn sương mai và hương trà xanh ngát đồi bậc thang tỏa sáng quanh Linh Thú.",
+      "badge": "🌿 Sương Mai Trà Sơn"
+    },
+    {
+      "id": "w3_title_tilo_su",
+      "name": "Thương Khách Ti Lộ",
+      "slot": "title",
+      "description": "Danh hiệu trao cho lữ khách tinh thông giao thương và nghệ thuật so sánh trên Con Đường Tơ Lụa.",
+      "badge": "🧵 Thương Khách Ti Lộ"
+    },
+    {
+      "id": "w3_aura_tilo",
+      "name": "Hào Quang Gấm Vóc Ti Lộ",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Ánh chỉ vàng gấm vóc và men xanh Thanh Hoa tỏa sáng quanh Linh Thú.",
+      "badge": "🏺 Gấm Vóc Ti Lộ"
+    },
+    {
+      "id": "w3_title_thuvien_su",
+      "name": "Học Sĩ Dạ Độc",
+      "slot": "title",
+      "description": "Danh hiệu trao cho lữ khách giải mã bản thảo cổ dưới ánh trăng Thư Viện Dạ Độc.",
+      "badge": "📚 Học Sĩ Dạ Độc"
+    },
+    {
+      "id": "w3_aura_thuvien",
+      "name": "Hào Quang Nguyệt Ảnh Thư Viện",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Ánh trăng bạc và ánh đèn đọc sách đêm khuya Thư Viện tỏa sáng quanh Linh Thú.",
+      "badge": "🌙 Nguyệt Ảnh Thư Viện"
+    },
+    {
+      "id": "w3_title_tieucuc_su",
+      "name": "Hộ Tiêu Sơn Đạo",
+      "slot": "title",
+      "description": "Danh hiệu trao cho lữ khách bản lĩnh hộ tống rương khoáng sắc vượt qua Tiêu Cục Sơn Đạo.",
+      "badge": "🚩 Hộ Tiêu Sơn Đạo"
+    },
+    {
+      "id": "w3_aura_tieucuc",
+      "name": "Hào Quang Cờ Tiêu Chiến Thắng",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Ánh cờ đỏ kim văn của Boss 2 Tiêu Cục Sơn Đạo tỏa sáng kiêu hãnh quanh Linh Thú.",
+      "badge": "⚔️ Cờ Tiêu Sơn Đạo"
+    },
+    {
+      "id": "w3_title_danghoi_su",
+      "name": "Danh hiệu Hoa Đăng Cổ Thành",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Dành cho lữ khách thắp sáng hoa đăng đêm hội và nắm vững cấu trúc 除了…以外 · 不但…而且.",
+      "badge": "🏮 Hoa Đăng Cổ Thành"
+    },
+    {
+      "id": "w3_aura_danghoi",
+      "name": "Hào Quang Ánh Hoa Đăng",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Ánh sáng ấm áp muôn màu từ biển đèn lồng Đăng Hội Cổ Thành tỏa rạng quanh Linh Thú.",
+      "badge": "✨ Ánh Hoa Đăng"
+    },
+    {
+      "id": "w3_title_hoathanh_sonha",
+      "name": "Danh hiệu Họa Thánh Sơn Hà",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Vinh dự tối cao dành cho lữ khách vượt qua Boss 3 Đại Khảo Quyển Vĩ và hoàn thành 100% Thế Giới III — Sơn Hà Họa Quyển (HSK 3 / TOCFL B1).",
+      "badge": "👑 Họa Thánh Sơn Hà"
+    },
+    {
+      "id": "w3_aura_quyenvi",
+      "name": "Hào Quang Kim Quang Quyển Vĩ",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Ánh bình minh biển mây và ấn triện vàng của Quyển Vĩ Các tỏa sáng rực rỡ quanh Linh Thú.",
+      "badge": "🌅 Kim Quang Quyển Vĩ"
+    }
+  ]
+}

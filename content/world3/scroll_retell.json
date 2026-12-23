@@ -1,0 +1,1012 @@
+{
+  "scrolls": {
+    "w3_quyenthu": {
+      "chapterTitle": "Nhật Ký Hành Trình #1 — Ngày Đầu Tại Quyển Thủ Đình",
+      "intro": "Phai Mực (褪墨) đã làm xáo trộn thứ tự và xóa mất vài từ trong trang nhật ký đầu tiên! Hãy sắp xếp đúng diễn biến theo thời gian rồi điền từ bị phai để khôi phục 100% sắc màu cho Quyển Thủ Đình.",
+      "npcPortrait": "content/world3/assets/npcs/w3_tuhakhach.webp",
+      "orderPuzzle": {
+        "prompt": "Bước 1 · Sắp xếp 4 câu sau theo đúng trình tự thời gian (chạm lần lượt từ 1 → 4):",
+        "sentences": [
+          {
+            "id": "s1",
+            "order": 1,
+            "zh": "從前，這幅山河畫卷色彩非常鮮豔。",
+            "py": "Cóngqián, zhè fú Shānhé Huàjuàn sècǎi fēicháng xiānyàn.",
+            "vi": "Ngày xưa, bức Sơn Hà Họa Quyển này màu sắc vô cùng rực rỡ."
+          },
+          {
+            "id": "s2",
+            "order": 2,
+            "zh": "後來，褪墨出現，把人們昨天的記憶擦掉了。",
+            "py": "Hòulái, Tuìmò chūxiàn, bǎ rénmen zuótiān de jìyì cādiào le.",
+            "vi": "Sau đó, Phai Mực xuất hiện và xóa mất ký ức ngày hôm qua của mọi người."
+          },
+          {
+            "id": "s3",
+            "order": 3,
+            "zh": "當時我們剛到卷首亭，遇到了熱心的徐霞客。",
+            "py": "Dāngshí wǒmen gāng dào Juànshǒutíng, yùdào le rèxīn de Xú Xiákè.",
+            "vi": "Lúc ấy chúng tôi vừa tới Quyển Thủ Đình thì gặp Từ Hà Khách nhiệt tình."
+          },
+          {
+            "id": "s4",
+            "order": 4,
+            "zh": "自從開始記錄故事，畫卷的色彩漸漸恢復了！",
+            "py": "Zìcóng kāishǐ jìlù gùshi, huàjuàn de sècǎi jiànjiàn huīfù le!",
+            "vi": "Kể từ khi bắt đầu ghi lại câu chuyện, sắc màu cuộn tranh dần dần khôi phục!"
+          }
+        ]
+      },
+      "fillCloze": [
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 1/2):",
+          "sentenceZh": "以前畫師每天都畫畫，____ 因為褪墨忘記了自己的名字。",
+          "sentencePy": "Yǐqián huàshī měitiān dōu huàhuà, ____ yīnwèi Tuìmò wàngjì le zìjǐ de míngzi.",
+          "sentenceVi": "Trước đây Họa Sư ngày nào cũng vẽ tranh, ____ vì Phai Mực mà quên mất tên của chính mình.",
+          "options": [
+            {
+              "zh": "後來",
+              "py": "hòulái",
+              "vi": "sau đó / về sau",
+              "correct": true,
+              "fb": "✨ Chính xác! Cặp 以前…後來… (trước đây… sau này…) là cấu trúc vàng để kể chuyện quá khứ HSK 3!"
+            },
+            {
+              "zh": "順序",
+              "py": "shùnxù",
+              "vi": "thứ tự",
+              "correct": false,
+              "fb": "💡 Chưa đúng — chỗ trống cần từ chỉ mốc thời gian tiếp nối sau 以前 (trước đây) nhé!"
+            },
+            {
+              "zh": "陌生",
+              "py": "mòshēng",
+              "vi": "xa lạ",
+              "correct": false,
+              "fb": "💡 陌生 là tính từ 'xa lạ', không nối hai mốc thời gian được đâu nha!"
+            }
+          ]
+        },
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 2/2):",
+          "sentenceZh": "請按照時間的 ____，把昨天發生的經過講給我聽。",
+          "sentencePy": "Qǐng ànzhào shíjiān de ____, bǎ zuótiān fāshēng de jīngguò jiǎng gěi wǒ tīng.",
+          "sentenceVi": "Xin hãy theo đúng ____ thời gian, kể lại diễn biến chuyện xảy ra hôm qua cho tôi nghe.",
+          "options": [
+            {
+              "zh": "記憶",
+              "py": "jìyì",
+              "vi": "ký ức",
+              "correct": false,
+              "fb": "💡 Theo 'ký ức thời gian' chưa tự nhiên — xem từ nào đi với 按照… (theo đúng…) nhé!"
+            },
+            {
+              "zh": "順序",
+              "py": "shùnxù",
+              "vi": "trình tự, thứ tự",
+              "correct": true,
+              "fb": "🎨 Chuẩn 100%! 按照時間的順序 (theo đúng trình tự thời gian) — Trang Nhật Ký #1 đã hoàn thiện!"
+            },
+            {
+              "zh": "童年",
+              "py": "tóngnián",
+              "vi": "tuổi thơ",
+              "correct": false,
+              "fb": "💡 童年 là 'tuổi thơ', chưa khớp nghĩa 'theo đúng thứ tự thời gian' đâu nhé!"
+            }
+          ]
+        }
+      ],
+      "diaryEntryZh": "從前，這幅山河畫卷色彩非常鮮豔。後來，褪墨出現，把人們昨天的記憶擦掉了。當時我們剛到卷首亭，遇到了熱心的徐霞客與無名畫師。自從我們按照時間的順序記錄故事，畫卷的色彩就漸漸恢復了！",
+      "diaryEntryVi": "Ngày xưa, bức Sơn Hà Họa Quyển này màu sắc vô cùng rực rỡ. Sau đó, Phai Mực xuất hiện và xóa mất ký ức ngày hôm qua. Lúc ấy chúng tôi vừa tới Quyển Thủ Đình thì gặp Từ Hà Khách nhiệt tình và Họa Sư Vô Danh. Kể từ khi chúng tôi ghi lại câu chuyện theo đúng trình tự thời gian, sắc màu cuộn tranh đã dần dần khôi phục!"
+    },
+    "w3_giangnam": {
+      "chapterTitle": "Nhật Ký Hành Trình #2 — Thị Trấn Quên Hôm Qua tại Giang Nam",
+      "intro": "Phai Mực khiến Thuyền Nương A Liên quên mất hành trình chèo thuyền hôm qua! Hãy sắp xếp đúng 4 câu kể diễn biến bằng phương vị từ & câu chữ 把 rồi điền từ bị phai để tô trọn màu cho Giang Nam Thủy Hương.",
+      "npcPortrait": "content/world3/assets/npcs/w3_thuyennuong.webp",
+      "orderPuzzle": {
+        "prompt": "Bước 1 · Sắp xếp 4 câu kể chuyến đò hôm qua theo đúng trình tự (1 → 4):",
+        "sentences": [
+          {
+            "id": "g1",
+            "order": 1,
+            "zh": "昨天傍晚，我們順利到達了安靜的江南水鄉。",
+            "py": "Zuótiān bàngwǎn, wǒmen shùnlì dàodá le ānjìng de Jiāngnán shuǐxiāng.",
+            "vi": "Chiều tà hôm qua, chúng tôi thuận lợi cập bến Giang Nam Thủy Hương yên tĩnh."
+          },
+          {
+            "id": "g2",
+            "order": 2,
+            "zh": "船娘阿蓮划著小船，沿著岸邊穿過了古老的石橋。",
+            "py": "Chuánniáng Ālián huá zhe xiǎochuán, yánzhe ànbiān chuānguò le gǔlǎo de shíqiáo.",
+            "vi": "Thuyền Nương A Liên chèo thuyền nhỏ, đi dọc bờ sông xuyên qua cây cầu đá cổ."
+          },
+          {
+            "id": "g3",
+            "order": 3,
+            "zh": "到了茶館對面的碼頭，她把小船穩穩地停在垂柳下。",
+            "py": "Dào le cháguǎn duìmiàn de mǎtóu, tā bǎ xiǎochuán wěnwěn de tíng zài chuíliǔ xià.",
+            "vi": "Tới bến thuyền đối diện quán trà, cô ấy neo thuyền thật vững dưới rặng liễu rủ."
+          },
+          {
+            "id": "g4",
+            "order": 4,
+            "zh": "最後，我們把行李搬進客棧樓上，並把故事留在了日記裡！",
+            "py": "Zuìhòu, wǒmen bǎ xínglǐ bān jìn kèzhàn lóushàng, bìng bǎ gùshi liú zài le rìjì lǐ!",
+            "vi": "Cuối cùng, chúng tôi chuyển hành lý lên lầu khách điếm và lưu câu chuyện vào nhật ký!"
+          }
+        ]
+      },
+      "fillCloze": [
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 1/2 — Phương vị từ & di chuyển):",
+          "sentenceZh": "我們 ____ 河邊的小路往前走，茶館就在石橋的對面。",
+          "sentencePy": "Wǒmen ____ hébiān de xiǎolù wǎng qián zǒu, cháguǎn jiù zài shíqiáo de duìmiàn.",
+          "sentenceVi": "Chúng tôi đi về phía trước ____ con đường nhỏ ven sông, quán trà nằm ngay đối diện cầu đá.",
+          "options": [
+            {
+              "zh": "沿著",
+              "py": "yánzhe",
+              "vi": "dọc theo",
+              "correct": true,
+              "fb": "✨ Chính xác! 沿著 + đường/bờ sông (dọc theo…) cực kỳ tự nhiên khi chỉ đường ở Giang Nam!"
+            },
+            {
+              "zh": "距離",
+              "py": "jùlí",
+              "vi": "khoảng cách",
+              "correct": false,
+              "fb": "💡 距離 là danh từ/động từ 'khoảng cách', chưa khớp cấu trúc đi dọc theo con đường nhé!"
+            },
+            {
+              "zh": "屋頂",
+              "py": "wūdǐng",
+              "vi": "mái nhà",
+              "correct": false,
+              "fb": "💡 屋頂 là 'mái nhà' — thử chọn giới từ chỉ hướng đi dọc theo bờ sông nha!"
+            }
+          ]
+        },
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 2/2 — Câu chữ 把 cơ bản):",
+          "sentenceZh": "天快黑了，請把這盞紅燈籠 ____ 在客棧門前吧。",
+          "sentencePy": "Tiān kuài hēi le, qǐng bǎ zhè zhǎn hóng dēnglóng ____ zài kèzhàn ménqián ba.",
+          "sentenceVi": "Trời sắp tối rồi, xin hãy ____ chiếc đèn lồng đỏ này trước cửa khách điếm nhé.",
+          "options": [
+            {
+              "zh": "轉彎",
+              "py": "zhuǎnwān",
+              "vi": "rẽ, quẹo",
+              "correct": false,
+              "fb": "💡 轉彎 là 'rẽ/quẹo đường', không dùng cho hành động treo đèn lồng nha!"
+            },
+            {
+              "zh": "掛",
+              "py": "guà",
+              "vi": "treo",
+              "correct": true,
+              "fb": "🎨 Chuẩn 100%! 把紅燈籠掛在門前 (treo đèn lồng đỏ trước cửa) — Giang Nam Thủy Hương đã bừng sáng sắc màu!"
+            },
+            {
+              "zh": "划船",
+              "py": "huáchuán",
+              "vi": "chèo thuyền",
+              "correct": false,
+              "fb": "💡 划船 là 'chèo thuyền', chưa khớp với tân ngữ 'đèn lồng đỏ' đâu nhé!"
+            }
+          ]
+        }
+      ],
+      "diaryEntryZh": "昨天傍晚，我們順利到達了安靜的江南水鄉。船娘阿蓮划著小船，沿著岸邊穿過了古老的石橋。到了茶館對面的碼頭，她把小船穩穩地停在垂柳下，並把紅燈籠掛在客棧門前。我們把行李搬到樓上，把這段水鄉記憶留在了日記裡！",
+      "diaryEntryVi": "Chiều tà hôm qua, chúng tôi thuận lợi cập bến Giang Nam Thủy Hương yên tĩnh. Thuyền Nương A Liên chèo thuyền nhỏ, đi dọc bờ sông xuyên qua cây cầu đá cổ. Tới bến đối diện quán trà, cô neo thuyền thật vững dưới rặng liễu rủ và treo đèn lồng đỏ trước cửa khách điếm. Chúng tôi chuyển hành lý lên lầu và lưu giữ đoạn ký ức thủy hương này vào nhật ký!"
+    },
+    "w3_dichtram": {
+      "chapterTitle": "Nhật Ký Hành Trình #3 — Lá Thư Không Người Gửi tại Dịch Trạm",
+      "intro": "Phai Mực đã xóa tên người gửi và làm lộn xộn hồ sơ bưu kiện ở Dịch Trạm! Hãy sắp xếp đúng 4 câu kể lại hành trình lá thư bằng câu chữ 被 · 給 rồi điền từ bị phai để tô trọn màu cho Dịch Trạm Cổ Đạo.",
+      "npcPortrait": "content/world3/assets/npcs/w3_dichthua.webp",
+      "orderPuzzle": {
+        "prompt": "Bước 1 · Sắp xếp 4 câu lần theo manh mối lá thư theo đúng trình tự (1 → 4):",
+        "hint": "💡 Gợi ý trình tự: Bức thư bị xóa tên (1) → Dịch Thừa mượn kính lúp & tra sổ cũ (2) → Phát hiện địa chỉ bị nhầm (3) → Giao lại thư & hẹn ở Bì Ảnh Hí Đài (4)!",
+        "sentences": [
+          {
+            "id": "d1",
+            "order": 1,
+            "zh": "那封神秘信封上的寄件人名字，被褪墨擦掉了。",
+            "py": "Nà fēng shénmì xìnfēng shàng de jìjiànrén míngzi, bèi Tuìmò cādiào le.",
+            "vi": "Tên người gửi trên chiếc phong bì bí ẩn đó đã bị Phai Mực xóa mất."
+          },
+          {
+            "id": "d2",
+            "order": 2,
+            "zh": "驛丞把放大鏡借給我們，仔細檢查了背面的紅色印章。",
+            "py": "Yìchéng bǎ fàngdàjìng jiègěi wǒmen, zǐxì jiǎnchá le bèimiàn de hóngsè yìnzhāng.",
+            "vi": "Dịch Thừa cho chúng tôi mượn kính lúp, kiểm tra kỹ con dấu đỏ ở mặt sau."
+          },
+          {
+            "id": "d3",
+            "order": 3,
+            "zh": "核對舊紀錄後，我們確認包裹的地址被夥計弄錯了。",
+            "py": "Héduì jiù jìlù hòu, wǒmen quèrèn bāoguǒ de dìzhǐ bèi huǒji nòngcuò le.",
+            "vi": "Sau khi đối chiếu sổ cũ, chúng tôi xác nhận địa chỉ bưu kiện bị phụ việc ghi nhầm."
+          },
+          {
+            "id": "d4",
+            "order": 4,
+            "zh": "問題順利解決後，信被按時交給了畫師，指引我們前往皮影戲台！",
+            "py": "Wèntí shùnlì jiějué hòu, xìn bèi ànshí jiāogěi le huàshī, zhǐyǐn wǒmen qiánwǎng Píyǐng Xìtái!",
+            "vi": "Sau khi vấn đề được giải quyết êm xuôi, lá thư được giao đúng hẹn cho Họa Sư, chỉ lối tới Bì Ảnh Hí Đài!"
+          }
+        ]
+      },
+      "fillCloze": [
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 1/2 — Câu chữ 給):",
+          "sentenceZh": "這封重要的回信已經按時 ____ 了無名畫師。",
+          "sentencePy": "Zhè fēng zhòngyào de huíxìn yǐjīng ànshí ____ le Wúmíng Huàshī.",
+          "sentenceVi": "Lá thư hồi âm quan trọng này đã được ____ Họa Sư Vô Danh đúng hẹn.",
+          "options": [
+            {
+              "zh": "交給",
+              "py": "jiāogěi",
+              "vi": "giao cho",
+              "correct": true,
+              "fb": "✨ Chính xác! 交給 (giao cho) là cụm động từ + 給 chuẩn HSK 3 khi chuyển thư hoặc đồ vật!"
+            },
+            {
+              "zh": "信箱",
+              "py": "xìnxiāng",
+              "vi": "hòm thư",
+              "correct": false,
+              "fb": "💡 信箱 là danh từ 'hòm thư', chỗ trống cần một động từ chuyển giao nhé!"
+            },
+            {
+              "zh": "郵票",
+              "py": "yóupiào",
+              "vi": "tem thư",
+              "correct": false,
+              "fb": "💡 郵票 là 'tem thư', không thể đứng trước tân ngữ 'Họa Sư Vô Danh' đâu nha!"
+            }
+          ]
+        },
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 2/2 — Câu bị động 被):",
+          "sentenceZh": "幸好大家及時幫忙，這個誤會終於被順利 ____ 了！",
+          "sentencePy": "Xìnghǎo dàjiā jíshí bāngmáng, zhège wùhuì zhōngyú bèi shùnlì ____ le!",
+          "sentenceVi": "May nhờ mọi người kịp thời giúp đỡ, hiểu lầm này cuối cùng đã được ____ êm đẹp!",
+          "options": [
+            {
+              "zh": "弄丟",
+              "py": "nòngdiū",
+              "vi": "làm mất",
+              "correct": false,
+              "fb": "💡 弄丟 là 'làm mất', không hợp nghĩa tích cực với 幸好 (may nhờ) và 順利 (thuận lợi) nhé!"
+            },
+            {
+              "zh": "解決",
+              "py": "jiějué",
+              "vi": "giải quyết",
+              "correct": true,
+              "fb": "🎨 Chuẩn 100%! 被順利解決了 (đã được giải quyết thuận lợi) — Dịch Trạm Cổ Đạo đã bừng sáng sắc thu!"
+            },
+            {
+              "zh": "日期",
+              "py": "rìqī",
+              "vi": "ngày tháng",
+              "correct": false,
+              "fb": "💡 日期 là danh từ 'ngày tháng', hãy chọn động từ 'giải quyết' nhé!"
+            }
+          ]
+        }
+      ],
+      "diaryEntryZh": "在古道驛站，那封神秘信封上的寄件人名字被褪墨擦掉了。驛丞把放大鏡借給我們，仔細核對舊紀錄後，終於確認地址是被弄錯的。問題順利解決，信件按時交給了畫師，指引大家前往下一站——皮影戲台！",
+      "diaryEntryVi": "Tại Dịch Trạm Cổ Đạo, tên người gửi trên phong bì bí ẩn bị Phai Mực xóa mất. Dịch Thừa cho chúng tôi mượn kính lúp, sau khi đối chiếu kỹ sổ cũ cuối cùng xác nhận địa chỉ bị ghi nhầm. Vấn đề được giải quyết êm đẹp, lá thư giao đúng hẹn cho Họa Sư, chỉ lối tới chặng kế tiếp — Bì Ảnh Hí Đài!"
+    },
+    "w3_bianhdai": {
+      "chapterTitle": "Nhật Ký Hành Trình #4 — Vở Rối Bóng Mất Đoạn Kết",
+      "intro": "Phai Mực đã xóa đoạn kết của vở rối bóng trên màn vải cổ! Hãy sắp xếp đúng 4 câu kể lại đêm diễn bằng cấu trúc 的時候 và 一…就…, rồi điền từ bị phai để thắp sáng trọn vẹn Bì Ảnh Hí Đài.",
+      "npcPortrait": "content/world3/assets/npcs/w3_nghenhan_ba.webp",
+      "orderPuzzle": {
+        "prompt": "Bước 1 · Sắp xếp 4 câu đêm diễn Bì Ảnh Hí Đài theo đúng trình tự (1 → 4):",
+        "hint": "💡 Gợi ý trình tự: Chiều tà tới hí đài thấy Lão Nghệ Nhân lo lắng (1) → Tiểu Oanh vừa châm đèn, A Huyền liền kéo nhị hồ (2) → Rối bóng vừa cử động, khán giả lập tức vỗ tay (3) → Đoạn kết viên mãn hiện ra, chỉ lối tới Trà Sơn Thê Điền (4)!",
+        "sentences": [
+          {
+            "id": "b1",
+            "order": 1,
+            "zh": "傍晚來到皮影戲台的時候，老藝人正為失去結局的劇本發愁。",
+            "py": "Bàngwǎn láidào Píyǐng Xìtái de shíhou, lǎo yìrén zhèng wèi shīqù jiéjú de jùběn fāchóu.",
+            "vi": "Lúc chiều tà tới Bì Ảnh Hí Đài, lão nghệ nhân đang lo lắng vì cuốn kịch bản bị mất đoạn kết."
+          },
+          {
+            "id": "b2",
+            "order": 2,
+            "zh": "小鶯一點亮油燈，阿弦就立刻拉響了悠揚的二胡旋律。",
+            "py": "Xiǎoyīng yì diǎnliàng yóudēng, Āxián jiù lìkè lāxiǎng le yōuyáng de èrhú xuánlǜ.",
+            "vi": "Tiểu Oanh vừa châm sáng đèn dầu, A Huyền liền lập tức kéo vang giai điệu nhị hồ du dương."
+          },
+          {
+            "id": "b3",
+            "order": 3,
+            "zh": "幕布上的皮影一恢復動作，台下的觀眾就激動地鼓掌歡呼。",
+            "py": "Mùbù shàng de píyǐng yì huīfù dòngzuò, táixià de guānzhòng jiù jīdòng de gǔzhǎng huānhū.",
+            "vi": "Rối bóng trên màn vải vừa cử động trở lại, khán giả dưới đài liền xúc động vỗ tay reo hò."
+          },
+          {
+            "id": "b4",
+            "order": 4,
+            "zh": "演出圓滿結束的時候，燈影裡出現了前往茶山梯田的新線索！",
+            "py": "Yǎnchū yuánmǎn jiéshù de shíhou, dēngyǐng lǐ chūxiàn le qiánwǎng Cháshān Tītián de xīn xiànsuǒ!",
+            "vi": "Lúc buổi diễn kết thúc viên mãn, trong ánh đèn rối bóng hiện ra manh mối mới dẫn tới Trà Sơn Thê Điền!"
+          }
+        ]
+      },
+      "fillCloze": [
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 1/2 — Cấu trúc 一…就…):",
+          "sentenceZh": "溫暖的油燈一 ____ ，幕布上的皮影就開始翩翩起舞。",
+          "sentencePy": "Wēnnuǎn de yóudēng yì ____ , mùbù shàng de píyǐng jiù kāishǐ piānpiān qǐwǔ.",
+          "sentenceVi": "Ngọn đèn dầu ấm áp vừa ____ , những con rối bóng trên màn vải liền bắt đầu nhảy múa.",
+          "options": [
+            {
+              "zh": "點亮",
+              "py": "diǎnliàng",
+              "vi": "thắp sáng",
+              "correct": true,
+              "fb": "✨ Chính xác! 油燈一點亮，皮影就… (Đèn dầu vừa thắp sáng, rối bóng liền…) — chuẩn cấu trúc 一…就…!"
+            },
+            {
+              "zh": "消失",
+              "py": "xiāoshī",
+              "vi": "biến mất",
+              "correct": false,
+              "fb": "💡 消失 là 'biến mất', nếu đèn biến mất thì rối bóng không thể hiện ra nhảy múa được nhé!"
+            },
+            {
+              "zh": "掌聲",
+              "py": "zhǎngshēng",
+              "vi": "tiếng vỗ tay",
+              "correct": false,
+              "fb": "💡 掌聲 là danh từ 'tiếng vỗ tay', chỗ trống sau 一 cần một động từ nha!"
+            }
+          ]
+        },
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 2/2 — Phản ứng của khán giả):",
+          "sentenceZh": "看到精彩的結局重新出現，全場觀眾立刻開心地 ____ ！",
+          "sentencePy": "Kàndào jīngcǎi de jiéjú chóngxīn chūxiàn, quánchǎng guānzhòng lìkè kāixīn de ____ !",
+          "sentenceVi": "Thấy đoạn kết đặc sắc hiện lại, cả khán đài lập tức vui vẻ ____ !",
+          "options": [
+            {
+              "zh": "停止",
+              "py": "tíngzhǐ",
+              "vi": "dừng lại",
+              "correct": false,
+              "fb": "💡 停止 là 'dừng lại', không hợp với không khí vui vẻ 開心地 đâu nhé!"
+            },
+            {
+              "zh": "鼓掌",
+              "py": "gǔzhǎng",
+              "vi": "vỗ tay",
+              "correct": true,
+              "fb": "🎭 Chuẩn 100%! 開心地鼓掌 (vui vẻ vỗ tay) — Bì Ảnh Hí Đài đã rực rỡ ánh đèn trở lại!"
+            },
+            {
+              "zh": "樂器",
+              "py": "yuèqì",
+              "vi": "nhạc cụ",
+              "correct": false,
+              "fb": "💡 樂器 là danh từ 'nhạc cụ', hãy chọn động từ biểu thị sự tán thưởng của khán giả nhé!"
+            }
+          ]
+        }
+      ],
+      "diaryEntryZh": "傍晚來到皮影戲台的時候，老藝人正為失去結局的戲劇發愁。小鶯一點亮油燈，阿弦就拉響了悠揚的二胡。當大家補齊時間與反應的詞彙，幕布上的皮影一動起來，觀眾就立刻鼓掌歡呼，故事的結局也圓滿重現，指引我們前往茶山梯田！",
+      "diaryEntryVi": "Lúc chiều tà đến Bì Ảnh Hí Đài, lão nghệ nhân đang lo lắng cho vở diễn mất đoạn kết. Tiểu Oanh vừa châm sáng đèn dầu, A Huyền liền kéo vang tiếng đàn nhị hồ du dương. Khi mọi người ghép đủ từ vựng thời gian và phản xạ, rối bóng trên màn vải vừa cử động, khán giả liền lập tức vỗ tay reo hò, đoạn kết câu chuyện hiện lại viên mãn, chỉ lối cho chúng tôi tới Trà Sơn Thê Điền!"
+    },
+    "w3_trason": {
+      "chapterTitle": "Nhật Ký Hành Trình #5 — Hương Trà Cổ Trên Đồi Bậc Thang",
+      "intro": "Phai Mực đã làm đảo lộn các bước làm trà truyền thống trên Trà Sơn Thê Điền! Hãy sắp xếp đúng 4 câu theo chuỗi 先…然後…最後 rồi điền từ bị phai để tô xanh trọn vẹn đồi trà.",
+      "npcPortrait": "content/world3/assets/npcs/w3_nongtra_bac.webp",
+      "orderPuzzle": {
+        "prompt": "Bước 1 · Sắp xếp 4 bước làm trà & khám phá manh mối theo đúng trình tự (1 → 4):",
+        "hint": "💡 Gợi ý trình tự: Sáng sớm theo Thanh Loan hái búp non trước (1) → Sau đó Lão Lục phơi nắng & sao trà (2) → Tiếp theo Vân Hiên pha nước sôi mời trà (3) → Cuối cùng đồi trà xanh lại & phát hiện dải lụa tới Ti Lộ Thị Tập (4)!",
+        "sentences": [
+          {
+            "id": "t1",
+            "order": 1,
+            "zh": "清晨的時候，我們先跟著青鸞到山坡上採摘帶著露水的嫩芽。",
+            "py": "Qīngchén de shíhou, wǒmen xiān gēnzhe Qīngluán dào shānpō shàng cǎizhāi dàizhe lùshuǐ de nènyá.",
+            "vi": "Lúc sáng sớm, chúng tôi theo Thanh Loan lên sườn núi hái những búp non đọng sương trước."
+          },
+          {
+            "id": "t2",
+            "order": 2,
+            "zh": "然後老陸按照傳統步驟，把新鮮茶葉曬乾並耐心炒茶。",
+            "py": "Ránhòu Lǎo Lù ànzhào chuántǒng bùzhòu, bǎ xīnxiān cháyè shàigān bìng nàixīn chǎochá.",
+            "vi": "Sau đó Lão Lục làm theo đúng các bước truyền thống, phơi khô lá trà tươi rồi kiên nhẫn sao trà."
+          },
+          {
+            "id": "t3",
+            "order": 3,
+            "zh": "接著雲軒在茶亭裡注意開水溫度，沖泡出一壺清香的好茶招待大家。",
+            "py": "Jiēzhe Yúnxuān zài chátíng lǐ zhùyì kāishuǐ wēndù, chōngpào chū yì hú qīngxiāng de hǎochá zhāodài dàjiā.",
+            "vi": "Tiếp theo Vân Hiên ở trà đình canh chuẩn nhiệt độ nước sôi, pha một ấm trà thanh thơm chiêu đãi mọi người."
+          },
+          {
+            "id": "t4",
+            "order": 4,
+            "zh": "最後梯田恢復翠綠，我們還在竹籃旁發現了通往絲路市集的絲帶！",
+            "py": "Zuìhòu tītián huīfù cuìlǜ, wǒmen hái zài zhúlán páng fāxiàn le tōngwǎng Sīlù Shìjí de sīdài!",
+            "vi": "Cuối cùng đồi bậc thang xanh mướt trở lại, chúng tôi còn tìm thấy dải lụa chỉ lối tới Ti Lộ Thị Tập cạnh giỏ tre!"
+          }
+        ]
+      },
+      "fillCloze": [
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 1/2 — Chuỗi bước 先…然後…最後):",
+          "sentenceZh": "製茶要先採摘嫩芽， ____ 攤開曬乾，最後再放進鍋裡炒香。",
+          "sentencePy": "Zhìchá yào xiān cǎizhāi nènyá, ____ tānkāi shàigān, zuìhòu zài fàngjìn guōlǐ chǎoxiāng.",
+          "sentenceVi": "Làm trà trước tiên phải hái búp non, ____ trải ra phơi khô, cuối cùng mới cho vào chảo sao thơm.",
+          "options": [
+            {
+              "zh": "然後",
+              "py": "ránhòu",
+              "vi": "sau đó",
+              "correct": true,
+              "fb": "✨ Chính xác! 先…，然後…，最後… là bộ ba liên từ chuỗi hành động kinh điển ở HSK 3!"
+            },
+            {
+              "zh": "竹籃",
+              "py": "zhúlán",
+              "vi": "giỏ tre",
+              "correct": false,
+              "fb": "💡 竹籃 là danh từ 'giỏ tre', chỗ trống giữa 先 và 最後 cần liên từ 'sau đó' nhé!"
+            },
+            {
+              "zh": "露水",
+              "py": "lùshuǐ",
+              "vi": "sương sớm",
+              "correct": false,
+              "fb": "💡 露水 là 'giọt sương', không dùng để nối các bước trình tự đâu nha!"
+            }
+          ]
+        },
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 2/2 — Nghệ thuật pha trà):",
+          "sentenceZh": "雲軒用合適溫度的開水 ____ 新茶，茶亭裡立刻飄滿清香！",
+          "sentencePy": "Yúnxuān yòng héshì wēndù de kāishuǐ ____ xīnchá, chátíng lǐ lìkè piāomǎn qīngxiāng!",
+          "sentenceVi": "Vân Hiên dùng nước sôi đúng nhiệt độ ____ trà mới, trong trà đình lập tức ngào ngạt hương thơm!",
+          "options": [
+            {
+              "zh": "豐收",
+              "py": "fēngshōu",
+              "vi": "bội thu",
+              "correct": false,
+              "fb": "💡 豐收 là 'bội thu (mùa màng)', không dùng với nước sôi và trà mới nhé!"
+            },
+            {
+              "zh": "沖泡",
+              "py": "chōngpào",
+              "vi": "pha (bằng nước nóng)",
+              "correct": true,
+              "fb": "🍃 Chuẩn 100%! 沖泡新茶 (pha trà mới) — Trà Sơn Thê Điền đã xanh mướt ngập tràn hương thơm!"
+            },
+            {
+              "zh": "山谷",
+              "py": "shāngǔ",
+              "vi": "thung lũng",
+              "correct": false,
+              "fb": "💡 山谷 là danh từ 'thung lũng', chỗ trống cần động từ 'pha trà' nhé!"
+            }
+          ]
+        }
+      ],
+      "diaryEntryZh": "清晨登上茶山梯田，我們跟著青鸞先採摘帶著露水的嫩芽，然後由老陸耐心曬乾並掌握火候炒茶，最後在茶亭裡看雲軒用開水沖泡。茶湯清香回甘，翠綠重回梯田，我們還在竹籃旁發現了一條指向絲路市集的絲帶！",
+      "diaryEntryVi": "Sáng sớm lên Trà Sơn Thê Điền, chúng tôi theo Thanh Loan hái những búp non đọng sương trước, sau đó Lão Lục kiên nhẫn phơi nắng và canh lửa sao trà, cuối cùng ở trà đình xem Vân Hiên pha bằng nước sôi. Nước trà thơm thanh ngọt hậu, sắc xanh mướt trở lại trên đồi bậc thang, chúng tôi còn thấy bên giỏ tre một dải lụa chỉ lối tới Ti Lộ Thị Tập!"
+    },
+    "w3_tilothi": {
+      "chapterTitle": "Nhật Ký Hành Trình #6 — Tấm Gấm Thêu Phai Sắc Giữa Chợ Tơ Lụa",
+      "intro": "Phai Mực đã làm bạc màu tấm gấm quý giữa Ti Lộ Thị Tập! Hãy sắp xếp đúng 4 câu dùng cấu trúc 越來越 và 跟…一樣 rồi điền từ bị phai để khu chợ tơ lụa rực rỡ trở lại.",
+      "npcPortrait": "content/world3/assets/npcs/w3_chutiem_lua.webp",
+      "orderPuzzle": {
+        "prompt": "Bước 1 · Sắp xếp 4 câu hành trình tại Ti Lộ Thị Tập theo đúng trình tự (1 → 4):",
+        "hint": "💡 Gợi ý trình tự: Tới chợ thấy dải lụa giống hệt hoa văn tấm gấm của Cẩm Nương (1) → Giao lưu hương liệu với A Lý (2) → Chiêm ngưỡng gốm Thanh Hoa tinh xảo của Lão Trịnh (3) → Chợ rực rỡ trở lại & hiện dấu ấn Thư Viện Dạ Độc (4)!",
+        "sentences": [
+          {
+            "id": "s1",
+            "order": 1,
+            "zh": "走進絲路市集後，我們發現錦娘店裡的錦緞跟茶山絲帶花紋完全相同。",
+            "py": "Zǒujìn Sīlù Shìjí hòu, wǒmen fāxiàn Jǐnniáng diànlǐ de jǐnduàn gēn Cháshān sīdài huāwén wánquán xiāngtóng.",
+            "vi": "Bước vào Ti Lộ Thị Tập, chúng tôi phát hiện tấm gấm trong tiệm Cẩm Nương có hoa văn hoàn toàn giống hệt dải lụa Trà Sơn."
+          },
+          {
+            "id": "s2",
+            "order": 2,
+            "zh": "接著我們跟商旅阿里公平交易，交換了來自遠方的珍貴香料。",
+            "py": "Jiēzhe wǒmen gēn shānglǚ Ālǐ gōngpíng jiāoyì, jiāohuàn le láizì yuǎnfāng de zhēnguì xiāngliào.",
+            "vi": "Tiếp theo chúng tôi giao dịch công bằng với thương nhân A Lý, trao đổi lấy hương liệu quý từ phương xa."
+          },
+          {
+            "id": "s3",
+            "order": 3,
+            "zh": "在青花瓷攤位前，大家稱讚鄭師傅的瓷器品質越來越高、越來越精緻。",
+            "py": "Zài qīnghuácí tānwèi qián, dàjiā chēngzàn Zhèng shīfu de cíqì pǐnzhì yuèláiyuè gāo, yuèláiyuè jīngzhì.",
+            "vi": "Trước gian hàng gốm Thanh Hoa, mọi người khen ngợi gốm sứ của Lão Trịnh chất lượng ngày càng cao, ngày càng tinh xảo."
+          },
+          {
+            "id": "s4",
+            "order": 4,
+            "zh": "市集重現鮮豔色彩時，錦緞邊角露出明顯印記，指引我們前往書院夜讀！",
+            "py": "Shìjí chóngxiàn xiānyàn sècǎi shí, jǐnduàn biānjiǎo lùchū míngxiǎn yìnjì, zhǐyǐn wǒmen qiánwǎng Shūyuàn Yèdú!",
+            "vi": "Khi khu chợ rực rỡ sắc màu trở lại, góc tấm gấm hiện rõ dấu ấn chỉ lối chúng tôi tới Thư Viện Dạ Độc!"
+          }
+        ]
+      },
+      "fillCloze": [
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 1/2 — Cấu trúc 跟…一樣):",
+          "sentenceZh": "這匹剛恢復色彩的絲綢摸起來跟雲朵一樣 ____ ！",
+          "sentencePy": "Zhè pī gāng huīfù sècǎi de sīchóu mōqǐlái gēn yúnduǒ yíyàng ____ !",
+          "sentenceVi": "Tấm tơ lụa vừa khôi phục sắc màu này sờ vào ____ y hệt đám mây!",
+          "options": [
+            {
+              "zh": "柔軟",
+              "py": "róuruǎn",
+              "vi": "mềm mại",
+              "correct": true,
+              "fb": "✨ Chính xác! 跟雲朵一樣柔軟 (mềm mại y hệt đám mây) — chuẩn mẫu câu so sánh 跟…一樣!"
+            },
+            {
+              "zh": "商隊",
+              "py": "shāngduì",
+              "vi": "đoàn thương buôn",
+              "correct": false,
+              "fb": "💡 商隊 là danh từ 'đoàn thương buôn', sau 一樣 cần một tính từ miêu tả chất lụa nhé!"
+            },
+            {
+              "zh": "攤位",
+              "py": "tānwèi",
+              "vi": "gian hàng",
+              "correct": false,
+              "fb": "💡 攤位 là 'gian hàng', không dùng để miêu tả cảm giác sờ vào tơ lụa đâu nha!"
+            }
+          ]
+        },
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 2/2 — Cấu trúc 越來越):",
+          "sentenceZh": "隨著東西方文化交流增加，絲路市集變得越來越 ____ ！",
+          "sentencePy": "Suízhe dōngxīfāng wénhuà jiāoliú zēngjiā, Sīlù Shìjí biànde yuèláiyuè ____ !",
+          "sentenceVi": "Cùng với giao lưu văn hóa Đông Tây gia tăng, Ti Lộ Thị Tập trở nên ngày càng ____ !",
+          "options": [
+            {
+              "zh": "差別",
+              "py": "chābié",
+              "vi": "sự khác biệt",
+              "correct": false,
+              "fb": "💡 差別 là danh từ 'sự khác biệt', không đứng ngay sau 越來越 để tả khu chợ nhé!"
+            },
+            {
+              "zh": "繁華",
+              "py": "fánhuá",
+              "vi": "phồn hoa, sầm uất",
+              "correct": true,
+              "fb": "🧵 Chuẩn 100%! 越來越繁華 (ngày càng phồn hoa) — Ti Lộ Thị Tập đã bừng sáng rực rỡ!"
+            },
+            {
+              "zh": "地毯",
+              "py": "dìtǎn",
+              "vi": "tấm thảm",
+              "correct": false,
+              "fb": "💡 地毯 là danh từ 'tấm thảm', hãy chọn tính từ tả sự nhộn nhịp phồn hoa của khu chợ!"
+            }
+          ]
+        }
+      ],
+      "diaryEntryZh": "走進繁華的絲路市集，我們幫錦娘找回了跟茶山絲帶一樣花紋的錦緞，跟阿里交換了遠方香料，還欣賞了鄭師傅越來越精緻的青花瓷。市集重現鮮豔色彩，錦緞邊角露出了一枚書院印記，指引我們前往書院夜讀！",
+      "diaryEntryVi": "Bước vào Ti Lộ Thị Tập phồn hoa, chúng tôi giúp Cẩm Nương khôi phục tấm gấm cùng hoa văn với dải lụa Trà Sơn, trao đổi hương liệu phương xa cùng A Lý, và chiêm ngưỡng gốm sứ Thanh Hoa ngày càng tinh xảo của Lão Trịnh. Khu chợ rực rỡ sắc màu trở lại, góc tấm gấm hiện ra dấu ấn thư viện chỉ lối chúng tôi tới Thư Viện Dạ Độc!"
+    },
+    "w3_thuvien": {
+      "chapterTitle": "Nhật Ký Hành Trình #7 — Ngọn Đèn Đọc Sách Đêm Khuya",
+      "intro": "Phai Mực đã làm mờ đoạn bản thảo ghi chép nguồn gốc cơn khủng hoảng trong Thư Viện Dạ Độc! Hãy sắp xếp đúng 4 câu dùng cấu trúc 打算 · 為了 rồi điền từ bị phai để ánh đèn thư viện tỏa sáng.",
+      "npcPortrait": "content/world3/assets/npcs/w3_son_truong.webp",
+      "orderPuzzle": {
+        "prompt": "Bước 1 · Sắp xếp 4 câu hành trình đêm đọc sách tại Thư Viện theo đúng trình tự (1 → 4):",
+        "hint": "💡 Gợi ý trình tự: Dưới ánh trăng tới thư viện với mục đích tra nguồn gốc Phai Mực (1) → Thư Dao tra mục lục & tìm ra bản thảo (2) → Tiểu Mặc mài mực chép lại lên giấy tuyên (3) → Tổng kết manh mối hộp màu đang trên Tiêu Cục Sơn Đạo (4)!",
+        "sentences": [
+          {
+            "id": "v1",
+            "order": 1,
+            "zh": "月光下走進燈火通明的書院，為了查明褪墨起源，我們打算一起研究古籍。",
+            "py": "Yuèguāng xià zǒujìn dēnghuǒ tōngmíng de shūyuàn, wèile chámíng Tuìmò qǐyuán, wǒmen dǎsuàn yìqǐ yánjiū gǔjí.",
+            "vi": "Dưới ánh trăng bước vào thư viện sáng đèn, để tra rõ nguồn gốc Phai Mực, chúng tôi dự định cùng nghiên cứu sách cổ."
+          },
+          {
+            "id": "v2",
+            "order": 2,
+            "zh": "書瑤在書架前仔細查閱目錄，終於發現了畫師留下的珍貴手稿。",
+            "py": "Shūyáo zài shūjià qián zǐxì cháyuè mùlù, zhōngyú fāxiàn le huàshī liúxià de zhēnguì shǒugǎo.",
+            "vi": "Thư Dao trước kệ sách chăm chú tra mục lục, cuối cùng phát hiện cuốn bản thảo quý giá họa sư để lại."
+          },
+          {
+            "id": "v3",
+            "order": 3,
+            "zh": "為了永久保存內容，小墨磨好硯台濃墨，在宣紙上認真抄寫修復段落。",
+            "py": "Wèile yǒngjiǔ bǎocún nèiróng, Xiǎomò móhǎo yàntái nóngmò, zài xuānzhǐ shàng rènzhēn chāoxiě xiūfù duànluò.",
+            "vi": "Để lưu giữ vĩnh viễn nội dung, Tiểu Mặc mài đầy nghiên mực đậm, cẩn thận chép và phục chế đoạn văn lên giấy tuyên."
+          },
+          {
+            "id": "v4",
+            "order": 4,
+            "zh": "分析總結所有資料後，大家明白顏料箱正經過鏢局山道，打算明早啟程！",
+            "py": "Fēnxī zǒngjié suǒyǒu zīliào hòu, dàjiā míngbai yánliàoxiāng zhèng jīngguò Biāojú Shāndào, dǎsuàn míngzǎo qǐchéng!",
+            "vi": "Sau khi phân tích tổng kết mọi tư liệu, cả nhóm hiểu hộp màu đang đi qua Tiêu Cục Sơn Đạo, dự định sáng mai lên đường!"
+          }
+        ]
+      },
+      "fillCloze": [
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 1/2 — Cấu trúc mục đích 為了):",
+          "sentenceZh": "____ 徹底弄清褪墨的起源，我們在深夜裡依然專心查閱古籍。",
+          "sentencePy": "____ chèdǐ nòngqīng Tuìmò de qǐyuán, wǒmen zài shēnyè lǐ yīrán zhuānxīn cháyuè gǔjí.",
+          "sentenceVi": "____ làm rõ triệt để nguồn gốc Phai Mực, giữa đêm khuya chúng tôi vẫn chăm chú tra cứu sách cổ.",
+          "options": [
+            {
+              "zh": "為了",
+              "py": "wèile",
+              "vi": "vì, để (mục đích)",
+              "correct": true,
+              "fb": "✨ Chính xác! 為了 + [Mục đích] đặt ở đầu câu cực chuẩn HSK 3!"
+            },
+            {
+              "zh": "硯台",
+              "py": "yàntái",
+              "vi": "nghiên mực",
+              "correct": false,
+              "fb": "💡 硯台 là danh từ 'nghiên mực', đầu câu cần giới từ chỉ mục đích nhé!"
+            },
+            {
+              "zh": "頁碼",
+              "py": "yèmǎ",
+              "vi": "số trang",
+              "correct": false,
+              "fb": "💡 頁碼 là 'số trang', không dùng để mở đầu mệnh đề chỉ mục đích đâu nha!"
+            }
+          ]
+        },
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 2/2 — Hành động phục chế sách cổ):",
+          "sentenceZh": "書瑤打算用毛筆和宣紙，把受損的古籍手稿重新 ____ 完整！",
+          "sentencePy": "Shūyáo dǎsuàn yòng máobǐ hé xuānzhǐ, bǎ shòusǔn de gǔjí shǒugǎo chóngxīn ____ wánzhěng!",
+          "sentenceVi": "Thư Dao dự định dùng bút lông và giấy tuyên để ____ hoàn chỉnh cuốn bản thảo cổ bị hư hại!",
+          "options": [
+            {
+              "zh": "月光",
+              "py": "yuèguāng",
+              "vi": "ánh trăng",
+              "correct": false,
+              "fb": "💡 月光 là danh từ 'ánh trăng', chỗ trống sau 重新 cần một động từ nhé!"
+            },
+            {
+              "zh": "修復",
+              "py": "xiūfù",
+              "vi": "tu bổ, phục chế",
+              "correct": true,
+              "fb": "📚 Chuẩn 100%! 重新修復完整 (phục chế hoàn chỉnh trở lại) — Thư Viện Dạ Độc đã bừng sáng ánh đèn!"
+            },
+            {
+              "zh": "書架",
+              "py": "shūjià",
+              "vi": "giá sách",
+              "correct": false,
+              "fb": "💡 書架 là 'giá sách', hãy chọn động từ 'tu bổ / phục chế' nhé!"
+            }
+          ]
+        }
+      ],
+      "diaryEntryZh": "月光下的書院燈火通明。為了查明褪墨的起源，我們打算幫宋先生、書瑤和小墨修復藏書閣的古籍手稿。仔細查閱資料並抄寫總結後，大家終於發現遺失的顏料箱正由鏢局山道護送前進！",
+      "diaryEntryVi": "Dưới ánh trăng, Thư Viện Dạ Độc sáng rực ánh đèn. Để tra rõ nguồn gốc Phai Mực, chúng tôi dự định giúp Tống Tiên Sinh, Thư Dao và Tiểu Mặc phục chế bản thảo sách cổ trong Tàng Thư Các. Sau khi tra cứu tư liệu, chép lại và tổng kết cẩn thận, mọi người cuối cùng phát hiện hộp màu thất lạc đang được hộ tống đi qua Tiêu Cục Sơn Đạo!"
+    },
+    "w3_tieucuc": {
+      "chapterTitle": "Nhật Ký Hành Trình #8 — Hộ Tống Rương Khoáng Sắc Qua Đèo Sương Mù",
+      "intro": "Sương mù Phai Mực đã làm mờ biển chỉ đường trên Tiêu Cục Sơn Đạo! Hãy sắp xếp đúng 4 câu dùng cấu trúc 結果 · 只好 rồi điền từ bị phai để mở lối an toàn cho đoàn tiêu.",
+      "npcPortrait": "content/world3/assets/npcs/w3_tieudau_tc.webp",
+      "orderPuzzle": {
+        "prompt": "Bước 1 · Sắp xếp 4 câu hành trình hộ tiêu vượt đèo theo đúng trình tự (1 → 4):",
+        "hint": "💡 Gợi ý trình tự: Gặp sương dày mờ biển chỉ đường nên đành dừng lại (1) → Tần Hồng Anh lấy la bàn dẫn đội đổi đường (2) → A Hổ buộc chặt rương khoáng sắc đảm bảo an toàn (3) → Kết quả cả đội đoàn kết vượt đèo & nhận thiệp mời Đăng Hội Cổ Thành (4)!",
+        "sentences": [
+          {
+            "id": "c1",
+            "order": 1,
+            "zh": "鏢局山道突然起了濃霧，木頭路標被褪墨擦花，我們只好暫時停在哨站。",
+            "py": "Biāojú Shāndào tūrán qǐle nóngwù, mùtou lùbiāo bèi Tuìmò cāhuā, wǒmen zhǐhǎo zànshí tíng zài shàozhàn.",
+            "vi": "Tiêu Cục Sơn Đạo bất ngờ nổi sương dày, biển chỉ đường gỗ bị Phai Mực xóa nhòe, chúng tôi đành tạm dừng ở trạm gác."
+          },
+          {
+            "id": "c2",
+            "order": 2,
+            "zh": "女鏢師秦紅英冷靜拿出指南針，帶領大家勇敢改道走松林小路。",
+            "py": "Nǚ biāoshī Qín Hóngyīng lěngjìng náchū zhǐnánzhēn, dàilǐng dàjiā yǒnggǎn gǎidào zǒu sōnglín xiǎolù.",
+            "vi": "Nữ tiêu sư Tần Hồng Anh bình tĩnh lấy la bàn, dẫn cả đội dũng cảm đổi sang lối nhỏ rừng thông."
+          },
+          {
+            "id": "c3",
+            "order": 3,
+            "zh": "出發前阿虎用粗繩子綁緊馬車上的木箱，確保珍貴礦石顏料萬無一失。",
+            "py": "Chūfā qián Āhǔ yòng cū shéngzi bǎngjǐn mǎchē shàng de mùxiāng, quèbǎo zhēnguì kuàngshí yánliào wànwúyìshī.",
+            "vi": "Trước khi đi, A Hổ dùng dây thừng to buộc chặt rương gỗ trên xe ngựa, đảm bảo khoáng sắc quý vạn phần an toàn."
+          },
+          {
+            "id": "c4",
+            "order": 4,
+            "zh": "結果大家團結合作克服困難，平安護送顏料箱過山，還拿到燈會古城邀請函！",
+            "py": "Jiéguǒ dàjiā tuánjié hézuò kèfú kùnnan, píng'ān hùsòng yánliàoxiāng guòshān, hái nádào Dēnghuì Gǔchéng yāoqǐnghán!",
+            "vi": "Kết quả mọi người đoàn kết hợp tác vượt khó, hộ tống an toàn rương màu vượt núi, lại nhận được thiệp mời Đăng Hội Cổ Thành!"
+          }
+        ]
+      },
+      "fillCloze": [
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 1/2 — Cấu trúc bất đắc dĩ 只好):",
+          "sentenceZh": "前方山路突然遇上濃霧和落石，鏢隊 ____ 臨時改道走松林坡。",
+          "sentencePy": "Qiánfāng shānlù tūrán yùshàng nóngwù hé luòshí, biāoduì ____ línshí gǎidào zǒu sōnglínpō.",
+          "sentenceVi": "Đường núi phía trước bất ngờ gặp sương dày và đá lở, đội tiêu ____ tạm đổi sang dốc rừng thông.",
+          "options": [
+            {
+              "zh": "只好",
+              "py": "zhǐhǎo",
+              "vi": "đành phải",
+              "correct": true,
+              "fb": "✨ Chính xác! 只好 + Động từ diễn tả hành động bất đắc dĩ khi không còn lựa chọn nào khác!"
+            },
+            {
+              "zh": "木箱",
+              "py": "mùxiāng",
+              "vi": "thùng gỗ",
+              "correct": false,
+              "fb": "💡 木箱 là danh từ 'thùng gỗ', chỗ trống trước động từ 改道 cần phó từ 'đành phải' nhé!"
+            },
+            {
+              "zh": "旗幟",
+              "py": "qízhì",
+              "vi": "ngọn cờ",
+              "correct": false,
+              "fb": "💡 旗幟 là 'ngọn cờ', không đứng trước 臨時改道 được đâu nha!"
+            }
+          ]
+        },
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 2/2 — Tinh thần vượt khó):",
+          "sentenceZh": "只要大家保持冷靜、團結合作，結果一定能 ____ 所有困難！",
+          "sentencePy": "Zhǐyào dàjiā bǎochí lěngjìng, tuánjié hézuò, jiéguǒ yídìng néng ____ suǒyǒu kùnnan!",
+          "sentenceVi": "Chỉ cần mọi người giữ bình tĩnh, đoàn kết hợp tác, kết quả nhất định sẽ ____ mọi khó khăn!",
+          "options": [
+            {
+              "zh": "濃霧",
+              "py": "nóngwù",
+              "vi": "sương dày",
+              "correct": false,
+              "fb": "💡 濃霧 là danh từ 'sương mù dày', chỗ trống cần động từ đi với tân ngữ 困難 nhé!"
+            },
+            {
+              "zh": "克服",
+              "py": "kèfú",
+              "vi": "khắc phục, vượt qua",
+              "correct": true,
+              "fb": "🚩 Chuẩn 100%! 克服困難 (vượt qua khó khăn) — Tiêu Cục Sơn Đạo đã sáng bừng ánh nắng!"
+            },
+            {
+              "zh": "繩子",
+              "py": "shéngzi",
+              "vi": "dây thừng",
+              "correct": false,
+              "fb": "💡 繩子 là danh từ 'dây thừng', hãy chọn động từ 'vượt qua / khắc phục' nhé!"
+            }
+          ]
+        }
+      ],
+      "diaryEntryZh": "在險峻的鏢局山道上，濃霧遮住了路標，我們只好先跟著趙鐵山與秦紅英改走松林小路。結果大家團結合作克服困難，不但平安守住阿虎車上的礦石顏料箱，還取得了通往燈會古城的邀請函！",
+      "diaryEntryVi": "Trên Tiêu Cục Sơn Đạo hiểm trở, sương dày che khuất biển chỉ đường, chúng tôi đành theo Triệu Thiết Sơn và Tần Hồng Anh rẽ sang lối nhỏ rừng thông. Kết quả là mọi người đoàn kết hợp tác vượt khó, chẳng những giữ an toàn cho rương khoáng sắc trên xe của A Hổ mà còn nhận được thiệp mời tới Đăng Hội Cổ Thành!"
+    },
+    "w3_danghoi": {
+      "chapterTitle": "Nhật Ký Hành Trình #9 — Đêm Hoa Đăng Cổ Thành & Manh Mối Quyển Vĩ Các",
+      "intro": "Phai Mực suýt làm tắt lịm ánh đèn đêm hội! Hãy sắp xếp đúng 4 câu dùng cấu trúc 除了…以外 · 不但…而且 rồi điền từ bị phai để thắp sáng Đăng Hội Cổ Thành và tìm ra lối vào Quyển Vĩ Các.",
+      "npcPortrait": "content/world3/assets/npcs/w3_nghenhan_den.webp",
+      "orderPuzzle": {
+        "prompt": "Bước 1 · Sắp xếp 4 câu hành trình Đêm Hoa Đăng Cổ Thành theo đúng trình tự (1 → 4):",
+        "hint": "💡 Gợi ý trình tự: Khi màn đêm buông xuống, tới Đăng Hội Cổ Thành (1) → Ngoài hoa đăng của Lục Minh Hoa, lều đố đèn của Tống Thanh Lan cũng đông vui (2) → Cảnh đêm cầu vòm không những ngoạn mục mà còn có tiếng sáo Lâm Vân Khê (3) → Mọi người ước nguyện, chia sẻ nụ cười và tìm thấy chỉ dẫn tới Quyển Vĩ Các (4)!",
+        "sentences": [
+          {
+            "id": "c1",
+            "order": 1,
+            "zh": "夜幕降臨時，我們抵達了張燈結綵、熱鬧非凡的燈會古城。",
+            "py": "Yèmù jiànglín shí, wǒmen dǐdále zhāngdēng jiécǎi, rènào fēifán de Dēnghuì Gǔchéng.",
+            "vi": "Khi màn đêm buông xuống, chúng tôi đặt chân tới Đăng Hội Cổ Thành giăng đèn kết hoa rộn ràng."
+          },
+          {
+            "id": "c2",
+            "order": 2,
+            "zh": "除了陸明華親手製作的五彩花燈以外，宋青蘭的燈謎攤前也擠滿了愛猜謎的遊客。",
+            "py": "Chúle Lù Mínghuá qīnshǒu zhìzuò de wǔcǎi huādēng yǐwài, Sòng Qīnglán de dēngmí tānwèi qián yě jǐmǎn le ài cāimí de yóukè.",
+            "vi": "Ngoài hoa đăng ngũ sắc do Lục Minh Hoa tự tay chế tác ra, trước lều đố đèn của Tống Thanh Lan cũng chật kín du khách thích đoán đố."
+          },
+          {
+            "id": "c3",
+            "order": 3,
+            "zh": "拱橋邊的古城夜景不但十分壯觀，而且伴隨著林雲溪悠揚的笛聲，氣氛格外歡樂。",
+            "py": "Gǒngqiáo biān de gǔchéng yèjǐng búdàn shífēn zhuàngguān, érqiě bànsuí zhe Lín Yúnxī yōuyáng de díshēng, qìfēn géwài huānlè.",
+            "vi": "Cảnh đêm cổ thành bên cầu vòm không những vô cùng ngoạn mục mà còn hòa cùng tiếng sáo du dương của Lâm Vân Khê, bầu không khí đặc biệt vui tươi."
+          },
+          {
+            "id": "c4",
+            "order": 4,
+            "zh": "大家一起許願分享團圓的笑容，終於在最後一盞花燈裡找到了通往卷尾閣的指引！",
+            "py": "Dàjiā yìqǐ xǔyuàn fēnxiǎng tuányuán de xiàoróng, zhōngyú zài zuìhòu yì zhǎn huādēng lǐ zhǎodàole tōngwǎng Juànwěigé de zhǐyǐn!",
+            "vi": "Mọi người cùng ước nguyện chia sẻ nụ cười đoàn viên, cuối cùng tìm thấy chỉ dẫn tới Quyển Vĩ Các trong chiếc hoa đăng cuối cùng!"
+          }
+        ]
+      },
+      "fillCloze": [
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 1/2 — Cấu trúc mở rộng 除了…以外):",
+          "sentenceZh": "除了欣賞五彩繽紛的花燈 ____，我們還在夜市品嚐了許多熱騰騰的小吃。",
+          "sentencePy": "Chúle xīnshǎng wǔcǎi bīnfēn de huādēng ____, wǒmen hái zài yèshì pǐncháng le xǔduō rèténgténg de xiǎochī.",
+          "sentenceVi": "Ngoài thưởng ngoạn hoa đăng ngũ sắc rực rỡ ____, chúng tôi còn thưởng thức nhiều món ăn vặt nóng hổi ở chợ đêm.",
+          "options": [
+            {
+              "zh": "以外",
+              "py": "yǐwài",
+              "vi": "ra, ngoài … ra",
+              "correct": true,
+              "fb": "✨ Chuẩn xác! 除了 … 以外，還/也 … là cặp cấu trúc mở rộng cực kỳ thông dụng trong HSK 3!"
+            },
+            {
+              "zh": "拱橋",
+              "py": "gǒngqiáo",
+              "vi": "cầu vòm",
+              "correct": false,
+              "fb": "💡 拱橋 là danh từ 'cầu vòm', cần từ đóng cặp với 除了 đứng đầu câu nhé!"
+            },
+            {
+              "zh": "謎底",
+              "py": "mídǐ",
+              "vi": "đáp án câu đố",
+              "correct": false,
+              "fb": "💡 謎底 là 'đáp án câu đố', hãy chọn từ đi cùng 除了… để tạo nghĩa 'ngoài … ra'!"
+            }
+          ]
+        },
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 2/2 — Cấu trúc tăng tiến 不但…而且):",
+          "sentenceZh": "這座古城的花燈 ____ 造型華麗精美，而且照亮了整條河面的倒影！",
+          "sentencePy": "Zhè zuò gǔchéng de huādēng ____ zàoxíng huálì jīngměi, érqiě zhàoliàng le zhěng tiáo hémiàn de dàoyǐng!",
+          "sentenceVi": "Hoa đăng của cổ thành này ____ tạo hình hoa lệ tinh xảo, mà còn soi sáng cả bóng phản chiếu trên mặt sông!",
+          "options": [
+            {
+              "zh": "笛聲",
+              "py": "díshēng",
+              "vi": "tiếng sáo",
+              "correct": false,
+              "fb": "💡 笛聲 là danh từ 'tiếng sáo', chỗ trống cần liên từ đi cặp với 而且 ở vế sau nhé!"
+            },
+            {
+              "zh": "不但",
+              "py": "búdàn",
+              "vi": "không những",
+              "correct": true,
+              "fb": "🏮 Tuyệt vời! 不但…而且… (không những… mà còn…) — Đăng Hội Cổ Thành đã rực sáng muôn màu!"
+            },
+            {
+              "zh": "夜市",
+              "py": "yèshì",
+              "vi": "chợ đêm",
+              "correct": false,
+              "fb": "💡 夜市 là danh từ 'chợ đêm', hãy chọn liên từ tăng tiến ghép với 而且 nhé!"
+            }
+          ]
+        }
+      ],
+      "diaryEntryZh": "夜幕降臨時，我們抵達了熱鬧的燈會古城。除了陸明華親手製作的五彩花燈以外，宋青蘭的燈謎攤前也擠滿了愛猜謎的遊客。拱橋邊的古城夜景不但十分壯觀，而且伴隨著林雲溪悠揚的笛聲，氣氛格外溫馨歡樂。大家一起許願分享團圓的笑容，終於在最後一盞花燈裡找到了通往卷尾閣的指引！",
+      "diaryEntryVi": "Khi màn đêm buông xuống, chúng tôi tới Đăng Hội Cổ Thành náo nhiệt. Ngoài hoa đăng ngũ sắc do Lục Minh Hoa tự tay chế tác ra, trước lều đố đèn của Tống Thanh Lan cũng chật kín du khách thích đoán đố. Cảnh đêm cổ thành bên cầu vòm không những vô cùng ngoạn mục mà còn hòa cùng tiếng sáo du dương của Lâm Vân Khê, bầu không khí đặc biệt ấm áp vui tươi. Mọi người cùng ước nguyện chia sẻ nụ cười đoàn viên, cuối cùng tìm thấy chỉ dẫn tới Quyển Vĩ Các trong chiếc hoa đăng cuối cùng!"
+    },
+    "w3_quyenvi": {
+      "chapterTitle": "Nhật Ký Hành Trình #10 — Lạc Khoản Quyển Vĩ & Bình Minh Sơn Hà",
+      "intro": "Trang Nhật Ký cuối cùng của Sơn Hà Họa Quyển! Hãy sắp xếp đúng 4 câu tổng kết hành trình 10 bản đồ rồi điền từ bị Phai Mực để hạ bút lạc khoản và mở Đại Khảo Quyển Vĩ!",
+      "npcPortrait": "content/world3/assets/npcs/w3_cacchu_qv.webp",
+      "orderPuzzle": {
+        "prompt": "Bước 1 · Sắp xếp 4 câu đại kết cục Sơn Hà Họa Quyển theo đúng trình tự (1 → 4):",
+        "hint": "💡 Gợi ý trình tự: Bình minh rọi biển mây, lên tới Quyển Vĩ Các (1) → Nhìn lại hành trình từ Quyển Thủ Đình tới Đăng Hội Cổ Thành (2) → Dưới sự chứng kiến của Trình Mặc Uyên & Chu Cẩm Dao, đề tên đóng dấu (3) → Khép lại viên mãn & mở khúc dạo đầu mới (4)!",
+        "sentences": [
+          {
+            "id": "c1",
+            "order": 1,
+            "zh": "朝陽照亮雲海時，我們終於登上了宏偉莊嚴的卷尾閣。",
+            "py": "Zhāoyáng zhàoliàng yúnhǎi shí, wǒmen zhōngyú dēngshàng le hóngwěi zhuāngyán de Juànwěigé.",
+            "vi": "Khi ánh bình minh soi rạng biển mây, chúng tôi cuối cùng đã bước lên Quyển Vĩ Các hùng vĩ trang nghiêm."
+          },
+          {
+            "id": "c2",
+            "order": 2,
+            "zh": "回顧一路的歷程，從卷首亭到燈會古城，我們不但熟練掌握了語法，而且憑著毅力克服了所有考驗。",
+            "py": "Huígù yílù de lìchéng, cóng Juànshǒutíng dào Dēnghuì Gǔchéng, wǒmen búdàn shúliàn zhǎngwò le yǔfǎ, érqiě píngzhe yìlì kèfú le suǒyǒu kǎoyàn.",
+            "vi": "Nhìn lại chặng đường từ Quyển Thủ Đình tới Đăng Hội Cổ Thành, chúng tôi không những thành thạo ngữ pháp mà còn nhờ nghị lực vượt qua mọi thử thách."
+          },
+          {
+            "id": "c3",
+            "order": 3,
+            "zh": "在程墨淵閣主與周錦瑤女師的見證下，我們親手落款蓋章，讓齊星辰手中的山河畫卷綻放金光。",
+            "py": "Zài Chéng Mòyuān gézhǔ yǔ Zhōu Jǐnyáo nǚshī de jiànzhèng xià, wǒmen qīnshǒu luòkuǎn gàizhāng, ràng Qí Xīngchén shǒuzhōng de Shānhé Huàjuàn zhànfàng jīnguāng.",
+            "vi": "Dưới sự chứng kiến của Các chủ Trình Mặc Uyên và nữ sư Chu Cẩm Dao, chúng tôi tự tay đề tên đóng dấu, khiến Sơn Hà Họa Quyển trên tay Tề Tinh Thần tỏa ánh vàng."
+          },
+          {
+            "id": "c4",
+            "order": 4,
+            "zh": "這段寶貴的旅程迎來圓滿尾聲，也正式開啟了展望未來的全新序幕！",
+            "py": "Zhè duàn bǎoguì de lǚchéng yínglái yuánmǎn wěishēng, yě zhèngshì kāiqǐ le zhǎnwàng wèilái de quánxīn xùmù!",
+            "vi": "Hành trình quý giá này đón hồi kết viên mãn, đồng thời chính thức mở ra khúc dạo đầu mới hướng về tương lai!"
+          }
+        ]
+      },
+      "fillCloze": [
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 1/2 — Nghệ thuật hoàn thiện họa quyển):",
+          "sentenceZh": "程閣主遞上玉筆，請我們在山河畫卷的最後親手寫下 ____。",
+          "sentencePy": "Chéng gézhǔ dìshàng yùbǐ, qǐng wǒmen zài Shānhé Huàjuàn de zuìhòu qīnshǒu xiěxià ____.",
+          "sentenceVi": "Các chủ Trình trao bút ngọc, mời chúng tôi tự tay viết ____ ở cuối bức Sơn Hà Họa Quyển.",
+          "options": [
+            {
+              "zh": "落款",
+              "py": "luòkuǎn",
+              "vi": "đề tên, lạc khoản",
+              "correct": true,
+              "fb": "✨ Tuyệt vời! 寫下落款 (viết lạc khoản / đề tên lên tranh) — nét bút khép lại kiệt tác!"
+            },
+            {
+              "zh": "雲海",
+              "py": "yúnhǎi",
+              "vi": "biển mây",
+              "correct": false,
+              "fb": "💡 雲海 là 'biển mây', chỗ trống sau 寫下 cần danh từ chỉ chữ ký / đề tên trên tranh nhé!"
+            },
+            {
+              "zh": "足跡",
+              "py": "zújì",
+              "vi": "dấu chân",
+              "correct": false,
+              "fb": "💡 足跡 là 'dấu chân', hãy chọn từ chỉ việc đề tên lên bức họa nhé!"
+            }
+          ]
+        },
+        {
+          "prompt": "Bước 2 · Điền từ bị Phai Mực (Câu 2/2 — Tinh thần chinh phục HSK 3):",
+          "sentenceZh": "除了方法以外，持續不懈的 ____ 才是通過卷尾大考的關鍵！",
+          "sentencePy": "Chúle fāngfǎ yǐwài, chíxù búxiè de ____ cái shì tōngguò Juànwěi Dàkǎo de guānjiàn!",
+          "sentenceVi": "Ngoài phương pháp ra, ____ bền bỉ không ngừng nghỉ mới là chìa khóa vượt qua Đại Khảo Quyển Vĩ!",
+          "options": [
+            {
+              "zh": "閣樓",
+              "py": "gélóu",
+              "vi": "lầu gác",
+              "correct": false,
+              "fb": "💡 閣樓 là 'lầu gác', chỗ trống cần phẩm chất đi sau 持續不懈的 (bền bỉ không ngừng)!"
+            },
+            {
+              "zh": "毅力",
+              "py": "yìlì",
+              "vi": "nghị lực, sự kiên trì",
+              "correct": true,
+              "fb": "🏯 Xuất sắc 100%! 持續不懈的毅力 (nghị lực bền bỉ) — Sơn Hà Họa Quyển đã hoàn mỹ tỏa sáng!"
+            },
+            {
+              "zh": "朝陽",
+              "py": "zhāoyáng",
+              "vi": "ánh bình minh",
+              "correct": false,
+              "fb": "💡 朝陽 là 'ánh bình minh', hãy chọn từ mang nghĩa 'nghị lực / sự kiên trì' nhé!"
+            }
+          ]
+        }
+      ],
+      "diaryEntryZh": "朝陽照亮雲海時，我們終於登上了宏偉莊嚴的卷尾閣。回顧一路的歷程，從卷首亭到燈會古城，我們不但熟練掌握了語法，而且憑著毅力克服了所有考驗。在程墨淵閣主與周錦瑤女師的見證下，我們親手落款蓋章，讓齊星辰手中的山河畫卷綻放萬丈金光。這段寶貴的旅程迎來圓滿尾聲，也正式開啟了展望未來的全新序幕！",
+      "diaryEntryVi": "Khi ánh bình minh soi rạng biển mây, chúng tôi cuối cùng đã bước lên Quyển Vĩ Các hùng vĩ trang nghiêm. Nhìn lại chặng đường từ Quyển Thủ Đình tới Đăng Hội Cổ Thành, chúng tôi không những thành thạo ngữ pháp mà còn nhờ nghị lực vượt qua mọi thử thách. Dưới sự chứng kiến của Các chủ Trình Mặc Uyên và nữ sư Chu Cẩm Dao, chúng tôi tự tay đề tên đóng dấu, khiến Sơn Hà Họa Quyển trên tay Tề Tinh Thần tỏa ánh vàng rực rỡ. Hành trình quý giá này đón hồi kết viên mãn, đồng thời chính thức mở ra khúc dạo đầu mới hướng về tương lai!"
+    }
+  }
+}

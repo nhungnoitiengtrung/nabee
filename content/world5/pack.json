@@ -1,0 +1,64 @@
+{
+  "packId": "world5",
+  "world": 5,
+  "name": "Nabee Thế Giới V — Bách Gia Thư Hải",
+  "title": "📚 Bản Đồ Bách Gia Thư Hải",
+  "version": "5.0.0",
+  "creator": "Nhung nói tiếng Trung",
+  "handle": "@Nhungnoitiengtrung",
+  "topics": [
+    "w5_dothu",
+    "w5_thidao",
+    "w5_sudao",
+    "w5_bachgia",
+    "w5_loidai",
+    "w5_hikhuc",
+    "w5_khoapho",
+    "w5_thuongdao",
+    "w5_thutrung",
+    "w5_tangkinh"
+  ],
+  "itemFiles": [
+    "items/w5_dothu.json",
+    "items/w5_thidao.json",
+    "items/w5_sudao.json",
+    "items/w5_bachgia.json",
+    "items/w5_loidai.json",
+    "items/w5_hikhuc.json",
+    "items/w5_khoapho.json",
+    "items/w5_thuongdao.json",
+    "items/w5_thutrung.json",
+    "items/w5_tangkinh.json"
+  ],
+  "pets": [
+    "w5_bachtrach",
+    "w5_con",
+    "w5_kylan",
+    "w5_giaitrai",
+    "w5_tinhve"
+  ],
+  "unlock": [
+    {
+      "type": "has_flag",
+      "flag": "world4_cleared"
+    }
+  ],
+  "card": {
+    "name": "📚 Bách Gia Thư Hải (Thế Giới V)",
+    "subtitle": "HSK 5 / TOCFL C1 • Trang Thiên Thư 文 (Văn) · Gợi Ý Hán-Việt & Văn Phong 書面語",
+    "bg": "content/world5/assets/maps/w5_dothu.webp",
+    "lockedText": "Đậu Đại Khảo Công Nghị (Thế Giới IV, ≥ 70%) để khép Vạn Thanh Thành và dong buồm ra Bách Gia Thư Hải!"
+  },
+  "rules": {
+    "itemPrefix": "w5_",
+    "phoneticPolicy": "hidden",
+    "allowedQuestionTypes": [
+      "meaning_choice",
+      "hanzi_from_meaning",
+      "grammar_fill",
+      "listen_pick_hanzi"
+    ],
+    "petExpMode": "since_entry",
+    "hintCostCoins": 28
+  }
+}

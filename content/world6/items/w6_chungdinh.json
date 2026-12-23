@@ -1,0 +1,767 @@
+{
+  "fileId": "w6_chungdinh",
+  "topic": "w6_chungdinh",
+  "examTag": "HSK6",
+  "items": [
+    {
+      "id": "w6_cd_01",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "鐘鼎文",
+      "simp": "钟鼎文",
+      "pinyin": "zhōngdǐngwén",
+      "meaning": "Chung Đỉnh Văn (tên gọi khác của Kim Văn đúc trên chuông đỉnh)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Chung Đỉnh Văn",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "鐘鼎文又稱金文，是商周青銅器上的莊重銘文。",
+        "exampleVi": "Chung Đỉnh Văn còn gọi là Kim Văn, là văn khắc trang trọng trên đồ đồng Thương Chu."
+      }
+    },
+    {
+      "id": "w6_cd_02",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "編鐘",
+      "simp": "编钟",
+      "pinyin": "biānzhōng",
+      "meaning": "biên chung (bộ chuông đồng cổ treo theo hàng âm giai)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Biên Chung",
+        "register": "專名 · HSK 6",
+        "exampleZh": "曾侯乙編鐘展現了先秦高超的聲學與鑄造工藝。",
+        "exampleVi": "Bộ biên chung Tăng Hầu Ất thể hiện kỹ nghệ âm học và đúc đồng siêu việt thời Tiên Tần."
+      }
+    },
+    {
+      "id": "w6_cd_03",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "青銅器",
+      "simp": "青铜器",
+      "pinyin": "qīngtóngqì",
+      "meaning": "đồ đồng thanh cổ đại (chuông, đỉnh, lễ khí)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thanh Đồng Khí",
+        "register": "中性 · HSK 6",
+        "exampleZh": "商周時期的青銅器不僅實用，更象徵禮制威嚴。",
+        "exampleVi": "Đồ đồng thời Thương Chu không chỉ thực dụng mà còn tượng trưng uy nghiêm lễ chế."
+      }
+    },
+    {
+      "id": "w6_cd_04",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "禮器",
+      "simp": "礼器",
+      "pinyin": "lǐqì",
+      "meaning": "lễ khí (đồ dùng trong nghi lễ tế tự, triều hội)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Lễ Khí",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "鼎與簋是周代貴族宴饗和祭祀的核心禮器。",
+        "exampleVi": "Đỉnh và Quỹ là lễ khí cốt lõi trong yến tiệc và tế tự của quý tộc nhà Chu."
+      }
+    },
+    {
+      "id": "w6_cd_05",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "禮樂",
+      "simp": "礼乐",
+      "pinyin": "lǐyuè",
+      "meaning": "lễ nhạc (chế độ lễ nghi và âm nhạc giáo hóa thời Chu)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Lễ Nhạc",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "周公制禮作樂，奠定了中華禮樂文明的基石。",
+        "exampleVi": "Chu Công chế lễ tác nhạc, đặt nền móng cho nền văn minh lễ nhạc Trung Hoa."
+      }
+    },
+    {
+      "id": "w6_cd_06",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "鑄造",
+      "simp": "铸造",
+      "pinyin": "zhùzào",
+      "meaning": "đúc (kim loại nóng chảy vào khuôn)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Chú Tạo",
+        "register": "中性 · HSK 6",
+        "exampleZh": "這座巨鼎採用精湛的塊範法精心鑄造而成。",
+        "exampleVi": "Chiếc đỉnh khổng lồ này được đúc tinh xảo bằng phương pháp khuôn ghép."
+      }
+    },
+    {
+      "id": "w6_cd_07",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "陶範",
+      "simp": "陶范",
+      "pinyin": "táofàn",
+      "meaning": "khuôn đất nung (dùng để đúc đồ đồng và Kim Văn)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Đào Phạm",
+        "register": "專名 · HSK 6",
+        "exampleZh": "工匠先在陶範上刻出反字，再澆鑄青銅液。",
+        "exampleVi": "Thợ đúc khắc chữ ngược lên khuôn đất nung trước rồi mới rót đồng lỏng."
+      }
+    },
+    {
+      "id": "w6_cd_08",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "熔煉",
+      "simp": "熔炼",
+      "pinyin": "róngliàn",
+      "meaning": "nấu chảy, luyện kim loại ở nhiệt độ cao",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Dung Luyện",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "銅與錫按嚴格比例熔煉，才能鑄出清越編鐘。",
+        "exampleVi": "Đồng và thiếc nấu chảy theo tỷ lệ nghiêm ngặt mới đúc được biên chung tiếng trong."
+      }
+    },
+    {
+      "id": "w6_cd_09",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "澆鑄",
+      "simp": "浇铸",
+      "pinyin": "jiāozhù",
+      "meaning": "rót kim loại lỏng vào khuôn đúc",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Kiêu Chú",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "澆鑄時火候必須精準，銘文筆畫才會飽滿清晰。",
+        "exampleVi": "Khi rót đồng lỏng lửa phải chuẩn xác thì nét chữ văn khắc mới đầy đặn rõ ràng."
+      }
+    },
+    {
+      "id": "w6_cd_10",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "紋飾",
+      "simp": "纹饰",
+      "pinyin": "wénshì",
+      "meaning": "hoa văn trang trí (trên đồ đồng, đồ gốm cổ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Văn Sức",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "鼎身布滿繁複的雲雷紋與饕餮紋飾。",
+        "exampleVi": "Thân đỉnh phủ kín hoa văn mây sấm và Thao Thiết tinh xảo."
+      }
+    },
+    {
+      "id": "w6_cd_11",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "饕餮紋",
+      "simp": "饕餮纹",
+      "pinyin": "tāotièwén",
+      "meaning": "hoa văn Thao Thiết (họa tiết thần thú uy nghiêm trên đồ đồng)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thao Thiết Văn",
+        "register": "專名 · HSK 6",
+        "exampleZh": "威嚴對稱的饕餮紋是商周青銅器的經典標誌。",
+        "exampleVi": "Hoa văn Thao Thiết uy nghiêm đối xứng là biểu tượng kinh điển của đồ đồng Thương Chu."
+      }
+    },
+    {
+      "id": "w6_cd_12",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "莊重",
+      "simp": "庄重",
+      "pinyin": "zhuāngzhòng",
+      "meaning": "trang trọng, nghiêm trang, đường hoàng",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Trang Trọng",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "金文字體圓渾莊重，充滿廟堂禮儀氣息。",
+        "exampleVi": "Kiểu chữ Kim Văn tròn đầy trang trọng, tràn đầy khí chất lễ nghi miếu đường."
+      }
+    },
+    {
+      "id": "w6_cd_13",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "渾厚",
+      "simp": "浑厚",
+      "pinyin": "húnhòu",
+      "meaning": "hùng hậu, dày dặn, trầm ấm (nét chữ hoặc âm thanh)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Hồn Hậu",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "大編鐘敲響時，樂聲渾厚悠長，震撼人心。",
+        "exampleVi": "Khi đại biên chung ngân lên, tiếng nhạc dày dặn sâu lắng làm rung động lòng người."
+      }
+    },
+    {
+      "id": "w6_cd_14",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "古樸",
+      "simp": "古朴",
+      "pinyin": "gǔpǔ",
+      "meaning": "cổ phác, cổ kính mộc mạc mà trang nhã",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Cổ Phác",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "西周金文線條凝重，呈現出端莊古樸之美。",
+        "exampleVi": "Kim Văn Tây Chu đường nét trầm ổn, toát lên vẻ đẹp đoan trang cổ phác."
+      }
+    },
+    {
+      "id": "w6_cd_15",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "肅穆",
+      "simp": "肃穆",
+      "pinyin": "sùmù",
+      "meaning": "túc mục, trang nghiêm tĩnh lặng",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Túc Mục",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "踏入鐘鼎周廟，四周氣氛莊嚴肅穆。",
+        "exampleVi": "Bước vào Chung Đỉnh Chu Miếu, bầu không khí xung quanh trang nghiêm tĩnh lặng."
+      }
+    },
+    {
+      "id": "w6_cd_16",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "威嚴",
+      "simp": "威严",
+      "pinyin": "wēiyán",
+      "meaning": "uy nghiêm, tôn nghiêm đáng kính",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Uy Nghiêm",
+        "register": "中性 · HSK 6",
+        "exampleZh": "九鼎在周代象徵著天子至高無上的威嚴。",
+        "exampleVi": "Cửu Đỉnh thời Chu tượng trưng cho uy nghiêm tối cao của thiên tử."
+      }
+    },
+    {
+      "id": "w6_cd_17",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "規整",
+      "simp": "规整",
+      "pinyin": "guīzhěng",
+      "meaning": "ngay ngắn, quy củ, chỉnh tề",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Quy Chỉnh",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "與甲骨文相比，晚期金文的章法更加規整。",
+        "exampleVi": "So với Giáp Cốt Văn, bố cục Kim Văn hậu kỳ ngay ngắn quy củ hơn nhiều."
+      }
+    },
+    {
+      "id": "w6_cd_18",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "圓潤",
+      "simp": "圆润",
+      "pinyin": "yuánrùn",
+      "meaning": "tròn trịa, mềm mại mượt mà (nét chữ, giọng nói)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Viên Nhuận",
+        "register": "中性 · HSK 6",
+        "exampleZh": "因泥範鑄成，金文的筆畫肥厚而圓潤。",
+        "exampleVi": "Do đúc bằng khuôn đất nên nét chữ Kim Văn dày dặn và tròn trịa."
+      }
+    },
+    {
+      "id": "w6_cd_19",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "冊封",
+      "simp": "册封",
+      "pinyin": "cèfēng",
+      "meaning": "sách phong (vua ban tước vị, đất phong cho chư hầu)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Sách Phong",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "許多長篇金文詳細記載了周王冊封功臣的典禮。",
+        "exampleVi": "Nhiều bài Kim Văn dài ghi chép tỉ mỉ nghi lễ vua Chu sách phong công thần."
+      }
+    },
+    {
+      "id": "w6_cd_20",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "賞賜",
+      "simp": "赏赐",
+      "pinyin": "shǎngcì",
+      "meaning": "ban thưởng (vua ban ân điển, lễ vật cho bề tôi)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thưởng Tứ",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "大臣將君王賞賜的恩榮鑄於鼎上，以告子孫。",
+        "exampleVi": "Đại thần đúc vinh dự được vua ban thưởng lên đỉnh đồng để truyền cho con cháu."
+      }
+    },
+    {
+      "id": "w6_cd_21",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "功勳",
+      "simp": "功勋",
+      "pinyin": "gōngxūn",
+      "meaning": "công huân, công lao to lớn",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Công Huân",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "青銅銘文常以凝練詞句歌頌先祖的赫赫功勳。",
+        "exampleVi": "Văn khắc đồng thanh thường dùng lời cô đọng ca ngợi công huân hiển hách của tiền nhân."
+      }
+    },
+    {
+      "id": "w6_cd_22",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "盟約",
+      "simp": "盟约",
+      "pinyin": "méngyuē",
+      "meaning": "minh ước, giao ước liên minh",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Minh Ước",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "諸侯會盟後常把盟約銘刻於重器以昭信守。",
+        "exampleVi": "Chư hầu sau khi hội minh thường khắc minh ước lên trọng khí để giữ chữ tín."
+      }
+    },
+    {
+      "id": "w6_cd_23",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "疆界",
+      "simp": "疆界",
+      "pinyin": "jiāngjiè",
+      "meaning": "cương giới, ranh giới lãnh thổ",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Cương Giới",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "散氏盤銘文精確劃定了兩國之間的田土疆界。",
+        "exampleVi": "Văn khắc trên Tán Thị Bàn phân định chính xác ranh giới ruộng đất giữa hai nước."
+      }
+    },
+    {
+      "id": "w6_cd_24",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "宗廟",
+      "simp": "宗庙",
+      "pinyin": "zōngmiào",
+      "meaning": "tông miếu (đền thờ tổ tiên hoàng thất & quý tộc)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tông Miếu",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "珍貴的鐘鼎禮器世代供奉於宗廟之中。",
+        "exampleVi": "Những lễ khí chuông đỉnh quý giá được thờ phụng đời đời trong tông miếu."
+      }
+    },
+    {
+      "id": "w6_cd_25",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "典禮",
+      "simp": "典礼",
+      "pinyin": "diǎnlǐ",
+      "meaning": "điển lễ, buổi lễ long trọng",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Điển Lễ",
+        "register": "中性 · HSK 6",
+        "exampleZh": "鐘鼓齊鳴，揭開了盛大祭祀典禮的序幕。",
+        "exampleVi": "Chuông trống đồng loạt vang lên, mở màn cho buổi đại lễ tế tự."
+      }
+    },
+    {
+      "id": "w6_cd_26",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "樂章",
+      "simp": "乐章",
+      "pinyin": "yuèzhāng",
+      "meaning": "nhạc chương, chương nhạc lễ",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Nhạc Chương",
+        "register": "中性 · HSK 6",
+        "exampleZh": "編鐘奏出的莊嚴樂章在古廟梁柱間迴盪。",
+        "exampleVi": "Chương nhạc trang nghiêm tấu từ biên chung vang vọng giữa rường cột cổ miếu."
+      }
+    },
+    {
+      "id": "w6_cd_27",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "音律",
+      "simp": "音律",
+      "pinyin": "yīnlǜ",
+      "meaning": "âm luật, luật điệu chuẩn mực trong âm nhạc cổ",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Âm Luật",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "古代樂師精通十二音律，調音分毫不差。",
+        "exampleVi": "Nhạc sư cổ đại tinh thông thập nhị âm luật, chỉnh âm chuẩn xác không sai một ly."
+      }
+    },
+    {
+      "id": "w6_cd_28",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "清越",
+      "simp": "清越",
+      "pinyin": "qīngyuè",
+      "meaning": "thanh việt (âm thanh trong trẻo, cao vút ngân vang)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thanh Việt",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "青銅編鐘一擊之下，鐘聲清越，久久迴盪。",
+        "exampleVi": "Biên chung đồng cổ gõ một tiếng, âm vang trong trẻo ngân dài mãi không dứt."
+      }
+    },
+    {
+      "id": "w6_cd_29",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "和諧",
+      "simp": "和谐",
+      "pinyin": "héxié",
+      "meaning": "hài hòa, hòa hợp",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Hòa Hài",
+        "register": "中性 · HSK 6",
+        "exampleZh": "禮主秩序，樂主和諧，二者相輔相成。",
+        "exampleVi": "Lễ chủ về trật tự, Nhạc chủ về hài hòa, hai yếu tố bổ trợ lẫn nhau."
+      }
+    },
+    {
+      "id": "w6_cd_30",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "秩序",
+      "simp": "秩序",
+      "pinyin": "zhìxù",
+      "meaning": "trật tự, kỷ cương",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Trật Tự",
+        "register": "中性 · HSK 6",
+        "exampleZh": "周代禮制旨在維繫社會各階層的長遠秩序。",
+        "exampleVi": "Lễ chế nhà Chu nhằm duy trì trật tự lâu dài của các tầng lớp xã hội."
+      }
+    },
+    {
+      "id": "w6_cd_31",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "毛公鼎",
+      "simp": "毛公鼎",
+      "pinyin": "Máogōngdǐng",
+      "meaning": "Mao Công Đỉnh (chiếc đỉnh đồng Tây Chu có bài Kim Văn dài nhất 499 chữ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Mao Công Đỉnh",
+        "register": "專名 · HSK 6",
+        "exampleZh": "毛公鼎內壁鑄有近五百字金文，堪稱青銅史書。",
+        "exampleVi": "Lòng Mao Công Đỉnh đúc gần năm trăm chữ Kim Văn, xứng danh bộ sử thư bằng đồng."
+      }
+    },
+    {
+      "id": "w6_cd_32",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "銘刻",
+      "simp": "铭刻",
+      "pinyin": "míngkè",
+      "meaning": "minh khắc (khắc sâu lên kim loại/đá hoặc khắc cốt ghi tâm)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Minh Khắc",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "古人將重要訓誡銘刻在銅鼎內壁，以垂示後世。",
+        "exampleVi": "Người xưa khắc sâu lời răn dạy quan trọng vào lòng đỉnh đồng để truyền cho đời sau."
+      }
+    },
+    {
+      "id": "w6_cd_33",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "鐫刻",
+      "simp": "镌刻",
+      "pinyin": "juānkè",
+      "meaning": "tuyên khắc (chạm khắc sâu vào đá, đồng hoặc ký ức)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tuyên Khắc",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "這段訓誡被深深刻鑄於古鼎，亦鐫刻在後人心間。",
+        "exampleVi": "Lời răn dạy ấy được đúc sâu vào đỉnh cổ, cũng khắc ghi trong lòng hậu thế."
+      }
+    },
+    {
+      "id": "w6_cd_34",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "永垂",
+      "simp": "永垂",
+      "pinyin": "yǒngchuí",
+      "meaning": "vĩnh thùy (lưu truyền mãi mãi đến muôn đời sau)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Vĩnh Thùy",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "青銅雖歷三千年銅綠，其上文辭卻永垂青史。",
+        "exampleVi": "Đồng thanh dẫu phủ lớp gỉ ba ngàn năm, văn từ trên đó vẫn lưu danh muôn thuở."
+      }
+    },
+    {
+      "id": "w6_cd_35",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "重器",
+      "simp": "重器",
+      "pinyin": "zhòngqì",
+      "meaning": "trọng khí (bảo vật trọng yếu của quốc gia, đại lễ khí)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Trọng Khí",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "毛公鼎與散氏盤皆為鎮國之青銅重器。",
+        "exampleVi": "Mao Công Đỉnh và Tán Thị Bàn đều là những trọng khí bằng đồng trấn quốc."
+      }
+    },
+    {
+      "id": "w6_cd_36",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "斑駁",
+      "simp": "斑驳",
+      "pinyin": "bānbó",
+      "meaning": "loang lổ cổ kính (vết màu thời gian, gỉ đồng)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Ban Bác",
+        "register": "書面語 · HSK 6",
+        "exampleZh": "斑駁的青綠銅鏽為古鐘增添了厚重的歷史感。",
+        "exampleVi": "Lớp gỉ đồng xanh loang lổ tô thêm vẻ trầm mặc lịch sử cho chuông cổ."
+      }
+    },
+    {
+      "id": "w6_cd_37",
+      "type": "idiom",
+      "lv": 6,
+      "trad": "一言九鼎",
+      "simp": "一言九鼎",
+      "pinyin": "yīyán-jiǔdǐng",
+      "meaning": "nhất ngôn cửu đỉnh (một lời nói nặng tựa chín đỉnh đồng — cực kỳ uy tín)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Nhất Ngôn Cửu Đỉnh",
+        "register": "成語 · HSK 6",
+        "exampleZh": "君子重信守諾，說話向來一言九鼎。",
+        "exampleVi": "Người quân tử trọng chữ tín, lời nói ra luôn nặng tựa chín đỉnh đồng."
+      }
+    },
+    {
+      "id": "w6_cd_38",
+      "type": "idiom",
+      "lv": 6,
+      "trad": "問鼎中原",
+      "simp": "问鼎中原",
+      "pinyin": "wèndǐng-zhōngyuán",
+      "meaning": "vấn đỉnh Trung Nguyên (hỏi nặng nhẹ Cửu Đỉnh — tranh đoạt ngôi vị đứng đầu)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Vấn Đỉnh Trung Nguyên",
+        "register": "成語 · HSK 6",
+        "exampleZh": "這支隊伍實力強勁，今年頗有問鼎中原之勢。",
+        "exampleVi": "Đội ngũ này thực lực hùng mạnh, năm nay có khí thế tranh ngôi vị quán quân."
+      }
+    },
+    {
+      "id": "w6_cd_39",
+      "type": "idiom",
+      "lv": 6,
+      "trad": "革故鼎新",
+      "simp": "革故鼎新",
+      "pinyin": "gégù-dǐngxīn",
+      "meaning": "cách cố đỉnh tân (bỏ cũ lập mới, đổi mới sáng tạo)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Cách Cố Đỉnh Tân",
+        "register": "成語 · HSK 6",
+        "exampleZh": "唯有革故鼎新，古老文化才能在當代煥發新生。",
+        "exampleVi": "Chỉ có bỏ cũ lập mới, văn hóa cổ xưa mới tỏa sáng sức sống mới thời đương đại."
+      }
+    },
+    {
+      "id": "w6_cd_40",
+      "type": "idiom",
+      "lv": 6,
+      "trad": "鐘鳴鼎食",
+      "simp": "钟鸣鼎食",
+      "pinyin": "zhōngmíng-dǐngshí",
+      "meaning": "chung minh đỉnh thực (gõ chuông bày đỉnh khi ăn — cảnh quý tộc thời cổ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Chung Minh Đỉnh Thực",
+        "register": "成語 · HSK 6",
+        "exampleZh": "成語「鐘鳴鼎食」生動描繪了古代王侯之家敲鐘列鼎而食的盛況。",
+        "exampleVi": "Thành ngữ 'Chung Minh Đỉnh Thực' khắc họa sinh động cảnh nhà vương hầu thời cổ gõ chuông bày đỉnh dùng bữa."
+      }
+    }
+  ]
+}

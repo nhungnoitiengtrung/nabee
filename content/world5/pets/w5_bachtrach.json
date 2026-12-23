@@ -1,0 +1,99 @@
+{
+  "id": "w5_bachtrach",
+  "name": "Bạch Trạch",
+  "hanziName": "白澤",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w5_dothu",
+    "w5_khoapho",
+    "w5_tangkinh"
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Bạch Trạch Ấu Thú",
+      "hanziName": "白澤幼獸",
+      "rank": "Mùa 5 · Khởi Đầu",
+      "sprite": "content/world5/assets/sprites/w5_bachtrach/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Mặc Quyển Bạch Trạch",
+      "hanziName": "墨卷白澤",
+      "rank": "Mùa 5 · Giương Buồm",
+      "sprite": "content/world5/assets/sprites/w5_bachtrach/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 400,
+      "minSeen": 15,
+      "minBox4": 5
+    },
+    {
+      "lv": 3,
+      "name": "Bác Văn Linh Trạch",
+      "hanziName": "博聞靈澤",
+      "rank": "Mùa 5 · Đọc Rộng",
+      "sprite": "content/world5/assets/sprites/w5_bachtrach/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 1100,
+      "minSeen": 45,
+      "minBox4": 18
+    },
+    {
+      "lv": 4,
+      "name": "Đạt Lý Thụy Trạch",
+      "hanziName": "達理瑞澤",
+      "rank": "Mùa 5 · Thông Văn",
+      "sprite": "content/world5/assets/sprites/w5_bachtrach/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 2200,
+      "minSeen": 90,
+      "minBox4": 40
+    },
+    {
+      "lv": 5,
+      "name": "Thông Thiên Bạch Trạch",
+      "hanziName": "通天白澤",
+      "rank": "Mùa 5 · Bách Gia",
+      "sprite": "content/world5/assets/sprites/w5_bachtrach/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "phoenix_aura",
+      "minTotalExp": 3800,
+      "minSeen": 160,
+      "minBox4": 80
+    },
+    {
+      "lv": 6,
+      "name": "Vạn Tri Thần Trạch",
+      "hanziName": "萬知神澤",
+      "rank": "Mùa 5 · Thần Thoại",
+      "sprite": "content/world5/assets/sprites/w5_bachtrach/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "phoenix_aura",
+      "minTotalExp": 6000,
+      "minSeen": 260,
+      "minBox4": 150
+    }
+  ],
+  "skins": [],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w5_bachtrach_vi",
+      "lang": "vi-VN",
+      "text": "Chào chủ nhân! Ta là Bạch Trạch, linh thú ghi nhớ tên gọi của vạn vật. Đừng ngại chữ Hán dài không phiên âm nhé, chỉ cần chạm vào la bàn âm Hán-Việt, mọi tầng nghĩa sâu xa sẽ lập tức sáng tỏ!"
+    },
+    {
+      "id": "studio_pet_w5_bachtrach_zh",
+      "lang": "zh-TW",
+      "text": "博覽群書，通曉萬物！善用漢越音聯想，再難的典籍也能輕鬆讀懂！",
+      "pinyin": "Bólǎn qúnshū, tōngxiǎo wànwù! Shànyòng Hàn-Yuèyīn liánxiǎng, zài nán de diǎnjí yě néng qīngsōng dúdǒng!"
+    }
+  ]
+}

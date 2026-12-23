@@ -1,0 +1,99 @@
+{
+  "id": "w6_hoattuthu",
+  "name": "Hoạt Tự Thử",
+  "hanziName": "活字鼠",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w6_dokhau",
+    "w6_thuphuong",
+    "w6_vanhoaquyen"
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Hoạt Tự Ấu Thử",
+      "hanziName": "活字幼鼠",
+      "rank": "Mùa 6 · Khởi Đầu",
+      "sprite": "content/world6/assets/sprites/w6_hoattuthu/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Nê Bản Tiểu Thử",
+      "hanziName": "泥版小鼠",
+      "rank": "Mùa 6 · Xếp Chữ",
+      "sprite": "content/world6/assets/sprites/w6_hoattuthu/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 450,
+      "minSeen": 15,
+      "minBox4": 5
+    },
+    {
+      "lv": 3,
+      "name": "Tống Bản Linh Thử",
+      "hanziName": "宋版靈鼠",
+      "rank": "Mùa 6 · Ấn Loát",
+      "sprite": "content/world6/assets/sprites/w6_hoattuthu/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 1200,
+      "minSeen": 45,
+      "minBox4": 18
+    },
+    {
+      "lv": 4,
+      "name": "Thư Phường Thụy Thử",
+      "hanziName": "書坊瑞鼠",
+      "rank": "Mùa 6 · Trường Thiên",
+      "sprite": "content/world6/assets/sprites/w6_hoattuthu/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 2200,
+      "minSeen": 90,
+      "minBox4": 40
+    },
+    {
+      "lv": 5,
+      "name": "Điển Tịch Mặc Thử",
+      "hanziName": "典籍墨鼠",
+      "rank": "Mùa 6 · Bác Học",
+      "sprite": "content/world6/assets/sprites/w6_hoattuthu/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "celestial_glow",
+      "minTotalExp": 3600,
+      "minSeen": 160,
+      "minBox4": 80
+    },
+    {
+      "lv": 6,
+      "name": "Vạn Quyển Thư Thử",
+      "hanziName": "萬卷書鼠",
+      "rank": "Mùa 6 · Thần Thú",
+      "sprite": "content/world6/assets/sprites/w6_hoattuthu/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "celestial_glow",
+      "minTotalExp": 5400,
+      "minSeen": 250,
+      "minBox4": 140
+    }
+  ],
+  "skins": [],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w6_hoattuthu_vi",
+      "lang": "vi-VN",
+      "text": "Chít chít! Mình là Hoạt Tự Thử từ xưởng in chữ rời thời Tống! Xếp từng con chữ rời đúng chỗ thì đọc văn ngôn hay luận văn dài mấy cũng trôi chảy vèo vèo luôn!"
+    },
+    {
+      "id": "studio_pet_w6_hoattuthu_zh",
+      "lang": "zh-TW",
+      "text": "活字排篇，萬卷生輝！快跟我一起把千年文脈重新排印出來吧！",
+      "pinyin": "Huózì páipiān, wànjuǎn shēnghuī! Kuài gēn wǒ yìqǐ bǎ qiānnián wénmài chóngxīn páiyìn chūlái ba!"
+    }
+  ]
+}

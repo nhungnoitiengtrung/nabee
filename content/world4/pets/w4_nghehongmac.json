@@ -1,0 +1,85 @@
+{
+  "id": "w4_nghehongmac",
+  "name": "Nghê Hồng Mạc",
+  "hanziName": "霓虹貘",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w4_vanthanhtram",
+    "w4_quangcao"
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Mạc Con Sọc Neon",
+      "hanziName": "霓虹小貘",
+      "rank": "Mùa 4 · Khởi Đầu",
+      "sprite": "content/world4/assets/sprites/w4_nghehongmac/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Tiểu Mạc Kính Lúp",
+      "hanziName": "偵探小貘",
+      "rank": "Mùa 4 · Nhập Môn",
+      "sprite": "content/world4/assets/sprites/w4_nghehongmac/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 150,
+      "minSeen": 15,
+      "minBox4": 0
+    },
+    {
+      "lv": 3,
+      "name": "Đô Thị Minh Mạc",
+      "hanziName": "都市明貘",
+      "rank": "Mùa 4 · Thành Thạo",
+      "sprite": "content/world4/assets/sprites/w4_nghehongmac/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 500,
+      "minSeen": 60,
+      "minBox4": 0
+    },
+    {
+      "lv": 4,
+      "name": "Lăng Kính Thần Mạc",
+      "hanziName": "稜鏡靈貘",
+      "rank": "Mùa 4 · Tinh Thông",
+      "sprite": "content/world4/assets/sprites/w4_nghehongmac/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 1300,
+      "minSeen": 140,
+      "minBox4": 0
+    },
+    {
+      "lv": 5,
+      "name": "Tử Kim Chân Mạc",
+      "hanziName": "紫金真貘",
+      "rank": "Mùa 4 · Đại Sư",
+      "sprite": "content/world4/assets/sprites/w4_nghehongmac/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 2400,
+      "minSeen": 230,
+      "minBox4": 0
+    },
+    {
+      "lv": 6,
+      "name": "Thực Ngôn Thần Mạc",
+      "hanziName": "實言神貘",
+      "rank": "Mùa 4 · Truyền Thuyết",
+      "sprite": "content/world4/assets/sprites/w4_nghehongmac/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 3800,
+      "minSeen": 320,
+      "minBox4": 0
+    }
+  ],
+  "skins": []
+}

@@ -1,0 +1,767 @@
+{
+  "fileId": "w6_tantrien",
+  "topic": "w6_tantrien",
+  "examTag": "HSK6",
+  "items": [
+    {
+      "id": "w6_tt_01",
+      "type": "idiom",
+      "lv": 6,
+      "trad": "書同文",
+      "simp": "书同文",
+      "pinyin": "shū tóng wén",
+      "meaning": "thống nhất văn tự trên toàn thiên hạ (cải cách nhà Tần)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thư đồng văn",
+        "register": "Cổ học / Lịch sử",
+        "exampleZh": "秦始皇命李斯推行書同文，結束了六國異形之亂。",
+        "exampleVi": "Tần Thủy Hoàng lệnh cho Lý Tư thi hành Thư Đồng Văn, chấm dứt cảnh sáu nước viết chữ khác nhau."
+      }
+    },
+    {
+      "id": "w6_tt_02",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "小篆",
+      "simp": "小篆",
+      "pinyin": "xiǎo zhuàn",
+      "meaning": "chữ Tiểu Triện (kiểu chữ chuẩn hóa thời Tần)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tiểu triện",
+        "register": "Học thuật",
+        "exampleZh": "小篆線條勻稱流暢，成為後世篆刻藝術的根基。",
+        "exampleVi": "Chữ Tiểu Triện có đường nét cân đối uyển chuyển, trở thành nền tảng cho nghệ thuật khắc triện đời sau."
+      }
+    },
+    {
+      "id": "w6_tt_03",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "大篆",
+      "simp": "大篆",
+      "pinyin": "dà zhuàn",
+      "meaning": "chữ Đại Triện (chữ cổ thời Chu trước khi nhà Tần giản hóa)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Đại triện",
+        "register": "Học thuật",
+        "exampleZh": "李斯省改大篆繁複之筆，方定出整飭的小篆。",
+        "exampleVi": "Lý Tư giản lược các nét rườm rà của chữ Đại Triện, mới định ra chữ Tiểu Triện chỉnh tề."
+      }
+    },
+    {
+      "id": "w6_tt_04",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "丞相",
+      "simp": "丞相",
+      "pinyin": "chéng xiàng",
+      "meaning": "Thừa tướng (quan đứng đầu triều đình phong kiến)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thừa tướng",
+        "register": "Lịch sử / Trang trọng",
+        "exampleZh": "秦代丞相李斯親撰《倉頡篇》，作為全國字書範本。",
+        "exampleVi": "Thừa tướng nhà Tần Lý Tư tự tay soạn Thương Hiệt Thiên làm mẫu tự thư cho cả nước."
+      }
+    },
+    {
+      "id": "w6_tt_05",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "詔書",
+      "simp": "诏书",
+      "pinyin": "zhào shū",
+      "meaning": "chiếu thư (mệnh lệnh ban bố của hoàng đế)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Chiếu thư",
+        "register": "Lịch sử / Văn ngôn",
+        "exampleZh": "一道詔書頒行天下，凡官府公文一律改用小篆。",
+        "exampleVi": "Một đạo chiếu thư ban hành khắp thiên hạ, phàm công văn quan phủ đều nhất loạt dùng Tiểu Triện."
+      }
+    },
+    {
+      "id": "w6_tt_06",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "頒行",
+      "simp": "颁行",
+      "pinyin": "bān xíng",
+      "meaning": "ban hành và thi hành rộng rãi (pháp lệnh, quy chuẩn)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Ban hành",
+        "register": "Trang trọng / Pháp lý",
+        "exampleZh": "新制定的文字標準正式頒行後，公文往來暢通無阻。",
+        "exampleVi": "Sau khi tiêu chuẩn văn tự mới chính thức ban hành, công văn qua lại thông suốt không trở ngại."
+      }
+    },
+    {
+      "id": "w6_tt_07",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "刻石",
+      "simp": "刻石",
+      "pinyin": "kè shí",
+      "meaning": "khắc chữ lên bia đá (lưu truyền công đức hoặc chuẩn chữ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Khắc thạch",
+        "register": "Học thuật / Khảo cổ",
+        "exampleZh": "泰山刻石上的小篆筆力遒勁，至今仍具極高史料價值。",
+        "exampleVi": "Chữ Tiểu Triện trên bia Thái Sơn khắc thạch có nét bút mạnh mẽ, đến nay vẫn mang giá trị sử liệu cực cao."
+      }
+    },
+    {
+      "id": "w6_tt_08",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "篆刻",
+      "simp": "篆刻",
+      "pinyin": "zhuàn kè",
+      "meaning": "nghệ thuật khắc dấu bằng chữ Triện (triện khắc)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Triện khắc",
+        "register": "Nghệ thuật / Văn hóa",
+        "exampleZh": "篆刻講究刀法與章法並重，方寸之間見氣象。",
+        "exampleVi": "Nghệ thuật triện khắc coi trọng cả đao pháp lẫn bố cục, trong tấc vuông thấy cả khí thế."
+      }
+    },
+    {
+      "id": "w6_tt_09",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "玉璽",
+      "simp": "玉玺",
+      "pinyin": "yù xǐ",
+      "meaning": "ngọc tỷ (ấn ngọc của hoàng đế)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Ngọc tỷ",
+        "register": "Lịch sử",
+        "exampleZh": "傳國玉璽上以蟲鳥篆雕琢八字，象徵至高皇權。",
+        "exampleVi": "Trên Truyền Quốc Ngọc Tỷ chạm tám chữ lối Trùng Điểu Triện, tượng trưng cho hoàng quyền tối cao."
+      }
+    },
+    {
+      "id": "w6_tt_10",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "鈐印",
+      "simp": "钤印",
+      "pinyin": "qián yìn",
+      "meaning": "đóng dấu son (lên tranh chữ, văn kiện cổ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Kiềm ấn",
+        "register": "Văn hóa / Trang trọng",
+        "exampleZh": "書法作品完成後須審慎鈐印，使朱紅與墨色相映成趣。",
+        "exampleVi": "Sau khi hoàn thành tác phẩm thư pháp cần cẩn trọng đóng dấu son, để sắc đỏ hòa quyện cùng màu mực."
+      }
+    },
+    {
+      "id": "w6_tt_11",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "題款",
+      "simp": "题款",
+      "pinyin": "tí kuǎn",
+      "meaning": "đề chữ ghi tên, ngày tháng trên bia đá hoặc tranh thư pháp",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Đề khoản",
+        "register": "Nghệ thuật / Văn hóa",
+        "exampleZh": "石碑側面的題款詳記了立碑年月與刻工姓名。",
+        "exampleVi": "Dòng đề khoản bên hông bia đá ghi rõ năm tháng dựng bia và họ tên nghệ nhân khắc chữ."
+      }
+    },
+    {
+      "id": "w6_tt_12",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "刀法",
+      "simp": "刀法",
+      "pinyin": "dāo fǎ",
+      "meaning": "đao pháp (kỹ thuật dùng dao khắc đá, khắc dấu)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Đao pháp",
+        "register": "Nghệ thuật",
+        "exampleZh": "老師傅的刀法乾脆俐落，轉折處圓轉自如。",
+        "exampleVi": "Đao pháp của bậc thầy dứt khoát gọn gàng, những chỗ chuyển nét uyển chuyển tự nhiên."
+      }
+    },
+    {
+      "id": "w6_tt_13",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "章法",
+      "simp": "章法",
+      "pinyin": "zhāng fǎ",
+      "meaning": "bố cục toàn cục (của một con dấu, bức thư pháp hay bài văn)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Chương pháp",
+        "register": "Nghệ thuật / Học thuật",
+        "exampleZh": "這方印章字距疏密得當，足見作者章法老道。",
+        "exampleVi": "Con dấu này khoảng cách chữ thưa dày hợp lý, đủ thấy bố cục của tác giả rất điêu luyện."
+      }
+    },
+    {
+      "id": "w6_tt_14",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "六書",
+      "simp": "六书",
+      "pinyin": "liù shū",
+      "meaning": "Lục Thư (6 nguyên tắc cấu tạo chữ Hán: tượng hình, chỉ sự, hội ý, hình thanh, chuyển chú, giả tá)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Lục thư",
+        "register": "Học thuật",
+        "exampleZh": "掌握六書造字條例，便能透徹理解漢字形音義的聯繫。",
+        "exampleVi": "Nắm vững quy tắc tạo chữ Lục Thư thì có thể hiểu thấu mối liên hệ hình–âm–nghĩa của chữ Hán."
+      }
+    },
+    {
+      "id": "w6_tt_15",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "異體字",
+      "simp": "异体字",
+      "pinyin": "yì tǐ zì",
+      "meaning": "chữ dị thể (các cách viết khác nhau của cùng một chữ Hán)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Dị thể tự",
+        "register": "Ngôn ngữ học",
+        "exampleZh": "戰國時期各國異體字林立，嚴重阻礙政令傳達。",
+        "exampleVi": "Thời Chiến Quốc chữ dị thể các nước mọc lên như nấm, cản trở nghiêm trọng việc truyền đạt chính lệnh."
+      }
+    },
+    {
+      "id": "w6_tt_16",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "訛變",
+      "simp": "讹变",
+      "pinyin": "é biàn",
+      "meaning": "sai lệch biến dạng (của nét chữ hoặc âm nghĩa qua thời gian)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Ngoa biến",
+        "register": "Ngôn ngữ học",
+        "exampleZh": "若不考據古文字源流，極易受後世字形訛變誤導。",
+        "exampleVi": "Nếu không khảo cứu nguồn gốc cổ văn tự, rất dễ bị sự biến dạng sai lệch của nét chữ đời sau dẫn lạc."
+      }
+    },
+    {
+      "id": "w6_tt_17",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "源流",
+      "simp": "源流",
+      "pinyin": "yuán liú",
+      "meaning": "nguồn gốc và quá trình phát triển xuyên suốt",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Nguyên lưu",
+        "register": "Học thuật / Trang trọng",
+        "exampleZh": "梳理漢字從甲骨到小篆的源流，方知中華文脈之深厚。",
+        "exampleVi": "Lần theo nguyên lưu chữ Hán từ Giáp Cốt tới Tiểu Triện mới thấy bề dày mạch văn hóa Trung Hoa."
+      }
+    },
+    {
+      "id": "w6_tt_18",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "規約",
+      "simp": "规约",
+      "pinyin": "guī yuē",
+      "meaning": "quy ước, quy chuẩn chung (được thiết lập để cùng tuân theo)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Quy ước",
+        "register": "Trang trọng / Học thuật",
+        "exampleZh": "統一字形規約後，跨地域的文書校對省力許多。",
+        "exampleVi": "Sau khi thống nhất quy ước hình chữ, việc hiệu đính văn thư liên vùng đỡ tốn công hơn hẳn."
+      }
+    },
+    {
+      "id": "w6_tt_19",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "省簡",
+      "simp": "省简",
+      "pinyin": "shěng jiǎn",
+      "meaning": "lược bớt cho gọn gàng, tinh giản (nét chữ hoặc thủ tục)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tỉnh giản",
+        "register": "Học thuật / Văn viết",
+        "exampleZh": "小篆在保留字源結構的前提下，適度省簡了繁縟筆畫。",
+        "exampleVi": "Chữ Tiểu Triện trên tiền đề giữ cấu trúc gốc đã tinh giản vừa phải các nét vẽ rườm rà."
+      }
+    },
+    {
+      "id": "w6_tt_20",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "勻稱",
+      "simp": "匀称",
+      "pinyin": "yún chèn",
+      "meaning": "cân đối, hài hòa đều đặn (tỉ lệ nét chữ, bố cục)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Quân xứng",
+        "register": "Miêu tả / Thẩm mỹ",
+        "exampleZh": "這塊秦碑上的小篆結構勻稱，宛如玉柱林立。",
+        "exampleVi": "Chữ Tiểu Triện trên tấm bia Tần này kết cấu cân đối hài hòa, tựa như hàng cột ngọc."
+      }
+    },
+    {
+      "id": "w6_tt_21",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "整飭",
+      "simp": "整饬",
+      "pinyin": "zhěng chì",
+      "meaning": "chỉnh tề, ngăn nắp và nghiêm minh (nét chữ hoặc kỷ cương)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Chỉnh sức",
+        "register": "Trang trọng / Văn viết",
+        "exampleZh": "相比六國古文，小篆字形更顯整飭端莊。",
+        "exampleVi": "So với cổ văn sáu nước, hình chữ Tiểu Triện trông chỉnh tề đoan trang hơn hẳn."
+      }
+    },
+    {
+      "id": "w6_tt_22",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "端莊",
+      "simp": "端庄",
+      "pinyin": "duān zhuāng",
+      "meaning": "đoan trang, trang nhã và chững chạc",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Đoan trang",
+        "register": "Trang trọng",
+        "exampleZh": "秦篆線條修長端莊，展現大一統帝國的氣象。",
+        "exampleVi": "Đường nét Tần Triện thon dài đoan trang, thể hiện khí thế của đế quốc đại nhất thống."
+      }
+    },
+    {
+      "id": "w6_tt_23",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "修長",
+      "simp": "修长",
+      "pinyin": "xiū cháng",
+      "meaning": "thon dài thanh thoát (dáng chữ hoặc hình thể)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tu trường",
+        "register": "Miêu tả",
+        "exampleZh": "小篆字體多呈縱勢修長，筆畫粗細始終如一。",
+        "exampleVi": "Chữ Tiểu Triện thường có dáng dọc thon dài, nét bút dày mỏng từ đầu đến cuối đồng nhất."
+      }
+    },
+    {
+      "id": "w6_tt_24",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "遒勁",
+      "simp": "遒劲",
+      "pinyin": "qiú jìng",
+      "meaning": "mạnh mẽ, cứng cáp và có lực (nét chữ, bút lực)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Cầu kình",
+        "register": "Nghệ thuật / Văn viết",
+        "exampleZh": "石刻文字歷經兩千年風雨，仍顯筆力遒勁。",
+        "exampleVi": "Chữ khắc đá trải qua hai nghìn năm mưa gió vẫn toát lên bút lực mạnh mẽ cứng cáp."
+      }
+    },
+    {
+      "id": "w6_tt_25",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "繁複",
+      "simp": "繁复",
+      "pinyin": "fán fù",
+      "meaning": "rườm rà, phức tạp nhiều tầng lớp",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Phồn phức",
+        "register": "Văn viết",
+        "exampleZh": "先秦各國字體過於繁複，不利於快速抄錄官書。",
+        "exampleVi": "Các kiểu chữ thời Tiên Tần quá rườm rà, bất lợi cho việc sao chép công văn nhanh chóng."
+      }
+    },
+    {
+      "id": "w6_tt_26",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "規範化",
+      "simp": "规范化",
+      "pinyin": "guī fàn huà",
+      "meaning": "chuẩn hóa, quy phạm hóa theo tiêu chuẩn thống nhất",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Quy phạm hóa",
+        "register": "Học thuật / Hành chính",
+        "exampleZh": "文字規範化是維繫龐大疆域行政效率的關鍵。",
+        "exampleVi": "Chuẩn hóa văn tự là chìa khóa duy trì hiệu quả hành chính trên lãnh thổ rộng lớn."
+      }
+    },
+    {
+      "id": "w6_tt_27",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "楷模",
+      "simp": "楷模",
+      "pinyin": "kǎi mó",
+      "meaning": "tấm gương mẫu mực, chuẩn mực để noi theo",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Khải mô",
+        "register": "Trang trọng",
+        "exampleZh": "《嶧山碑》筆法嚴謹，歷來被奉為小篆學習的楷模。",
+        "exampleVi": "Bia Dịch Sơn bút pháp nghiêm cẩn, từ xưa được tôn làm chuẩn mực để học chữ Tiểu Triện."
+      }
+    },
+    {
+      "id": "w6_tt_28",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "範本",
+      "simp": "范本",
+      "pinyin": "fàn běn",
+      "meaning": "bản mẫu chuẩn (để sao chép hoặc tham chiếu)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Phạm bản",
+        "register": "Học thuật / Công việc",
+        "exampleZh": "秦廷將標準字書頒發郡縣，作為書吏習字的範本。",
+        "exampleVi": "Triều Tần ban phát tự thư chuẩn xuống quận huyện để làm bản mẫu cho thư lại luyện chữ."
+      }
+    },
+    {
+      "id": "w6_tt_29",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "書吏",
+      "simp": "书吏",
+      "pinyin": "shū lì",
+      "meaning": "thư lại (viên chức chuyên sao chép, lưu trữ công văn thời cổ)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thư lại",
+        "register": "Lịch sử",
+        "exampleZh": "基層書吏日夜抄寫律令，促成了隸書的萌芽。",
+        "exampleVi": "Các thư lại cấp cơ sở ngày đêm sao chép luật lệnh, thúc đẩy sự nảy mầm của chữ Lệ."
+      }
+    },
+    {
+      "id": "w6_tt_30",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "度量衡",
+      "simp": "度量衡",
+      "pinyin": "dù liàng héng",
+      "meaning": "đo lường chuẩn (chiều dài, dung tích, trọng lượng)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Độ lượng hành",
+        "register": "Lịch sử / Kinh tế",
+        "exampleZh": "秦朝同步統一文字與度量衡，讓商旅交易更為公平。",
+        "exampleVi": "Nhà Tần đồng thời thống nhất văn tự và đo lường, giúp việc giao thương trở nên công bằng hơn."
+      }
+    },
+    {
+      "id": "w6_tt_31",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "政令",
+      "simp": "政令",
+      "pinyin": "zhèng lìng",
+      "meaning": "chính lệnh, mệnh lệnh hành chính của triều đình",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Chính lệnh",
+        "register": "Chính trị / Lịch sử",
+        "exampleZh": "字體一致後，咸陽發出的政令能迅速貫徹至邊郡。",
+        "exampleVi": "Sau khi chữ viết thống nhất, chính lệnh phát ra từ Hàm Dương nhanh chóng thấu suốt tới tận biên ải."
+      }
+    },
+    {
+      "id": "w6_tt_32",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "貫徹",
+      "simp": "贯彻",
+      "pinyin": "guàn chè",
+      "meaning": "quán triệt, thực thi triệt để từ trên xuống dưới",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Quán triệt",
+        "register": "Trang trọng / Quản trị",
+        "exampleZh": "郡守嚴格貫徹書同文之制，限期更正舊牌匾。",
+        "exampleVi": "Quận thú quán triệt nghiêm ngặt chế độ Thư Đồng Văn, định kỳ hạn sửa lại các biển hiệu cũ."
+      }
+    },
+    {
+      "id": "w6_tt_33",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "考據",
+      "simp": "考据",
+      "pinyin": "kǎo jù",
+      "meaning": "khảo cứu, kiểm chứng bằng tư liệu cổ",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Khảo cứ",
+        "register": "Học thuật",
+        "exampleZh": "學者透過多方考據，還原了這枚古印的原初字形。",
+        "exampleVi": "Học giả thông qua khảo cứu nhiều nguồn đã phục nguyên hình chữ ban đầu của con dấu cổ này."
+      }
+    },
+    {
+      "id": "w6_tt_34",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "釋讀",
+      "simp": "释读",
+      "pinyin": "shì dú",
+      "meaning": "giải đọc, phiên giải văn tự cổ ra chữ hiện đại",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thích độc",
+        "register": "Khảo cổ / Học thuật",
+        "exampleZh": "釋讀秦簡與刻石，必須兼通小篆與早期古隸。",
+        "exampleVi": "Giải đọc thẻ tre và bia đá nhà Tần phải thông thạo cả Tiểu Triện lẫn Cổ Lệ sơ kỳ."
+      }
+    },
+    {
+      "id": "w6_tt_35",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "拓本",
+      "simp": "拓本",
+      "pinyin": "tà běn",
+      "meaning": "bản dập bia cổ (tập in mực trực tiếp từ mặt bia đá/đỉnh đồng)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thác bản",
+        "register": "Khảo cổ / Văn hóa",
+        "exampleZh": "這冊珍貴的秦碑拓本清晰保留了每一道刀痕。",
+        "exampleVi": "Tập bản dập bia Tần quý giá này lưu giữ rõ nét từng đường dao khắc."
+      }
+    },
+    {
+      "id": "w6_tt_36",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "朱文",
+      "simp": "朱文",
+      "pinyin": "zhū wén",
+      "meaning": "chữ nổi màu đỏ son trên ấn triện (dương văn)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Chu văn",
+        "register": "Nghệ thuật triện khắc",
+        "exampleZh": "朱文印線條細勁流麗，蓋在宣紙上格外醒目。",
+        "exampleVi": "Ấn Chu Văn có đường nét mảnh mai sắc sảo, đóng lên giấy tuyên trông vô cùng nổi bật."
+      }
+    },
+    {
+      "id": "w6_tt_37",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "白文",
+      "simp": "白文",
+      "pinyin": "bái wén",
+      "meaning": "chữ chìm màu trắng trên nền son của ấn triện (âm văn)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Bạch văn",
+        "register": "Nghệ thuật triện khắc",
+        "exampleZh": "白文印莊重渾厚，最能展現秦漢官印的威嚴。",
+        "exampleVi": "Ấn Bạch Văn trang trọng dày dặn, thể hiện rõ nhất vẻ uy nghiêm của quan ấn thời Tần Hán."
+      }
+    },
+    {
+      "id": "w6_tt_38",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "大一統",
+      "simp": "大一统",
+      "pinyin": "dà yī tǒng",
+      "meaning": "đại nhất thống (sự thống nhất toàn diện về chính trị và văn hóa)",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Đại nhất thống",
+        "register": "Lịch sử / Văn hóa",
+        "exampleZh": "書同文為華夏文明的大一統格局奠定了文字基石。",
+        "exampleVi": "Thư Đồng Văn đã đặt viên đá nền văn tự cho cục diện đại nhất thống của văn minh Hoa Hạ."
+      }
+    },
+    {
+      "id": "w6_tt_39",
+      "type": "idiom",
+      "lv": 6,
+      "trad": "一脈相承",
+      "simp": "一脉相承",
+      "pinyin": "yī mài xiāng chéng",
+      "meaning": "cùng một mạch truyền thừa xuyên suốt không đứt đoạn",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Nhất mạch tương thừa",
+        "register": "Thành ngữ / Trang trọng",
+        "exampleZh": "甲骨、金文與小篆一脈相承，見證漢字演變的軌跡。",
+        "exampleVi": "Giáp Cốt, Kim Văn và Tiểu Triện cùng một mạch truyền thừa, chứng kiến quỹ đạo tiến hóa của chữ Hán."
+      }
+    },
+    {
+      "id": "w6_tt_40",
+      "type": "idiom",
+      "lv": 6,
+      "trad": "繼往開來",
+      "simp": "继往开来",
+      "pinyin": "jì wǎng kāi lái",
+      "meaning": "kế thừa tinh hoa quá khứ và mở ra kỷ nguyên mới",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Kế vãng khai lai",
+        "register": "Thành ngữ / Trang trọng",
+        "exampleZh": "秦篆整理古文又啟發隸變，堪稱漢字史上繼往開來的里程碑。",
+        "exampleVi": "Tần Triện chỉnh lý cổ văn lại gợi mở Lệ Biến, xứng đáng là cột mốc kế vãng khai lai trong lịch sử chữ Hán."
+      }
+    }
+  ]
+}

@@ -1,0 +1,807 @@
+{
+  "fileId": "w3_trason",
+  "topic": "w3_trason",
+  "examTag": "HSK3",
+  "items": [
+    {
+      "id": "w3_ts_01",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "梯田",
+      "simp": "梯田",
+      "pinyin": "tītián",
+      "zhuyin": "ㄊㄧ ㄊㄧㄢˊ",
+      "meaning": "Ruộng bậc thang, đồi bậc thang",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "清晨的時候，陽光灑在翠綠的茶山梯田上。",
+        "simp": "清晨的时候，阳光洒在翠绿的茶山梯田上。",
+        "pinyin": "Qīngchén de shíhou, yángguāng sǎ zài cuìlǜ de cháshān tītián shàng.",
+        "meaning": "Lúc sáng sớm, ánh nắng trải khắp những đồi trà bậc thang xanh ngắt."
+      }
+    },
+    {
+      "id": "w3_ts_02",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "茶山",
+      "simp": "茶山",
+      "pinyin": "cháshān",
+      "zhuyin": "ㄔㄚˊ ㄕㄢ",
+      "meaning": "Đồi trà, núi trà",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們沿著石階爬上茶山，聞到陣陣茶香。",
+        "simp": "我们沿着石阶爬上茶山，闻到阵阵茶香。",
+        "pinyin": "Wǒmen yánzhe shíjiē páshàng cháshān, wéndào zhènzhèn cháxiāng.",
+        "meaning": "Chúng tôi men theo bậc đá leo lên đồi trà, ngửi thấy từng làn hương trà."
+      }
+    },
+    {
+      "id": "w3_ts_03",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "茶葉",
+      "simp": "茶叶",
+      "pinyin": "cháyè",
+      "zhuyin": "ㄔㄚˊ ㄧㄝˋ",
+      "meaning": "Lá trà",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "先挑選新鮮的茶葉，然後攤在竹架上曬乾。",
+        "simp": "先挑选新鲜的茶叶，然后摊在竹架上晒干。",
+        "pinyin": "Xiān tiāoxuǎn xīnxiān de cháyè, ránhòu tān zài zhújià shàng shàigān.",
+        "meaning": "Trước tiên chọn lá trà tươi, sau đó trải lên giàn tre phơi khô."
+      }
+    },
+    {
+      "id": "w3_ts_04",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "茶壺",
+      "simp": "茶壶",
+      "pinyin": "cháhú",
+      "zhuyin": "ㄔㄚˊ ㄏㄨˊ",
+      "meaning": "Ấm trà",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "泡茶前要先用開水把紫砂茶壺溫熱。",
+        "simp": "泡茶前要先用开水把紫砂茶壶温热。",
+        "pinyin": "Pàochá qián yào xiān yòng kāishuǐ bǎ zǐshā cháhú wēnrè.",
+        "meaning": "Trước khi pha trà cần dùng nước sôi tráng ấm trà tử sa cho nóng."
+      }
+    },
+    {
+      "id": "w3_ts_05",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "茶杯",
+      "simp": "茶杯",
+      "pinyin": "chábēi",
+      "zhuyin": "ㄔㄚˊ ㄅㄟ",
+      "meaning": "Chén trà, tách trà",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "雲軒先洗好茶杯，然後才把熱茶慢慢倒進去。",
+        "simp": "云轩先洗好茶杯，然后才把热茶慢慢倒进去。",
+        "pinyin": "Yúnxuān xiān xǐhǎo chábēi, ránhòu cái bǎ rèchá mànmàn dào jìnqù.",
+        "meaning": "Vân Hiên rửa sạch chén trà trước, sau đó mới từ từ rót trà nóng vào."
+      }
+    },
+    {
+      "id": "w3_ts_06",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "步驟",
+      "simp": "步骤",
+      "pinyin": "bùzhòu",
+      "zhuyin": "ㄅㄨˋ ㄗㄡˋ",
+      "meaning": "Các bước, quy trình",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "製茶的每一個步驟都很重要，不能弄亂。",
+        "simp": "制茶的每一个步骤都很重要，不能弄乱。",
+        "pinyin": "Zhìchá de měi yí ge bùzhòu dōu hěn zhòngyào, bùnéng nòngluàn.",
+        "meaning": "Mỗi bước trong quy trình làm trà đều rất quan trọng, không được làm rối."
+      }
+    },
+    {
+      "id": "w3_ts_07",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "首先",
+      "simp": "首先",
+      "pinyin": "shǒuxiān",
+      "zhuyin": "ㄕㄡˇ ㄒㄧㄢ",
+      "meaning": "Đầu tiên, trước hết",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "首先我們要去山坡上採摘最新鮮的嫩芽。",
+        "simp": "首先我们要去山坡上采摘最新鲜的嫩芽。",
+        "pinyin": "Shǒuxiān wǒmen yào qù shānpō shàng cǎizhāi zuì xīnxiān de nènyá.",
+        "meaning": "Trước hết chúng ta phải lên sườn núi hái những búp non tươi nhất."
+      }
+    },
+    {
+      "id": "w3_ts_08",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "其次",
+      "simp": "其次",
+      "pinyin": "qícì",
+      "zhuyin": "ㄑㄧˊ ㄘˋ",
+      "meaning": "Thứ hai, kế tiếp là",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "炒茶首先要選好茶葉，其次要控制好火候。",
+        "simp": "炒茶首先要选好茶叶，其次要控制好火候。",
+        "pinyin": "Chǎochá shǒuxiān yào xuǎnhǎo cháyè, qícì yào kòngzhìhǎo huǒhòu.",
+        "meaning": "Sao trà đầu tiên phải chọn lá tốt, kế tiếp là canh lửa cho chuẩn."
+      }
+    },
+    {
+      "id": "w3_ts_09",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "接著",
+      "simp": "接着",
+      "pinyin": "jiēzhe",
+      "zhuyin": "ㄐㄧㄝ ㄓㄜ˙",
+      "meaning": "Tiếp theo, kế tiếp",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "先把茶葉放進竹籃，接著送回涼亭裡整理。",
+        "simp": "先把茶叶放进竹篮，接着送回凉亭里整理。",
+        "pinyin": "Xiān bǎ cháyè fàngjìn zhúlán, jiēzhe sònghuí liángtíng lǐ zhěnglǐ.",
+        "meaning": "Trước tiên cho lá trà vào giỏ tre, tiếp theo mang về đình để phân loại."
+      }
+    },
+    {
+      "id": "w3_ts_10",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "按照",
+      "simp": "按照",
+      "pinyin": "ànzhào",
+      "zhuyin": "ㄢˋ ㄓㄠˋ",
+      "meaning": "Theo đúng, dựa theo",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "只要按照傳統方法去做，最後一定能炒出好茶。",
+        "simp": "只要按照传统方法去做，最后一定能炒出好茶。",
+        "pinyin": "Zhǐyào ànzhào chuántǒng fāngfǎ qù zuò, zuìhòu yídìng néng chǎochū hǎochá.",
+        "meaning": "Chỉ cần làm theo đúng cách truyền thống, cuối cùng chắc chắn sẽ sao được trà ngon."
+      }
+    },
+    {
+      "id": "w3_ts_11",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "挑選",
+      "simp": "挑选",
+      "pinyin": "tiāoxuǎn",
+      "zhuyin": "ㄊㄧㄠ ㄒㄩㄢˇ",
+      "meaning": "Tuyển chọn, lựa chọn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "青鸞耐心挑選每一片翠綠無缺的嫩茶葉。",
+        "simp": "青鸾耐心挑选每一片翠绿无缺的嫩茶叶。",
+        "pinyin": "Qīngluán nàixīn tiāoxuǎn měi yí piàn cuìlǜ wúquē de nèn cháyè.",
+        "meaning": "Thanh Loan kiên nhẫn tuyển chọn từng chiếc lá trà non xanh mướt không tì vết."
+      }
+    },
+    {
+      "id": "w3_ts_12",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "整理",
+      "simp": "整理",
+      "pinyin": "zhěnglǐ",
+      "zhuyin": "ㄓㄥˇ ㄌㄧˇ",
+      "meaning": "Sắp xếp, thu dọn, chỉnh đốn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們先把製茶紀錄整理好，然後交給老陸。",
+        "simp": "我们先把制茶纪录整理好，然后交给老陆。",
+        "pinyin": "Wǒmen xiān bǎ zhìchá jìlù zhěnglǐhǎo, ránhòu jiāogěi Lǎo Lù.",
+        "meaning": "Chúng tôi sắp xếp lại sổ làm trà trước, sau đó giao cho Lão Lục."
+      }
+    },
+    {
+      "id": "w3_ts_13",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "收集",
+      "simp": "收集",
+      "pinyin": "shōují",
+      "zhuyin": "ㄕㄡ ㄐㄧˊ",
+      "meaning": "Thu thập, gom góp",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "大家在清晨收集帶著露水的茶芽和花瓣。",
+        "simp": "大家在清晨收集带着露水的茶芽和花瓣。",
+        "pinyin": "Dàjiā zài qīngchén shōují dàizhe lùshuǐ de cháyá hé huābàn.",
+        "meaning": "Mọi người vào sáng sớm gom những búp trà và cánh hoa còn đọng sương."
+      }
+    },
+    {
+      "id": "w3_ts_14",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "耐心",
+      "simp": "耐心",
+      "pinyin": "nàixīn",
+      "zhuyin": "ㄋㄞˋ ㄒㄧㄣ",
+      "meaning": "Kiên nhẫn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "炒茶需要極大的耐心，一點也不能著急。",
+        "simp": "炒茶需要极大的耐心，一点也不能着急。",
+        "pinyin": "Chǎochá xūyào jídà de nàixīn, yìdiǎn yě bùnéng zháojí.",
+        "meaning": "Sao trà đòi hỏi sự kiên nhẫn rất lớn, một chút cũng không thể vội vàng."
+      }
+    },
+    {
+      "id": "w3_ts_15",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "標準",
+      "simp": "标准",
+      "pinyin": "biāozhǔn",
+      "zhuyin": "ㄅㄧㄠ ㄓㄨㄣˇ",
+      "meaning": "Tiêu chuẩn, chuẩn mực",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "老陸對每一鍋春茶的香氣都有嚴格的標準。",
+        "simp": "老陆对每一锅春茶的香气都有严格的标准。",
+        "pinyin": "Lǎo Lù duì měi yì guō chūnchá de xiāngqì dōu yǒu yángé de biāozhǔn.",
+        "meaning": "Lão Lục có tiêu chuẩn rất nghiêm ngặt về hương thơm của mỗi mẻ trà xuân."
+      }
+    },
+    {
+      "id": "w3_ts_16",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "注意",
+      "simp": "注意",
+      "pinyin": "zhùyì",
+      "zhuyin": "ㄓㄨˋ ㄧˋ",
+      "meaning": "Chú ý, lưu ý",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "倒開水的時候要注意溫度，別把茶葉燙壞了。",
+        "simp": "倒开水的时候要注意温度，别把茶叶烫坏了。",
+        "pinyin": "Dào kāishuǐ de shíhou yào zhùyì wēndù, bié bǎ cháyè tànghuài le.",
+        "meaning": "Khi rót nước sôi phải chú ý nhiệt độ, kẻo làm chín cháy lá trà."
+      }
+    },
+    {
+      "id": "w3_ts_17",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "保持",
+      "simp": "保持",
+      "pinyin": "bǎochí",
+      "zhuyin": "ㄅㄠˇ ㄔˊ",
+      "meaning": "Giữ gìn, duy trì",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "密封好的茶葉可以長時間保持新鮮與清香。",
+        "simp": "密封好的茶叶可以长时间保持新鲜与清香。",
+        "pinyin": "Mìfēnghǎo de cháyè kěyǐ cháng shíjiān bǎochí xīnxiān yǔ qīngxiāng.",
+        "meaning": "Lá trà đóng kín có thể giữ độ tươi mới và hương thơm thanh khiết rất lâu."
+      }
+    },
+    {
+      "id": "w3_ts_18",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "採摘",
+      "simp": "采摘",
+      "pinyin": "cǎizhāi",
+      "zhuyin": "ㄘㄞˇ ㄓㄞ",
+      "meaning": "Hái, thu hái",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "每年春天，姑娘們先上山採摘第一批新茶。",
+        "simp": "每年春天，姑娘们先上山采摘第一批新茶。",
+        "pinyin": "Měinián chūntiān, gūniangmen xiān shàngshān cǎizhāi dì-yī pī xīnchá.",
+        "meaning": "Mỗi độ xuân về, các cô gái lên núi thu hái lứa trà mới đầu tiên trước."
+      }
+    },
+    {
+      "id": "w3_ts_19",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "嫩芽",
+      "simp": "嫩芽",
+      "pinyin": "nènyá",
+      "zhuyin": "ㄋㄣˋ ㄧㄚˊ",
+      "meaning": "Búp non, chồi non",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "雨後的茶樹長出了許多翠綠柔軟的嫩芽。",
+        "simp": "雨后的茶树长出了许多翠绿柔软的嫩芽。",
+        "pinyin": "Yǔhòu de cháshù zhǎngchū le xǔduō cuìlǜ róuruǎn de nènyá.",
+        "meaning": "Sau cơn mưa, cây trà bật lên biết bao búp non xanh mướt mềm mại."
+      }
+    },
+    {
+      "id": "w3_ts_20",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "露水",
+      "simp": "露水",
+      "pinyin": "lùshuǐ",
+      "zhuyin": "ㄌㄨˋ ㄕㄨㄟˇ",
+      "meaning": "Giọt sương, sương sớm",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "晨光下，茶葉上的露水閃閃發亮。",
+        "simp": "晨光下，茶叶上的露水闪闪发亮。",
+        "pinyin": "Chénguāng xià, cháyè shàng de lùshuǐ shǎnshǎn fāliàng.",
+        "meaning": "Dưới ánh nắng mai, những giọt sương trên lá trà lấp lánh tỏa sáng."
+      }
+    },
+    {
+      "id": "w3_ts_21",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "山坡",
+      "simp": "山坡",
+      "pinyin": "shānpō",
+      "zhuyin": "ㄕㄢ ㄆㄛ",
+      "meaning": "Sườn núi, triền đồi",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "一層層整齊的茶樹鋪滿了整個向陽的山坡。",
+        "simp": "一层层整齐的茶树铺满了整个向阳的山坡。",
+        "pinyin": "Yìcéngcéng zhěngqí de cháshù pūmǎn le zhěnggè xiàngyáng de shānpō.",
+        "meaning": "Từng tầng cây trà thẳng hàng phủ kín cả sườn núi đón nắng."
+      }
+    },
+    {
+      "id": "w3_ts_22",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "山谷",
+      "simp": "山谷",
+      "pinyin": "shāngǔ",
+      "zhuyin": "ㄕㄢ ㄍㄨˇ",
+      "meaning": "Thung lũng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "微風吹過山谷，帶來遠處松樹與茶葉的氣息。",
+        "simp": "微风吹过山谷，带来远处松树与茶叶的气息。",
+        "pinyin": "Wēifēng chuīguò shāngǔ, dàilái yuǎnchù sōngshù yǔ cháyè de qìxī.",
+        "meaning": "Gió nhẹ thổi qua thung lũng, mang theo hương thông và hương trà từ xa."
+      }
+    },
+    {
+      "id": "w3_ts_23",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "清晨",
+      "simp": "清晨",
+      "pinyin": "qīngchén",
+      "zhuyin": "ㄑㄧㄥ ㄔㄣˊ",
+      "meaning": "Sáng sớm, tinh mơ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "清晨的茶山空氣最清新，最適合深呼吸。",
+        "simp": "清晨的茶山空气最清新，最适合深呼吸。",
+        "pinyin": "Qīngchén de cháshān kōngqì zuì qīngxīn, zuì shìhé shēnhūxī.",
+        "meaning": "Không khí đồi trà lúc sáng sớm trong lành nhất, rất hợp để hít thở sâu."
+      }
+    },
+    {
+      "id": "w3_ts_24",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "陽光",
+      "simp": "阳光",
+      "pinyin": "yángguāng",
+      "zhuyin": "ㄧㄤˊ ㄍㄨㄤ",
+      "meaning": "Ánh nắng mặt trời",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "柔和的陽光穿過雲霧，照亮了石板小路。",
+        "simp": "柔和的阳光穿过云雾，照亮了石板小路。",
+        "pinyin": "Róuhé de yángguāng chuānguò yúnwù, zhàoliàng le shíbǎn xiǎolù.",
+        "meaning": "Ánh nắng dịu nhẹ xuyên qua mây mù, soi sáng con đường lát đá nhỏ."
+      }
+    },
+    {
+      "id": "w3_ts_25",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "微風",
+      "simp": "微风",
+      "pinyin": "wēifēng",
+      "zhuyin": "ㄨㄟ ㄈㄥ",
+      "meaning": "Gió nhẹ, làn gió mát",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "一陣微風拂過，茶田泛起綠色的波浪。",
+        "simp": "一阵微风拂过，茶田泛起绿色的波浪。",
+        "pinyin": "Yí zhèn wēifēng fúguò, chátián fànqǐ lǜsè de bōlàng.",
+        "meaning": "Một làn gió nhẹ lướt qua, nương trà gợn lên những con sóng xanh."
+      }
+    },
+    {
+      "id": "w3_ts_26",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "翠綠",
+      "simp": "翠绿",
+      "pinyin": "cuìlǜ",
+      "zhuyin": "ㄘㄨㄟˋ ㄌㄩˋ",
+      "meaning": "Xanh ngọc bích, xanh mướt",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "褪墨散去以後，整座梯田重新變得翠綠迷人。",
+        "simp": "褪墨散去以后，整座梯田重新变得翠绿迷人。",
+        "pinyin": "Tuìmò sànqù yǐhòu, zhěng zuò tītián chóngxīn biànde cuìlǜ mírén.",
+        "meaning": "Sau khi Phai Mực tan đi, cả đồi bậc thang lại trở nên xanh mướt mê người."
+      }
+    },
+    {
+      "id": "w3_ts_27",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "清香",
+      "simp": "清香",
+      "pinyin": "qīngxiāng",
+      "zhuyin": "ㄑㄧㄥ ㄒㄧㄤ",
+      "meaning": "Hương thơm thanh khiết",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "剛炒好的新茶散發出令人陶醉的清香。",
+        "simp": "刚炒好的新茶散发出令人陶醉的清香。",
+        "pinyin": "Gāng chǎohǎo de xīnchá sànfāchū lìngrén táozuì de qīngxiāng.",
+        "meaning": "Trà mới vừa sao xong tỏa ra hương thơm thanh khiết khiến lòng say đắm."
+      }
+    },
+    {
+      "id": "w3_ts_28",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "新鮮",
+      "simp": "新鲜",
+      "pinyin": "xīnxiān",
+      "zhuyin": "ㄒㄧㄣ ㄒㄧㄢ",
+      "meaning": "Tươi mới, trong lành",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這裡的泉水清澈甘甜，山裡的空氣也很新鮮。",
+        "simp": "这里的泉水清澈甘甜，山里的空气也很新鲜。",
+        "pinyin": "Zhèlǐ de quánshuǐ qīngchè gāntián, shānlǐ de kōngqì yě hěn xīnxiān.",
+        "meaning": "Nước suối nơi đây trong ngọt, không khí trong núi cũng vô cùng tươi mới."
+      }
+    },
+    {
+      "id": "w3_ts_29",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "自然",
+      "simp": "自然",
+      "pinyin": "zìrán",
+      "zhuyin": "ㄗˋ ㄖㄢˊ",
+      "meaning": "Tự nhiên, thiên nhiên",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們要尊重自然，按照節氣種茶與採茶。",
+        "simp": "我们要尊重自然，按照节气种茶与采茶。",
+        "pinyin": "Wǒmen yào zūnzhòng zìrán, ànzhào jiéqì zhòngchá yǔ cǎichá.",
+        "meaning": "Chúng ta cần tôn trọng thiên nhiên, trồng và hái trà theo đúng tiết khí."
+      }
+    },
+    {
+      "id": "w3_ts_30",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "曬乾",
+      "simp": "晒干",
+      "pinyin": "shàigān",
+      "zhuyin": "ㄕㄞˋ ㄍㄢ",
+      "meaning": "Phơi khô dưới nắng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "茶葉先在竹篩上曬乾水分，然後再放進鐵鍋炒香。",
+        "simp": "茶叶先在竹筛上晒干水分，然后再放进铁锅炒香。",
+        "pinyin": "Cháyè xiān zài zhúshāi shàng shàigān shuǐfèn, ránhòu zài fàngjìn tiěguō chǎoxiāng.",
+        "meaning": "Lá trà phơi ráo nước trên mẹt tre trước, sau đó mới cho vào chảo gang sao thơm."
+      }
+    },
+    {
+      "id": "w3_ts_31",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "炒茶",
+      "simp": "炒茶",
+      "pinyin": "chǎochá",
+      "zhuyin": "ㄔㄠˇ ㄔㄚˊ",
+      "meaning": "Sao trà",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "老陸雙手熟練地翻動鍋裡的茶葉，示範古法炒茶。",
+        "simp": "老陆双手熟练地翻动锅里的茶叶，示范古法炒茶。",
+        "pinyin": "Lǎo Lù shuāngshǒu shúliàn de fāndòng guōlǐ de cháyè, shìfàn gǔfǎ chǎochá.",
+        "meaning": "Lão Lục đôi tay điêu luyện đảo lá trà trong chảo, thị phạm cách sao trà cổ truyền."
+      }
+    },
+    {
+      "id": "w3_ts_32",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "沖泡",
+      "simp": "冲泡",
+      "pinyin": "chōngpào",
+      "zhuyin": "ㄔㄨㄥ ㄆㄠˋ",
+      "meaning": "Pha (trà, cà phê bằng nước nóng)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "最後用山泉開水沖泡，茶葉在壺裡慢慢舒展開來。",
+        "simp": "最后用山泉开水冲泡，茶叶在壶里慢慢舒展开来。",
+        "pinyin": "Zuìhòu yòng shānquán kāishuǐ chōngpào, cháyè zài húlǐ mànmàn shūzhǎn kāilái.",
+        "meaning": "Cuối cùng pha bằng nước suối núi đun sôi, lá trà từ từ nở bung trong ấm."
+      }
+    },
+    {
+      "id": "w3_ts_33",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "開水",
+      "simp": "开水",
+      "pinyin": "kāishuǐ",
+      "zhuyin": "ㄎㄞ ㄕㄨㄟˇ",
+      "meaning": "Nước đun sôi",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "水壺裡的開水已經燒好了，我們現在就開始泡茶吧。",
+        "simp": "水壶里的开水已经烧好了，我们现在就开始泡茶吧。",
+        "pinyin": "Shuǐhú lǐ de kāishuǐ yǐjīng shāohǎo le, wǒmen xiànzài jiù kāishǐ pàochá ba.",
+        "meaning": "Nước sôi trong ấm đã nấu xong rồi, chúng ta bắt đầu pha trà ngay nhé."
+      }
+    },
+    {
+      "id": "w3_ts_34",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "溫度",
+      "simp": "温度",
+      "pinyin": "wēndù",
+      "zhuyin": "ㄨㄣ ㄉㄨˋ",
+      "meaning": "Nhiệt độ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "泡綠茶時水溫不能太高，控制好溫度茶才不苦。",
+        "simp": "泡绿茶时水温不能太高，控制好温度茶才不苦。",
+        "pinyin": "Pào lǜchá shí shuǐwēn bùnéng tài gāo, kòngzhìhǎo wēndù chá cái bù kǔ.",
+        "meaning": "Khi pha trà xanh nước không được quá nóng, giữ chuẩn nhiệt độ trà mới không chát."
+      }
+    },
+    {
+      "id": "w3_ts_35",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "品嚐",
+      "simp": "品尝",
+      "pinyin": "pǐncháng",
+      "zhuyin": "ㄆㄧㄣˇ ㄔㄤˊ",
+      "meaning": "Thưởng thức, nếm thử",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "先聞香，然後輕輕品嚐一口，最後感受喉間回甘。",
+        "simp": "先闻香，然后轻轻品尝一口，最后感受喉间回甘。",
+        "pinyin": "Xiān wénxiāng, ránhòu qīngqīng pǐncháng yìkǒu, zuìhòu gǎnshòu hóujiān huígān.",
+        "meaning": "Trước tiên ngửi hương, sau đó nhấp nhẹ một ngụm, cuối cùng cảm nhận vị ngọt hậu."
+      }
+    },
+    {
+      "id": "w3_ts_36",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "竹籃",
+      "simp": "竹篮",
+      "pinyin": "zhúlán",
+      "zhuyin": "ㄓㄨˊ ㄌㄢˊ",
+      "meaning": "Giỏ tre",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "青鸞的竹籃裡裝滿了剛採下來的碧綠茶芽。",
+        "simp": "青鸾的竹篮里装满了刚采下来的碧绿茶芽。",
+        "pinyin": "Qīngluán de zhúlán lǐ zhuāngmǎn le gāng cǎi xiàlái de bìlǜ cháyá.",
+        "meaning": "Trong giỏ tre của Thanh Loan đầy ắp những búp trà xanh biếc mới hái."
+      }
+    },
+    {
+      "id": "w3_ts_37",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "辛苦",
+      "simp": "辛苦",
+      "pinyin": "xīnkǔ",
+      "zhuyin": "ㄒㄧㄣ ㄎㄨˇ",
+      "meaning": "Vất vả, cực nhọc",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "茶農們每天起早貪黑真的很辛苦，每一杯茶都很珍貴。",
+        "simp": "茶农们每天起早贪黑真的很辛苦，每一杯茶都很珍贵。",
+        "pinyin": "Chánóngmen měitiān qǐzǎo-tānhēi zhēnde hěn xīnkǔ, měi yì bēi chá dōu hěn zhēnguì.",
+        "meaning": "Người trồng trà ngày nào cũng sớm khuya thật vất vả, mỗi chén trà đều rất quý giá."
+      }
+    },
+    {
+      "id": "w3_ts_38",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "豐收",
+      "simp": "丰收",
+      "pinyin": "fēngshōu",
+      "zhuyin": "ㄈㄥ ㄕㄡ",
+      "meaning": "Bội thu, được mùa",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "今年雨水充足，茶山迎來了難得的大豐收。",
+        "simp": "今年雨水充足，茶山迎来了难得的大丰收。",
+        "pinyin": "Jīnnián yǔshuǐ chōngzú, cháshān yínglái le nándé de dà fēngshōu.",
+        "meaning": "Năm nay mưa thuận gió hòa, đồi trà đón một vụ mùa bội thu hiếm có."
+      }
+    },
+    {
+      "id": "w3_ts_39",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "傳統",
+      "simp": "传统",
+      "pinyin": "chuántǒng",
+      "zhuyin": "ㄔㄨㄢˊ ㄊㄨㄥˇ",
+      "meaning": "Truyền thống",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這裡一直保留著手工炒茶與以茶待客的傳統。",
+        "simp": "这里一直保留着手工炒茶与以茶待客的传统。",
+        "pinyin": "Zhèlǐ yìzhí bǎoliúzhe shǒugōng chǎochá yǔ yǐchá dàikè de chuántǒng.",
+        "meaning": "Nơi đây vẫn luôn lưu giữ truyền thống sao trà thủ công và mời trà đãi khách."
+      }
+    },
+    {
+      "id": "w3_ts_40",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "招待",
+      "simp": "招待",
+      "pinyin": "zhāodài",
+      "zhuyin": "ㄓㄠ ㄉㄞˋ",
+      "meaning": "Tiếp đãi, chiêu đãi",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "雲軒端出剛泡好的高山烏龍茶，熱情地招待我們。",
+        "simp": "云轩端出刚泡好的高山乌龙茶，热情地招待我们。",
+        "pinyin": "Yúnxuān duānchū gāng pàohǎo de gāoshān wūlóngchá, rèqíng de zhāodài wǒmen.",
+        "meaning": "Vân Hiên bưng ra ấm trà Ô Long núi cao mới pha, nhiệt tình tiếp đãi chúng tôi."
+      }
+    }
+  ]
+}

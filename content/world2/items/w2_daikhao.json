@@ -1,0 +1,646 @@
+{
+  "fileId": "w2_daikhao",
+  "topic": "w2_daikhao",
+  "items": [
+    {
+      "id": "w2_dk_01",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "文化",
+      "simp": "文化",
+      "pinyin": "wénhuà",
+      "zhuyin": "ㄨㄣˊ ㄏㄨㄚˋ",
+      "meaning": "Văn hóa",
+      "example": {
+        "trad": "學習語言也是認識一個地方文化的最好方式。",
+        "simp": "学习语言也是认识一个地方文化的最好方式。",
+        "pinyin": "Xuéxí yǔyán yě shì rènshi yí ge dìfāng wénhuà de zuì hǎo fāngshì.",
+        "meaning": "Học ngoại ngữ cũng là cách tốt nhất để hiểu văn hóa của một vùng đất."
+      }
+    },
+    {
+      "id": "w2_dk_02",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "社會",
+      "simp": "社会",
+      "pinyin": "shèhuì",
+      "zhuyin": "ㄕㄜˋ ㄏㄨㄟˋ",
+      "meaning": "Xã hội",
+      "example": {
+        "trad": "大學畢業以後，他準備踏入社會開始第一份工作。",
+        "simp": "大学毕业以后，他准备踏入社会开始第一份工作。",
+        "pinyin": "Dàxué bìyè yǐhòu, tā zhǔnbèi tàrù shèhuì kāishǐ dì yī fèn gōngzuò.",
+        "meaning": "Sau khi tốt nghiệp đại học, anh ấy chuẩn bị bước vào xã hội bắt đầu công việc đầu tiên."
+      }
+    },
+    {
+      "id": "w2_dk_03",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "環境",
+      "simp": "环境",
+      "pinyin": "huánjìng",
+      "zhuyin": "ㄏㄨㄢˊ ㄐㄧㄥˋ",
+      "meaning": "Môi trường",
+      "example": {
+        "trad": "保護地球環境是每一個人的共同責任。",
+        "simp": "保护地球环境是每一个人的共同责任。",
+        "pinyin": "Bǎohù dìqiú huánjìng shì měi yí ge rén de gòngtóng zérèn.",
+        "meaning": "Bảo vệ môi trường Trái Đất là trách nhiệm chung của mỗi người."
+      }
+    },
+    {
+      "id": "w2_dk_04",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "世界",
+      "simp": "世界",
+      "pinyin": "shìjiè",
+      "zhuyin": "ㄕˋ ㄐㄧㄝˋ",
+      "meaning": "Thế giới",
+      "example": {
+        "trad": "通過雲海大考以後，更寬廣的世界就在前方等著你！",
+        "simp": "通过云海大考以后，更宽广的世界就在前方等着你！",
+        "pinyin": "Tōngguò Yúnhǎi Dàkǎo yǐhòu, gèng kuānguǎng de shìjiè jiù zài qiánfāng děngzhe nǐ!",
+        "meaning": "Sau khi vượt qua Đại Khảo Vân Hải, thế giới rộng lớn hơn đang chờ đón bạn ở phía trước!"
+      }
+    },
+    {
+      "id": "w2_dk_05",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "國家",
+      "simp": "国家",
+      "pinyin": "guójiā",
+      "zhuyin": "ㄍㄨㄛˊ ㄐㄧㄚ",
+      "meaning": "Đất nước, quốc gia",
+      "example": {
+        "trad": "每個國家都有自己獨特的節日和飲食習慣。",
+        "simp": "每个国家都有自己独特的节日和饮食习惯。",
+        "pinyin": "Měi ge guójiā dōu yǒu zìjǐ dútè de jiérì hé yǐnshí xíguàn.",
+        "meaning": "Mỗi đất nước đều có những lễ hội và thói quen ẩm thực độc đáo của riêng mình."
+      }
+    },
+    {
+      "id": "w2_dk_06",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "城市",
+      "simp": "城市",
+      "pinyin": "chéngshì",
+      "zhuyin": "ㄔㄥˊ ㄕˋ",
+      "meaning": "Thành phố",
+      "example": {
+        "trad": "台北是一座傳統與現代完美結合的友善城市。",
+        "simp": "台北是一座传统与现代完美结合的友善城市。",
+        "pinyin": "Táiběi shì yí zuò chuántǒng yǔ xiàndài wánměi jiéhé de yǒushàn chéngshì.",
+        "meaning": "Đài Bắc là một thành phố thân thiện kết hợp hoàn hảo giữa truyền thống và hiện đại."
+      }
+    },
+    {
+      "id": "w2_dk_07",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "歷史",
+      "simp": "历史",
+      "pinyin": "lìshǐ",
+      "zhuyin": "ㄌㄧˋ ㄕˇ",
+      "meaning": "Lịch sử",
+      "example": {
+        "trad": "台南有很多百年古蹟，是一座充滿歷史故事的城市。",
+        "simp": "台南有很多百年古迹，是一座充满历史故事的城市。",
+        "pinyin": "Táinán yǒu hěnduō bǎinián gǔjī, shì yí zuò chōngmǎn lìshǐ gùshi de chéngshì.",
+        "meaning": "Đài Nam có rất nhiều di tích trăm năm, là thành phố tràn đầy những câu chuyện lịch sử."
+      }
+    },
+    {
+      "id": "w2_dk_08",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "未來",
+      "simp": "未来",
+      "pinyin": "wèilái",
+      "zhuyin": "ㄨㄟˋ ㄌㄞˊ",
+      "meaning": "Tương lai",
+      "example": {
+        "trad": "對未來的學習道路，我現在充滿了信心！",
+        "simp": "对未来的学习道路，我现在充满了信心！",
+        "pinyin": "Duì wèilái de xuéxí dàolù, wǒ xiànzài chōngmǎn le xìnxīn!",
+        "meaning": "Với con đường học tập trong tương lai, hiện tại mình tràn đầy tự tin!"
+      }
+    },
+    {
+      "id": "w2_dk_09",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "夢想",
+      "simp": "梦想",
+      "pinyin": "mèngxiǎng",
+      "zhuyin": "ㄇㄥˋ ㄒㄧㄤˇ",
+      "meaning": "Ước mơ",
+      "example": {
+        "trad": "只要不放棄努力，總有一天能實現自己的夢想。",
+        "simp": "只要不放弃努力，总有一天能实现自己的梦想。",
+        "pinyin": "Zhǐyào bú fàngqì nǔlì, zǒng yǒu yì tiān néng shíxiàn zìjǐ de mèngxiǎng.",
+        "meaning": "Chỉ cần không từ bỏ nỗ lực, sẽ có ngày thực hiện được ước mơ của chính mình."
+      }
+    },
+    {
+      "id": "w2_dk_10",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "進步",
+      "simp": "进步",
+      "pinyin": "jìnbù",
+      "zhuyin": "ㄐㄧㄣˋ ㄅㄨˋ",
+      "meaning": "Tiến bộ",
+      "example": {
+        "trad": "短短三個月，你的中文聽說能力進步得太快了！",
+        "simp": "短短三个月，你的中文听说能力进步得太快了！",
+        "pinyin": "Duǎnduǎn sān ge yuè, nǐ de Zhōngwén tīngshuō nénglì jìnbù de tài kuài le!",
+        "meaning": "Chỉ trong ba tháng ngắn ngủi mà kỹ năng nghe nói tiếng Trung của bạn tiến bộ nhanh quá!"
+      }
+    },
+    {
+      "id": "w2_dk_11",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "成功",
+      "simp": "成功",
+      "pinyin": "chénggōng",
+      "zhuyin": "ㄔㄥˊ ㄍㄨㄥ",
+      "meaning": "Thành công",
+      "example": {
+        "trad": "恭喜你成功通過天宮大考，成為雲海狀元！",
+        "simp": "恭喜你成功通过天宫大考，成为云海状元！",
+        "pinyin": "Gōngxǐ nǐ chénggōng tōngguò Tiāngōng Dàkǎo, chéngwéi Yúnhǎi Zhuàngyuán!",
+        "meaning": "Chúc mừng bạn đã vượt qua Thiên Cung Đại Khảo thành công và trở thành Trạng Nguyên Vân Hải!"
+      }
+    },
+    {
+      "id": "w2_dk_12",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "機會",
+      "simp": "机会",
+      "pinyin": "jīhuì",
+      "zhuyin": "ㄐㄧ ㄏㄨㄟˋ",
+      "meaning": "Cơ hội",
+      "example": {
+        "trad": "學好中文會為你打開許多留學與工作的好機會。",
+        "simp": "学好中文会为你打开许多留学与工作的好机会。",
+        "pinyin": "Xuéhǎo Zhōngwén huì wèi nǐ dǎkāi xǔduō liúxué yǔ gōngzuò de hǎo jīhuì.",
+        "meaning": "Học tốt tiếng Trung sẽ mở ra cho bạn rất nhiều cơ hội du học và làm việc tốt."
+      }
+    },
+    {
+      "id": "w2_dk_13",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "決定",
+      "simp": "决定",
+      "pinyin": "juédìng",
+      "zhuyin": "ㄐㄩㄝˊ ㄉㄧㄥˋ",
+      "meaning": "Quyết định",
+      "example": {
+        "trad": "他決定今年秋天報名華語文能力測驗進階級。",
+        "simp": "他决定今年秋天报名华语文能力测验进阶级。",
+        "pinyin": "Tā juédìng jīnnián qiūtiān bàomíng Huáyǔwén Nénglì Cèyàn jìnjiējí.",
+        "meaning": "Cậu ấy quyết định mùa thu năm nay sẽ đăng ký thi TOCFL cấp độ tiến giai."
+      }
+    },
+    {
+      "id": "w2_dk_14",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "選擇",
+      "simp": "选择",
+      "pinyin": "xuǎnzé",
+      "zhuyin": "ㄒㄩㄢˇ ㄗㄜˊ",
+      "meaning": "Lựa chọn",
+      "example": {
+        "trad": "面對重要的選擇時，要先冷靜思考再做決定。",
+        "simp": "面对重要的选择时，要先冷静思考再做决定。",
+        "pinyin": "Miànduì zhòngyào de xuǎnzé shí, yào xiān lěngjìng sīkǎo zài zuò juédìng.",
+        "meaning": "Khi đối mặt với lựa chọn quan trọng, cần bình tĩnh suy nghĩ trước rồi hãy quyết định."
+      }
+    },
+    {
+      "id": "w2_dk_15",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "改變",
+      "simp": "改变",
+      "pinyin": "gǎibiàn",
+      "zhuyin": "ㄍㄞˇ ㄅㄧㄢˋ",
+      "meaning": "Thay đổi",
+      "example": {
+        "trad": "養成每天讀書的習慣，真的改變了我的生活。",
+        "simp": "养成每天读书的习惯，真的改变了我的生活。",
+        "pinyin": "Yǎngchéng měitiān dúshū de xíguàn, zhēnde gǎibiàn le wǒ de shēnghuó.",
+        "meaning": "Rèn thói quen đọc sách mỗi ngày thật sự đã thay đổi cuộc sống của tôi."
+      }
+    },
+    {
+      "id": "w2_dk_16",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "關係",
+      "simp": "关系",
+      "pinyin": "guānxi",
+      "zhuyin": "ㄍㄨㄢ ㄒㄧ",
+      "meaning": "Mối quan hệ, liên quan",
+      "example": {
+        "trad": "沒關係，答錯一兩題正好可以幫我們記住重點！",
+        "simp": "没关系，答错一两题正好可以帮我们记住重点！",
+        "pinyin": "Méi guānxi, dácuò yìliǎng tí zhènghǎo kěyǐ bāng wǒmen jìzhù zhòngdiǎn!",
+        "meaning": "Không sao đâu, trả lời sai một hai câu vừa hay giúp mình nhớ kỹ trọng điểm!"
+      }
+    },
+    {
+      "id": "w2_dk_17",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "禮貌",
+      "simp": "礼貌",
+      "pinyin": "lǐmào",
+      "zhuyin": "ㄌㄧˇ ㄇㄠˋ",
+      "meaning": "Lễ phép, lịch sự",
+      "example": {
+        "trad": "請人幫忙時先說聲「不好意思」，是非常有禮貌的做法。",
+        "simp": "请人帮忙时先说声「不好意思」，是非常有礼貌的做法。",
+        "pinyin": "Qǐng rén bāngmáng shí xiān shuō shēng 'bù hǎoyìsi', shì fēicháng yǒu lǐmào de zuòfǎ.",
+        "meaning": "Khi nhờ ai giúp đỡ nói trước một câu 'bù hǎoyìsi' (ngại quá) là cách cư xử rất lịch sự."
+      }
+    },
+    {
+      "id": "w2_dk_18",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "感謝",
+      "simp": "感谢",
+      "pinyin": "gǎnxiè",
+      "zhuyin": "ㄍㄢˇ ㄒㄧㄝˋ",
+      "meaning": "Cảm ơn, biết ơn",
+      "example": {
+        "trad": "非常感謝老師一路以來的耐心指導與鼓勵。",
+        "simp": "非常感谢老师一路以来的耐心指导与鼓励。",
+        "pinyin": "Fēicháng gǎnxiè lǎoshī yílù yǐlái de nàixīn zhǐdǎo yǔ gǔlì.",
+        "meaning": "Vô cùng cảm ơn thầy cô đã kiên nhẫn hướng dẫn và động viên suốt chặng đường qua."
+      }
+    },
+    {
+      "id": "w2_dk_19",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "道歉",
+      "simp": "道歉",
+      "pinyin": "dàoqiàn",
+      "zhuyin": "ㄉㄠˋ ㄑㄧㄢˋ",
+      "meaning": "Xin lỗi",
+      "example": {
+        "trad": "如果因為遲到影響了大家，應該誠懇地向大家道歉。",
+        "simp": "如果因为迟到影响了大家，应该诚恳地向大家道歉。",
+        "pinyin": "Rúguǒ yīnwèi chídào yǐngxiǎng le dàjiā, yīnggāi chéngkěn de xiàng dàjiā dàoqiàn.",
+        "meaning": "Nếu vì đến muộn mà ảnh hưởng đến mọi người thì nên chân thành xin lỗi mọi người."
+      }
+    },
+    {
+      "id": "w2_dk_20",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "方法",
+      "simp": "方法",
+      "pinyin": "fāngfǎ",
+      "zhuyin": "ㄈㄤ ㄈㄚˇ",
+      "meaning": "Phương pháp, cách thức",
+      "example": {
+        "trad": "找到適合自己的學習方法，背單字就會變得輕鬆許多。",
+        "simp": "找到适合自己的学习方法，背单字就会变得轻松许多。",
+        "pinyin": "Zhǎodào shìhé zìjǐ de xuéxí fāngfǎ, bèi dānzì jiù huì biànde qīngsōng xǔduō.",
+        "meaning": "Tìm ra phương pháp học phù hợp với bản thân thì học từ vựng sẽ nhẹ nhàng hơn nhiều."
+      }
+    },
+    {
+      "id": "w2_dk_21",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "原因",
+      "simp": "原因",
+      "pinyin": "yuányīn",
+      "zhuyin": "ㄩㄢˊ ㄧㄣ",
+      "meaning": "Nguyên nhân, lý do",
+      "example": {
+        "trad": "你能不能告訴我，為什麼喜歡學繁體字的原因？",
+        "simp": "你能不能告诉我，为什么喜欢学繁体字的原因？",
+        "pinyin": "Nǐ néng bu néng gàosu wǒ, wèishénme xǐhuan xué fántǐzì de yuányīn?",
+        "meaning": "Bạn có thể kể cho mình lý do vì sao bạn thích học chữ Phồn thể không?"
+      }
+    },
+    {
+      "id": "w2_dk_22",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "結果",
+      "simp": "结果",
+      "pinyin": "jiéguǒ",
+      "zhuyin": "ㄐㄧㄝˊ ㄍㄨㄛˇ",
+      "meaning": "Kết quả",
+      "example": {
+        "trad": "大考結果揭曉了，你拿到了最高榮譽證書！",
+        "simp": "大考结果揭晓了，你拿到了最高荣誉证书！",
+        "pinyin": "Dàkǎo jiéguǒ jiēxiǎo le, nǐ nádào le zuìgāo róngyù zhèngshū!",
+        "meaning": "Kết quả Đại Khảo công bố rồi, bạn đã giành được chứng chỉ danh dự cao nhất!"
+      }
+    },
+    {
+      "id": "w2_dk_23",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "勇氣",
+      "simp": "勇气",
+      "pinyin": "yǒngqì",
+      "zhuyin": "ㄩㄥˇ ㄑㄧˋ",
+      "meaning": "Dũng khí, sự can đảm",
+      "example": {
+        "trad": "開口跟當地人說中文需要一點勇氣，但多說幾次就自然了。",
+        "simp": "开口跟当地人说中文需要一点勇气，但多说几次就自然了。",
+        "pinyin": "Kāikǒu gēn dāngdìrén shuō Zhōngwén xūyào yìdiǎn yǒngqì, dàn duō shuō jǐ cì jiù zìrán le.",
+        "meaning": "Mở lời nói tiếng Trung với người bản xứ cần một chút dũng khí, nhưng nói vài lần là tự nhiên ngay."
+      }
+    },
+    {
+      "id": "w2_dk_24",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "信心",
+      "simp": "信心",
+      "pinyin": "xìnxīn",
+      "zhuyin": "ㄒㄧㄣˋ ㄒㄧㄣ",
+      "meaning": "Niềm tin, sự tự tin",
+      "example": {
+        "trad": "這十座地圖的練習讓我對聽說讀寫都有十足信心。",
+        "simp": "这十座地图的练习让我对听说读写都有十足信心。",
+        "pinyin": "Zhè shí zuò dìtú de liànxí ràng wǒ duì tīngshuōdúxiě dōu yǒu shízú xìnxīn.",
+        "meaning": "Luyện tập qua 10 bản đồ này giúp mình có đầy đủ tự tin ở cả bốn kỹ năng nghe nói đọc viết."
+      }
+    },
+    {
+      "id": "w2_dk_25",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "挑戰",
+      "simp": "挑战",
+      "pinyin": "tiǎozhàn",
+      "zhuyin": "ㄊㄧㄠˇ ㄓㄢˋ",
+      "meaning": "Thử thách",
+      "example": {
+        "trad": "每一次難關都是讓我們變強的珍貴挑戰。",
+        "simp": "每一次难关都是让我们变强的珍贵挑战。",
+        "pinyin": "Měi yí cì nánguān dōu shì ràng wǒmen biànqiáng de zhēnguì tiǎozhàn.",
+        "meaning": "Mỗi cửa ải khó khăn đều là thử thách quý giá giúp chúng ta mạnh mẽ hơn."
+      }
+    },
+    {
+      "id": "w2_dk_26",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "溝通",
+      "simp": "沟通",
+      "pinyin": "gōutōng",
+      "zhuyin": "ㄍㄡ ㄊㄨㄥ",
+      "meaning": "Giao tiếp, trao đổi",
+      "example": {
+        "trad": "用清楚有禮貌的語氣溝通，很多誤會就能馬上解決。",
+        "simp": "用清楚有礼貌的语气沟通，很多误会就能马上解决。",
+        "pinyin": "Yòng qīngchu yǒu lǐmào de yǔqì gōutōng, hěnduō wùhuì jiù néng mǎshàng jiějué.",
+        "meaning": "Giao tiếp bằng giọng điệu rõ ràng, lịch sự thì nhiều hiểu lầm sẽ được giải quyết ngay."
+      }
+    },
+    {
+      "id": "w2_dk_27",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "理解",
+      "simp": "理解",
+      "pinyin": "lǐjiě",
+      "zhuyin": "ㄌㄧˇ ㄐㄧㄝˇ",
+      "meaning": "Thấu hiểu, hiểu rõ",
+      "example": {
+        "trad": "聽完孫悟空的講解，我終於徹底理解「把」和「被」的差別了。",
+        "simp": "听完孙悟空的讲解，我终于彻底理解「把」和「被」的差别了。",
+        "pinyin": "Tīngwán Sūn Wùkōng de jiǎngjiě, wǒ zhōngyú chèdǐ lǐjiě 'bǎ' hé 'bèi' de chābié le.",
+        "meaning": "Nghe xong Tôn Ngộ Không giảng, cuối cùng mình cũng hiểu thấu sự khác nhau giữa 把 và 被."
+      }
+    },
+    {
+      "id": "w2_dk_28",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "建議",
+      "simp": "建议",
+      "pinyin": "jiànyì",
+      "zhuyin": "ㄐㄧㄢˋ ㄧˋ",
+      "meaning": "Đề nghị, gợi ý, lời khuyên",
+      "example": {
+        "trad": "謝謝大主考的寶貴建議，我會把錯題再複習一遍。",
+        "simp": "谢谢大主考的宝贵建议，我会把错题再复习一遍。",
+        "pinyin": "Xièxie Dàzhǔkǎo de bǎoguì jiànyì, wǒ huì bǎ cuòtí zài fùxí yí biàn.",
+        "meaning": "Cảm ơn lời khuyên quý báu của Đại Chủ Khảo, mình sẽ ôn lại các câu sai một lượt nữa."
+      }
+    },
+    {
+      "id": "w2_dk_29",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "重點",
+      "simp": "重点",
+      "pinyin": "zhòngdiǎn",
+      "zhuyin": "ㄓㄨㄥˋ ㄉㄧㄢˇ",
+      "meaning": "Trọng điểm, điểm mấu chốt",
+      "example": {
+        "trad": "考前把六大文法重點整理出來，複習效率高很多。",
+        "simp": "考前把六大文法重点整理出来，复习效率高很多。",
+        "pinyin": "Kǎoqián bǎ liù dà wénfǎ zhòngdiǎn zhěnglǐ chūlái, fùxí xiàolǜ gāo hěnduō.",
+        "meaning": "Trước kỳ thi tổng hợp 6 trọng điểm ngữ pháp ra thì hiệu quả ôn tập tăng lên rất nhiều."
+      }
+    },
+    {
+      "id": "w2_dk_30",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "責任",
+      "simp": "责任",
+      "pinyin": "zérèn",
+      "zhuyin": "ㄗㄜˊ ㄖㄣˋ",
+      "meaning": "Trách nhiệm",
+      "example": {
+        "trad": "身為團隊的一員，每個人都要負起自己的責任。",
+        "simp": "身为团队的一员，每个人都要负起自己的责任。",
+        "pinyin": "Shēnwéi tuánduì de yì yuán, měi ge rén dōu yào fùqǐ zìjǐ de zérèn.",
+        "meaning": "Là thành viên trong đội nhóm, mỗi người đều phải gánh vác trách nhiệm của mình."
+      }
+    },
+    {
+      "id": "w2_dk_31",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "努力",
+      "simp": "努力",
+      "pinyin": "nǔlì",
+      "zhuyin": "ㄋㄨˇ ㄌㄧˋ",
+      "meaning": "Nỗ lực, cố gắng",
+      "example": {
+        "trad": "這麼久以來的努力，今天終於開花結果了！",
+        "simp": "这么久以来的努力，今天终于开花结果了！",
+        "pinyin": "Zhème jiǔ yǐlái de nǔlì, jīntiān zhōngyú kāihuā jiēguǒ le!",
+        "meaning": "Bao lâu nay nỗ lực, hôm nay cuối cùng cũng đơm hoa kết trái rồi!"
+      }
+    },
+    {
+      "id": "w2_dk_32",
+      "type": "vocab",
+      "lv": 2,
+      "trad": "證書",
+      "simp": "证书",
+      "pinyin": "zhèngshū",
+      "zhuyin": "ㄓㄥˋ ㄕㄨ",
+      "meaning": "Chứng chỉ, giấy chứng nhận",
+      "example": {
+        "trad": "拿到雲海大考證書以後，就可以向第三世界出發了！",
+        "simp": "拿到云海大考证书以后，就可以向第三世界出发了！",
+        "pinyin": "Nádào Yúnhǎi Dàkǎo zhèngshū yǐhòu, jiù kěyǐ xiàng dì sān shìjiè chūfā le!",
+        "meaning": "Nhận được chứng chỉ Đại Khảo Vân Hải rồi thì có thể xuất phát sang Thế Giới III!"
+      }
+    },
+    {
+      "id": "w2_dk_33",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "到底",
+      "simp": "到底",
+      "pinyin": "dàodǐ",
+      "zhuyin": "ㄉㄠˋ ㄉㄧˇ",
+      "meaning": "Rốt cuộc, đến cùng",
+      "example": {
+        "trad": "這兩句話看起來很像，到底有什麼不一樣呢？",
+        "simp": "这两句话看起来很像，到底有什么不一样呢？",
+        "pinyin": "Zhè liǎng jù huà kàn qǐlái hěn xiàng, dàodǐ yǒu shénme bù yíyàng ne?",
+        "meaning": "Hai câu này nhìn giống nhau quá, rốt cuộc có điểm gì khác nhau nhỉ?"
+      }
+    },
+    {
+      "id": "w2_dk_34",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "本來",
+      "simp": "本来",
+      "pinyin": "běnlái",
+      "zhuyin": "ㄅㄣˇ ㄌㄞˊ",
+      "meaning": "Vốn dĩ, ban đầu",
+      "example": {
+        "trad": "我本來有點緊張，不過進考場後反而變得很冷靜。",
+        "simp": "我本来有点紧张，不过进考场后反而变得很冷静。",
+        "pinyin": "Wǒ běnlái yǒudiǎn jǐnzhāng, búguò jìn kǎochǎng hòu fǎn'ér biànde hěn lěngjìng.",
+        "meaning": "Mình vốn dĩ hơi hồi hộp, nhưng vào phòng thi rồi lại trở nên rất bình tĩnh."
+      }
+    },
+    {
+      "id": "w2_dk_35",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "當然",
+      "simp": "当然",
+      "pinyin": "dāngrán",
+      "zhuyin": "ㄉㄤ ㄖㄢˊ",
+      "meaning": "Đương nhiên, tất nhiên",
+      "example": {
+        "trad": "你每天都認真複習，這次大考當然能順利過關！",
+        "simp": "你每天都认真复习，这次大考当然能顺利过关！",
+        "pinyin": "Nǐ měitiān dōu rènzhēn fùxí, zhè cì dàkǎo dāngrán néng shùnlì guòguān!",
+        "meaning": "Bạn ngày nào cũng ôn tập nghiêm túc, kỳ đại khảo lần này đương nhiên qua trót lọt!"
+      }
+    },
+    {
+      "id": "w2_dk_36",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "果然",
+      "simp": "果然",
+      "pinyin": "guǒrán",
+      "zhuyin": "ㄍㄨㄛˇ ㄖㄢˊ",
+      "meaning": "Quả nhiên, đúng như dự đoán",
+      "example": {
+        "trad": "大家猜你一定會考高分，結果果然拿了滿分！",
+        "simp": "大家猜你一定会考高分，结果果然拿了满分！",
+        "pinyin": "Dàjiā cāi nǐ yídìng huì kǎo gāofēn, jiéguǒ guǒrán ná le mǎnfēn!",
+        "meaning": "Ai cũng đoán bạn chắc chắn thi điểm cao, kết quả quả nhiên đạt điểm tuyệt đối!"
+      }
+    },
+    {
+      "id": "w2_dk_37",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "不過",
+      "simp": "不过",
+      "pinyin": "búguò",
+      "zhuyin": "ㄅㄨˊ ㄍㄨㄛˋ",
+      "meaning": "Nhưng mà, tuy nhiên (nhẹ hơn 但是)",
+      "example": {
+        "trad": "這道題目有點長，不過只要看懂關鍵字就很簡單。",
+        "simp": "这道题目有点长，不过只要看懂关键字就很简单。",
+        "pinyin": "Zhè dào tímù yǒudiǎn cháng, búguò zhǐyào kàndǒng guānjiànzì jiù hěn jiǎndān.",
+        "meaning": "Câu hỏi này hơi dài một chút, nhưng chỉ cần hiểu từ khóa là rất dễ."
+      }
+    },
+    {
+      "id": "w2_dk_38",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "幾乎",
+      "simp": "几乎",
+      "pinyin": "jīhū",
+      "zhuyin": "ㄐㄧ ㄏㄨ",
+      "meaning": "Gần như, hầu như",
+      "example": {
+        "trad": "四百個核心詞彙我現在幾乎全部都認得了！",
+        "simp": "四百个核心词汇我现在几乎全部都认得了！",
+        "pinyin": "Sìbǎi ge héxīn cíhuì wǒ xiànzài jīhū quánbù dōu rènde le!",
+        "meaning": "400 từ vựng cốt lõi hiện tại mình gần như nhận diện được hết toàn bộ rồi!"
+      }
+    },
+    {
+      "id": "w2_dk_39",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "曾經",
+      "simp": "曾经",
+      "pinyin": "céngjīng",
+      "zhuyin": "ㄘㄥˊ ㄐㄧㄥ",
+      "meaning": "Đã từng (thường đi với 過)",
+      "example": {
+        "trad": "我曾經覺得漢字很難，現在卻越來越喜歡寫漢字了。",
+        "simp": "我曾经觉得汉字很难，现在却越来越喜欢写汉字了。",
+        "pinyin": "Wǒ céngjīng juéde Hànzì hěn nán, xiànzài què yuèláiyuè xǐhuan xiě Hànzì le.",
+        "meaning": "Mình từng thấy chữ Hán rất khó, giờ lại càng ngày càng thích viết chữ Hán."
+      }
+    },
+    {
+      "id": "w2_dk_40",
+      "type": "grammar",
+      "lv": 3,
+      "trad": "永遠",
+      "simp": "永远",
+      "pinyin": "yǒngyuǎn",
+      "zhuyin": "ㄩㄥˇ ㄩㄢˇ",
+      "meaning": "Mãi mãi, vĩnh viễn",
+      "example": {
+        "trad": "在雲海群島跟靈獸一起冒險的回憶，我會永遠珍藏。",
+        "simp": "在云海群岛跟灵兽一起冒险的回忆，我会永远珍藏。",
+        "pinyin": "Zài Yúnhǎi Qúndǎo gēn língshòu yìqǐ màoxiǎn de huíyì, wǒ huì yǒngyuǎn zhēncáng.",
+        "meaning": "Ký ức phiêu lưu cùng linh thú ở Quần Đảo Vân Hải, mình sẽ mãi mãi trân trọng."
+      }
+    }
+  ]
+}

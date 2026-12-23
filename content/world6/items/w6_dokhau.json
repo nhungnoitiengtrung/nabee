@@ -1,0 +1,1047 @@
+{
+  "fileId": "w6_dokhau",
+  "topic": "w6_dokhau",
+  "examTag": "HSK6",
+  "items": [
+    {
+      "id": "w6_dk_01",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "溯源",
+      "simp": "溯源",
+      "pinyin": "sùyuán",
+      "zhuyin": "ㄙㄨˋ ㄩㄢˊ",
+      "meaning": "truy nguyên, ngược dòng tìm về nguồn gốc",
+      "hint": "Hán-Việt: Tố Nguyên • Phân loại: 書面語",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tố Nguyên",
+        "register": "書面語",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "欲懂漢字之美，必須沿著時光長河逆流溯源。",
+        "simp": "欲懂汉字之美，必须沿着时光长河逆流溯源。",
+        "pinyin": "Yù dǒng Hànzì zhī měi, bìxū yánzhe Shíguāng Chánghé nìliú sùyuán.",
+        "meaning": "Muốn hiểu cái đẹp của chữ Hán, cần ngược dòng Thời Quang Trường Hà để truy nguyên."
+      }
+    },
+    {
+      "id": "w6_dk_02",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "甲骨文",
+      "simp": "甲骨文",
+      "pinyin": "jiǎgǔwén",
+      "zhuyin": "ㄐㄧㄚˇ ㄍㄨˇ ㄨㄣˊ",
+      "meaning": "giáp cốt văn (chữ khắc trên mai rùa xương thú đời Thương)",
+      "hint": "Hán-Việt: Giáp Cốt Văn • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Giáp Cốt Văn",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "甲骨文是目前已知最早成體系的成熟漢字。",
+        "simp": "甲骨文是目前已知最早成体系的成熟汉字。",
+        "pinyin": "Jiǎgǔwén shì mùqián yǐzhī zuìzǎo chéng tǐxì de chéngshú Hànzì.",
+        "meaning": "Giáp cốt văn là hệ thống chữ Hán hoàn chỉnh sớm nhất từng được biết đến."
+      }
+    },
+    {
+      "id": "w6_dk_03",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "金文",
+      "simp": "金文",
+      "pinyin": "jīnwén",
+      "zhuyin": "ㄐㄧㄣ ㄨㄣˊ",
+      "meaning": "kim văn (chữ đúc trên chuông đỉnh đồng đời Thương-Chu)",
+      "hint": "Hán-Việt: Kim Văn • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Kim Văn",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "西周青銅鐘鼎上鑄刻的金文，線條圓潤厚重。",
+        "simp": "西周青铜钟鼎上铸刻的金文，线条圆润厚重。",
+        "pinyin": "Xīzhōu qīngtóng zhōngdǐng shàng zhùkè de jīnwén, xiàntiáo yuánrùn hòuzhòng.",
+        "meaning": "Kim văn đúc trên chuông đỉnh đồng thời Tây Chu có đường nét tròn đầy vững chãi."
+      }
+    },
+    {
+      "id": "w6_dk_04",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "篆書",
+      "simp": "篆书",
+      "pinyin": "zhuànshū",
+      "zhuyin": "ㄓㄨㄢˋ ㄕㄨ",
+      "meaning": "triện thư (chữ Đại Triện, Tiểu Triện thời Tần)",
+      "hint": "Hán-Việt: Triện Thư • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Triện Thư",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "秦始皇推行書同文，以小篆作為全國統一字體。",
+        "simp": "秦始皇推行书同文，以小篆作为全国统一字体。",
+        "pinyin": "Qín Shǐhuáng tuīxíng shūtóngwén, yǐ xiǎozhuàn zuòwéi quánguó tǒngyī zìtǐ.",
+        "meaning": "Tần Thủy Hoàng thi hành Thư Đồng Văn, lấy Tiểu Triện làm thể chữ thống nhất toàn quốc."
+      }
+    },
+    {
+      "id": "w6_dk_05",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "隸書",
+      "simp": "隶书",
+      "pinyin": "lìshū",
+      "zhuyin": "ㄌㄧˋ ㄕㄨ",
+      "meaning": "lệ thư (chữ nét ngang phẳng thời Hán, bước ngoặt sang chữ hiện đại)",
+      "hint": "Hán-Việt: Lệ Thư • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Lệ Thư",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "漢代隸書化圓為方，徹底改變了古文字的象形外貌。",
+        "simp": "汉代隶书化圆为方，彻底改变了古文字的象形外貌。",
+        "pinyin": "Hàndài lìshū huàyuán-wéifāng, chèdǐ gǎibiàn le gǔwénzì de xiàngxíng wàimào.",
+        "meaning": "Lệ thư đời Hán biến tròn thành vuông, thay đổi căn bản dáng tượng hình của cổ tự."
+      }
+    },
+    {
+      "id": "w6_dk_06",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "楷書",
+      "simp": "楷书",
+      "pinyin": "kǎishū",
+      "zhuyin": "ㄎㄞˇ ㄕㄨ",
+      "meaning": "khải thư (chữ chân phương chuẩn mực từ thời Ngụy-Tấn-Đường)",
+      "hint": "Hán-Việt: Khải Thư • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Khải Thư",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "唐代楷書結構嚴謹，成為後世千餘年的書寫典範。",
+        "simp": "唐代楷书结构严谨，成为后世千余年的书写典范。",
+        "pinyin": "Tángdài kǎishū jiégòu yánjǐn, chéngwéi hòushì qiānyúnián de shūxiě diǎnfàn.",
+        "meaning": "Khải thư đời Đường kết cấu chặt chẽ, trở thành chuẩn mực viết chữ suốt hơn ngàn năm."
+      }
+    },
+    {
+      "id": "w6_dk_07",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "象形",
+      "simp": "象形",
+      "pinyin": "xiàngxíng",
+      "zhuyin": "ㄒㄧㄤˋ ㄒㄧㄥˊ",
+      "meaning": "tượng hình (mô phỏng hình dáng sự vật, 1 trong Lục Thư)",
+      "hint": "Hán-Việt: Tượng Hình • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tượng Hình",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "「日、月、山、水」都是最直觀的象形字。",
+        "simp": "「日、月、山、水」都是最直观的象形字。",
+        "pinyin": "'Rì, yuè, shān, shuǐ' dōu shì zuì zhíguān de xiàngxíngzì.",
+        "meaning": "'Nhật, nguyệt, sơn, thủy' đều là những chữ tượng hình trực quan nhất."
+      }
+    },
+    {
+      "id": "w6_dk_08",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "指事",
+      "simp": "指事",
+      "pinyin": "zhǐshì",
+      "zhuyin": "ㄓˇ ㄕˋ",
+      "meaning": "chỉ sự (dùng ký hiệu trừu tượng chỉ ý, như 上, 下, 本, 末)",
+      "hint": "Hán-Việt: Chỉ Sự • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Chỉ Sự",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "在「木」下方加一橫成「本」，正是典型的指事造字法。",
+        "simp": "在「木」下方加一横成「本」，正是典型的指事造字法。",
+        "pinyin": "Zài 'mù' xiàfāng jiā yì héng chéng 'běn', zhèngshì diǎnxíng de zhǐshì zàozìfǎ.",
+        "meaning": "Thêm một nét ngang dưới chữ 'Mộc' thành 'Bản' (gốc) chính là phép tạo chữ chỉ sự."
+      }
+    },
+    {
+      "id": "w6_dk_09",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "會意",
+      "simp": "会意",
+      "pinyin": "huìyì",
+      "zhuyin": "ㄏㄨㄟˋ ㄧˋ",
+      "meaning": "hội ý (ghép hai hay nhiều bộ tạo nghĩa mới, như 休, 明)",
+      "hint": "Hán-Việt: Hội Ý • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Hội Ý",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "人靠在樹旁休息為「休」，體現了古人會意造字的巧思。",
+        "simp": "人靠在树旁休息为「休」，体现了古人会意造字的巧思。",
+        "pinyin": "Rén kàozài shùpáng xiūxī wéi 'xiū', tǐxiàn le gǔrén huìyì zàozì de qiǎosī.",
+        "meaning": "Người tựa bên cây nghỉ ngơi tạo thành chữ 'Hưu', thể hiện óc sáng tạo hội ý của người xưa."
+      }
+    },
+    {
+      "id": "w6_dk_10",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "形聲",
+      "simp": "形声",
+      "pinyin": "xíngshēng",
+      "zhuyin": "ㄒㄧㄥˊ ㄕㄥ",
+      "meaning": "hình thanh (một phần chỉ nghĩa, một phần chỉ âm — chiếm >80% chữ Hán)",
+      "hint": "Hán-Việt: Hình Thanh • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Hình Thanh",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "「河、湖、海」皆以水旁表意，屬於現代漢字最多的形聲字。",
+        "simp": "「河、湖、海」皆以水旁表意，属于现代汉字最多的形声字。",
+        "pinyin": "'Hé, hú, hǎi' jiē yǐ shuǐpáng biǎoyì, shǔyú xiàndài Hànzì zuìduō de xíngshēngzì.",
+        "meaning": "'Hà, hồ, hải' đều dùng bộ Thủy chỉ nghĩa, thuộc nhóm chữ hình thanh đông nhất hiện nay."
+      }
+    },
+    {
+      "id": "w6_dk_11",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "偏旁",
+      "simp": "偏旁",
+      "pinyin": "piānpáng",
+      "zhuyin": "ㄆㄧㄢ ㄆㄤˊ",
+      "meaning": "bộ phận cấu tạo chữ Hán (thành phần bên trái/phải/trên/dưới)",
+      "hint": "Hán-Việt: Thiên Bàng • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thiên Bàng",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "熟悉常見偏旁，就能快速推測陌生形聲字的讀音與含義。",
+        "simp": "熟悉常见偏旁，就能快速推测陌生形声字的读音与含义。",
+        "pinyin": "Shúxī chángjiàn piānpáng, jiù néng kuàisù tuīcè mòshēng xíngshēngzì de dúyīn yǔ hányì.",
+        "meaning": "Thuộc các thành phần cấu chữ giúp đoán nhanh âm đọc và nghĩa của chữ hình thanh mới."
+      }
+    },
+    {
+      "id": "w6_dk_12",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "部首",
+      "simp": "部首",
+      "pinyin": "bùshǒu",
+      "zhuyin": "ㄅㄨˋ ㄕㄡˇ",
+      "meaning": "bộ thủ (phần gốc phân loại chữ trong từ điển)",
+      "hint": "Hán-Việt: Bộ Thủ • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Bộ Thủ",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "查閱傳統字典時，辨認部首是定位字詞的第一步。",
+        "simp": "查阅传统字典时，辨认部首是定位字词的第一步。",
+        "pinyin": "Cháyuè chuántǒng zìdiǎn shí, biànrèn bùshǒu shì dìngwèi zìcí de dì yī bù.",
+        "meaning": "Khi tra từ điển truyền thống, nhận diện bộ thủ là bước đầu tiên để tìm chữ."
+      }
+    },
+    {
+      "id": "w6_dk_13",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "繁體",
+      "simp": "繁体",
+      "pinyin": "fántǐ",
+      "zhuyin": "ㄈㄢˊ ㄊㄧˇ",
+      "meaning": "chữ Phồn thể (giữ trọn cấu trúc truyền thống dễ truy nguồn)",
+      "hint": "Hán-Việt: Phồn Thể • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Phồn Thể",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "繁體字保留了許多偏旁線索，對學習字源極有幫助。",
+        "simp": "繁体字保留了许多偏旁线索，对学习字源极有帮助。",
+        "pinyin": "Fántǐzì bǎoliú le xǔduō piānpáng xiànsuǒ, duì xuéxí zìyuán jíyǒu bāngzhù.",
+        "meaning": "Chữ Phồn thể giữ lại nhiều manh mối bộ thủ, cực kỳ hữu ích cho việc học nguồn gốc chữ."
+      }
+    },
+    {
+      "id": "w6_dk_14",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "簡體",
+      "simp": "简体",
+      "pinyin": "jiǎntǐ",
+      "zhuyin": "ㄐㄧㄢˇ ㄊㄧˇ",
+      "meaning": "chữ Giản thể (giảm bớt nét cho dễ viết nhanh)",
+      "hint": "Hán-Việt: Giản Thể • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Giản Thể",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "掌握繁體與簡體的對應規律，閱讀兩岸文獻便暢行無阻。",
+        "simp": "掌握繁体与简体的对应规律，阅读两岸文献便畅行无阻。",
+        "pinyin": "Zhǎngwò fántǐ yǔ jiǎntǐ de duìyìng guīlǜ, yuèdú liǎng'àn wénxiàn biàn chàngxíng-wúzǔ.",
+        "meaning": "Nắm quy luật tương ứng Phồn–Giản giúp đọc tài liệu hai bờ eo biển hoàn toàn thông suốt."
+      }
+    },
+    {
+      "id": "w6_dk_15",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "銘文",
+      "simp": "铭文",
+      "pinyin": "míngwén",
+      "zhuyin": "ㄇㄧㄥˊ ㄨㄣˊ",
+      "meaning": "minh văn (văn khắc trên đồ đồng, bia đá để ghi nhớ công đức)",
+      "hint": "Hán-Việt: Minh Văn • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Minh Văn",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "考古學家從青銅鼎內的銘文，還原了三千年前的冊封史實。",
+        "simp": "考古学家从青铜鼎内的铭文，还原了三千年前的册封史实。",
+        "pinyin": "Kǎogǔxuéjiā cóng qīngtóngdǐng nèi de míngwén, huányuán le sānqiānnián qián de cèfēng shǐshí.",
+        "meaning": "Nhà khảo cổ từ bài minh văn trong đỉnh đồng đã phục dựng sự kiện phong tước ba ngàn năm trước."
+      }
+    },
+    {
+      "id": "w6_dk_16",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "拓片",
+      "simp": "拓片",
+      "pinyin": "tàpiàn",
+      "zhuyin": "ㄊㄚˋ ㄆㄧㄢˋ",
+      "meaning": "bản dập bia đá (dùng giấy mực in trực tiếp chữ khắc từ đá/đồng)",
+      "hint": "Hán-Việt: Thác Phiến • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thác Phiến",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "碑林的石刻歷經風雨，多虧昔日留存的拓片才得以保存原貌。",
+        "simp": "碑林的石刻历经风雨，多亏昔日留存的拓片才得以保存原貌。",
+        "pinyin": "Bēilín de shíkè lìjīng fēngyǔ, duōkuī xīrì liúcún de tàpiàn cái déyǐ bǎocún yuánmào.",
+        "meaning": "Bia đá trải mưa gió bào mòn, nhờ bản dập xưa lưu lại mới giữ trọn nét nguyên bản."
+      }
+    },
+    {
+      "id": "w6_dk_17",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "碑刻",
+      "simp": "碑刻",
+      "pinyin": "bēikè",
+      "zhuyin": "ㄅㄟ ㄎㄜˋ",
+      "meaning": "bia khắc chữ, văn bia đá",
+      "hint": "Hán-Việt: Bi Khắc • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Bi Khắc",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "這些唐代碑刻不僅記錄史事，更是書法家臨摹的珍貴範本。",
+        "simp": "这些唐代碑刻不仅记录史事，更是书法家临摹的珍贵范本。",
+        "pinyin": "Zhèxiē Tángdài bēikè bùjǐn jìlù shǐshì, gèng shì shūfǎjiā línmó de zhēnguì fànběn.",
+        "meaning": "Những bia khắc đời Đường này vừa ghi chép sử liệu vừa là mẫu quý cho nhà thư pháp tập chép."
+      }
+    },
+    {
+      "id": "w6_dk_18",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "帛書",
+      "simp": "帛书",
+      "pinyin": "bóshū",
+      "zhuyin": "ㄅㄛˊ ㄕㄨ",
+      "meaning": "bạch thư (sách cổ viết bằng mực trên lụa trước khi có giấy)",
+      "hint": "Hán-Việt: Bạch Thư • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Bạch Thư",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "在造紙術普及之前，古人曾將珍貴典籍書寫於輕柔的帛書上。",
+        "simp": "在造纸术普及之前，古人曾将珍贵典籍书写于轻柔的帛书上。",
+        "pinyin": "Zài zàozhǐshù pǔjí zhīqián, gǔrén céng jiāng zhēnguì diǎnjí shūxiě yú qīngróu de bóshū shàng.",
+        "meaning": "Trước khi nghề làm giấy phổ biến, người xưa từng chép kinh điển quý trên lụa mềm gọi là bạch thư."
+      }
+    },
+    {
+      "id": "w6_dk_19",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "活字",
+      "simp": "活字",
+      "pinyin": "huózì",
+      "zhuyin": "ㄏㄨㄛˊ ㄗˋ",
+      "meaning": "chữ in rời (phát minh của Tất Thăng đời Tống)",
+      "hint": "Hán-Việt: Hoạt Tự • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Hoạt Tự",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "北宋畢昇發明的泥活字，大幅降低了書籍印製的成本。",
+        "simp": "北宋毕昇发明的泥活字，大幅降低了书籍印制的成本。",
+        "pinyin": "Běisòng Bì Shēng fāmíng de níhuózì, dàfú jiàngdī le shūjí yìnzhì de chéngběn.",
+        "meaning": "Chữ in rời bằng đất sét do Tất Thăng đời Bắc Tống phát minh đã giảm mạnh chi phí in sách."
+      }
+    },
+    {
+      "id": "w6_dk_20",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "雕版",
+      "simp": "雕版",
+      "pinyin": "diāobǎn",
+      "zhuyin": "ㄉㄧㄠ ㄅㄢˇ",
+      "meaning": "in khắc bản gỗ (khắc nguyên trang chữ lên ván gỗ để in)",
+      "hint": "Hán-Việt: Điêu Bản • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Điêu Bản",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "雕版印刷工序繁複，卻曾讓宋版書以字體精美聞名於世。",
+        "simp": "雕版印刷工序繁复，却曾让宋版书以字体精美闻名于世。",
+        "pinyin": "Diāobǎn yìnshuā gōngxù fánfù, què céng ràng Sòngbǎnshū yǐ zìtǐ jīngměi wénmíng-yúshì.",
+        "meaning": "In khắc bản gỗ công phu phức tạp nhưng từng làm sách in đời Tống nổi danh tuyệt đẹp."
+      }
+    },
+    {
+      "id": "w6_dk_21",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "釋義",
+      "simp": "释义",
+      "pinyin": "shìyì",
+      "zhuyin": "ㄕˋ ㄧˋ",
+      "meaning": "giải nghĩa, thuyết minh ý nghĩa từ ngữ",
+      "hint": "Hán-Việt: Thích Nghĩa • Phân loại: 書面語",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thích Nghĩa",
+        "register": "書面語",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "閱讀古文不能只看現代釋義，還要查證該字在當時的本義。",
+        "simp": "阅读古文不能只看现代释义，还要查证该字在当时的本义。",
+        "pinyin": "Yuèdú gǔwén bùnéng zhǐ kàn xiàndài shìyì, hái yào cházhèng gāizì zài dāngshí de běnyì.",
+        "meaning": "Đọc cổ văn không thể chỉ xem giải nghĩa hiện đại mà cần tra cứu nghĩa gốc thời bấy giờ."
+      }
+    },
+    {
+      "id": "w6_dk_22",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "本義",
+      "simp": "本义",
+      "pinyin": "běnyì",
+      "zhuyin": "ㄅㄣˇ ㄧˋ",
+      "meaning": "nghĩa gốc ban đầu của một chữ Hán",
+      "hint": "Hán-Việt: Bản Nghĩa • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Bản Nghĩa",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "「走」在古漢語中的本義其實是快跑，而非現代的慢步走。",
+        "simp": "「走」在古汉语中的本义其实是快跑，而非现代的慢步走。",
+        "pinyin": "'Zǒu' zài gǔ Hànyǔ zhōng de běnyì qíshí shì kuàipǎo, érfēi xiàndài de mànbùzǒu.",
+        "meaning": "Chữ 'Tẩu' trong Hán ngữ cổ nghĩa gốc là chạy nhanh, chứ không phải đi bộ chậm như nay."
+      }
+    },
+    {
+      "id": "w6_dk_23",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "字源",
+      "simp": "字源",
+      "pinyin": "zìyuán",
+      "zhuyin": "ㄗˋ ㄩㄢˊ",
+      "meaning": "nguồn gốc chữ viết, từ nguyên học chữ Hán",
+      "hint": "Hán-Việt: Tự Nguyên • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tự Nguyên",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "透過字源分析，我們能看見古人觀察自然與生活的視角。",
+        "simp": "透过字源分析，我们能看见古人观察自然与生活的视角。",
+        "pinyin": "Tòuguò zìyuán fēnxī, wǒmen néng kànjiàn gǔrén guānchá zìrán yǔ shēnghuó de shìjiǎo.",
+        "meaning": "Qua phân tích tự nguyên, ta nhìn thấy góc nhìn của người xưa khi quan sát tự nhiên và đời sống."
+      }
+    },
+    {
+      "id": "w6_dk_24",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "流變",
+      "simp": "流变",
+      "pinyin": "liúbiàn",
+      "zhuyin": "ㄌㄧㄡˊ ㄅㄧㄢˋ",
+      "meaning": "sự biến chuyển, diễn biến qua dòng lịch sử",
+      "hint": "Hán-Việt: Lưu Biến • Phân loại: 書面語",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Lưu Biến",
+        "register": "書面語",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "時光守渡翁攤開長卷，娓娓道來三千年字體流變的脈絡。",
+        "simp": "时光守渡翁摊开长卷，娓娓道来三千年字体流变的脉络。",
+        "pinyin": "Shíguāng Shǒudùwēng tānkāi chángjuàn, wěiwěi-dàolái sānqiānnián zìtǐ liúbiàn de màiluò.",
+        "meaning": "Thủ Độ Thời Quang trải cuộn tranh dài, chậm rãi kể mạch lưu biến ba ngàn năm thể chữ."
+      }
+    },
+    {
+      "id": "w6_dk_25",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "滄桑",
+      "simp": "沧桑",
+      "pinyin": "cāngsāng",
+      "zhuyin": "ㄘㄤ ㄙㄤ",
+      "meaning": "thương hải tang điền, bao biến cố dâu bể thời gian",
+      "hint": "Hán-Việt: Thương Tang • Phân loại: 書面語",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thương Tang",
+        "register": "書面語",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "這座古老渡口歷盡滄桑，石階上仍留著歷代旅人的足跡。",
+        "simp": "这座古老渡口历尽沧桑，石阶上仍留着历代旅人的足迹。",
+        "pinyin": "Zhè zuò gǔlǎo dùkǒu lìjìn cāngsāng, shíjiē shàng réng liúzhe lìdài lǚrén de zújì.",
+        "meaning": "Bến đò cổ này trải bao dâu bể, bậc đá vẫn lưu dấu chân lữ khách bao đời."
+      }
+    },
+    {
+      "id": "w6_dk_26",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "悠久",
+      "simp": "悠久",
+      "pinyin": "yōujiǔ",
+      "zhuyin": "ㄧㄡ ㄐㄧㄡˇ",
+      "meaning": "lâu đời, trường tồn từ rất xa xưa",
+      "hint": "Hán-Việt: Du Cửu • Phân loại: 書面語",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Du Cửu",
+        "register": "書面語",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "漢字擁有數千年悠久歷史，至今仍是活著的交流載體。",
+        "simp": "汉字拥有数千年悠久历史，至今仍是活着的交流载体。",
+        "pinyin": "Hànzì yōngyǒu shùqiānnián yōujiǔ lìshǐ, zhìjīn réng shì huózhe de jiāoliú zàitǐ.",
+        "meaning": "Chữ Hán sở hữu lịch sử hàng ngàn năm lâu đời mà đến nay vẫn là công cụ giao tiếp sống động."
+      }
+    },
+    {
+      "id": "w6_dk_27",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "綿延",
+      "simp": "绵延",
+      "pinyin": "miányán",
+      "zhuyin": "ㄇㄧㄢˊ ㄧㄢˊ",
+      "meaning": "kéo dài liên miên bất tận (dòng sông, mạch văn hóa)",
+      "hint": "Hán-Việt: Miên Diên • Phân loại: 書面語",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Miên Diên",
+        "register": "書面語",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "時光長河在崇山峻嶺間綿延不斷，映照出歷代文脈光影。",
+        "simp": "时光长河在崇山峻岭间绵延不断，映照出历代文脉光影。",
+        "pinyin": "Shíguāng Chánghé zài chóngshān-jùnlǐng jiān miányán-búduàn, yìngzhàochū lìdài wénmài guāngyǐng.",
+        "meaning": "Thời Quang Trường Hà kéo dài bất tận giữa núi non trùng điệp, phản chiếu ánh sáng văn mạch."
+      }
+    },
+    {
+      "id": "w6_dk_28",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "辨析",
+      "simp": "辨析",
+      "pinyin": "biànxī",
+      "zhuyin": "ㄅㄧㄢˋ ㄒㄧ",
+      "meaning": "phân biệt và phân tích rạch ròi (đặc biệt từ gần nghĩa)",
+      "hint": "Hán-Việt: Biện Tích • Phân loại: 近義辨析",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Biện Tích",
+        "register": "近義辨析",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "近義詞辨析是 HSK 六級最具挑戰性、也最實用的核心訓練。",
+        "simp": "近义词辨析是 HSK 六级最具挑战性、也最实用的核心训练。",
+        "pinyin": "Jìnyìcí biànxī shì HSK liùjí zuì jù tiǎozhànxìng, yě zuì shíyòng de héxīn xùnliàn.",
+        "meaning": "Phân biệt từ gần nghĩa là bài rèn luyện cốt lõi vừa thử thách vừa thực dụng nhất của HSK 6."
+      }
+    },
+    {
+      "id": "w6_dk_29",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "斟酌",
+      "simp": "斟酌",
+      "pinyin": "zhēnzhuó",
+      "zhuyin": "ㄓㄣ ㄓㄨㄛˊ",
+      "meaning": "cân nhắc kỹ lưỡng, đắn đo chọn lựa (từ ngữ, phương án)",
+      "hint": "Hán-Việt: Châm Chước • Phân loại: 近義辨析",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Châm Chước",
+        "register": "近義辨析",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "翻譯古詩時每個字都須反覆斟酌，方能不失原韻。",
+        "simp": "翻译古诗时每个字都须反复斟酌，方能不失原韵。",
+        "pinyin": "Fānyì gǔshī shí měi gè zì dōu xū fǎnfù zhēnzhuó, fāng néng bùshī yuányùn.",
+        "meaning": "Khi dịch thơ cổ mỗi chữ đều phải cân nhắc đi lại mới giữ trọn vần điệu nguyên bản."
+      }
+    },
+    {
+      "id": "w6_dk_30",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "推敲",
+      "simp": "推敲",
+      "pinyin": "tuīqiāo",
+      "zhuyin": "ㄊㄨㄟ ㄑㄧㄠ",
+      "meaning": "gọt giũa, cân nhắc từng câu chữ (điển cố Tăng Thôi/Xao đời Đường)",
+      "hint": "Hán-Việt: Thôi Xao • Phân loại: 近義辨析",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Thôi Xao",
+        "register": "近義辨析",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "這段話的用詞還不夠精準，我們再一起推敲推敲。",
+        "simp": "这段话的用词还不够精准，我们再一起推敲推敲。",
+        "pinyin": "Zhè duàn huà de yòngcí hái búgòu jīngzhǔn, wǒmen zài yìqǐ tuīqiāo tuīqiāo.",
+        "meaning": "Cách dùng từ đoạn này chưa đủ sắc, chúng ta cùng gọt giũa thêm nhé."
+      }
+    },
+    {
+      "id": "w6_dk_31",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "揣摩",
+      "simp": "揣摩",
+      "pinyin": "chuǎimó",
+      "zhuyin": "ㄔㄨㄞˇ ㄇㄛˊ",
+      "meaning": "suy đoán, nghiền ngẫm nắm bắt tâm ý/ngụ ý",
+      "hint": "Hán-Việt: Sủy Ma • Phân loại: 近義辨析",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Sủy Ma",
+        "register": "近義辨析",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "讀懂文言短句，常要結合語境仔細揣摩說話者的心境。",
+        "simp": "读懂文言短句，常要结合语境仔细揣摩说话者的心境。",
+        "pinyin": "Dúdǒng wényán duǎnjù, cháng yào jiéhé yǔjìng zǐxì chuǎimó shuōhuàzhě de xīnjìng.",
+        "meaning": "Muốn hiểu câu văn ngôn ngắn, thường phải gắn với ngữ cảnh để nghiền ngẫm tâm trạng người nói."
+      }
+    },
+    {
+      "id": "w6_dk_32",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "發掘",
+      "simp": "发掘",
+      "pinyin": "fājué",
+      "zhuyin": "ㄈㄚ ㄐㄩㄝˊ",
+      "meaning": "khai quật (di vật khảo cổ), đào sâu phát hiện (tiềm năng/tài năng)",
+      "hint": "Hán-Việt: Phát Quật • Phân loại: 近義辨析",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Phát Quật",
+        "register": "近義辨析",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "考古隊在殷墟遺址發掘出大批刻滿卜辭的龜甲。",
+        "simp": "考古队在殷墟遗址发掘出大批刻满卜辞的龟甲。",
+        "pinyin": "Kǎogǔduì zài Yīnxū yízhǐ fājué chū dàpī kèmǎn bǔcí de guījiǎ.",
+        "meaning": "Đoàn khảo cổ đã khai quật tại di chỉ Ân Khư rất nhiều mai rùa khắc đầy lời bói."
+      }
+    },
+    {
+      "id": "w6_dk_33",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "發覺",
+      "simp": "发觉",
+      "pinyin": "fājué",
+      "zhuyin": "ㄈㄚ ㄐㄩㄝˊ",
+      "meaning": "chợt nhận ra, cảm thấy (thường là điều ẩn kín/tâm lý, khác 發現)",
+      "hint": "Hán-Việt: Phát Giác • Phân loại: 近義辨析",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Phát Giác",
+        "register": "近義辨析",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "剛踏上渡口，溪兒便發覺河面上的古字正悄悄褪色。",
+        "simp": "刚踏上渡口，溪儿便发觉河面上的古字正悄悄褪色。",
+        "pinyin": "Gāng tàshàng dùkǒu, Xī'ér biàn fājué hémiàn shàng de gǔzì zhèng qiāoqiāo tuìsè.",
+        "meaning": "Vừa đặt chân lên bến đò, Khê Nhi chợt nhận ra những cổ tự trên mặt sông đang lặng lẽ mờ đi."
+      }
+    },
+    {
+      "id": "w6_dk_34",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "揭示",
+      "simp": "揭示",
+      "pinyin": "jiēshì",
+      "zhuyin": "ㄐㄧㄝ ㄕˋ",
+      "meaning": "làm sáng tỏ, hé lộ (quy luật, chân lý — sắc thái trung tính/tích cực)",
+      "hint": "Hán-Việt: Yết Thị • Phân loại: 近義辨析",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Yết Thị",
+        "register": "近義辨析",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "字源學為我們揭示了漢字背後深刻的文化密碼。",
+        "simp": "字源学为我们揭示了汉字背后深刻的文化密码。",
+        "pinyin": "Zìyuánxué wèi wǒmen jiēshì le Hànzì bèihòu shēnkè de wénhuà mìmǎ.",
+        "meaning": "Tự nguyên học hé lộ cho chúng ta mật mã văn hóa sâu sắc ẩn sau chữ Hán."
+      }
+    },
+    {
+      "id": "w6_dk_35",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "揭露",
+      "simp": "揭露",
+      "pinyin": "jiēlù",
+      "zhuyin": "ㄐㄧㄝ ㄌㄨˋ",
+      "meaning": "vạch trần, phơi bày (âm mưu, sai trái — sắc thái tiêu cực, khác 揭示)",
+      "hint": "Hán-Việt: Yết Lộ • Phân loại: 近義辨析",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Yết Lộ",
+        "register": "近義辨析",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "我們必須及早揭露忘語抹消字源的陰謀。",
+        "simp": "我们必须及早揭露忘语抹消字源的阴谋。",
+        "pinyin": "Wǒmen bìxū jízǎo jiēlù Wàngyǔ mǒxiāo zìyuán de yīnmóu.",
+        "meaning": "Chúng ta phải sớm vạch trần âm mưu xóa sổ nguồn chữ của Vong Ngữ."
+      }
+    },
+    {
+      "id": "w6_dk_36",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "彰顯",
+      "simp": "彰显",
+      "pinyin": "zhāngxiǎn",
+      "zhuyin": "ㄓㄤ ㄒㄧㄢˇ",
+      "meaning": "làm nổi bật rõ rệt, tôn vinh (giá trị, khí chất — trang trọng)",
+      "hint": "Hán-Việt: Chương Hiển • Phân loại: 書面語",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Chương Hiển",
+        "register": "書面語",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "一筆一畫的演變，都彰顯著人類記錄文明的不懈智慧。",
+        "simp": "一笔一画的演变，都彰显着人类记录文明的不懈智慧。",
+        "pinyin": "Yìbǐ-yíhuà de yǎnbiàn, dōu zhāngxiǎnzhe rénlèi jìlù wénmíng de búxiè zhìhuì.",
+        "meaning": "Sự biến chuyển của từng nét bút đều tôn vinh trí tuệ bền bỉ ghi chép văn minh nhân loại."
+      }
+    },
+    {
+      "id": "w6_dk_37",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "消逝",
+      "simp": "消逝",
+      "pinyin": "xiāoshì",
+      "zhuyin": "ㄒㄧㄠ ㄕˋ",
+      "meaning": "tan biến dần, trôi mất (thời gian, âm thanh, ký ức — văn chương)",
+      "hint": "Hán-Việt: Tiêu Thệ • Phân loại: 書面語",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Tiêu Thệ",
+        "register": "書面語",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "若無人記得字義，再輝煌的古老文字也會在時間裡消逝。",
+        "simp": "若无人记得字义，再辉煌的古老文字也会在时间里消逝。",
+        "pinyin": "Ruò wúrén jìde zìyì, zài huīhuáng de gǔlǎo wénzì yě huì zài shíjiān lǐ xiāoshì.",
+        "meaning": "Nếu không ai nhớ nghĩa chữ, văn tự cổ huy hoàng đến đâu rồi cũng tan biến theo thời gian."
+      }
+    },
+    {
+      "id": "w6_dk_38",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "逆流",
+      "simp": "逆流",
+      "pinyin": "nìliú",
+      "zhuyin": "ㄋㄧˋ ㄌㄧㄡˊ",
+      "meaning": "ngược dòng nước, đi ngược chiều thời gian",
+      "hint": "Hán-Việt: Nghịch Lưu • Phân loại: 書面語",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Nghịch Lưu",
+        "register": "書面語",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "書蟲擺渡人揮動木槳，載著我們逆流而上奔赴商代。",
+        "simp": "书虫摆渡人挥动木桨，载着我们逆流而上奔赴商代。",
+        "pinyin": "Shūchóng Bǎidùrén huīdòng mùjiǎng, zàizhe wǒmen nìliú-érshàng bēnfù Shāngdài.",
+        "meaning": "Thư Trùng Lái Đò khua mái chèo gỗ, chở chúng ta ngược dòng hướng về thời nhà Thương."
+      }
+    },
+    {
+      "id": "w6_dk_39",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "侵蝕",
+      "simp": "侵蚀",
+      "pinyin": "qīnshí",
+      "zhuyin": "ㄑㄧㄣ ㄕˊ",
+      "meaning": "bào mòn, gặm nhấm dần (thời gian, sự quên lãng)",
+      "hint": "Hán-Việt: Xâm Thực • Phân loại: 書面語",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Xâm Thực",
+        "register": "書面語",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "忘語的迷霧正在侵蝕河岸碑文，我們必須趕在字跡消失前還原。",
+        "simp": "忘语的迷雾正在侵蚀河岸碑文，我们必须赶在字迹消失前还原。",
+        "pinyin": "Wàngyǔ de míwù zhèngzài qīnshí hé'àn bēiwén, wǒmen bìxū gǎnzài zìjì xiāoshī qián huányuán.",
+        "meaning": "Sương mù Vong Ngữ đang bào mòn văn bia ven sông, ta phải khôi phục trước khi nét chữ biến mất."
+      }
+    },
+    {
+      "id": "w6_dk_40",
+      "type": "vocab",
+      "lv": 6,
+      "trad": "源頭",
+      "simp": "源头",
+      "pinyin": "yuántóu",
+      "zhuyin": "ㄩㄢˊ ㄊㄡˊ",
+      "meaning": "đầu nguồn (con sông, nguồn cội văn tự — đích đến Map 10 Thế Giới VI)",
+      "hint": "Hán-Việt: Nguyên Đầu • Phân loại: 字源",
+      "levels": {
+        "hsk": 6,
+        "tocfl": "C2"
+      },
+      "context": {
+        "hanViet": "Nguyên Đầu",
+        "register": "字源",
+        "topic": "w6_dokhau"
+      },
+      "example": {
+        "trad": "唯有抵達時光長河的源頭，才能真正迎戰忘語並取回「源頁」。",
+        "simp": "唯有抵达时光长河的源头，才能真正迎战忘语并取回「源页」。",
+        "pinyin": "Wéiyǒu dǐdá Shíguāng Chánghé de yuántóu, cái néng zhēnzhèng yíngzhàn Wàngyǔ bìng qǔhuí 'Yuányè'.",
+        "meaning": "Chỉ khi tới được đầu nguồn Thời Quang Trường Hà mới có thể đối mặt Vong Ngữ và thu hồi Trang Nguồn."
+      }
+    }
+  ]
+}

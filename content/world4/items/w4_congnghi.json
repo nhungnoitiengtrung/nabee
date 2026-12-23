@@ -1,0 +1,807 @@
+{
+  "fileId": "w4_congnghi",
+  "topic": "w4_congnghi",
+  "examTag": "HSK4",
+  "items": [
+    {
+      "id": "w4_cn_01",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "總之",
+      "simp": "总之",
+      "pinyin": "zǒngzhī",
+      "zhuyin": "ㄗㄨㄥˇ ㄓ",
+      "meaning": "tóm lại, nói chung là",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "首先我們要查證事實，其次要傾聽多元意見，總之理性最重要。",
+        "simp": "首先我们要查证事实，其次要倾听多元意见，总之理性最重要。",
+        "pinyin": "Shǒuxiān wǒmen yào cházhèng shìshí, qícì yào qīngtīng duōyuán yìjiàn, zǒngzhī lǐxìng zuì zhòngyào.",
+        "meaning": "Trước hết ta phải kiểm chứng sự thật, kế tiếp lắng nghe ý kiến đa chiều, tóm lại lý trí là quan trọng nhất."
+      }
+    },
+    {
+      "id": "w4_cn_02",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "公共",
+      "simp": "公共",
+      "pinyin": "gōnggòng",
+      "zhuyin": "ㄍㄨㄥ ㄍㄨㄥˋ",
+      "meaning": "công cộng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這座公議廳是萬聲城所有市民討論公共事務的最高殿堂。",
+        "simp": "这座公议厅是万声城所有市民讨论公共事务的最高殿堂。",
+        "pinyin": "Zhè zuò Gōngyìtīng shì Wànshēngchéng suǒyǒu shìmín tǎolùn gōnggòng shìwù de zuìgāo diàntáng.",
+        "meaning": "Công Nghị Sảnh này là điện đường cao nhất để toàn bộ cư dân Vạn Thanh Thành bàn việc công."
+      }
+    },
+    {
+      "id": "w4_cn_03",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "議題",
+      "simp": "议题",
+      "pinyin": "yìtí",
+      "zhuyin": "ㄧˋ ㄊㄧˊ",
+      "meaning": "nghị đề, vấn đề thảo luận",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "今天公議會聚焦的三大議題分別是綠能、資安與透明治理。",
+        "simp": "今天公议会聚焦的三大议题分别是绿能、资安与透明治理。",
+        "pinyin": "Jīntiān gōngyìhuì jùjiāo de sāndà yìtí fēnbié shì lǜnéng, zīān yǔ tòumíng zhìlǐ.",
+        "meaning": "Ba nghị đề trọng tâm của phiên họp hôm nay lần lượt là năng lượng xanh, an ninh mạng và quản trị minh bạch."
+      }
+    },
+    {
+      "id": "w4_cn_04",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "表決",
+      "simp": "表决",
+      "pinyin": "biǎojué",
+      "zhuyin": "ㄅㄧㄠˇ ㄐㄩㄝˊ",
+      "meaning": "biểu quyết",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "經過充分辯論後，議長宣布針對反謠言條例進行公開表決。",
+        "simp": "经过充分辩论后，议长宣布针对反谣言条例进行公开表决。",
+        "pinyin": "Jīngguò chōngfèn biànlùn hòu, yìzhǎng xuānbù zhēnduì fǎn yáoyán tiáolì jìnxíng gōngkāi biǎojué.",
+        "meaning": "Sau khi tranh luận đầy đủ, nghị trưởng tuyên bố biểu quyết công khai điều lệ chống tin đồn."
+      }
+    },
+    {
+      "id": "w4_cn_05",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "投票",
+      "simp": "投票",
+      "pinyin": "tóupiào",
+      "zhuyin": "ㄊㄡˊ ㄆㄧㄠˋ",
+      "meaning": "bỏ phiếu",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "每位市民代表都握有一張珍貴的投票權，決定城市未來方向。",
+        "simp": "每位市民代表都握有一张珍贵的投票权，决定城市未来方向。",
+        "pinyin": "Měi wèi shìmín dàibiǎo dōu wòyǒu yī zhāng zhēnguì de tóupiàoquán, juédìng chéngshì wèilái fāngxiàng.",
+        "meaning": "Mỗi đại biểu cư dân đều nắm một lá phiếu quý giá quyết định hướng đi tương lai của thành phố."
+      }
+    },
+    {
+      "id": "w4_cn_06",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "棄權",
+      "simp": "弃权",
+      "pinyin": "qìquán",
+      "zhuyin": "ㄑㄧˋ ㄑㄩㄢˊ",
+      "meaning": "bỏ phiếu trắng, từ bỏ quyền",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "表決結果為八十票贊成、三票反對、兩票棄權，提案正式過關。",
+        "simp": "表决结果为八十票赞成、三票反对、两票弃权，提案正式过关。",
+        "pinyin": "Biǎojué jiéguǒ wéi bāshí piào zànchéng, sān piào fǎnduì, liǎng piào qìquán, tíàn zhèngshì guòguān.",
+        "meaning": "Kết quả biểu quyết là 80 phiếu tán thành, 3 phiếu phản đối, 2 phiếu trắng — đề xuất chính thức thông qua."
+      }
+    },
+    {
+      "id": "w4_cn_07",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "協商",
+      "simp": "协商",
+      "pinyin": "xiéshāng",
+      "zhuyin": "ㄒㄧㄝˊ ㄕㄤ",
+      "meaning": "hiệp thương, thương lượng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "各方代表在休會期間展開協商，終於找到彼此都能接受的方案。",
+        "simp": "各方代表在休会期间展开协商，终于找到彼此都能接受的方案。",
+        "pinyin": "Gèfāng dàibiǎo zài xiūhuì qījiān zhǎnkāi xiéshāng, zhōngyú zhǎodào bǐcǐ dōu néng jiēshòu de fāngàn.",
+        "meaning": "Đại biểu các bên tiến hành thương lượng trong giờ giải lao, cuối cùng tìm được phương án đôi bên chấp nhận."
+      }
+    },
+    {
+      "id": "w4_cn_08",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "原則",
+      "simp": "原则",
+      "pinyin": "yuánzé",
+      "zhuyin": "ㄩㄢˊ ㄗㄜˊ",
+      "meaning": "nguyên tắc",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "公議廳始終堅持公開、公正、客觀三大基本原則。",
+        "simp": "公议厅始终坚持公开、公正、客观三大基本原则。",
+        "pinyin": "Gōngyìtīng shǐzhōng jiānchí gōngkāi, gōngzhèng, kèguān sāndà jīběn yuánzé.",
+        "meaning": "Công Nghị Sảnh luôn kiên trì ba nguyên tắc cơ bản: công khai, công chính và khách quan."
+      }
+    },
+    {
+      "id": "w4_cn_09",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "制度",
+      "simp": "制度",
+      "pinyin": "zhìdù",
+      "zhuyin": "ㄓˋ ㄉㄨˋ",
+      "meaning": "chế độ, thể chế",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "完善的查核制度能防止少數人私下操弄公共資訊。",
+        "simp": "完善的查核制度能防止少数人私下操弄公共资讯。",
+        "pinyin": "Wánshàn de cháhé zhìdù néng fángzhǐ shǎoshùrén sīxià cāonòng gōnggòng zīxùn.",
+        "meaning": "Thể chế kiểm chứng hoàn thiện giúp ngăn thiểu số bí mật thao túng thông tin công."
+      }
+    },
+    {
+      "id": "w4_cn_10",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "法規",
+      "simp": "法规",
+      "pinyin": "fǎguī",
+      "zhuyin": "ㄈㄚˇ ㄍㄨㄟ",
+      "meaning": "pháp quy, quy định pháp luật",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "為了保護消費者權益，公議廳新通過了廣告誠實標示法規。",
+        "simp": "为了保护消费者权益，公议厅新通过了广告诚实标示法规。",
+        "pinyin": "Wèile bǎohù xiāofèizhě quányì, Gōngyìtīng xīn tōngguò le guǎnggào chéngshí biāoshì fǎguī.",
+        "meaning": "Để bảo vệ quyền lợi người tiêu dùng, Công Nghị Sảnh vừa thông qua quy định niêm yết quảng cáo trung thực."
+      }
+    },
+    {
+      "id": "w4_cn_11",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "監督",
+      "simp": "监督",
+      "pinyin": "jiāndū",
+      "zhuyin": "ㄐㄧㄢ ㄉㄨ",
+      "meaning": "giám sát",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "市民共同監督市政預算，能讓每一筆公款都花在刀口上。",
+        "simp": "市民共同监督市政预算，能让每一笔公款都花在刀口上。",
+        "pinyin": "Shìmín gòngtóng jiāndū shìzhèng yùsuàn, néng ràng měi yī bǐ gōngkuǎn dōu huāzài dāokǒushàng.",
+        "meaning": "Cư dân cùng giám sát ngân sách thành phố giúp từng đồng công quỹ được chi đúng chỗ."
+      }
+    },
+    {
+      "id": "w4_cn_12",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "透明",
+      "simp": "透明",
+      "pinyin": "tòumíng",
+      "zhuyin": "ㄊㄡˋ ㄇㄧㄥˊ",
+      "meaning": "minh bạch",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "只要議事過程全程公開透明，虛言的謠言便無處藏身。",
+        "simp": "只要议事过程全程公开透明，虚言的谣言便无处藏身。",
+        "pinyin": "Zhǐyào yìshì guòchéng quánchéng gōngkāi tòumíng, Xūyán de yáoyán biàn wúchù cángshēn.",
+        "meaning": "Chỉ cần quy trình nghị sự hoàn toàn công khai minh bạch, tin đồn của Hư Ngôn sẽ không còn chỗ ẩn náu."
+      }
+    },
+    {
+      "id": "w4_cn_13",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "公正",
+      "simp": "公正",
+      "pinyin": "gōngzhèng",
+      "zhuyin": "ㄍㄨㄥ ㄓㄥˋ",
+      "meaning": "công chính, công bằng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "沈議長向來以公正無私著稱，深受全城居民敬重。",
+        "simp": "沈议长向来以公正无私著称，深受全城居民敬重。",
+        "pinyin": "Shěn yìzhǎng xiànglái yǐ gōngzhèng wúsī zhùchēng, shēnshòu quánchéng jūmín jìngzhòng.",
+        "meaning": "Nghị trưởng Thẩm xưa nay nổi tiếng công chính vô tư, được toàn thành kính trọng."
+      }
+    },
+    {
+      "id": "w4_cn_14",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "平等",
+      "simp": "平等",
+      "pinyin": "píngděng",
+      "zhuyin": "ㄆㄧㄥˊ ㄉㄥˇ",
+      "meaning": "bình đẳng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "在公議廳裡，無論年紀或職業，每個人都享有平等的發言權。",
+        "simp": "在公议厅里，无论年纪或职业，每个人都享有平等的发言权。",
+        "pinyin": "Zài Gōngyìtīng lǐ, wúlùn niánjì huò zhíyè, měi gèrén dōu xiǎngyǒu píngděng de fāyánquán.",
+        "meaning": "Trong Công Nghị Sảnh, bất kể tuổi tác hay nghề nghiệp, ai cũng có quyền phát biểu bình đẳng."
+      }
+    },
+    {
+      "id": "w4_cn_15",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "正義",
+      "simp": "正义",
+      "pinyin": "zhèngyì",
+      "zhuyin": "ㄓㄥˋ ㄧˋ",
+      "meaning": "chính nghĩa",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "守護真相與正義雖然不易，但大家的堅持終於換來勝利。",
+        "simp": "守护真相与正义虽然不易，但大家的坚持终于换来胜利。",
+        "pinyin": "Shǒuhù zhēnxiàng yǔ zhèngyì suīrán bùyì, dàn dàjiā de jiānchí zhōngyú huànlái shènglì.",
+        "meaning": "Bảo vệ sự thật và chính nghĩa tuy chẳng dễ, nhưng sự kiên trì của mọi người đã mang lại chiến thắng."
+      }
+    },
+    {
+      "id": "w4_cn_16",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "民主",
+      "simp": "民主",
+      "pinyin": "mínzhǔ",
+      "zhuyin": "ㄇㄧㄣˊ ㄓㄨˇ",
+      "meaning": "dân chủ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "透過理性辯論與多數決，展現了萬聲城成熟的民主素養。",
+        "simp": "透过理性辩论与多数决，展现了万声城成熟的民主素养。",
+        "pinyin": "Tòuguò lǐxìng biànlùn yǔ duōshùjué, zhǎnxiàn le Wànshēngchéng chéngshú de mínzhǔ sùyǎng.",
+        "meaning": "Thông qua tranh luận lý trí và biểu quyết đa số, Vạn Thanh Thành thể hiện văn hóa dân chủ chín muồi."
+      }
+    },
+    {
+      "id": "w4_cn_17",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "公民",
+      "simp": "公民",
+      "pinyin": "gōngmín",
+      "zhuyin": "ㄍㄨㄥ ㄇㄧㄣˊ",
+      "meaning": "công dân",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "主動關心環境與資訊查核，是現代公民不可或缺的素養。",
+        "simp": "主动关心环境与资讯查核，是现代公民不可或缺的素养。",
+        "pinyin": "Zhǔdòng guānxīn huánjìng yǔ zīxùn cháhé, shì xiàndài gōngmín bùkě huòquē de sùyǎng.",
+        "meaning": "Chủ động quan tâm môi trường và kiểm chứng thông tin là phẩm chất không thể thiếu của công dân hiện đại."
+      }
+    },
+    {
+      "id": "w4_cn_18",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "市民",
+      "simp": "市民",
+      "pinyin": "shìmín",
+      "zhuyin": "ㄕˋ ㄇㄧㄣˊ",
+      "meaning": "cư dân thành phố, thị dân",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "公議廳今天湧入數百位市民，一同見證萬聲城的歷史時刻。",
+        "simp": "公议厅今天涌入数百位市民，一同见证万声城的历史时刻。",
+        "pinyin": "Gōngyìtīng jīntiān yǒngrù shùbǎi wèi shìmín, yītóng jiànzhèng Wànshēngchéng de lìshǐ shíkè.",
+        "meaning": "Công Nghị Sảnh hôm nay đón hàng trăm cư dân cùng chứng kiến thời khắc lịch sử của Vạn Thanh Thành."
+      }
+    },
+    {
+      "id": "w4_cn_19",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "義務",
+      "simp": "义务",
+      "pinyin": "yìwù",
+      "zhuyin": "ㄧˋ ㄨˋ",
+      "meaning": "nghĩa vụ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "享有言論自由的同時，每個人也負有不散播假訊息的義務。",
+        "simp": "享有言论自由的同时，每个人也负有不散播假讯息的义务。",
+        "pinyin": "Xiǎngyǒu yánlùn zìyóu de tóngshí, měi gèrén yě fùyǒu bù sànbō jiǎ xùnxī de yìwù.",
+        "meaning": "Cùng với quyền tự do ngôn luận, mỗi người cũng có nghĩa vụ không phát tán tin giả."
+      }
+    },
+    {
+      "id": "w4_cn_20",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "權利",
+      "simp": "权利",
+      "pinyin": "quánlì",
+      "zhuyin": "ㄑㄩㄢˊ ㄌㄧˋ",
+      "meaning": "quyền lợi (quyền hợp pháp)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "任何人都無權剝奪市民參與公聽會與表達意見的基本權利。",
+        "simp": "任何人都无权剥夺市民参与公听会与表达意见的基本权利。",
+        "pinyin": "Rènhérén dōu wúquán bōduó shìmín cānyù gōngtīnghuì yǔ biǎodá yìjiàn de jīběn quánlì.",
+        "meaning": "Không ai có quyền tước đoạt quyền cơ bản tham dự phiên điều trần và bày tỏ ý kiến của cư dân."
+      }
+    },
+    {
+      "id": "w4_cn_21",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "代表",
+      "simp": "代表",
+      "pinyin": "dàibiǎo",
+      "zhuyin": "ㄉㄞˋ ㄅㄧㄠˇ",
+      "meaning": "đại biểu, đại diện",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "蘇明月代表全體社區居民，向大會提交了綠能改善提案。",
+        "simp": "苏明月代表全体社区居民，向大会提交了绿能改善提案。",
+        "pinyin": "Sū Míngyuè dàibiǎo quántǐ shèqū jūmín, xiàng dàhuì tíjiāo le lǜnéng gǎishàn tíàn.",
+        "meaning": "Tô Minh Nguyệt đại diện toàn thể cư dân trình lên đại hội đề xuất cải thiện năng lượng xanh."
+      }
+    },
+    {
+      "id": "w4_cn_22",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "發言",
+      "simp": "发言",
+      "pinyin": "fāyán",
+      "zhuyin": "ㄈㄚ ㄧㄢˊ",
+      "meaning": "phát biểu",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "請各位代表依序上台發言，每人限時三分鐘以利充分交流。",
+        "simp": "请各位代表依序上台发言，每人限时三分钟以利充分交流。",
+        "pinyin": "Qǐng gèwèi dàibiǎo yīxù shàngtái fāyán, měirén xiànshí sān fēnzhōng yǐlì chōngfèn jiāoliú.",
+        "meaning": "Xin mời các đại biểu lần lượt lên bục phát biểu, mỗi người 3 phút để trao đổi đầy đủ."
+      }
+    },
+    {
+      "id": "w4_cn_23",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "論述",
+      "simp": "论述",
+      "pinyin": "lùnshù",
+      "zhuyin": "ㄌㄨㄣˋ ㄕㄨˋ",
+      "meaning": "luận giải, lập luận hệ thống",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "你的論述條理分明、證據充分，讓全場聽眾都心服口服。",
+        "simp": "你的论述条理分明、证据充分，让全场听众都心服口服。",
+        "pinyin": "Nǐ de lùnshù tiáolǐ fēnmíng, zhèngjù chōngfèn, ràng quánchǎng tīngzhòng dōu xīnfú kǒufú.",
+        "meaning": "Phần luận giải của bạn mạch lạc rõ ràng, chứng cứ đầy đủ khiến cả hội trường tâm phục khẩu phục."
+      }
+    },
+    {
+      "id": "w4_cn_24",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "闡述",
+      "simp": "阐述",
+      "pinyin": "chǎnshù",
+      "zhuyin": "ㄔㄢˇ ㄕㄨˋ",
+      "meaning": "trình bày rõ, diễn giải sâu",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "她用淺顯易懂的例子，清楚闡述了這項新政策的長遠價值。",
+        "simp": "她用浅显易懂的例子，清楚阐述了这项新政策的长远价值。",
+        "pinyin": "Tā yòng qiǎnxiǎn yìdǒng de lìzi, qīngchǔ chǎnshù le zhè xiàng xīn zhèngcè de chángyuǎn jiàzhí.",
+        "meaning": "Cô ấy dùng ví dụ dễ hiểu để diễn giải rõ giá trị lâu dài của chính sách mới này."
+      }
+    },
+    {
+      "id": "w4_cn_25",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "歸納",
+      "simp": "归纳",
+      "pinyin": "guīnà",
+      "zhuyin": "ㄍㄨㄟ ㄋㄚˋ",
+      "meaning": "quy nạp, tổng hợp ý",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "書記官迅速歸納了十位代表的建議，整理成三項具體結論。",
+        "simp": "书记官迅速归纳了十位代表的建议，整理成三项具体结论。",
+        "pinyin": "Shūjìguān xùnsù guīnà le shí wèi dàibiǎo de jiànyì, zhěnglǐ chéng sān xiàng jùtǐ jiélùn.",
+        "meaning": "Thư ký nhanh chóng tổng hợp góp ý của 10 đại biểu thành 3 kết luận cụ thể."
+      }
+    },
+    {
+      "id": "w4_cn_26",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "推行",
+      "simp": "推行",
+      "pinyin": "tuīxíng",
+      "zhuyin": "ㄊㄨㄟ ㄒㄧㄥˊ",
+      "meaning": "đẩy mạnh thực hiện, thi hành",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這項校園媒體識讀計畫推行半年後，已獲得廣大家長支持。",
+        "simp": "这项校园媒体识读计划推行半年后，已获得广大家长支持。",
+        "pinyin": "Zhè xiàng xiàoyuán méitǐ shídú jìhuà tuīxíng bànnián hòu, yǐ huòdé guǎngdà jiāzhǎng zhīchí.",
+        "meaning": "Kế hoạch giáo dục đọc hiểu truyền thông ở trường học sau nửa năm triển khai đã được đông đảo phụ huynh ủng hộ."
+      }
+    },
+    {
+      "id": "w4_cn_27",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "實施",
+      "simp": "实施",
+      "pinyin": "shíshī",
+      "zhuyin": "ㄕˊ ㄕ",
+      "meaning": "thực thi, áp dụng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "新修訂的資訊透明辦法將於下個月一號起在全城正式實施。",
+        "simp": "新修订的资讯透明办法将于下个月一号起在全城正式实施。",
+        "pinyin": "Xīn xiūdìng de zīxùn tòumíng bànfǎ jiāngyú xià gè yuè yīhào qǐ zài quánchéng zhèngshì shíshī.",
+        "meaning": "Quy chế minh bạch thông tin mới sửa đổi sẽ chính thức áp dụng toàn thành từ mùng 1 tháng sau."
+      }
+    },
+    {
+      "id": "w4_cn_28",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "落實",
+      "simp": "落实",
+      "pinyin": "luòshí",
+      "zhuyin": "ㄌㄨㄛˋ ㄕˊ",
+      "meaning": "thực hiện triệt để, đi vào thực tế",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "好的政策不能只停留在紙上，更需要各單位切實落實執行。",
+        "simp": "好的政策不能只停留在纸上，更需要各单位切实落实执行。",
+        "pinyin": "Hǎo de zhèngcè bùnéng zhǐ tíngliú zài zhǐshàng, gèng xūyào gè dānwèi qièshí luòshí zhíxíng.",
+        "meaning": "Chính sách tốt không thể chỉ nằm trên giấy mà cần các đơn vị thực hiện triệt để vào thực tế."
+      }
+    },
+    {
+      "id": "w4_cn_29",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "修訂",
+      "simp": "修订",
+      "pinyin": "xiūdìng",
+      "zhuyin": "ㄒㄧㄡ ㄉㄧㄥˋ",
+      "meaning": "tu chỉnh, sửa đổi (văn bản/luật)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "委員會參考市民回饋後，立即對條文細節進行了務實修訂。",
+        "simp": "委员会参考市民回馈后，立即对条文细节进行了务实修订。",
+        "pinyin": "Wěiyuánhuì cānkǎo shìmín huíkuì hòu, lìjí duì tiáowén xìjié jìnxíng le wùshí xiūdìng.",
+        "meaning": "Sau khi tham khảo phản hồi cư dân, ủy ban lập tức sửa đổi sát thực tế các chi tiết điều khoản."
+      }
+    },
+    {
+      "id": "w4_cn_30",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "通過",
+      "simp": "通过",
+      "pinyin": "tōngguò",
+      "zhuyin": "ㄊㄨㄥ ㄍㄨㄛˋ",
+      "meaning": "thông qua (đề xuất/kỳ thi)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "隨著金色議事槌落下，全體代表一致通過了《萬聲真言憲章》！",
+        "simp": "随着金色议事槌落下，全体代表一致通过了《万声真言宪章》！",
+        "pinyin": "Suízhe jīnsè yìshìchuí luòxià, quántǐ dàibiǎo yīzhì tōngguò le Wànshēng Zhēnyán Xiànzhāng!",
+        "meaning": "Khi chiếc búa nghị sự vàng hạ xuống, toàn thể đại biểu nhất trí thông qua Hiến chương Chân Ngôn Vạn Thanh!"
+      }
+    },
+    {
+      "id": "w4_cn_31",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "否決",
+      "simp": "否决",
+      "pinyin": "fǒujué",
+      "zhuyin": "ㄈㄡˇ ㄐㄩㄝˊ",
+      "meaning": "bác bỏ, phủ quyết",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "大會以壓倒性票數否決了試圖限制市民查核權限的提案。",
+        "simp": "大会以压倒性票数否决了试图限制市民查核权限的提案。",
+        "pinyin": "Dàhuì yǐ yādǎoxìng piàoshù fǒujué le shìtú xiànzhì shìmín cháhé quánxiàn de tíàn.",
+        "meaning": "Đại hội với số phiếu áp đảo đã bác bỏ đề xuất tìm cách hạn chế quyền kiểm chứng của cư dân."
+      }
+    },
+    {
+      "id": "w4_cn_32",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "異議",
+      "simp": "异议",
+      "pinyin": "yìyì",
+      "zhuyin": "ㄧˋ ㄧˋ",
+      "meaning": "ý kiến phản đối, dị nghị",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "針對這項公開透明條款，在場各位代表是否還有任何異議？",
+        "simp": "针对这项公开透明条款，在场各位代表是否还有任何异议？",
+        "pinyin": "Zhēnduì zhè xiàng gōngkāi tòumíng tiáokuǎn, zàichǎng gèwèi dàibiǎo shìfǒu hái yǒu rènhé yìyì?",
+        "meaning": "Đối với điều khoản công khai minh bạch này, các đại biểu có mặt còn ý kiến phản đối nào không?"
+      }
+    },
+    {
+      "id": "w4_cn_33",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "公聽會",
+      "simp": "公听会",
+      "pinyin": "gōngtīnghuì",
+      "zhuyin": "ㄍㄨㄥ ㄊㄧㄥ ㄏㄨㄟˋ",
+      "meaning": "phiên điều trần công khai",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "在正式表決重大建設前，市府必須先舉辦公聽會聽取民意。",
+        "simp": "在正式表决重大建设前，市府必须先举办公听会听取民意。",
+        "pinyin": "Zài zhèngshì biǎojué zhòngdà jiànshè qián, shìfǔ bìxū xiān jǔbàn gōngtīnghuì tīngqǔ mínyì.",
+        "meaning": "Trước khi biểu quyết dự án lớn, chính quyền phải tổ chức phiên điều trần công khai lắng nghe ý dân."
+      }
+    },
+    {
+      "id": "w4_cn_34",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "政策",
+      "simp": "政策",
+      "pinyin": "zhèngcè",
+      "zhuyin": "ㄓㄥˋ ㄘㄜˋ",
+      "meaning": "chính sách",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "一項成功的公共政策，應該兼顧經濟發展與生態永續。",
+        "simp": "一项成功的公共政策，应该兼顾经济发展与生态永续。",
+        "pinyin": "Yī xiàng chénggōng de gōnggòng zhèngcè, yīnggāi jiāngù jīngjì fāzhǎn yǔ shēngtài yǒngxù.",
+        "meaning": "Một chính sách công thành công nên cân bằng giữa phát triển kinh tế và bền vững sinh thái."
+      }
+    },
+    {
+      "id": "w4_cn_35",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "福利",
+      "simp": "福利",
+      "pinyin": "fúlì",
+      "zhuyin": "ㄈㄨˊ ㄌㄧˋ",
+      "meaning": "phúc lợi",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這筆預算將優先投入長者照護與社區圖書館等社會福利。",
+        "simp": "这笔预算将优先投入长者照护与社区图书馆等社会福利。",
+        "pinyin": "Zhè bǐ yùsuàn jiāng yōuxiān tóurù zhǎngzhě zhàohù yǔ shèqū túshūguǎn děng shèhuì fúlì.",
+        "meaning": "Khoản ngân sách này sẽ ưu tiên cho chăm sóc người cao tuổi và thư viện cộng đồng cùng các phúc lợi xã hội."
+      }
+    },
+    {
+      "id": "w4_cn_36",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "長遠",
+      "simp": "长远",
+      "pinyin": "chángyuǎn",
+      "zhuyin": "ㄔㄤˊ ㄩㄢˇ",
+      "meaning": "lâu dài, dài hạn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "制定城市規劃時必須眼光長遠，不能只顧眼前的短期利益。",
+        "simp": "制定城市规划时必须眼光长远，不能只顾眼前的短期利益。",
+        "pinyin": "Zhìdìng chéngshì guīhuà shí bìxū yǎnguāng chángyuǎn, bùnéng zhǐ gù yǎnqián de duǎnqī lìyì.",
+        "meaning": "Khi quy hoạch đô thị phải có tầm nhìn lâu dài, không thể chỉ nhìn lợi ích ngắn hạn trước mắt."
+      }
+    },
+    {
+      "id": "w4_cn_37",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "願景",
+      "simp": "愿景",
+      "pinyin": "yuànjǐng",
+      "zhuyin": "ㄩㄢˋ ㄐㄧㄥˇ",
+      "meaning": "tầm nhìn, viễn cảnh tốt đẹp",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "打造一座沒有虛言、充滿互信的萬聲城，是所有人的共同願景。",
+        "simp": "打造一座没有虚言、充满互信的万声城，是所有人的共同愿景。",
+        "pinyin": "Dǎzào yī zuò méiyǒu Xūyán, chōngmǎn hùxìn de Wànshēngchéng, shì suǒyǒurén de gòngtóng yuànjǐng.",
+        "meaning": "Xây dựng một Vạn Thanh Thành không có Hư Ngôn và tràn đầy tin cậy là tầm nhìn chung của tất cả mọi người."
+      }
+    },
+    {
+      "id": "w4_cn_38",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "互信",
+      "simp": "互信",
+      "pinyin": "hùxìn",
+      "zhuyin": "ㄏㄨˋ ㄒㄧㄣˋ",
+      "meaning": "tin cậy lẫn nhau",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "真誠的溝通能化解誤會，重建居民與公部門之間的互信。",
+        "simp": "真诚的沟通能化解误会，重建居民与公部门之间的互信。",
+        "pinyin": "Zhēnchéng de gōutōng néng huàjiě wùhuì, chóngjiàn jūmín yǔ gōngbùmén zhījiān de hùxìn.",
+        "meaning": "Giao tiếp chân thành hóa giải hiểu lầm, gây dựng lại sự tin cậy lẫn nhau giữa cư dân và cơ quan công."
+      }
+    },
+    {
+      "id": "w4_cn_39",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "擔當",
+      "simp": "担当",
+      "pinyin": "dāndāng",
+      "zhuyin": "ㄉㄢ ㄉㄤ",
+      "meaning": "dám gánh vác, tinh thần trách nhiệm",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "關鍵時刻勇於站出來澄清事實，正是有擔當的表現。",
+        "simp": "关键时刻勇于站出来澄清事实，正是有担当的表现。",
+        "pinyin": "Guānjiàn shíkè yǒngyú zhàn chūlái chéngqīng shìshí, zhèngshì yǒu dāndāng de biǎoxiàn.",
+        "meaning": "Dũng cảm đứng ra làm rõ sự thật vào thời khắc then chốt chính là biểu hiện của người dám gánh vác."
+      }
+    },
+    {
+      "id": "w4_cn_40",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "決議",
+      "simp": "决议",
+      "pinyin": "juéyì",
+      "zhuyin": "ㄐㄩㄝˊ ㄧˋ",
+      "meaning": "nghị quyết",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "書記官已將今日大會的所有決議全文公告於萬聲城資訊網。",
+        "simp": "书记官已将今日大会的所有决议全文公告于万声城资讯网。",
+        "pinyin": "Shūjìguān yǐ jiāng jīnrì dàhuì de suǒyǒu juéyì quánwén gōnggào yú Wànshēngchéng zīxùnwǎng.",
+        "meaning": "Thư ký đã công bố toàn văn mọi nghị quyết của đại hội hôm nay lên cổng thông tin Vạn Thanh Thành."
+      }
+    }
+  ]
+}

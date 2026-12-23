@@ -1,0 +1,98 @@
+{
+  "id": "w3_trasonloc",
+  "name": "Trà Sơn Lộc",
+  "hanziName": "茶山鹿",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w3_trason",
+    "w3_quyenvi"
+  ],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w3_trasonloc_vi",
+      "lang": "vi-VN",
+      "text": "Hương trà sớm thơm quá! Trà Sơn Lộc sẽ cùng chủ nhân gom từng mảnh ký ức xanh mát nhé!"
+    },
+    {
+      "id": "studio_pet_w3_trasonloc_zh",
+      "lang": "zh-TW",
+      "text": "茶山晨霧好清香，我們一起找回畫卷裡的回憶吧！",
+      "pinyin": "Cháshān chénwù hǎo qīngxiāng, wǒmen yìqǐ zhǎohuí huàjuàn lǐ de huíyì ba!"
+    }
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Nai Con Đồi Trà",
+      "hanziName": "茶山小鹿",
+      "rank": "Mùa 3 · Khởi Đầu",
+      "sprite": "content/world3/assets/sprites/w3_trasonloc/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Tiểu Lộc Chồi Xanh",
+      "hanziName": "嫩芽小鹿",
+      "rank": "Mùa 3 · Nhập Môn",
+      "sprite": "content/world3/assets/sprites/w3_trasonloc/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 150,
+      "minSeen": 15,
+      "minBox4": 0
+    },
+    {
+      "lv": 3,
+      "name": "Thanh Trà Linh Lộc",
+      "hanziName": "青茶靈鹿",
+      "rank": "Mùa 3 · Du Ký",
+      "sprite": "content/world3/assets/sprites/w3_trasonloc/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 500,
+      "minSeen": 60,
+      "minBox4": 0
+    },
+    {
+      "lv": 4,
+      "name": "Sương Mai Sơn Lộc",
+      "hanziName": "晨露山鹿",
+      "rank": "HSK 3 · TOCFL B1",
+      "sprite": "content/world3/assets/sprites/w3_trasonloc/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 1300,
+      "minSeen": 140,
+      "minBox4": 0
+    },
+    {
+      "lv": 5,
+      "name": "Họa Quyển Tiên Lộc",
+      "hanziName": "畫卷仙鹿",
+      "rank": "Họa Quyển Tinh Thông",
+      "sprite": "content/world3/assets/sprites/w3_trasonloc/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 2400,
+      "minSeen": 230,
+      "minBox4": 0
+    },
+    {
+      "lv": 6,
+      "name": "Vân Vụ Linh Lộc",
+      "hanziName": "雲霧靈鹿",
+      "rank": "Thần Thú Sơn Hà",
+      "sprite": "content/world3/assets/sprites/w3_trasonloc/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 3800,
+      "minSeen": 320,
+      "minBox4": 0
+    }
+  ],
+  "skins": []
+}

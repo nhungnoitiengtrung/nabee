@@ -1,0 +1,164 @@
+{
+  "cosmetics": [
+    {
+      "id": "w4_title_nabee_fm",
+      "name": "Danh hiệu Thính Giả Nabee FM",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Dành cho lữ khách chinh phục những từ vựng HSK 4 không phiên âm đầu tiên tại Vạn Thanh Trạm.",
+      "badge": "📻 Thính Giả Nabee FM"
+    },
+    {
+      "id": "w4_aura_vanthanh",
+      "name": "Hào Quang Sóng Thật Vạn Thanh",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Vòng sóng âm xanh ngọc và vàng ấm của Đài Nabee FM tỏa sáng quanh Linh Thú sau khi quét sạch Hư Ngôn.",
+      "badge": "📡 Sóng Thật Vạn Thanh"
+    },
+    {
+      "id": "w4_title_bien_tap",
+      "name": "Danh hiệu Biên Tập Viên Sự Thật",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Vinh danh lữ khách luyện thành kỹ năng đọc lướt tìm ý chính và soát tin tại Thần Báo Xã.",
+      "badge": "📰 Biên Tập Viên Sự Thật"
+    },
+    {
+      "id": "w4_aura_thanbao",
+      "name": "Hào Quang Mực Báo Sớm",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Ánh sáng vàng sớm mai và mùi mực in trong trẻo bảo vệ Linh Thú khỏi mọi tiêu đề giật gân của Hư Ngôn.",
+      "badge": "🖋️ Mực Báo Sớm"
+    },
+    {
+      "id": "w4_title_bien_si",
+      "name": "Danh hiệu Biện Sĩ Lý Trí",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Trao cho lữ khách sử dụng nhuần nhuyễn mẫu câu tranh biện và giữ phong độ điềm tĩnh tại Trà Quán Biện Phường.",
+      "badge": "🍵 Biện Sĩ Lý Trí"
+    },
+    {
+      "id": "w4_aura_trabien",
+      "name": "Hào Quang Trà Đạo Biện Luận",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Vòng sáng hương trà ấm áp và ánh vàng lý trí vinh danh người vượt qua Boss 1 Thế Giới IV — Biện Luận Trà Quán.",
+      "badge": "🏆 Quán Quân Trà Quán"
+    },
+    {
+      "id": "w4_title_hoc_gia",
+      "name": "Danh hiệu Học Giả Đại Học Thành",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Vinh danh lữ khách chinh phục từ vựng học thuật và cấu trúc 不僅…還… · 對…來說 tại Đại Học Thành.",
+      "badge": "🎓 Học Giả Đại Học Thành"
+    },
+    {
+      "id": "w4_aura_daihoc",
+      "name": "Hào Quang Ginkgo Học Thuật",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Sắc vàng ngân hạnh mùa thu và ánh sáng tri thức minh bạch bảo vệ Linh Thú khỏi mọi trích dẫn giả.",
+      "badge": "📚 Ginkgo Học Thuật"
+    },
+    {
+      "id": "w4_title_van_doan",
+      "name": "Danh hiệu Chuyên Gia Vân Đoan",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Vinh danh lữ khách chinh phục bộ từ công sở, email, dự án và chạm mốc 50% Thế Giới IV.",
+      "badge": "💼 Chuyên Gia Vân Đoan"
+    },
+    {
+      "id": "w4_aura_vandoan",
+      "name": "Hào Quang Mây Trắng Công Sở",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Làn ánh sáng xanh da trời và mây trắng trong trẻo bảo vệ Linh Thú khỏi mọi thư giả mạo nơi công sở.",
+      "badge": "☁️ Mây Trắng Vân Đoan"
+    },
+    {
+      "id": "w4_title_nhan_tam",
+      "name": "Danh hiệu Sứ Giả Nhân Tâm",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Vinh danh lữ khách lan tỏa kiến thức y tế khoa học và dùng nhuần nhuyễn 應該 · 千萬別 · 否則.",
+      "badge": "🏥 Sứ Giả Nhân Tâm"
+    },
+    {
+      "id": "w4_aura_nhantam",
+      "name": "Hào Quang Chữa Lành Nhân Tâm",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Ánh sáng xanh bạc hà dịu mát của khu vườn Nhân Tâm Y Viện bảo vệ Linh Thú khỏi mọi tin đồn sức khỏe thất thiệt.",
+      "badge": "💚 Chữa Lành Nhân Tâm"
+    },
+    {
+      "id": "w4_title_luc_dinh",
+      "name": "Danh hiệu Hộ Vệ Lục Đỉnh",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Vinh danh lữ khách bảo vệ hệ sinh thái đô thị và vận dụng chuẩn xác mẫu câu 為了 · 以免.",
+      "badge": "🌿 Hộ Vệ Lục Đỉnh"
+    },
+    {
+      "id": "w4_aura_lucdinh",
+      "name": "Hào Quang Lục Đỉnh Sinh Thái",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Làn ánh sáng xanh ngọc kết hợp tia nắng mặt trời của Lục Đỉnh Hoa Viên tiếp năng lượng sạch cho Linh Thú.",
+      "badge": "🌱 Sinh Thái Lục Đỉnh"
+    },
+    {
+      "id": "w4_title_quang_cao",
+      "name": "Danh hiệu Tiêu Dùng Lý Trí",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Vinh danh lữ khách nhìn thấu chiêu trò phóng đại và sử dụng sắc bén mẫu câu 看起來…其實… · 與其…不如….",
+      "badge": "🌃 Tiêu Dùng Lý Trí"
+    },
+    {
+      "id": "w4_aura_quangcao",
+      "name": "Hào Quang Neon Lý Trí",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Vòng sáng neon xanh lam – hổ phách sắc nét của Dạ Thị Quảng Cáo Nhai giúp Linh Thú miễn nhiễm mọi lời thổi phồng.",
+      "badge": "✨ Neon Lý Trí"
+    },
+    {
+      "id": "w4_title_quang_ba",
+      "name": "Danh hiệu Chiến Binh Phá Bão",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Vinh danh người giữ vững phòng tuyến truyền thông và phản bác tin giả bằng 據說 · 其實 · 並不.",
+      "badge": "📡 Chiến Binh Phá Bão"
+    },
+    {
+      "id": "w4_aura_quangbathap",
+      "name": "Hào Quang Sóng Thanh Tịnh",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Vòng sóng xanh lam – ánh kim từ đỉnh Quảng Bá Tháp thanh lọc mọi tin đồn và mã độc xung quanh Linh Thú.",
+      "badge": "⚡ Sóng Thanh Tịnh"
+    },
+    {
+      "id": "w4_title_bach_ngon_su",
+      "name": "Danh hiệu Bách Ngôn Sứ (Thế Giới IV)",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Danh hiệu tối cao của Vạn Thanh Thành, vinh danh người làm chủ trọn bộ 400 từ HSK 4 / TOCFL B2 và khôi phục Trang 論.",
+      "badge": "🏛️ Bách Ngôn Sứ"
+    },
+    {
+      "id": "w4_aura_congnghi",
+      "name": "Hào Quang Kim Luận Công Nghị",
+      "slot": "aura",
+      "cssClass": "aura-suoikhoang",
+      "description": "Vòng hào quang vàng rực từ mái vòm Công Nghị Sảnh tỏa sáng quanh Linh Thú sau chiến thắng Đại Khảo Công Nghị (W4-FINAL).",
+      "badge": "👑 Kim Luận Công Nghị"
+    }
+  ]
+}

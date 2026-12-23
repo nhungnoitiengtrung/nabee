@@ -1,0 +1,1047 @@
+{
+  "fileId": "w5_tangkinh",
+  "topic": "w5_tangkinh",
+  "examTag": "HSK5",
+  "items": [
+    {
+      "id": "w5_tk_01",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "博大精深",
+      "simp": "博大精深",
+      "pinyin": "bódà-jīngshēn",
+      "zhuyin": "ㄅㄛˊ ㄉㄚˋ ㄐㄧㄥ ㄕㄣ",
+      "meaning": "bác đại tinh thâm (rộng lớn và sâu sắc)",
+      "hint": "Hán-Việt: Bác Đại Tinh Thâm • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bác Đại Tinh Thâm",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "中華古典文獻博大精深，值得我們用一生去細細品讀。",
+        "simp": "中华古典文献博大精深，值得我们用一生去细细品读。",
+        "pinyin": "Zhōnghuá gǔdiǎn wénxiàn bódà-jīngshēn, zhídé wǒmen yòng yìshēng qù xìxì pǐndú.",
+        "meaning": "Văn hiến cổ điển Trung Hoa bác đại tinh thâm, xứng đáng để ta dành cả đời nghiền ngẫm."
+      }
+    },
+    {
+      "id": "w5_tk_02",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "融會貫通",
+      "simp": "融会贯通",
+      "pinyin": "rónghuì-guàntōng",
+      "zhuyin": "ㄖㄨㄥˊ ㄏㄨㄟˋ ㄍㄨㄢˋ ㄊㄨㄥ",
+      "meaning": "dung hội quán thông, tổng hợp thông suốt",
+      "hint": "Hán-Việt: Dung Hội Quán Thông • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Dung Hội Quán Thông",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "學完十座島嶼的功課後，你已能將古今語法融會貫通。",
+        "simp": "学完十座岛屿的功课后，你已能将古今语法融会贯通。",
+        "pinyin": "Xuéwán shí zuò dǎoyǔ de gōngkè hòu, nǐ yǐ néng jiāng gǔjīn yǔfǎ rónghuì-guàntōng.",
+        "meaning": "Sau khi học trọn mười hòn đảo, bạn đã có thể dung hội quán thông ngữ pháp cổ kim."
+      }
+    },
+    {
+      "id": "w5_tk_03",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "爐火純青",
+      "simp": "炉火纯青",
+      "pinyin": "lúhuǒ-chúnqīng",
+      "zhuyin": "ㄌㄨˊ ㄏㄨㄛˇ ㄔㄨㄣˊ ㄑㄧㄥ",
+      "meaning": "lô hỏa thuần thanh (kỹ năng đạt độ chín muồi)",
+      "hint": "Hán-Việt: Lô Hỏa Thuần Thanh • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Lô Hỏa Thuần Thanh",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "閣主對文言與書面語的掌握，早已練到爐火純青的地步。",
+        "simp": "阁主对文言与书面语的掌握，早已练到炉火纯青的地步。",
+        "pinyin": "Gézhǔ duì wényán yǔ shūmiànyǔ de zhǎngwò, zǎoyǐ liàndào lúhuǒ-chúnqīng de dìbù.",
+        "meaning": "Trình độ nắm vững văn ngôn và văn viết của Các Chủ đã đạt đến mức lô hỏa thuần thanh."
+      }
+    },
+    {
+      "id": "w5_tk_04",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "集大成",
+      "simp": "集大成",
+      "pinyin": "jídàchéng",
+      "zhuyin": "ㄐㄧˊ ㄉㄚˋ ㄔㄥˊ",
+      "meaning": "tập đại thành (hội tụ mọi tinh hoa lớn)",
+      "hint": "Hán-Việt: Tập Đại Thành • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tập Đại Thành",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "藏經閣正是集百家思想之大成的知識殿堂。",
+        "simp": "藏经阁正是集百家思想之大成的知识殿堂。",
+        "pinyin": "Cángjīnggé zhèngshì jí bǎijiā sīxiǎng zhī dàchéng de zhīshi diàntáng.",
+        "meaning": "Tàng Kinh Các chính là điện đường tri thức hội tụ đại thành của tư tưởng bách gia."
+      }
+    },
+    {
+      "id": "w5_tk_05",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "薪火相傳",
+      "simp": "薪火相传",
+      "pinyin": "xīnhuǒ-xiāngchuán",
+      "zhuyin": "ㄒㄧㄣ ㄏㄨㄛˇ ㄒㄧㄤ ㄔㄨㄢˊ",
+      "meaning": "tân hỏa tương truyền (truyền lửa tri thức qua các thế hệ)",
+      "hint": "Hán-Việt: Tân Hỏa Tương Truyền • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tân Hỏa Tương Truyền",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "只要還有人用心讀書，文化的燈火就能代代薪火相傳。",
+        "simp": "只要还有人用心读书，文化的灯火就能代代薪火相传。",
+        "pinyin": "Zhǐyào hái yǒurén yòngxīn dúshū, wénhuà de dēnghuǒ jiù néng dàidài xīnhuǒ-xiāngchuán.",
+        "meaning": "Chỉ cần còn người tận tâm đọc sách, ngọn lửa văn hóa sẽ mãi truyền đời nối tiếp."
+      }
+    },
+    {
+      "id": "w5_tk_06",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "精髓",
+      "simp": "精髓",
+      "pinyin": "jīngsuǐ",
+      "zhuyin": "ㄐㄧㄥ ㄙㄨㄟˇ",
+      "meaning": "tinh túy, phần cốt lõi tinh hoa nhất",
+      "hint": "Hán-Việt: Tinh Tủy • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tinh Tủy",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "唯有讀懂字裡行間的語氣，才能真正領略這部經典的精髓。",
+        "simp": "唯有读懂字里行间的语气，才能真正领略这部经典的精髓。",
+        "pinyin": "Wéiyǒu dúdǒng zìlǐ-hángjiān de yǔqì, cái néng zhēnzhèng lǐnglüè zhè bù jīngdiǎn de jīngsuǐ.",
+        "meaning": "Chỉ khi đọc thấu ngữ khí giữa các dòng chữ mới thực sự cảm nhận được tinh túy bộ kinh điển."
+      }
+    },
+    {
+      "id": "w5_tk_07",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "精華",
+      "simp": "精华",
+      "pinyin": "jīnghuá",
+      "zhuyin": "ㄐㄧㄥ ㄏㄨㄚˊ",
+      "meaning": "tinh hoa, phần đẹp đẽ giá trị nhất",
+      "hint": "Hán-Việt: Tinh Hoa • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tinh Hoa",
+        "register": "中性",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "這本選集濃縮了唐宋詩詞與散文最動人的精華。",
+        "simp": "这本选集浓缩了唐宋诗词与散文最动人的精华。",
+        "pinyin": "Zhè běn xuǎnjí nóngsuō le Táng-Sòng shīcí yǔ sǎnwén zuì dòngrén de jīnghuá.",
+        "meaning": "Tuyển tập này cô đọng những tinh hoa lay động nhất của thơ từ và tản văn Đường Tống."
+      }
+    },
+    {
+      "id": "w5_tk_08",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "底蘊",
+      "simp": "底蕴",
+      "pinyin": "dǐyùn",
+      "zhuyin": "ㄉㄧˇ ㄩㄣˋ",
+      "meaning": "chiều sâu nội lực, nền tảng văn hóa sâu dày",
+      "hint": "Hán-Việt: Để Uẩn • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Để Uẩn",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "深厚的閱讀底蘊，能讓你在任何論辯場合都從容應對。",
+        "simp": "深厚的阅读底蕴，能让你在任何论辩场合都从容应对。",
+        "pinyin": "Shēnhòu de yuèdú dǐyùn, néng ràng nǐ zài rènhé lùnbiàn chǎnghé dōu cóngróng yìngduì.",
+        "meaning": "Nền tảng đọc sâu dày sẽ giúp bạn ung dung ứng đối trong mọi dịp tranh biện."
+      }
+    },
+    {
+      "id": "w5_tk_09",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "淵源",
+      "simp": "渊源",
+      "pinyin": "yuānyuán",
+      "zhuyin": "ㄩㄢ ㄩㄢˊ",
+      "meaning": "nguồn gốc sâu xa, căn nguyên lịch sử",
+      "hint": "Hán-Việt: Uyên Nguyên • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Uyên Nguyên",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "許多現代成語其實都有著極為深遠的歷史淵源。",
+        "simp": "许多现代成语其实都有着极为深远的历史渊源。",
+        "pinyin": "Xǔduō xiàndài chéngyǔ qíshí dōu yǒuzhe jíwéi shēnyuǎn de lìshǐ yuānyuán.",
+        "meaning": "Rất nhiều thành ngữ hiện đại kỳ thực đều mang nguồn gốc lịch sử vô cùng sâu xa."
+      }
+    },
+    {
+      "id": "w5_tk_10",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "文脈",
+      "simp": "文脉",
+      "pinyin": "wénmài",
+      "zhuyin": "ㄨㄣˊ ㄇㄞˋ",
+      "meaning": "mạch văn hóa, dòng chảy văn chương truyền thống",
+      "hint": "Hán-Việt: Văn Mạch • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Văn Mạch",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "守護古籍不只是保護紙張，更是延續千年的精神文脈。",
+        "simp": "守护古籍不只是保护纸张，更是延续千年的精神文脉。",
+        "pinyin": "Shǒuhù gǔjí bùzhǐ shì bǎohù zhǐzhāng, gèng shì yánxù qiānnián de jīngshén wénmài.",
+        "meaning": "Bảo vệ cổ thư không chỉ giữ gìn giấy mực mà còn nối tiếp mạch văn tinh thần ngàn năm."
+      }
+    },
+    {
+      "id": "w5_tk_11",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "氣韻",
+      "simp": "气韵",
+      "pinyin": "qìyùn",
+      "zhuyin": "ㄑㄧˋ ㄩㄣˋ",
+      "meaning": "khí vận, thần thái thanh tao trong nghệ thuật/văn chương",
+      "hint": "Hán-Việt: Khí Vận • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khí Vận",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "這幅藏經閣題字筆力雄渾，處處透出非凡氣韻。",
+        "simp": "这幅藏经阁题字笔力雄浑，处处透出非凡气韵。",
+        "pinyin": "Zhè fú Cángjīnggé tízì bǐlì xiónghún, chùchù tòuchū fēifán qìyùn.",
+        "meaning": "Bức hoành phi Tàng Kinh Các bút lực hùng hồn, khắp nơi toát lên khí vận phi phàm."
+      }
+    },
+    {
+      "id": "w5_tk_12",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "格調",
+      "simp": "格调",
+      "pinyin": "gédiào",
+      "zhuyin": "ㄍㄜˊ ㄉㄧㄠˋ",
+      "meaning": "phong cách, phẩm chất thẩm mỹ cao nhã",
+      "hint": "Hán-Việt: Cách Điệu • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Cách Điệu",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "一篇好文章不僅邏輯嚴密，更要有高雅的文字格調。",
+        "simp": "一篇好文章不仅逻辑严密，更要有高雅的文字格调。",
+        "pinyin": "Yì piān hǎo wénzhāng bùjǐn luójí yánmì, gèng yào yǒu gāoyǎ de wénzì gédiào.",
+        "meaning": "Một bài văn hay không chỉ logic chặt chẽ mà còn phải có cách điệu câu chữ thanh nhã."
+      }
+    },
+    {
+      "id": "w5_tk_13",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "造詣",
+      "simp": "造诣",
+      "pinyin": "zàoyì",
+      "zhuyin": "ㄗㄠˋ ㄧˋ",
+      "meaning": "trình độ uyên thâm, thành tựu học thuật cao",
+      "hint": "Hán-Việt: Tạo Nghệ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tạo Nghệ",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "經過五個世界的歷練，你在漢字閱讀上的造詣已突飛猛進。",
+        "simp": "经过五个世界的历练，你在汉字阅读上的造诣已突飞猛进。",
+        "pinyin": "Jīngguò wǔ gè shìjiè de lìliàn, nǐ zài Hànzì yuèdú shàng de zàoyì yǐ tūfēi-měngjìn.",
+        "meaning": "Trải qua năm thế giới rèn luyện, trình độ đọc Hán tự của bạn đã tiến bộ vượt bậc."
+      }
+    },
+    {
+      "id": "w5_tk_14",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "學識",
+      "simp": "学识",
+      "pinyin": "xuéshí",
+      "zhuyin": "ㄒㄩㄝˊ ㄕˊ",
+      "meaning": "học thức, vốn tri thức uyên bác",
+      "hint": "Hán-Việt: Học Thức • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Học Thức",
+        "register": "中性",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "閣主雖學識淵博，待人卻始終謙和有禮。",
+        "simp": "阁主虽学识渊博，待人却始终谦和有礼。",
+        "pinyin": "Gézhǔ suī xuéshí yuānbó, dàirén què shǐzhōng qiānhé-yǒulǐ.",
+        "meaning": "Các Chủ tuy học thức uyên bác nhưng đối đãi mọi người vẫn luôn khiêm hòa lễ độ."
+      }
+    },
+    {
+      "id": "w5_tk_15",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "修養",
+      "simp": "修养",
+      "pinyin": "xiūyǎng",
+      "zhuyin": "ㄒㄧㄡ ㄧㄤˇ",
+      "meaning": "tu dưỡng, phẩm hạnh và học vấn rèn giũa",
+      "hint": "Hán-Việt: Tu Dưỡng • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tu Dưỡng",
+        "register": "中性",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "多讀經典不僅能增長知識，更能潛移默化地提升個人修養。",
+        "simp": "多读经典不仅能增长知识，更能潜移默化地提升个人修养。",
+        "pinyin": "Duō dú jīngdiǎn bùjǐn néng zēngzhǎng zhīshi, gèng néng qiányí-mòhuà de tíshēng gèrén xiūyǎng.",
+        "meaning": "Đọc nhiều kinh điển không chỉ tăng tri thức mà còn lặng lẽ nâng cao tu dưỡng bản thân."
+      }
+    },
+    {
+      "id": "w5_tk_16",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "胸懷",
+      "simp": "胸怀",
+      "pinyin": "xiōnghuái",
+      "zhuyin": "ㄒㄩㄥ ㄏㄨㄞˊ",
+      "meaning": "tấm lòng rộng mở, hoài bão lớn lao",
+      "hint": "Hán-Việt: Hung Hoài • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hung Hoài",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "海納百川的胸懷，讓百家書海得以容納萬千流派。",
+        "simp": "海纳百川的胸怀，让百家书海得以容纳万千流派。",
+        "pinyin": "Hǎinà-bǎichuān de xiōnghuái, ràng Bǎijiā Shūhǎi déyǐ róngnà wànqiān liúpài.",
+        "meaning": "Tấm lòng rộng mở như biển dung trăm sông giúp Bách Gia Thư Hải đón nhận muôn vàn trường phái."
+      }
+    },
+    {
+      "id": "w5_tk_17",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "格局",
+      "simp": "格局",
+      "pinyin": "géjú",
+      "zhuyin": "ㄍㄜˊ ㄐㄩˊ",
+      "meaning": "tầm vóc, cục diện lớn, tầm nhìn rộng",
+      "hint": "Hán-Việt: Cách Cục • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Cách Cục",
+        "register": "中性",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "跳出單句限制、鳥瞰全篇結構，閱讀的格局立刻就開闊了。",
+        "simp": "跳出单句限制、鸟瞰全篇结构，阅读的格局立刻就开阔了。",
+        "pinyin": "Tiàochū dānjù xiànzhì, niǎokàn quánpiān jiégòu, yuèdú de géjú lìkè jiù kāikuò le.",
+        "meaning": "Thoát khỏi giới hạn từng câu đơn lẻ để bao quát toàn bài, tầm vóc đọc hiểu lập tức rộng mở."
+      }
+    },
+    {
+      "id": "w5_tk_18",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "遠見",
+      "simp": "远见",
+      "pinyin": "yuǎnjiàn",
+      "zhuyin": "ㄩㄢˇ ㄐㄧㄢˋ",
+      "meaning": "tầm nhìn xa trông rộng, viễn kiến",
+      "hint": "Hán-Việt: Viễn Kiến • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Viễn Kiến",
+        "register": "中性",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "絨老師早在第一季便展現了以靈獸引領自學的非凡遠見。",
+        "simp": "绒老师早在第一季便展现了以灵兽引领自学的非凡远见。",
+        "pinyin": "Róng lǎoshī zǎozài dì yī jì biàn zhǎnxiàn le yǐ língshòu yǐnlǐng zìxué de fēifán yuǎnjiàn.",
+        "meaning": "Cô Nhung ngay từ Mùa 1 đã thể hiện tầm nhìn phi phàm khi dùng linh thú dẫn dắt việc tự học."
+      }
+    },
+    {
+      "id": "w5_tk_19",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "洞察",
+      "simp": "洞察",
+      "pinyin": "dòngchá",
+      "zhuyin": "ㄉㄨㄥˋ ㄔㄚˊ",
+      "meaning": "thấu hiểu sâu sắc, nhìn thấu bản chất",
+      "hint": "Hán-Việt: Động Sát • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Động Sát",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "敏銳的洞察力能幫你迅速辨明論點背後的真實立場。",
+        "simp": "敏锐的洞察力能帮你迅速辨明论点背后的真实立场。",
+        "pinyin": "Mǐnruì de dòngchálì néng bāng nǐ xùnsù biànmíng lùndiǎn bèihòu de zhēnshí lìchǎng.",
+        "meaning": "Khả năng quan sát thấu đáo giúp bạn nhanh chóng nhận rõ lập trường thật sau mỗi luận điểm."
+      }
+    },
+    {
+      "id": "w5_tk_20",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "睿智",
+      "simp": "睿智",
+      "pinyin": "ruìzhì",
+      "zhuyin": "ㄖㄨㄟˋ ㄓˋ",
+      "meaning": "sáng suốt uyên thâm, anh minh trí tuệ",
+      "hint": "Hán-Việt: Duệ Trí • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Duệ Trí",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "老閣主寥寥數語，便以睿智點破了眾人爭執多年的難題。",
+        "simp": "老阁主寥寥数语，便以睿智点破了众人争执多年的难题。",
+        "pinyin": "Lǎo gézhǔ liáoliáo shùyǔ, biàn yǐ ruìzhì diǎnpò le zhòngrén zhēngzhí duōnián de nántí.",
+        "meaning": "Lão Các Chủ chỉ đôi ba lời đã dùng sự sáng suốt phá tan nan đề tranh cãi bao năm."
+      }
+    },
+    {
+      "id": "w5_tk_21",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "雄辯",
+      "simp": "雄辩",
+      "pinyin": "xióngbiàn",
+      "zhuyin": "ㄒㄩㄥˊ ㄅㄧㄢˋ",
+      "meaning": "hùng biện, lập luận sắc bén thuyết phục",
+      "hint": "Hán-Việt: Hùng Biện • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hùng Biện",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "事實勝於雄辯，紮實的證據遠比華麗辭藻更有力量。",
+        "simp": "事实胜于雄辩，扎实的证据远比华丽辞藻更有力量。",
+        "pinyin": "Shìshí shèngyú xióngbiàn, zhāshí de zhèngjù yuǎn bǐ huálì cízǎo gèng yǒu lìliàng.",
+        "meaning": "Sự thật hùng hồn hơn mọi lời hùng biện; chứng cứ vững chắc mạnh hơn nhiều lời hoa mỹ."
+      }
+    },
+    {
+      "id": "w5_tk_22",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "凝練",
+      "simp": "凝练",
+      "pinyin": "níngliàn",
+      "zhuyin": "ㄋㄧㄥˊ ㄌㄧㄢˋ",
+      "meaning": "cô đọng, súc tích mà giàu sức biểu cảm",
+      "hint": "Hán-Việt: Ngưng Luyện • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ngưng Luyện",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "古人寫作講究字斟句酌，語言往往極為凝練傳神。",
+        "simp": "古人写作讲究字斟句酌，语言往往极为凝练传神。",
+        "pinyin": "Gǔrén xiězuò jiǎngjiu zìzhēn-jùzhuó, yǔyán wǎngwǎng jíwéi níngliàn chuánshén.",
+        "meaning": "Người xưa viết văn chuộng cân nhắc từng chữ nên ngôn từ thường cực kỳ cô đọng truyền thần."
+      }
+    },
+    {
+      "id": "w5_tk_23",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "瑰麗",
+      "simp": "瑰丽",
+      "pinyin": "guīlì",
+      "zhuyin": "ㄍㄨㄟ ㄌㄧˋ",
+      "meaning": "tráng lệ, rực rỡ diễm lệ phi thường",
+      "hint": "Hán-Việt: Khôi Lệ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khôi Lệ",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "晨光灑落在藏經閣的琉璃瓦上，景象顯得無比瑰麗。",
+        "simp": "晨光洒落在藏经阁的琉璃瓦上，景象显得无比瑰丽。",
+        "pinyin": "Chénguāng sǎluò zài Cángjīnggé de liúlíwǎ shàng, jǐngxiàng xiǎnde wúbǐ guīlì.",
+        "meaning": "Ánh bình minh rọi xuống mái ngói lưu ly của Tàng Kinh Các, khung cảnh tráng lệ vô ngần."
+      }
+    },
+    {
+      "id": "w5_tk_24",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "浩瀚",
+      "simp": "浩瀚",
+      "pinyin": "hàohàn",
+      "zhuyin": "ㄏㄠˋ ㄏㄢˋ",
+      "meaning": "mênh mông bát ngát, rộng lớn vô bờ",
+      "hint": "Hán-Việt: Hạo Hãn • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hạo Hãn",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "置身於浩瀚的百家書海，才更懂得保持謙卑與好奇心。",
+        "simp": "置身于浩瀚的百家书海，才更懂得保持谦卑与好奇心。",
+        "pinyin": "Zhìshēn yú hàohàn de Bǎijiā Shūhǎi, cái gèng dǒngde bǎochí qiānbēi yǔ hàoqíxīn.",
+        "meaning": "Đứng giữa Bách Gia Thư Hải mênh mông mới càng hiểu cần giữ lòng khiêm nhường và ham học hỏi."
+      }
+    },
+    {
+      "id": "w5_tk_25",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "編纂",
+      "simp": "编纂",
+      "pinyin": "biānzuǎn",
+      "zhuyin": "ㄅㄧㄢ ㄗㄨㄢˇ",
+      "meaning": "biên soạn, biên tập (tác phẩm lớn, từ điển)",
+      "hint": "Hán-Việt: Biên Toản • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Biên Toản",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "文淵守庫正與眾學者協力編纂最新一版《書海總錄》。",
+        "simp": "文渊守库正与众学者协力编纂最新一版《书海总录》。",
+        "pinyin": "Wényuān shǒukù zhèng yǔ zhòng xuézhě xiélì biānzuǎn zuìxīn yìbǎn 'Shūhǎi Zǒnglù'.",
+        "meaning": "Thủ Khố Văn Uyên đang cùng các học giả biên soạn ấn bản mới nhất của 'Thư Hải Tổng Lục'."
+      }
+    },
+    {
+      "id": "w5_tk_26",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "著述",
+      "simp": "著述",
+      "pinyin": "zhùshù",
+      "zhuyin": "ㄓㄨˋ ㄕㄨˋ",
+      "meaning": "trước tác, biên soạn sách vở học thuật",
+      "hint": "Hán-Việt: Trứ Thuật • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Trứ Thuật",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "歷代名家的著述都妥善安放在藏經閣最高層的玉架上。",
+        "simp": "历代名家的著述都妥善安放在藏经阁最高层的玉架上。",
+        "pinyin": "Lìdài míngjiā de zhùshù dōu tuǒshàn ānfàng zài Cángjīnggé zuìgāocéng de yùjià shàng.",
+        "meaning": "Trước tác của danh gia các đời đều được cất giữ cẩn trọng trên giá ngọc tầng cao nhất Tàng Kinh Các."
+      }
+    },
+    {
+      "id": "w5_tk_27",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "箴言",
+      "simp": "箴言",
+      "pinyin": "zhēnyán",
+      "zhuyin": "ㄓㄣ ㄧㄢˊ",
+      "meaning": "châm ngôn, lời răn dạy sâu sắc quý báu",
+      "hint": "Hán-Việt: Châm Ngôn • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Châm Ngôn",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "石碑上刻著治學箴言：學貴有疑，小疑則小進，大疑則大進。",
+        "simp": "石碑上刻着治学箴言：学贵有疑，小疑则小进，大疑则大进。",
+        "pinyin": "Shíbēi shàng kèzhe zhìxué zhēnyán: xué guì yǒu yí, xiǎo yí zé xiǎo jìn, dà yí zé dà jìn.",
+        "meaning": "Trên bia đá khắc lời châm ngôn học thuật: học quý ở biết đặt nghi vấn."
+      }
+    },
+    {
+      "id": "w5_tk_28",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "孤本",
+      "simp": "孤本",
+      "pinyin": "gūběn",
+      "zhuyin": "ㄍㄨ ㄅㄣˇ",
+      "meaning": "bản sách cổ độc nhất vô nhị còn sót lại",
+      "hint": "Hán-Việt: Cô Bản • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Cô Bản",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "這隻紅漆金匣裡珍藏著世間僅存的宋版孤本。",
+        "simp": "这只红漆金匣里珍藏着世间仅存的宋版孤本。",
+        "pinyin": "Zhè zhī hóngqī jīnxiá lǐ zhēncángzhe shìjiān jǐncún de Sòngbǎn gūběn.",
+        "meaning": "Trong chiếc tráp son thếp vàng này cất giữ bản sách đời Tống độc nhất vô nhị trên đời."
+      }
+    },
+    {
+      "id": "w5_tk_29",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "珍藏",
+      "simp": "珍藏",
+      "pinyin": "zhēncáng",
+      "zhuyin": "ㄓㄣ ㄘㄤˊ",
+      "meaning": "trân trọng cất giữ, bảo tồn quý giá",
+      "hint": "Hán-Việt: Trân Tàng • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Trân Tàng",
+        "register": "中性",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "每一枚通關徽章都是值得珍藏一生的成長印記。",
+        "simp": "每一枚通关徽章都是值得珍藏一生的成长印记。",
+        "pinyin": "Měi yì méi tōngguān huīzhāng dōu shì zhídé zhēncáng yìshēng de chéngzhǎng yìnjì.",
+        "meaning": "Mỗi chiếc huy hiệu vượt ải đều là dấu ấn trưởng thành đáng trân trọng cất giữ cả đời."
+      }
+    },
+    {
+      "id": "w5_tk_30",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "薰陶",
+      "simp": "熏陶",
+      "pinyin": "xūntáo",
+      "zhuyin": "ㄒㄩㄣ ㄊㄠˊ",
+      "meaning": "hun đúc, thấm nhuần dần qua môi trường tốt đẹp",
+      "hint": "Hán-Việt: Huân Đào • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Huân Đào",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "長期在詩書與善意中薰陶，言談舉止自然溫潤從容。",
+        "simp": "长期在诗书与善意中熏陶，言谈举止自然温润从容。",
+        "pinyin": "Chángqī zài shīshū yǔ shànyì zhōng xūntáo, yántán-jǔzhǐ zìrán wēnrùn cóngróng.",
+        "meaning": "Lâu dài được hun đúc trong thi thư và thiện ý, lời ăn tiếng nói tự nhiên ôn hòa ung dung."
+      }
+    },
+    {
+      "id": "w5_tk_31",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "昇華",
+      "simp": "升华",
+      "pinyin": "shēnghuá",
+      "zhuyin": "ㄕㄥ ㄏㄨㄚˊ",
+      "meaning": "thăng hoa, nâng lên tầng cao tinh thần mới",
+      "hint": "Hán-Việt: Thăng Hoa • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thăng Hoa",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "當閱讀從背誦轉化為思考，知識便完成了真正的昇華。",
+        "simp": "当阅读从背诵转化为思考，知识便完成了真正的升华。",
+        "pinyin": "Dāng yuèdú cóng bèisòng zhuǎnhuà wéi sīkǎo, zhīshi biàn wánchéng le zhēnzhèng de shēnghuá.",
+        "meaning": "Khi việc đọc chuyển hóa từ học thuộc sang tư duy, tri thức mới thực sự đạt tới độ thăng hoa."
+      }
+    },
+    {
+      "id": "w5_tk_32",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "凱旋",
+      "simp": "凯旋",
+      "pinyin": "kǎixuán",
+      "zhuyin": "ㄎㄞˇ ㄒㄩㄢˊ",
+      "meaning": "khải hoàn, chiến thắng trở về vinh quang",
+      "hint": "Hán-Việt: Khải Hoàn • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khải Hoàn",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "祝你在藏經閣大考中旗開得勝、滿載榮譽凱旋歸來！",
+        "simp": "祝你在藏经阁大考中旗开得胜、满载荣誉凯旋归来！",
+        "pinyin": "Zhù nǐ zài Cángjīnggé dàkǎo zhōng qíkāi-déshèng, mǎnzài róngyù kǎixuán guīlái!",
+        "meaning": "Chúc bạn trong Đại Khảo Tàng Kinh Các đánh đâu thắng đó, đầy ắp vinh quang khải hoàn trở về!"
+      }
+    },
+    {
+      "id": "w5_tk_33",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "里程碑",
+      "simp": "里程碑",
+      "pinyin": "lǐchéngbēi",
+      "zhuyin": "ㄌㄧˇ ㄔㄥˊ ㄅㄟ",
+      "meaning": "cột mốc lịch sử, dấu mốc quan trọng",
+      "hint": "Hán-Việt: Lý Trình Bi • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Lý Trình Bi",
+        "register": "中性",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "收齊「文頁」與四百詞，是你邁向高階漢語的重要里程碑。",
+        "simp": "收齐「文页」与四百词，是你迈向高阶汉语的重要里程碑。",
+        "pinyin": "Shōuqí 'Wényè' yǔ sìbǎi cí, shì nǐ màixiàng gāojiē Hànyǔ de zhòngyào lǐchéngbēi.",
+        "meaning": "Thu hồi Trang Văn và 400 từ là cột mốc quan trọng trên hành trình chinh phục tiếng Trung cao cấp."
+      }
+    },
+    {
+      "id": "w5_tk_34",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "新篇章",
+      "simp": "新篇章",
+      "pinyin": "xīn piānzhāng",
+      "zhuyin": "ㄒㄧㄣ ㄆㄧㄢ ㄓㄤ",
+      "meaning": "chương mới, trang sử mới mở ra",
+      "hint": "Hán-Việt: Tân Thiên Chương • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tân Thiên Chương",
+        "register": "中性",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "隨著第五世界圓滿落幕，通往第六世界的新篇章即將展開。",
+        "simp": "随着第五世界圆满落幕，通往第六世界的新篇章即将展开。",
+        "pinyin": "Suízhe dì wǔ shìjiè yuánmǎn luòmù, tōngwǎng dì liù shìjiè de xīn piānzhāng jíjiāng zhǎnkāi.",
+        "meaning": "Cùng với màn khép lại trọn vẹn của Thế Giới V, chương mới hướng tới Thế Giới VI sắp mở ra."
+      }
+    },
+    {
+      "id": "w5_tk_35",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "承前啟後",
+      "simp": "承前启后",
+      "pinyin": "chéngqián-qǐhòu",
+      "zhuyin": "ㄔㄥˊ ㄑㄧㄢˊ ㄑㄧˇ ㄏㄡˋ",
+      "meaning": "kế thừa quá khứ, mở lối tương lai",
+      "hint": "Hán-Việt: Thừa Tiền Khải Hậu • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thừa Tiền Khải Hậu",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "藏經閣大考承前啟後，既總結第五世界，也為下一段旅程奠基。",
+        "simp": "藏经阁大考承前启后，既总结第五世界，也为下一段旅程奠基。",
+        "pinyin": "Cángjīnggé dàkǎo chéngqián-qǐhòu, jì zǒngjié dì wǔ shìjiè, yě wèi xiàyí duàn lǚchéng diànjī.",
+        "meaning": "Đại Khảo Tàng Kinh Các mang ý nghĩa thừa tiền khải hậu, vừa tổng kết Mùa 5 vừa mở nền chặng kế tiếp."
+      }
+    },
+    {
+      "id": "w5_tk_36",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "厚積薄發",
+      "simp": "厚积薄发",
+      "pinyin": "hòujī-bófā",
+      "zhuyin": "ㄏㄡˋ ㄐㄧ ㄅㄛˊ ㄈㄚ",
+      "meaning": "tích lũy sâu dày rồi bùng phát tinh hoa",
+      "hint": "Hán-Việt: Hậu Tích Bạc Phát • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hậu Tích Bạc Phát",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "語言學習沒有捷徑，唯有每日點滴累積，方能厚積薄發。",
+        "simp": "语言学习没有捷径，唯有每日点滴累积，方能厚积薄发。",
+        "pinyin": "Yǔyán xuéxí méiyǒu jiéjìng, wéiyǒu měirì diǎndī lěijī, fāng néng hòujī-bófā.",
+        "meaning": "Học ngôn ngữ không có đường tắt, chỉ có tích góp từng ngày mới có thể hậu tích bạc phát."
+      }
+    },
+    {
+      "id": "w5_tk_37",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "學以致用",
+      "simp": "学以致用",
+      "pinyin": "xuéyǐ-zhìyòng",
+      "zhuyin": "ㄒㄩㄝˊ ㄧˇ ㄓˋ ㄩㄥˋ",
+      "meaning": "học đi đôi với hành, vận dụng kiến thức vào thực tế",
+      "hint": "Hán-Việt: Học Dĩ Trí Dụng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Học Dĩ Trí Dụng",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "把讀懂詩詞、數據與合約的本領帶進生活，才是真正的學以致用。",
+        "simp": "把读懂诗词、数据与合约的本领带进生活，才是真正的学以致用。",
+        "pinyin": "Bǎ dúdǒng shīcí, shùjù yǔ héyuē de běnlǐng dàijìn shēnghuó, cái shì zhēnzhèng de xuéyǐ-zhìyòng.",
+        "meaning": "Đem bản lĩnh đọc thơ, số liệu và hợp đồng ứng dụng vào đời sống mới thật sự là học đi đôi với hành."
+      }
+    },
+    {
+      "id": "w5_tk_38",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "溫故知新",
+      "simp": "温故知新",
+      "pinyin": "wēngù-zhīxīn",
+      "zhuyin": "ㄨㄣ ㄍㄨˋ ㄓ ㄒㄧㄣ",
+      "meaning": "ôn cũ biết mới, ôn lại điều đã học để ngộ ra điều mới",
+      "hint": "Hán-Việt: Ôn Cố Tri Tân • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ôn Cố Tri Tân",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "考前不妨重返前九座島嶼溫故知新，定能發現新的體悟。",
+        "simp": "考前不妨重返前九座岛屿温故知新，定能发现新的体悟。",
+        "pinyin": "Kǎoqián bùfáng chóngfǎn qián jiǔ zuò dǎoyǔ wēngù-zhīxīn, dìng néng fāxiàn xīn de tǐwù.",
+        "meaning": "Trước kỳ thi hãy ghé lại chín đảo trước để ôn cố tri tân, chắc chắn sẽ ngộ ra điều mới."
+      }
+    },
+    {
+      "id": "w5_tk_39",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "精益求精",
+      "simp": "精益求精",
+      "pinyin": "jīngyì-qiújīng",
+      "zhuyin": "ㄐㄧㄥ ㄧˋ ㄑㄧㄡˊ ㄐㄧㄥ",
+      "meaning": "tinh ích cầu tinh, đã giỏi càng trau chuốt hoàn thiện hơn",
+      "hint": "Hán-Việt: Tinh Ích Cầu Tinh • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tinh Ích Cầu Tinh",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "對每個字義與語境精益求精，正是成為語言大師的必經之路。",
+        "simp": "对每个字义与语境精益求精，正是成为语言大师的必经之路。",
+        "pinyin": "Duì měi gè zìyì yǔ yǔjìng jīngyì-qiújīng, zhèng shì chéngwéi yǔyán dàshī de bìjīng-zhīlù.",
+        "meaning": "Trau chuốt không ngừng từng nghĩa chữ và ngữ cảnh chính là con đường tất yếu trở thành bậc thầy ngôn ngữ."
+      }
+    },
+    {
+      "id": "w5_tk_40",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "獨樹一幟",
+      "simp": "独树一帜",
+      "pinyin": "dúshù-yīzhì",
+      "zhuyin": "ㄉㄨˊ ㄕㄨˋ ㄧ ㄓˋ",
+      "meaning": "độc thụ nhất xí, tạo dựng phong cách riêng biệt độc đáo",
+      "hint": "Hán-Việt: Độc Thụ Nhất Xí • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Độc Thụ Nhất Xí",
+        "register": "書面語",
+        "topic": "w5_tangkinh"
+      },
+      "example": {
+        "trad": "百家書海之所以迷人，正因各家思想皆能獨樹一幟、相得益彰。",
+        "simp": "百家书海之所以迷人，正因各家思想皆能独树一帜、相得益彰。",
+        "pinyin": "Bǎijiā Shūhǎi zhī suǒyǐ mírén, zhèng yīn gèjiā sīxiǎng jiē néng dúshù-yīzhì, xiāngdé-yìzhāng.",
+        "meaning": "Bách Gia Thư Hải cuốn hút chính bởi mỗi trường phái đều tạo phong cách riêng mà bổ trợ cho nhau."
+      }
+    }
+  ]
+}

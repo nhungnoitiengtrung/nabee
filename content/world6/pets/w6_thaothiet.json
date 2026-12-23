@@ -1,0 +1,99 @@
+{
+  "id": "w6_thaothiet",
+  "name": "Tiểu Thao Thiết",
+  "hanziName": "小饕餮",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w6_dokhau",
+    "w6_chungdinh",
+    "w6_trucgian"
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Tiểu Thao Thiết",
+      "hanziName": "小饕餮",
+      "rank": "Mùa 6 · Khởi Đầu",
+      "sprite": "content/world6/assets/sprites/w6_thaothiet/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Thanh Đồng Ấu Thú",
+      "hanziName": "青銅幼獸",
+      "rank": "Mùa 6 · Lễ Khí",
+      "sprite": "content/world6/assets/sprites/w6_thaothiet/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 450,
+      "minSeen": 15,
+      "minBox4": 5
+    },
+    {
+      "lv": 3,
+      "name": "Chung Đỉnh Linh Thú",
+      "hanziName": "鐘鼎靈獸",
+      "rank": "Mùa 6 · Kim Văn",
+      "sprite": "content/world6/assets/sprites/w6_thaothiet/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 1200,
+      "minSeen": 45,
+      "minBox4": 18
+    },
+    {
+      "lv": 4,
+      "name": "Cổ Lễ Thụy Thú",
+      "hanziName": "古禮瑞獸",
+      "rank": "Mùa 6 · Văn Ngôn",
+      "sprite": "content/world6/assets/sprites/w6_thaothiet/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 2200,
+      "minSeen": 90,
+      "minBox4": 40
+    },
+    {
+      "lv": 5,
+      "name": "Kim Văn Thao Thiết",
+      "hanziName": "金文饕餮",
+      "rank": "Mùa 6 · Điển Tịch",
+      "sprite": "content/world6/assets/sprites/w6_thaothiet/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "celestial_glow",
+      "minTotalExp": 3600,
+      "minSeen": 160,
+      "minBox4": 80
+    },
+    {
+      "lv": 6,
+      "name": "Kim Văn Thần Thao Thiết",
+      "hanziName": "金文神饕餮",
+      "rank": "Mùa 6 · Thần Thú",
+      "sprite": "content/world6/assets/sprites/w6_thaothiet/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "celestial_glow",
+      "minTotalExp": 5400,
+      "minSeen": 250,
+      "minBox4": 140
+    }
+  ],
+  "skins": [],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w6_thaothiet_vi",
+      "lang": "vi-VN",
+      "text": "Ha ha, ta là Tiểu Thao Thiết bước ra từ đỉnh đồng nhà Chu! Đừng để Vong Ngữ làm phai mờ những điển cố quý giá, cùng ta gõ vang chuông đồng và chinh phục Kim Văn nhé!"
+    },
+    {
+      "id": "studio_pet_w6_thaothiet_zh",
+      "lang": "zh-TW",
+      "text": "鐘鼎銘文，百代不滅！青銅古韻正等著我們一起解讀！",
+      "pinyin": "Zhōngdǐng míngwén, bǎidài búmiè! Qīngtóng gǔyùn zhèng děngzhe wǒmen yìqǐ jiědú!"
+    }
+  ]
+}

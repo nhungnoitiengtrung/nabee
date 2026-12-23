@@ -1,0 +1,807 @@
+{
+  "fileId": "w3_thuvien",
+  "topic": "w3_thuvien",
+  "examTag": "HSK3",
+  "items": [
+    {
+      "id": "w3_tv_01",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "書院",
+      "simp": "书院",
+      "pinyin": "shūyuàn",
+      "zhuyin": "ㄕㄨ ㄩㄢˋ",
+      "meaning": "Thư viện cổ, học viện",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "為了尋找褪墨的秘密，我們在月光下來到了山間書院。",
+        "simp": "为了寻找褪墨的秘密，我们在月光下来到了山间书院。",
+        "pinyin": "Wèile xúnzhǎo Tuìmò de mìmì, wǒmen zài yuèguāng xià láidào le shānjiān shūyuàn.",
+        "meaning": "Để tìm bí mật của Phai Mực, chúng tôi đến thư viện trên núi dưới ánh trăng."
+      }
+    },
+    {
+      "id": "w3_tv_02",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "古籍",
+      "simp": "古籍",
+      "pinyin": "gǔjí",
+      "zhuyin": "ㄍㄨˇ ㄐㄧˊ",
+      "meaning": "Sách cổ, cổ tịch",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "書瑤打算今晚把受損的古籍全部修復完整。",
+        "simp": "书瑶打算今晚把受损的古籍全部修复完整。",
+        "pinyin": "Shūyáo dǎsuàn jīnwǎn bǎ shòusǔn de gǔjí quánbù xiūfù wánzhěng.",
+        "meaning": "Thư Dao dự định tối nay tu bổ hoàn chỉnh toàn bộ số sách cổ bị hư hại."
+      }
+    },
+    {
+      "id": "w3_tv_03",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "手稿",
+      "simp": "手稿",
+      "pinyin": "shǒugǎo",
+      "zhuyin": "ㄕㄡˇ ㄍㄠˇ",
+      "meaning": "Bản thảo viết tay",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這本泛黃的手稿裡藏著畫卷起源的重要線索。",
+        "simp": "这本泛黄的手稿里藏着画卷起源的重要线索。",
+        "pinyin": "Zhè běn fànhuáng de shǒugǎo lǐ cángzhe huàjuàn qǐyuán de zhòngyào xiànsuǒ.",
+        "meaning": "Trong cuốn bản thảo ố vàng này ẩn chứa manh mối quan trọng về nguồn gốc họa quyển."
+      }
+    },
+    {
+      "id": "w3_tv_04",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "目的",
+      "simp": "目的",
+      "pinyin": "mùdì",
+      "zhuyin": "ㄇㄨˋ ㄉㄧˋ",
+      "meaning": "Mục đích",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們這次夜讀的目的，是查明顏料箱被送去哪裡了。",
+        "simp": "我们这次夜读的目的，是查明颜料箱被送去哪里了。",
+        "pinyin": "Wǒmen zhècì yèdú de mùdì, shì chámíng yánliàoxiāng bèi sòngqù nǎlǐ le.",
+        "meaning": "Mục đích của buổi đọc đêm này là tra rõ hộp màu đã được chuyển đi đâu."
+      }
+    },
+    {
+      "id": "w3_tv_05",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "實現",
+      "simp": "实现",
+      "pinyin": "shíxiàn",
+      "zhuyin": "ㄕˊ ㄒㄧㄢˋ",
+      "meaning": "Thực hiện, đạt được",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "為了實現恢復整幅畫卷的願望，大家每天都很努力。",
+        "simp": "为了实现恢复整幅画卷的愿望，大家每天都很努力。",
+        "pinyin": "Wèile shíxiàn huīfù zhěng fú huàjuàn de yuànwàng, dàjiā měitiān dōu hěn nǔlì.",
+        "meaning": "Để thực hiện ước nguyện khôi phục cả bức họa quyển, ngày nào mọi người cũng rất cố gắng."
+      }
+    },
+    {
+      "id": "w3_tv_06",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "研究",
+      "simp": "研究",
+      "pinyin": "yánjiū",
+      "zhuyin": "ㄧㄢˊ ㄐㄧㄡˋ",
+      "meaning": "Nghiên cứu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "宋先生打算和我們一起研究這段被褪墨弄模糊的文字。",
+        "simp": "宋先生打算和我们一起研究这段被褪墨弄模糊的文字。",
+        "pinyin": "Sòng xiānsheng dǎsuàn hé wǒmen yìqǐ yánjiū zhè duàn bèi Tuìmò nòng móhu de wénzì.",
+        "meaning": "Tống Tiên Sinh dự định cùng chúng tôi nghiên cứu đoạn chữ bị Phai Mực làm nhòe này."
+      }
+    },
+    {
+      "id": "w3_tv_07",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "思考",
+      "simp": "思考",
+      "pinyin": "sīkǎo",
+      "zhuyin": "ㄙ ㄎㄠˇ",
+      "meaning": "Suy nghĩ, suy ngẫm",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "讀完一篇文章後，要靜下心來仔細思考其中的道理。",
+        "simp": "读完一篇文章后，要静下心来仔细思考其中的道理。",
+        "pinyin": "Dúwán yì piān wénzhāng hòu, yào jìngxià xīn lái zǐxì sīkǎo qízhōng de dàolǐ.",
+        "meaning": "Đọc xong một bài văn, cần tĩnh tâm suy ngẫm kỹ đạo lý bên trong."
+      }
+    },
+    {
+      "id": "w3_tv_08",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "分析",
+      "simp": "分析",
+      "pinyin": "fēnxī",
+      "zhuyin": "ㄈㄣ ㄒㄧ",
+      "meaning": "Phân tích",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "為了找出真相，我們把所有資料都重新分析了一遍。",
+        "simp": "为了找出真相，我们把所有资料都重新分析了一遍。",
+        "pinyin": "Wèile zhǎochū zhēnxiàng, wǒmen bǎ suǒyǒu zīliào dōu chóngxīn fēnxī le yíbiàn.",
+        "meaning": "Để tìm ra sự thật, chúng tôi đã phân tích lại toàn bộ tư liệu một lượt."
+      }
+    },
+    {
+      "id": "w3_tv_09",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "明白",
+      "simp": "明白",
+      "pinyin": "míngbai",
+      "zhuyin": "ㄇㄧㄥˊ ㄅㄞˊ",
+      "meaning": "Hiểu rõ, sáng tỏ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "聽了宋先生的講解，我終於明白褪墨的由來了。",
+        "simp": "听了宋先生的讲解，我终于明白褪墨的由来了。",
+        "pinyin": "Tīngle Sòng xiānsheng de jiǎngjiě, wǒ zhōngyú míngbai Tuìmò de yóulái le.",
+        "meaning": "Nghe Tống Tiên Sinh giảng giải, cuối cùng tôi đã hiểu rõ nguồn gốc của Phai Mực."
+      }
+    },
+    {
+      "id": "w3_tv_10",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "證明",
+      "simp": "证明",
+      "pinyin": "zhèngmíng",
+      "zhuyin": "ㄓㄥˋ ㄇㄧㄥˊ",
+      "meaning": "Chứng minh",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "書頁上的紅色印記證明這本書曾經過絲路市集。",
+        "simp": "书页上的红色印记证明这本书曾经过丝路市集。",
+        "pinyin": "Shūyè shàng de hóngsè yìnjì zhèngmíng zhè běn shū céng jīngguò Sīlù Shìjí.",
+        "meaning": "Dấu ấn đỏ trên trang sách chứng minh cuốn sách này từng đi qua Ti Lộ Thị Tập."
+      }
+    },
+    {
+      "id": "w3_tv_11",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "發現",
+      "simp": "发现",
+      "pinyin": "fāxiàn",
+      "zhuyin": "ㄈㄚ ㄒㄧㄢˋ",
+      "meaning": "Phát hiện",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "查閱舊目錄的時候，書瑤意外發現了一張折起來的地圖。",
+        "simp": "查阅旧目录的时候，书瑶意外发现了一张折起来的地图。",
+        "pinyin": "Cháyuè jiù mùlù de shíhou, Shūyáo yìwài fāxiàn le yì zhāng zhéqǐlái de dìtú.",
+        "meaning": "Lúc tra cứu mục lục cũ, Thư Dao tình cờ phát hiện một tấm bản đồ gấp gọn."
+      }
+    },
+    {
+      "id": "w3_tv_12",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "尋找",
+      "simp": "寻找",
+      "pinyin": "xúnzhǎo",
+      "zhuyin": "ㄒㄩㄣˊ ㄓㄠˇ",
+      "meaning": "Tìm kiếm",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我們打算明天一早出發，去山道尋找護送顏料的鏢隊。",
+        "simp": "我们打算明天一早出发，去山道寻找护送颜料的镖队。",
+        "pinyin": "Wǒmen dǎsuàn míngtiān yìzǎo chūfā, qù shāndào xúnzhǎo hùsòng yánliào de biāoduì.",
+        "meaning": "Chúng tôi dự định sáng sớm mai lên đường, tới sơn đạo tìm đội tiêu sư hộ tống màu vẽ."
+      }
+    },
+    {
+      "id": "w3_tv_13",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "查閱",
+      "simp": "查阅",
+      "pinyin": "cháyuè",
+      "zhuyin": "ㄔㄚˊ ㄩㄝˋ",
+      "meaning": "Tra cứu, xem xét (tài liệu)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "為了核對日期，我打算去藏書閣查閱近十年的紀錄。",
+        "simp": "为了核对日期，我打算去藏书阁查阅近十年的纪录。",
+        "pinyin": "Wèile héduì rìqī, wǒ dǎsuàn qù Cángshūgé cháyuè jìn shínián de jìlù.",
+        "meaning": "Để đối chiếu ngày tháng, tôi dự định tới Tàng Thư Các tra cứu hồ sơ mười năm gần đây."
+      }
+    },
+    {
+      "id": "w3_tv_14",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "總結",
+      "simp": "总结",
+      "pinyin": "zǒngjié",
+      "zhuyin": "ㄗㄨㄥˇ ㄐㄧㄝˊ",
+      "meaning": "Tổng kết, đúc kết",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "每次夜讀結束前，大家都會把學到的重點總結起來。",
+        "simp": "每次夜读结束前，大家都会把学到的重点总结起来。",
+        "pinyin": "Měicì yèdú jiéshù qián, dàjiā dōu huì bǎ xuédào de zhòngdiǎn zǒngjié qǐlái.",
+        "meaning": "Trước khi kết thúc mỗi buổi đọc đêm, mọi người đều tổng kết lại những trọng điểm đã học."
+      }
+    },
+    {
+      "id": "w3_tv_15",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "內容",
+      "simp": "内容",
+      "pinyin": "nèiróng",
+      "zhuyin": "ㄋㄟˋ ㄖㄨㄥˊ",
+      "meaning": "Nội dung",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這章古籍的內容寫得非常生動，讓人越看越入迷。",
+        "simp": "这章古籍的内容写得非常生动，让人越看越入迷。",
+        "pinyin": "Zhè zhāng gǔjí de nèiróng xiěde fēicháng shēngdòng, ràng rén yuè kàn yuè rùmí.",
+        "meaning": "Nội dung chương sách cổ này viết vô cùng sinh động, càng đọc càng mê."
+      }
+    },
+    {
+      "id": "w3_tv_16",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "資料",
+      "simp": "资料",
+      "pinyin": "zīliào",
+      "zhuyin": "ㄗ ㄌㄧㄠˋ",
+      "meaning": "Tư liệu, tài liệu",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "書架上整齊地擺放著歷代畫師留下的珍貴資料。",
+        "simp": "书架上整齐地摆放着历代画师留下的珍贵资料。",
+        "pinyin": "Shūjià shàng zhěngqí de bǎifàngzhe lìdài huàshī liúxià de zhēnguì zīliào.",
+        "meaning": "Trên giá sách xếp ngay ngắn những tư liệu quý do các họa sư đời trước để lại."
+      }
+    },
+    {
+      "id": "w3_tv_17",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "知識",
+      "simp": "知识",
+      "pinyin": "zhīshi",
+      "zhuyin": "ㄓ ㄕˋ",
+      "meaning": "Kiến thức, tri thức",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "為了累積更多知識，小墨每天都堅持朗讀古文。",
+        "simp": "为了累积更多知识，小墨每天都坚持朗读古文。",
+        "pinyin": "Wèile lěijī gèngduō zhīshi, Xiǎomò měitiān dōu jiānchí lǎngdú gǔwén.",
+        "meaning": "Để tích lũy thêm nhiều kiến thức, ngày nào Tiểu Mặc cũng kiên trì đọc to cổ văn."
+      }
+    },
+    {
+      "id": "w3_tv_18",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "學問",
+      "simp": "学问",
+      "pinyin": "xuéwèn",
+      "zhuyin": "ㄒㄩㄝˊ ㄨㄣˋ",
+      "meaning": "Học vấn, tri thức uyên bác",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "宋先生學問淵博，總能用淺顯的話講清深奧的道理。",
+        "simp": "宋先生学问渊博，总能用浅显的话讲清深奥的道理。",
+        "pinyin": "Sòng xiānsheng xuéwèn yuānbó, zǒng néng yòng qiǎnxiǎn de huà jiǎngqīng shēn'ào de dàolǐ.",
+        "meaning": "Tống Tiên Sinh học vấn uyên bác, luôn dùng lời dễ hiểu giảng rõ đạo lý sâu xa."
+      }
+    },
+    {
+      "id": "w3_tv_19",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "道理",
+      "simp": "道理",
+      "pinyin": "dàolǐ",
+      "zhuyin": "ㄉㄠˋ ㄌㄧˇ",
+      "meaning": "Đạo lý, lẽ phải",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "書中蘊含的道理就像深夜裡的燈火，照亮前方的路。",
+        "simp": "书中蕴含的道理就像深夜里的灯火，照亮前方的路。",
+        "pinyin": "Shūzhōng yùnhán de dàolǐ jiù xiàng shēnyè lǐ de dēnghuǒ, zhàoliàng qiánfāng de lù.",
+        "meaning": "Đạo lý ẩn chứa trong sách giống như ngọn đèn đêm khuya, soi sáng con đường phía trước."
+      }
+    },
+    {
+      "id": "w3_tv_20",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "想法",
+      "simp": "想法",
+      "pinyin": "xiǎngfǎ",
+      "zhuyin": "ㄒㄧㄤˇ ㄈㄚˇ",
+      "meaning": "Suy nghĩ, ý tưởng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "關於如何對抗褪墨，書瑤提出了一個非常巧妙的想法。",
+        "simp": "关于如何对抗褪墨，书瑶提出了一个非常巧妙的想法。",
+        "pinyin": "Guānyú rúhé duìkàng Tuìmò, Shūyáo tíchū le yí ge fēicháng qiǎomiào de xiǎngfǎ.",
+        "meaning": "Về cách đối phó Phai Mực, Thư Dao đã nêu ra một ý tưởng vô cùng khéo léo."
+      }
+    },
+    {
+      "id": "w3_tv_21",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "段落",
+      "simp": "段落",
+      "pinyin": "duànluò",
+      "zhuyin": "ㄉㄨㄢˋ ㄌㄨㄛˋ",
+      "meaning": "Đoạn văn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這個關鍵段落原本被褪墨遮住了，現在終於看得清楚。",
+        "simp": "这个关键段落原本被褪墨遮住了，现在终于看得清楚。",
+        "pinyin": "Zhège guānjiàn duànluò yuánběn bèi Tuìmò zhēzhù le, xiànzài zhōngyú kànde qīngchu.",
+        "meaning": "Đoạn văn then chốt này vốn bị Phai Mực che khuất, nay cuối cùng đã nhìn rõ."
+      }
+    },
+    {
+      "id": "w3_tv_22",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "章節",
+      "simp": "章节",
+      "pinyin": "zhāngjié",
+      "zhuyin": "ㄓㄤ ㄐㄧㄝˊ",
+      "meaning": "Chương mục, chương hồi",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "我打算今天晚上把這本書最精彩的兩個章節讀完。",
+        "simp": "我打算今天晚上把这本书最精彩的两个章节读完。",
+        "pinyin": "Wǒ dǎsuàn jīntiān wǎnshang bǎ zhè běn shū zuì jīngcǎi de liǎng ge zhāngjié dúwán.",
+        "meaning": "Tối nay tôi dự định đọc hết hai chương đặc sắc nhất của cuốn sách này."
+      }
+    },
+    {
+      "id": "w3_tv_23",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "目錄",
+      "simp": "目录",
+      "pinyin": "mùlù",
+      "zhuyin": "ㄇㄨˋ ㄌㄨˋ",
+      "meaning": "Mục lục",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "先翻看目錄，你就能馬上找到想要查閱的頁碼。",
+        "simp": "先翻看目录，你就能马上找到想要查阅的页码。",
+        "pinyin": "Xiān fānkàn mùlù, nǐ jiù néng mǎshàng zhǎodào xiǎngyào cháyuè de yèmǎ.",
+        "meaning": "Xem qua mục lục trước, bạn sẽ tìm thấy ngay số trang cần tra cứu."
+      }
+    },
+    {
+      "id": "w3_tv_24",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "書架",
+      "simp": "书架",
+      "pinyin": "shūjià",
+      "zhuyin": "ㄕㄨ ㄐㄧㄚˋ",
+      "meaning": "Giá sách, kệ sách",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "靠牆的木頭書架上排滿了散發墨香的線裝書。",
+        "simp": "靠墙的木头书架上排满了散发墨香的线装书。",
+        "pinyin": "Kàoqiáng de mùtou shūjià shàng páimǎn le sànfā mòxiāng de xiànzhuāngshū.",
+        "meaning": "Trên kệ sách gỗ sát tường xếp đầy những cuốn sách đóng chỉ thoang thoảng hương mực."
+      }
+    },
+    {
+      "id": "w3_tv_25",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "藏書",
+      "simp": "藏书",
+      "pinyin": "cángshū",
+      "zhuyin": "ㄘㄤˊ ㄕㄨ",
+      "meaning": "Sách lưu trữ, kho sách",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這座書院的藏書十分豐富，許多都是珍貴的孤本。",
+        "simp": "这座书院的藏书十分丰富，许多都是珍贵的孤本。",
+        "pinyin": "Zhè zuò shūyuàn de cángshū shífēn fēngfù, xǔduō dōu shì zhēnguì de gūběn.",
+        "meaning": "Kho sách của thư viện này vô cùng phong phú, nhiều cuốn là bản cổ độc nhất."
+      }
+    },
+    {
+      "id": "w3_tv_26",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "夜讀",
+      "simp": "夜读",
+      "pinyin": "yèdú",
+      "zhuyin": "ㄧㄝˋ ㄉㄨˊ",
+      "meaning": "Đọc sách ban đêm (dạ độc)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "竹林風聲輕響，在窗邊點燈夜讀真是人生一大樂事。",
+        "simp": "竹林风声轻响，在窗边点灯夜读真是人生一大乐事。",
+        "pinyin": "Zhúlín fēngshēng qīngxiǎng, zài chuāngbiān diǎndēng yèdú zhēnshì rénshēng yí dà lèshì.",
+        "meaning": "Gió rừng trúc khẽ reo, thắp đèn đọc sách đêm bên cửa sổ thật là thú vui lớn ở đời."
+      }
+    },
+    {
+      "id": "w3_tv_27",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "深夜",
+      "simp": "深夜",
+      "pinyin": "shēnyè",
+      "zhuyin": "ㄕㄣ ㄧㄝˋ",
+      "meaning": "Đêm khuya",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "雖然已經到了深夜，書院二樓的窗戶依然亮著暖光。",
+        "simp": "虽然已经到了深夜，书院二楼的窗户依然亮着暖光。",
+        "pinyin": "Suīrán yǐjīng dàole shēnyè, shūyuàn èrlóu de chuānghù yīrán liàngzhe nuǎnguāng.",
+        "meaning": "Tuy đã về khuya, ô cửa sổ tầng hai thư viện vẫn sáng ánh đèn ấm áp."
+      }
+    },
+    {
+      "id": "w3_tv_28",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "月光",
+      "simp": "月光",
+      "pinyin": "yuèguāng",
+      "zhuyin": "ㄩㄝˋ ㄍㄨㄤ",
+      "meaning": "Ánh trăng",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "銀白色的月光灑在石板院子裡，顯得格外寧靜。",
+        "simp": "银白色的月光洒在石板院子里，显得格外宁静。",
+        "pinyin": "Yínbáisè de yuèguāng sǎ zài shíbǎn yuànzi lǐ, xiǎnde géwài níngjìng.",
+        "meaning": "Ánh trăng bạc trải khắp sân lát đá, trông yên tĩnh lạ thường."
+      }
+    },
+    {
+      "id": "w3_tv_29",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "燈火",
+      "simp": "灯火",
+      "pinyin": "dēnghuǒ",
+      "zhuyin": "ㄉㄥ ㄏㄨㄛˇ",
+      "meaning": "Ánh đèn, ngọn đèn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "遠遠看見書院的溫暖燈火，旅人的心裡立刻踏實起來。",
+        "simp": "远远看见书院的温暖灯火，旅人的心里立刻踏实起来。",
+        "pinyin": "Yuǎnyuǎn kànjiàn shūyuàn de wēnnuǎn dēnghuǒ, lǚrén de xīnlǐ lìkè tāshi qǐlái.",
+        "meaning": "Từ xa trông thấy ánh đèn ấm áp của thư viện, lòng lữ khách liền thấy yên tâm."
+      }
+    },
+    {
+      "id": "w3_tv_30",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "毛筆",
+      "simp": "毛笔",
+      "pinyin": "máobǐ",
+      "zhuyin": "ㄇㄠˊ ㄅㄧˇ",
+      "meaning": "Bút lông",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "書瑤拿起細毛筆，小心翼翼地補寫褪色的字跡。",
+        "simp": "书瑶拿起细毛笔，小心翼翼地补写褪色的字迹。",
+        "pinyin": "Shūyáo náqǐ xì máobǐ, xiǎoxīn-yìyì de bǔxiě tuìsè de zìjì.",
+        "meaning": "Thư Dao cầm cây bút lông mảnh, cẩn thận tô lại từng nét chữ bị phai màu."
+      }
+    },
+    {
+      "id": "w3_tv_31",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "硯台",
+      "simp": "砚台",
+      "pinyin": "yàntái",
+      "zhuyin": "ㄧㄢˋ ㄊㄞˊ",
+      "meaning": "Nghiên mực",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "小墨往石硯台裡滴了幾滴清水，開始專心磨墨。",
+        "simp": "小墨往石砚台里滴了几滴清水，开始专心磨墨。",
+        "pinyin": "Xiǎomò wǎng shí yàntái lǐ dī le jǐ dī qīngshuǐ, kāishǐ zhuānxīn mómò.",
+        "meaning": "Tiểu Mặc nhỏ vài giọt nước trong vào nghiên đá rồi bắt đầu chăm chú mài mực."
+      }
+    },
+    {
+      "id": "w3_tv_32",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "宣紙",
+      "simp": "宣纸",
+      "pinyin": "xuānzhǐ",
+      "zhuyin": "ㄒㄩㄢ ㄓˇ",
+      "meaning": "Giấy tuyên (giấy viết thư pháp)",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "為了把古詩保存下來，我們打算用最好的宣紙重新抄寫。",
+        "simp": "为了把古诗保存下来，我们打算用最好的宣纸重新抄写。",
+        "pinyin": "Wèile bǎ gǔshī bǎocún xiàlái, wǒmen dǎsuàn yòng zuìhǎo de xuānzhǐ chóngxīn chāoxiě.",
+        "meaning": "Để lưu giữ bài thơ cổ, chúng tôi dự định dùng giấy tuyên tốt nhất chép lại."
+      }
+    },
+    {
+      "id": "w3_tv_33",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "抄寫",
+      "simp": "抄写",
+      "pinyin": "chāoxiě",
+      "zhuyin": "ㄔㄠ ㄒㄧㄝˇ",
+      "meaning": "Chép lại, sao chép",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "小墨端正地坐在書桌前，一字一句認真抄寫手稿。",
+        "simp": "小墨端正地坐在书桌前，一字一句认真抄写手稿。",
+        "pinyin": "Xiǎomò duānzhèng de zuò zài shūzhuō qián, yízì-yíjù rènzhēn chāoxiě shǒugǎo.",
+        "meaning": "Tiểu Mặc ngồi ngay ngắn trước bàn học, chăm chú chép từng chữ trong bản thảo."
+      }
+    },
+    {
+      "id": "w3_tv_34",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "修復",
+      "simp": "修复",
+      "pinyin": "xiūfù",
+      "zhuyin": "ㄒㄧㄡ ㄈㄨˋ",
+      "meaning": "Tu bổ, phục chế",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "經過大家一夜的努力，這本珍藏古籍終於修復完成了。",
+        "simp": "经过大家一夜的努力，这本珍藏古籍终于修复完成了。",
+        "pinyin": "Jīngguò dàjiā yíyè de nǔlì, zhè běn zhēncáng gǔjí zhōngyú xiūfù wánchéng le.",
+        "meaning": "Sau một đêm nỗ lực của mọi người, cuốn sách cổ quý giá cuối cùng đã được phục chế xong."
+      }
+    },
+    {
+      "id": "w3_tv_35",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "保存",
+      "simp": "保存",
+      "pinyin": "bǎocún",
+      "zhuyin": "ㄅㄠˇ ㄘㄨㄣˊ",
+      "meaning": "Bảo quản, lưu giữ",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這幅古老的山河地圖被完好地保存在藏書閣裡。",
+        "simp": "这幅古老的山河地图被完好地保存在藏书阁里。",
+        "pinyin": "Zhè fú gǔlǎo de shānhé dìtú bèi wánhǎo de bǎocún zài Cángshūgé lǐ.",
+        "meaning": "Tấm bản đồ sơn hà cổ xưa này được lưu giữ nguyên vẹn trong Tàng Thư Các."
+      }
+    },
+    {
+      "id": "w3_tv_36",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "朗讀",
+      "simp": "朗读",
+      "pinyin": "lǎngdú",
+      "zhuyin": "ㄌㄤˇ ㄉㄨˊ",
+      "meaning": "Đọc to, đọc diễn cảm",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "清晨的院子裡常常傳來學生們清脆的朗讀聲。",
+        "simp": "清晨的院子里常常传来学生们清脆的朗读声。",
+        "pinyin": "Qīngchén de yuànzi lǐ chángcháng chuánlái xuéshēngmen qīngcuì de lǎngdúshēng.",
+        "meaning": "Sáng sớm trong sân thường vang lên tiếng đọc bài trong trẻo của các học trò."
+      }
+    },
+    {
+      "id": "w3_tv_37",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "文章",
+      "simp": "文章",
+      "pinyin": "wénzhāng",
+      "zhuyin": "ㄨㄣˊ ㄓㄤ",
+      "meaning": "Bài văn, tác phẩm văn học",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "這篇文章詳細記錄了畫師當年走遍山河的故事。",
+        "simp": "这篇文章详细记录了画师当年走遍山河的故事。",
+        "pinyin": "Zhè piān wénzhāng xiángxì jìlù le huàshī dāngnián zǒubiàn shānhé de gùshi.",
+        "meaning": "Bài văn này ghi chép chi tiết câu chuyện họa sư năm xưa đi khắp sơn hà."
+      }
+    },
+    {
+      "id": "w3_tv_38",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "起源",
+      "simp": "起源",
+      "pinyin": "qǐyuán",
+      "zhuyin": "ㄑㄧˇ ㄩㄢˊ",
+      "meaning": "Nguồn gốc, khởi nguồn",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "為了徹底解決危機，我們必須先弄清褪墨的起源。",
+        "simp": "为了彻底解决危机，我们必须先弄清褪墨的起源。",
+        "pinyin": "Wèile chèdǐ jiějué wēijī, wǒmen bìxū xiān nòngqīng Tuìmò de qǐyuán.",
+        "meaning": "Để giải quyết triệt để khủng hoảng, chúng ta phải làm rõ nguồn gốc của Phai Mực trước."
+      }
+    },
+    {
+      "id": "w3_tv_39",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "智慧",
+      "simp": "智慧",
+      "pinyin": "zhìhuì",
+      "zhuyin": "ㄓˋ ㄏㄨㄟˋ",
+      "meaning": "Trí tuệ, sự thông thái",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "每一卷古籍都凝聚著前人的智慧與心血。",
+        "simp": "每一卷古籍都凝聚着前人的智慧与心血。",
+        "pinyin": "Měi yì juǎn gǔjí dōu níngjùzhe qiánrén de zhìhuì yǔ xīnxuè.",
+        "meaning": "Mỗi cuốn sách cổ đều kết tinh trí tuệ và tâm huyết của người đi trước."
+      }
+    },
+    {
+      "id": "w3_tv_40",
+      "type": "vocab",
+      "lv": 3,
+      "trad": "收穫",
+      "simp": "收获",
+      "pinyin": "shōuhuò",
+      "zhuyin": "ㄕㄡ ㄏㄨㄛˋ",
+      "meaning": "Thu hoạch, gặt hái",
+      "levels": {
+        "hsk": 3,
+        "tocfl": "B1"
+      },
+      "example": {
+        "trad": "今晚在書院夜讀不僅找到線索，大家的中文也有滿滿收穫！",
+        "simp": "今晚在书院夜读不仅找到线索，大家的中文也有满满收获！",
+        "pinyin": "Jīnwǎn zài shūyuàn yèdú bùjǐn zhǎodào xiànsuǒ, dàjiā de Zhōngwén yě yǒu mǎnmǎn shōuhuò!",
+        "meaning": "Đêm đọc sách ở thư viện tối nay không chỉ tìm thấy manh mối mà tiếng Trung của mọi người cũng thu hoạch đầy ắp!"
+      }
+    }
+  ]
+}

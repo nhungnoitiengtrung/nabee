@@ -1,0 +1,955 @@
+{
+  "npcs": [
+    {
+      "id": "w5_thuyentruong",
+      "name": "Thuyền Trưởng Hải Văn Uyên",
+      "hanziTitle": "渡書船長 · 海文淵",
+      "role": "Thuyền Trưởng Dẫn Đường & Chuyên Gia Chiến Lược Đọc Lướt",
+      "gender": "male",
+      "mapId": "w5_dothu",
+      "x": 26,
+      "y": 86,
+      "sprite": "content/world5/assets/npcs/w5_thuyentruong.webp",
+      "portrait": "content/world5/assets/npcs/w5_thuyentruong.webp",
+      "greeting": "Chào tân thủy thủ! Ta là Hải Văn Uyên. Muốn vượt Bách Gia Thư Hải nhanh mà không lạc chữ, hãy đọc lướt nắm từ khóa và chủ chỉ trước khi mổ xẻ chi tiết!",
+      "tips": [
+        "Đọc lướt (Skimming): nhìn 序言 (tự ngôn), 概覽 (khái lãm) và 關鍵詞 (từ khóa) để bắt ngay mạch văn.",
+        "Bấm thanh 📚 Bách Gia Thư Hải phía trên để tra âm Hán-Việt và làm thử thách Phân Biệt Văn Phong!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_thuyentruong_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào tân thủy thủ! Ta là Hải Văn Uyên, thuyền trưởng của Độ Thư Cảng. Ra khơi trên biển sách này mà đọc từng chữ một thì dễ lạc giữa sương mù lắm. Muốn đi nhanh, hãy nhìn mục lục, nắm từ khóa, đọc lướt để bắt trọn chủ chỉ của cả trang văn. Sẵn sàng căng buồm chưa nào?"
+        },
+        {
+          "id": "studio_w5_thuyentruong_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎來到渡書港！在茫茫書海中啟航，切勿逐字死讀。務必先瀏覽目錄與摘要，抓準關鍵詞，迅速推斷篇章主旨，這才是閱讀長文的航海指南。",
+          "pinyin": "Huānyíng láidào Dùshūgǎng! Zài mángmáng shūhǎi zhōng qǐháng, qièwù zhúzì sǐdú. Wùbì xiān liúlǎn mùlù yǔ zhāiyào, zhuāzhǔn guānjiàncí, xùnsù tuīduàn piānzhāng zhǔzhǐ, zhè cái shì yuèdú chángwén de hánghǎi zhǐnán."
+        }
+      ]
+    },
+    {
+      "id": "w5_dangkydoc",
+      "name": "Chưởng Quầy Lâm Nhã Thư",
+      "hanziTitle": "典籍掌櫃 · 林雅書",
+      "role": "Thủ Thư Sảnh Đăng Ký & Cố Vấn Âm Hán-Việt · Văn Phong 書面語",
+      "gender": "female",
+      "mapId": "w5_dothu",
+      "x": 52,
+      "y": 85,
+      "sprite": "content/world5/assets/npcs/w5_dangkydoc.webp",
+      "portrait": "content/world5/assets/npcs/w5_dangkydoc.webp",
+      "greeting": "Chào mừng bạn ghé sảnh đăng ký Độ Thư Cảng! Tôi là Lâm Nhã Thư. Không có phiên âm nhưng bạn có báu vật cực mạnh: âm Hán-Việt để đoán chuẩn từ ghép HSK 5!",
+      "tips": [
+        "Âm Hán-Việt là cầu nối vàng ở HSK 5: 典籍 (điển tịch), 闡釋/詮釋 (thuyên thích), 傾向 (khuynh hướng), 顯著 (hiển trứ).",
+        "Phân biệt văn phong: 口語 (văn nói) dùng 如果 / 一定要 / 一直到現在, còn 書面語 (văn viết) dùng 倘若 / 務必 / 迄今."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_dangkydoc_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào mừng bạn ghé sảnh đăng ký của Độ Thư Cảng. Tôi là Lâm Nhã Thư. Bước sang Bách Gia Thư Hải, phiên âm sẽ ẩn hoàn toàn, nhưng bạn có một báu vật cực kỳ lợi hại: âm Hán-Việt! Chỉ cần liên hệ từ ghép như 典籍 là điển tịch, bạn sẽ đoán trúng nghĩa và phân biệt rõ văn nói với văn viết trang trọng."
+        },
+        {
+          "id": "studio_w5_dangkydoc_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "您好，我是林雅書。在百家書海，口語和書面語的措辭截然不同。善用漢字字根與漢越音聯想，不僅能精準領會典雅文風，更能輕鬆駕馭高階文章。",
+          "pinyin": "Nínhǎo, wǒ shì Lín Yǎshū. Zài Bǎijiā Shūhǎi, kǒuyǔ hé shūmiànyǔ de cuòcí jiérán bùtóng. Shànyòng Hànzì zìgēn yǔ Hàn-Yuèyīn liánxiǎng, bùjǐn néng jīngzhǔn lǐnghuì diǎnyǎ wénfēng, gèng néng qīngsōng jiàyù gāojiē wénzhāng."
+        }
+      ]
+    },
+    {
+      "id": "w5_nguoithuongthuyen",
+      "name": "Người Lái Đò Giấy A Mặc",
+      "hanziTitle": "紙船擺渡人 · 阿墨",
+      "role": "Thủy Thủ Đò Giấy & Người Đưa Tin Quần Đảo Thư Hải",
+      "gender": "male",
+      "mapId": "w5_dothu",
+      "x": 76,
+      "y": 86,
+      "sprite": "content/world5/assets/npcs/w5_nguoithuongthuyen.webp",
+      "portrait": "content/world5/assets/npcs/w5_nguoithuongthuyen.webp",
+      "greeting": "Chào bạn! Mình là A Mặc, người lái đò giấy. Nghe nói Thư Trùng Vương đang gặm nhấm các hòn đảo ngoài khơi — luyện xong đọc tìm và văn phong là mình chèo thuyền sang Thi Đảo liền nhé!",
+      "tips": [
+        "Đọc tìm (Scanning): dùng 檢索 (kiểm sách/tra cứu) để quét nhanh tên riêng, mốc thời gian và từ nối logic (鑑於, 諸如, 縱然).",
+        "Hoàn thành 20 từ 3 sao+ để mở khóa Khảo Hạch Độ Thư Cảng (W5-DT) cùng Thuyền Trưởng Hải Văn Uyên!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_nguoithuongthuyen_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là A Mặc, người lái đò giấy ở bến Độ Thư Cảng. Mấy hôm nay sóng biển sách dâng cao lạ thường, nghe đồn Thư Trùng Vương đang gặm nhấm các hòn đảo ngoài khơi đó! Bạn nhớ luyện kỹ đọc tìm thông tin rồi mở HUD Bách Gia Thư Hải thử thách văn phong trước khi lên thuyền sang Thi Đảo nhé!"
+        },
+        {
+          "id": "studio_w5_nguoithuongthuyen_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "嗨，我是紙船擺渡人阿墨！聽說書蟲王正在吞噬遠方的古典群島。快乘上紙船，用你的漢越直覺和閱讀策略，一起去守護百家書海吧！",
+          "pinyin": "Hāi, wǒ shì zhǐchuán bǎidùrén Āmò! Tīngshuō Shūchóngwáng zhèngzài tūnshì yuǎnfāng de gǔdiǎn qúndǎo. Kuài chéngshàng zhǐchuán, yòng nǐ de Hàn-Yuè zhíjué hé yuèdú cèlüè, yìqǐ qù shǒuhù Bǎijiā Shūhǎi ba!"
+        }
+      ]
+    },
+    {
+      "id": "w5_lybach",
+      "name": "Thi Tiên Lý Bạch",
+      "hanziTitle": "詩仙 · 李白",
+      "role": "Thi Tiên Đường Triều • Người Bạn Cũ Từ Mùa 1 Đang Tìm Lại Hồn Thơ",
+      "gender": "male",
+      "mapId": "w5_thidao",
+      "x": 25,
+      "y": 85,
+      "sprite": "content/world5/assets/npcs/w5_lybach.webp",
+      "portrait": "content/world5/assets/npcs/w5_lybach.webp",
+      "greeting": "Ồ, người bạn cũ từ Mặc Viên Cổ Tự! Bầy mọt sách của Thư Trùng Vương gặm mất vần thơ trong đầu ta rồi — nhìn trăng sáng mà ta quên khuấy câu sau bài Tĩnh Dạ Tư! Giúp ta tìm lại ý cảnh nhé!",
+      "tips": [
+        "Thơ Đường gửi tình trong cảnh (借景抒情): đọc trăng sáng (明月) để thấy nỗi nhớ quê (鄉愁), đọc thác bay (飛瀑) để thấy khí thế hào phóng (豪放).",
+        "Mở thanh 📚 Bách Gia Thư Hải phía trên để làm thử thách Cảm Thụ Thơ Đường & khôi phục vần thơ cho Lý Bạch!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_lybach_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Ồ, người bạn cũ từ Mặc Viên Cổ Tự đây rồi! Ta là Lý Bạch. Lạ thật, từ khi bầy mọt sách của Thư Trùng Vương bay qua Thi Đảo, ta nhìn trăng sáng mà bỗng quên khuấy nửa sau bài Tĩnh Dạ Tư! Bạn mau dùng hình ảnh, vần điệu và âm Hán-Việt giúp ta tìm lại hồn thơ nhé!"
+        },
+        {
+          "id": "studio_w5_lybach_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "老朋友，我們又重逢了！我乃詩仙李白。書蟲竟啃空了我詩句的意境，舉頭望明月，卻一時記不起下句情懷！快隨我一同吟誦唐詩，重現字裡行間的豪放與餘韻吧！",
+          "pinyin": "Lǎo péngyou, wǒmen yòu chóngféng le! Wǒ nǎi Shīxiān Lǐ Bái. Shūchóng jìng kěnkōng le wǒ shījù de yìjìng, jǔtóu wàng míngyuè, què yìshí jìbuqǐ xiàjù qínghuái! Kuài suí wǒ yìtóng yínsòng Tángshī, chóngxiàn zìlǐ hángjiān de háofàng yǔ yúyùn ba!"
+        }
+      ]
+    },
+    {
+      "id": "w5_duphuc",
+      "name": "Nữ Sử Chép Thơ Đỗ Thanh Loan",
+      "hanziTitle": "錄詩女史 · 杜青鸞",
+      "role": "Học Sĩ Thưởng Tích Thơ Đường & Cố Vấn Ý Tượng · Ý Ngoài Lời",
+      "gender": "female",
+      "mapId": "w5_thidao",
+      "x": 52,
+      "y": 85,
+      "sprite": "content/world5/assets/npcs/w5_duphuc.webp",
+      "portrait": "content/world5/assets/npcs/w5_duphuc.webp",
+      "greeting": "Chào quý khách ghé Thi Đảo! Tôi là Đỗ Thanh Loan. Thưởng thức thơ Đường không chỉ là đọc mặt chữ mà là cảm nhận 意象 (ý tượng), 留白 (khoảng lặng) và 言外之意 (ý ngoài lời).",
+      "tips": [
+        "Nhóm từ cảm thụ văn học HSK 5 rất giàu âm Hán-Việt: 意境 (ý cảnh), 含蓄 (hàm súc), 餘韻 (dư vận), 共鳴 (cộng minh).",
+        "So sánh văn nói và văn thơ: 很想家 → 鄉愁 / 思念故鄉; 說話不明說 → 含蓄 / 留白."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_duphuc_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào quý khách ghé Thi Đảo! Tôi là Đỗ Thanh Loan, nữ sử chép thơ Đường. Đọc thơ cổ không chỉ là dịch nghĩa từng chữ, mà là cảm nhận ý tượng như ánh trăng, con thuyền cô độc, và đọc ra ý ngoài lời ẩn sau nét chữ hàm súc. Hãy mở HUD Bách Gia Thư Hải để cùng tôi thử thách cảm thụ thơ ca nhé!"
+        },
+        {
+          "id": "studio_w5_duphuc_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎來到詩島，我是錄詩女史杜青鸞。賞析唐詩貴在品味意象與韻律，更要領悟借景抒情的言外之意。透過漢越音聯想，古詩的留白與典雅將一目了然。",
+          "pinyin": "Huānyíng láidào Shīdǎo, wǒ shì lùshī nǚshǐ Dù Qīngluán. Shǎngxī Tángshī guì zài pǐnwèi yìxiàng yǔ yùnlǜ, gèng yào lǐngwù jièjǐng shūqíng de yánwài zhī yì. Tòuguò Hàn-Yuèyīn liánxiǎng, gǔshī de liúbái yǔ diǎnyǎ jiāng yímù liǎorán."
+        }
+      ]
+    },
+    {
+      "id": "w5_tieuhoatho",
+      "name": "Tiểu Đồng Đèn Lồng Thơ A Vận",
+      "hanziTitle": "詩燈小童 · 阿韻",
+      "role": "Người Giữ Đèn Lồng Thơ Cổ Trên Cầu Đá Thi Đảo",
+      "gender": "male",
+      "mapId": "w5_thidao",
+      "x": 76,
+      "y": 86,
+      "sprite": "content/world5/assets/npcs/w5_tieuhoatho.webp",
+      "portrait": "content/world5/assets/npcs/w5_tieuhoatho.webp",
+      "greeting": "Chào bạn! Mình là A Vận! Mỗi chiếc đèn lồng trên cầu đá này cất giữ một từ HSK 5 về thơ ca và phong cảnh. Chinh phục 20 từ 3 sao+ để mở Khảo Hạch Thi Đảo cùng Lý Bạch nhé!",
+      "tips": [
+        "Dùng 🧭 La Bàn Hán-Việt trên thanh HUD để lọc nhanh 40 từ Thi Đảo và bấm 🔊 Nghe phát âm chuẩn Đài Loan.",
+        "Đậu Khảo Hạch Thi Đảo (W5-TD) sẽ giúp Lý Bạch lấy lại trọn vẹn ký ức thơ Đường!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_tieuhoatho_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là A Vận, tiểu đồng treo đèn lồng thơ trên cầu đá! Mỗi chiếc đèn lồng ở đây đều cất giữ một từ vựng HSK năm về thi ca, phong cảnh và cảm xúc. Thắp sáng hai mươi từ ba sao trở lên là Thi Tiên Lý Bạch sẽ mở Khảo Hạch Thi Đảo ngay đó!"
+        },
+        {
+          "id": "studio_w5_tieuhoatho_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "嗨，我是詩燈小童阿韻！石橋上的每一盞詩燈都藏著唐詩的意境與名句。快點亮這四十個詞彙，陪李白先生找回不朽的詩篇吧！",
+          "pinyin": "Hāi, wǒ shì shīdēng xiǎotóng Āyùn! Shíqiáo shàng de měi yì zhǎn shīdēng dōu cángzhe Tángshī de yìjìng yǔ míngjù. Kuài diǎnliàng zhè sìshí gè cíhuì, péi Lǐ Bái xiānsheng zhǎohuí bùxiǔ de shīpiān ba!"
+        }
+      ]
+    },
+    {
+      "id": "w5_tumathien",
+      "name": "Thái Sử Công Tư Mã Thiên",
+      "hanziTitle": "太史公 · 司馬遷",
+      "role": "Đại Sử Gia Đời Hán • Tác Giả Bộ Sử Ký & Người Giữ Chân Tướng Lịch Sử",
+      "gender": "male",
+      "mapId": "w5_sudao",
+      "x": 25,
+      "y": 85,
+      "sprite": "content/world5/assets/npcs/w5_tumathien.webp",
+      "portrait": "content/world5/assets/npcs/w5_tumathien.webp",
+      "greeting": "Chào vị học giả trẻ! Ta là Tư Mã Thiên. Chép sử cốt ở thẳng thắn công tâm: sự kiện thật (史實) phải tách bạch khỏi lời bình luận (評述). Nhờ bạn cùng ta lọc bỏ lời suy đoán mà bầy mọt sách chèn vào thẻ tre Sử Ký!",
+      "tips": [
+        "Sự kiện thật (史實): nêu rõ thời gian, địa điểm, hành động có thể kiểm chứng bằng 史料 (sử liệu) hay 碑文 (bia đá).",
+        "Lời bình luận (評述): thường kèm từ đánh giá như 顯然 (hiển nhiên), 偏頗 (thiên lệch), 偉大/愚蠢, hoặc 臆測 (suy đoán)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_tumathien_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào vị học giả trẻ! Ta là Tư Mã Thiên, người chép bộ Sử Ký. Chép sử cốt ở thẳng thắn và công tâm: sự việc xảy ra thế nào phải ghi đúng như thế, còn lời khen chê bình luận phải tách riêng ra. Bầy mọt sách đang chèn lời suy đoán vào giữa thẻ tre của ta — nhờ bạn đối chiếu và tách rõ sự kiện thật khỏi lời bình nhé!"
+        },
+        {
+          "id": "studio_w5_tumathien_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎來到史島，我是太史公司馬遷。撰寫史記貴在據實記載、不虛美亦不隱惡。如今書蟲竟將偏頗的評述混入史實之中，請與我一同考證竹簡，還原歷史的本來面貌！",
+          "pinyin": "Huānyíng láidào Shǐdǎo, wǒ shì Tàishǐgōng Sīmǎ Qiān. Zhuànxiě Shǐjì guì zài jùshí jìzǎi, bù xūměi yì bù yǐn'è. Rújīn shūchóng jìng jiāng piānpō de píngshù hùnrù shǐshí zhīzhōng, qǐng yǔ wǒ yìtóng kǎozhèng zhújiǎn, huányuán lìshǐ de běnlái miànmào!"
+        }
+      ]
+    },
+    {
+      "id": "w5_khacvan",
+      "name": "Nữ Quan Khảo Sử Ban Minh Nguyệt",
+      "hanziTitle": "考史女官 · 班明月",
+      "role": "Chuyên Gia Khảo Chứng Sử Liệu & Phân Tách Sự Kiện — Lời Bình",
+      "gender": "female",
+      "mapId": "w5_sudao",
+      "x": 52,
+      "y": 85,
+      "sprite": "content/world5/assets/npcs/w5_khacvan.webp",
+      "portrait": "content/world5/assets/npcs/w5_khacvan.webp",
+      "greeting": "Xin chào! Tôi là Ban Minh Nguyệt, nữ quan khảo sử. Khi đọc bài tự sự lịch sử HSK 5, hãy để ý từ nối: 史載 (sử ghi) khác hẳn 據傳 (tương truyền) hay 臆測 (đoán mò). Mở thanh HUD để luyện tách sự kiện và lời bình nhé!",
+      "tips": [
+        "Nhóm từ khẳng định chứng cứ: 史實 (sử thực), 佐證 (tá chứng), 印證 (ấn chứng), 翔實 (tường thực), 確鑿 (xác tạc).",
+        "Nhóm từ cảnh báo thông tin chưa kiểm chứng/bóp méo: 據傳 (cứ truyền), 臆測 (ức trắc), 杜撰 (đỗ soạn), 篡改 (soán cải)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_khacvan_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Xin chào! Tôi là Ban Minh Nguyệt, nữ quan khảo sử trên Sử Đảo. Khi đọc văn bản lịch sử HSK năm, hãy để ý các dấu hiệu ngôn ngữ: mốc thời gian, địa danh và động từ ghi chép thuộc về sử thực; còn những từ như hiển nhiên, đoán chắc hay khen chê thường là lời bình luận. Mở HUD Bách Gia Thư Hải để thử thách phân tách cùng tôi nhé!"
+        },
+        {
+          "id": "studio_w5_khacvan_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "您好，我是考史女官班明月。研讀史料時，切記區分客觀記載與主觀褒貶。善用漢越音辨識史實、佐證與臆測，就能迅速看穿被篡改的段落！",
+          "pinyin": "Nínhǎo, wǒ shì kǎoshǐ nǚguān Bān Míngyuè. Yándú shǐliào shí, qièjì qūfēn kèguān jìzǎi yǔ zhǔguān bāobiǎn. Shànyòng Hàn-Yuèyīn biànshí shǐshí, zuǒzhèng yǔ yìcè, jiù néng xùnsù kànchuān bèi cuàngǎi de duànluò!"
+        }
+      ]
+    },
+    {
+      "id": "w5_thuoctre",
+      "name": "Tiểu Đồng Xâu Thẻ Tre A Giản",
+      "hanziTitle": "編簡小童 · 阿簡",
+      "role": "Người Sắp Xếp Niên Biểu & Xâu Thẻ Tre Sử Quán",
+      "gender": "male",
+      "mapId": "w5_sudao",
+      "x": 76,
+      "y": 86,
+      "sprite": "content/world5/assets/npcs/w5_thuoctre.webp",
+      "portrait": "content/world5/assets/npcs/w5_thuoctre.webp",
+      "greeting": "Chào bạn! Mình là A Giản! Bầy mọt sách làm rối tung thứ tự thời gian (時序) của 40 thẻ tre từ vựng lịch sử rồi — đạt 20 từ 3 sao+ là Thái Sử Công mở Khảo Hạch Sử Đảo (W5-SD) ngay!",
+      "tips": [
+        "Chạm 🧭 Gợi Ý Hán-Việt trên thanh HUD để tra nhanh cả 40 từ Sử Đảo và nghe phát âm chuẩn.",
+        "Hoàn thành thử thách 📜 Tách Sự Kiện & Lời Bình trên HUD để nhận thưởng +120 EXP & Hào Quang!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_thuoctre_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là A Giản, tiểu đồng chuyên xâu lại thẻ tre Sử Ký! Bầy mọt sách làm rối tung bốn mươi thẻ từ vựng lịch sử rồi — bạn mau dùng La Bàn Hán-Việt gom đủ hai mươi từ ba sao trở lên để mở Khảo Hạch Sử Đảo cùng Thái Sử Công nhé!"
+        },
+        {
+          "id": "studio_w5_thuoctre_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "嗨，我是編簡小童阿簡！書蟲把四十枚竹簡詞彙全都弄亂啦！快用漢越音指南點亮它們，幫太史公把史書重新整理好吧！",
+          "pinyin": "Hāi, wǒ shì biānjiǎn xiǎotóng Ājiǎn! Shūchóng bǎ sìshí méi zhújiǎn cíhuì quándōu nòngluàn la! Kuài yòng Hàn-Yuèyīn zhǐnán diǎnliàng tāmen, bāng Tàishǐgōng bǎ shǐshū chóngxīn zhěnglǐ hǎo ba!"
+        }
+      ]
+    },
+    {
+      "id": "w5_trangtu",
+      "name": "Triết Gia Trang Tử (莊子)",
+      "role": "Chủ Đảo Bách Gia · Giấc Mộng Hồ Điệp",
+      "mapId": "w5_bachgia",
+      "x": 28,
+      "y": 86,
+      "scale": 1.05,
+      "sprite": "content/world5/assets/npcs/w5_trangtu.webp",
+      "greeting": "Chào vị lữ khách của Thư Hải! Ta là Trang Tử. Đêm qua ta mơ mình hóa cánh bướm tiêu dao (逍遙), tỉnh dậy lại tự hỏi: là Trang Chu mơ hóa bướm, hay bướm mơ hóa Trang Chu? Đừng chỉ bám lấy mặt chữ — hãy đọc thấu tầng 隱喻 (ẩn dụ) và 寓意 (ngụ ý) phía sau mỗi câu chuyện nhé!",
+      "tips": [
+        "Ngụ ngôn cổ (寓言) mượn hình ảnh gần gũi (cánh bướm, đàn cá) để gợi mở 哲理 (triết lý) sâu xa.",
+        "Đạt 20/40 từ Bách Gia Đảo từ 3 sao+ để mở Khảo Hạch Bách Gia Đảo (W5-BG) cùng Trang Tử!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_trangtu_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào vị lữ khách của Thư Hải. Ta là Trang Tử. Đêm qua ta mơ mình hóa thành cánh bướm bay lượn, khi tỉnh dậy lại không rõ là Trang Chu mơ hóa bướm, hay bướm mơ hóa Trang Chu. Đừng chỉ đọc mặt chữ, hãy lắng nghe tầng ẩn dụ sâu xa phía sau mỗi câu chuyện ngụ ngôn nhé."
+        },
+        {
+          "id": "studio_w5_trangtu_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎來到百家島，我是莊子。不知周之夢為胡蝶與，胡蝶之夢為周與？閱讀古人的寓言與比喻時，切莫只看字面，要用心體會其中的深意與哲理。",
+          "pinyin": "Huānyíng láidào Bǎijiādǎo, wǒ shì Zhuāngzǐ. Bùzhī Zhōu zhī mèng wéi húdié yú, húdié zhī mèng wéi Zhōu yú? Yuèdú gǔrén de yùyán yǔ bǐyù shí, qièmò zhǐ kàn zìmiàn, yào yòngxīn tǐhuì qízhōng de shēnyì yǔ zhélǐ."
+        }
+      ],
+      "hanziTitle": "莊子 · 漆園吏",
+      "portrait": "content/world5/assets/npcs/w5_trangtu.webp"
+    },
+    {
+      "id": "w5_biensi",
+      "name": "Biện Luận Sư Huệ Thi (惠施)",
+      "role": "Trưởng Luận Trường Bách Gia · Phá Ngụy Biện",
+      "mapId": "w5_bachgia",
+      "x": 52,
+      "y": 87,
+      "scale": 1.02,
+      "sprite": "content/world5/assets/npcs/w5_biensi.webp",
+      "greeting": "Khoan đã, bạn trẻ! Ta là Huệ Thi, Biện Luận Sư của Bách Gia Đảo. Bạn có chắc con cá dưới cầu Hào Lương kia đang vui không? Bầy Thư Trùng vừa gieo đầy 詭辯 (ngụy biện) và lời giải thích 牽強 (khiên cưỡng) vào thư viện — hãy mở thử thách Giải Mã Ẩn Dụ & Lập Luận trên HUD để cùng ta 駁斥 (bác bỏ) chúng!",
+      "tips": [
+        "Luôn kiểm tra mạch 推理 (suy lý) và 類比 (loại tỷ) để phát hiện 盲點 (điểm mù) trong lập luận.",
+        "Hoàn thành thử thách 🦋 Ẩn Dụ & Lập Luận trên HUD Bách Gia Thư Hải để nhận +120 EXP & Hào Quang!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_biensi_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Khoan đã, bạn trẻ! Ta là Huệ Thi, Biện Luận Sư của Bách Gia Đảo. Bạn có chắc con cá dưới cầu Hào Lương kia đang vui không? Muốn thắng trong tranh biện cổ đại, phải phân minh luận điểm, luận cứ và tránh rơi vào ngụy biện của bầy mọt sách đấy!"
+        },
+        {
+          "id": "studio_w5_biensi_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "慢著！我是惠施，百家島的辯論師。你怎麼知道橋下的魚兒快不快樂呢？想識破書蟲的詭辯，就得先理清論點、前提和推理的邏輯！",
+          "pinyin": "Mànzhe! Wǒ shì Huì Shī, Bǎijiādǎo de biànlùnshī. Nǐ zěnme zhīdào qiáoxià de yú'ér kuài bù kuàilè ne? Xiǎng shípò shūchóng de guǐbiàn, jiù děi xiān lǐqīng lùndiǎn, qiántí hé tuīlǐ de luójí!"
+        }
+      ],
+      "hanziTitle": "惠施 · 辯論師",
+      "portrait": "content/world5/assets/npcs/w5_biensi.webp"
+    },
+    {
+      "id": "w5_hodiepdong",
+      "name": "Tiểu Điệp Đồng (小蝶童)",
+      "role": "Học Đồng Bách Gia Thư Viện",
+      "mapId": "w5_bachgia",
+      "x": 75,
+      "y": 86,
+      "scale": 0.94,
+      "sprite": "content/world5/assets/npcs/w5_hodiepdong.webp",
+      "greeting": "Chào bạn! Mình là Tiểu Điệp Đồng của Bách Gia Thư Viện! Bầy mọt sách làm rối tung 40 thẻ từ vựng 寓言 (ngụ ngôn) và 思辨 (tư biện) rồi — đạt 10 từ 3 sao+ nhận danh hiệu Điệp Mộng Hiền Sĩ, đạt 20 từ là Trang Tử mở Khảo Hạch Bách Gia Đảo (W5-BG) ngay!",
+      "tips": [
+        "Chạm 🧭 Gợi Ý Hán-Việt trên thanh HUD để tra nhanh cả 40 từ Bách Gia Đảo và nghe phát âm chuẩn.",
+        "Đừng quên chào Trang Tử và Huệ Thi để nghe hai bậc hiền triết đối thoại bằng giọng Studio!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_hodiepdong_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là Tiểu Điệp Đồng của Bách Gia Thư Viện! Bầy mọt sách vừa làm lẫn lộn bốn mươi thẻ ngụ ngôn và lập luận rồi. Bạn mau mở La Bàn Hán-Việt luyện đủ hai mươi từ ba sao trở lên để Trang Tử mở Khảo Hạch Bách Gia Đảo nhé!"
+        },
+        {
+          "id": "studio_w5_hodiepdong_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "嗨，我是百家書院的小蝶童！書蟲把四十枚寓言與思辨詞卡全都弄混了！快打開漢越音指南點亮它們，一起解開莊子的蝴蝶之夢吧！",
+          "pinyin": "Hāi, wǒ shì Bǎijiā Shūyuàn de Xiǎodiétóng! Shūchóng bǎ sìshí méi yùyán yǔ sībiàn cíkǎ quándōu nònghùn le! Kuài dǎkāi Hàn-Yuèyīn zhǐnán diǎnliàng tāmen, yīqǐ jiěkāi Zhuāngzǐ de húdié zhī mèng ba!"
+        }
+      ],
+      "hanziTitle": "小蝶童 · 書院童",
+      "portrait": "content/world5/assets/npcs/w5_hodiepdong.webp"
+    },
+    {
+      "id": "w5_maton",
+      "name": "Ma Tôn Thành Ngữ (成語魔尊)",
+      "hanziTitle": "成語魔尊 · 擂台主",
+      "role": "Chủ Lôi Đài Hoàn Lương · Boss 1 Nối Thành Ngữ",
+      "mapId": "w5_loidai",
+      "x": 28,
+      "y": 86,
+      "scale": 1.06,
+      "sprite": "content/world5/assets/npcs/w5_maton.webp",
+      "portrait": "content/world5/assets/npcs/w5_maton.webp",
+      "greeting": "Ha ha, đối thủ cũ từ Mùa 1! Ta là Ma Tôn Thành Ngữ — nay đã 改邪歸正 (hoàn lương) làm chủ Thành Ngữ Lôi Đài để chặn bầy Thư Trùng xuyên tạc điển cố! Đạt 20/40 thành ngữ từ 3 sao+ để lên đài tỷ thí 🏆 Boss 1 Đấu Trường Nối Thành Ngữ (W5-B1) với ta!",
+      "tips": [
+        "Thành ngữ (成語) trong Thế Giới V được nhân điểm thưởng cao — hãy nhớ rõ điển cố, đừng 望文生義 (đoán bừa theo mặt chữ).",
+        "Đạt 20/40 thành ngữ Lôi Đài đạt 3 sao+ để mở khóa 🏆 Boss 1: Đấu Trường Nối Thành Ngữ (W5-B1, +650 EXP)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_maton_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Ha ha, lâu rồi không gặp, đối thủ cũ! Ta là Ma Tôn Thành Ngữ. Đừng lo, ta không còn phá sách nữa đâu, nay ta lập Lôi Đài này để ngăn bầy Thư Trùng làm méo mó thành ngữ cổ! Muốn qua ải Boss Một Nối Thành Ngữ, hãy dùng bốn mươi câu thành ngữ chuẩn xác để hạ ta nhé!"
+        },
+        {
+          "id": "studio_w5_maton_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "哈哈，老對手，好久不見！我成語魔尊如今已經改邪歸正，專程鎮守這座成語擂台！想通過第一道大關成語接龍，就拿出你最扎實的四字成語功力來應戰吧！",
+          "pinyin": "Hāhā, lǎo duìshǒu, hǎojiǔ bújiàn! Wǒ Chéngyǔ Mózūn rújīn yǐjīng gǎixié-guīzhèng, zhuānchéng zhènshǒu zhè zuò Chéngyǔ Lèitái! Xiǎng tōngguò dìyī dào dàguān chéngyǔ jiēlóng, jiù náchū nǐ zuì zhāshí de sìzì chéngyǔ gōnglì lái yìngzhàn ba!"
+        }
+      ]
+    },
+    {
+      "id": "w5_trongtai",
+      "name": "Trọng Tài Mộc Bảng (木榜裁判)",
+      "hanziTitle": "木榜裁判 · 執法官",
+      "role": "Trọng Tài Đấu Trường Nối Thành Ngữ",
+      "mapId": "w5_loidai",
+      "x": 52,
+      "y": 87,
+      "scale": 1.02,
+      "sprite": "content/world5/assets/npcs/w5_trongtai.webp",
+      "portrait": "content/world5/assets/npcs/w5_trongtai.webp",
+      "greeting": "Chào tuyển thủ! Ta là Trọng Tài Mộc Bảng. Luật 成語接龍 (Nối Thành Ngữ) rất nghiêm minh: chữ cuối câu trước nối sang chữ đầu câu sau và phải chuẩn ngữ cảnh. Mở ngay thử thách ⚔️ Nối Thành Ngữ Lôi Đài trên HUD Bách Gia Thư Hải để khởi động trước khi đấu Boss 1!",
+      "tips": [
+        "Chú ý chuỗi nối kinh điển trên đảo: 一舉兩得 → 得心應手 → 手舞足蹈; 畫蛇添足 → 足智多謀 → 謀事在人 → 人山人海 → 海闊天空.",
+        "Hoàn thành thử thách ⚔️ Nối Thành Ngữ Lôi Đài trên HUD để mở cờ w5_lh_5 và nhận +120 EXP & Hào Quang!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_trongtai_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào tuyển thủ! Ta là Trọng Tài Mộc Bảng của Thành Ngữ Lôi Đài. Luật nối thành ngữ rất nghiêm ngặt: chữ cuối của câu trước nối liền âm hoặc nghĩa sang câu sau, tuyệt đối không dùng sai ngữ cảnh. Hãy mở thử thách Nối Thành Ngữ trên thanh HUD để khởi động trước khi lên đài nhé!"
+        },
+        {
+          "id": "studio_w5_trongtai_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "選手你好，我是成語擂台的木榜裁判。成語接龍講究首尾相連、語境準確，切忌望文生義。先在書海導覽欄完成接龍熱身，再正式挑戰魔尊吧！",
+          "pinyin": "Xuǎnshǒu nǐhǎo, wǒ shì Chéngyǔ Lèitái de Mùbǎng Cáipàn. Chéngyǔ jiēlóng jiǎngjiū shǒuwěi xiānglián, yǔjìng zhǔnquè, qièjì wàngwén-shēngyì. Xiān zài Shūhǎi dǎolǎnlán wánchéng jiēlóng rèshēn, zài zhèngshì tiǎozhàn Mózūn ba!"
+        }
+      ]
+    },
+    {
+      "id": "w5_tieutrong",
+      "name": "Tiểu Trống Đài (擂台鼓童)",
+      "hanziTitle": "擂台鼓童 · 司鼓手",
+      "role": "Người Đánh Trống Khai Chiến Lôi Đài",
+      "mapId": "w5_loidai",
+      "x": 75,
+      "y": 86,
+      "scale": 0.94,
+      "sprite": "content/world5/assets/npcs/w5_tieutrong.webp",
+      "portrait": "content/world5/assets/npcs/w5_tieutrong.webp",
+      "greeting": "Tùng tùng tùng! Mình là Tiểu Trống Đài! Ma Tôn đã bày sẵn 40 tấm thẻ thành ngữ HSK 5 rồi — đạt 10 thành ngữ 3 sao+ nhận ngay danh hiệu Lôi Đài Kiếm Bút, đạt 20 thành ngữ là mình đánh trống khai chiến 🏆 Boss 1 Đấu Trường Nối Thành Ngữ liền!",
+      "tips": [
+        "Chạm 🧭 Gợi Ý Hán-Việt trên thanh HUD để tra âm Hán-Việt của cả 40 thành ngữ và bấm 🔊 Nghe phát âm chuẩn.",
+        "Cố lên! Vượt Boss 1 (W5-B1) là bạn đã đi trọn nửa chặng đường Thế Giới V rồi đó!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_tieutrong_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Tùng tùng tùng! Chào bạn, mình là Tiểu Trống Đài! Ma Tôn đã xếp sẵn bốn mươi tấm thẻ thành ngữ HSK năm trên lôi đài rồi. Đạt hai mươi từ ba sao trở lên là mình đánh trống khai chiến Boss Một Đấu Trường Nối Thành Ngữ ngay lập tức!"
+        },
+        {
+          "id": "studio_w5_tieutrong_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "咚咚咚！你好，我是擂台鼓童！魔尊已經擺好四十枚成語詞卡啦，只要點亮二十個以上，我就立刻敲響戰鼓，開啟成語接龍大戰！",
+          "pinyin": "Dōng dōng dōng! Nǐhǎo, wǒ shì Lèitái Gǔtóng! Mózūn yǐjīng bǎihǎo sìshí méi chéngyǔ cíkǎ la, zhǐyào diǎnliàng èrshí gè yǐshàng, wǒ jiù lìkè qiāoxiǎng zhàngǔ, kāiqǐ chéngyǔ jiēlóng dàzhàn!"
+        }
+      ]
+    },
+    {
+      "id": "w5_banzhu",
+      "name": "Ban Chủ Quan Hán Khanh (關漢卿)",
+      "hanziTitle": "關漢卿 · 戲院班主",
+      "role": "Đại Kịch Tác Gia · Chủ Rạp Hí Khúc Đảo",
+      "mapId": "w5_hikhuc",
+      "x": 28,
+      "y": 86,
+      "scale": 1.05,
+      "sprite": "content/world5/assets/npcs/w5_banzhu.webp",
+      "portrait": "content/world5/assets/npcs/w5_banzhu.webp",
+      "greeting": "Hoan nghênh vị khán giả đặc biệt! Ta là Quan Hán Khanh, Ban Chủ của Hí Khúc Đảo. Vở kịch tối nay thiếu mất một vai đối thoại (配角) then chốt vì bầy Thư Trùng đã gặm sạch chú thích 語氣 (ngữ khí) và 潛台詞 (ẩn ý lời thoại). Đạt 20/40 từ Hí Khúc 3 sao+ để mở Khảo Hạch Hí Khúc Đảo (W5-HK) cùng ta nhé!",
+      "tips": [
+        "Đọc thoại kịch cần chú ý 潛台詞 (lời thoại ngầm) và 伏筆 (phục bút), đừng chỉ nhìn nghĩa mặt chữ.",
+        "Đạt 20/40 từ Hí Khúc Đảo từ 3 sao+ để mở Khảo Hạch Hí Khúc Đảo (W5-HK, +540 EXP)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_banzhu_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Hoan nghênh vị khán giả đặc biệt! Ta là Quan Hán Khanh, Ban Chủ của Hí Khúc Đảo. Đêm nay vở kịch cổ thiếu mất một vai đối thoại then chốt vì bầy mọt sách đã xóa sạch lời dẫn ngữ khí. Bạn hãy giúp ta đọc vị ẩn ý sau mỗi lời thoại, để màn diễn có thể trọn vẹn mở màn nhé!"
+        },
+        {
+          "id": "studio_w5_banzhu_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎光臨戲曲島，我是班主關漢卿！今晚的大戲少了一位關鍵配角，台詞裡的語氣提示全被書蟲吃掉了。快來幫我們讀懂人物的潛台詞，讓這齣好戲順利開演吧！",
+          "pinyin": "Huānyíng guānglín Xìqǔdǎo, wǒ shì bānzhǔ Guān Hànqīng! Jīnwǎn de dàxì shǎo le yīwèi guānjiàn pèijué, táicí lǐ de yǔqì tíshì quán bèi shūchóng chīdiào le. Kuàilái bāng wǒmen dúdǒng rénwù de qiántáicí, ràng zhèchū hǎoxì shùnlì kāiyǎn ba!"
+        }
+      ]
+    },
+    {
+      "id": "w5_daokep",
+      "name": "Hoa Đán Thu Nguyệt (花旦秋月)",
+      "hanziTitle": "花旦秋月 · 名伶",
+      "role": "Đào Chính Hí Khúc Đảo · Nghệ Thuật Ngữ Khí",
+      "mapId": "w5_hikhuc",
+      "x": 52,
+      "y": 87,
+      "scale": 1.03,
+      "sprite": "content/world5/assets/npcs/w5_daokep.webp",
+      "portrait": "content/world5/assets/npcs/w5_daokep.webp",
+      "greeting": "Xin chào bạn! Thiếp là Hoa Đán Thu Nguyệt. Trên sân khấu hí khúc, cùng một câu 台詞 (lời thoại) nhưng đổi 語氣 (ngữ khí) hay thêm một nhịp 停頓 (ngừng nghỉ) liền chuyển từ khen ngợi thành 反諷 (mỉa mai sâu cay). Mở thử thách 🎭 Cảm Thụ Ngữ Khí & Thoại Kịch trên HUD để tập diễn cùng thiếp nhé!",
+      "tips": [
+        "Phân biệt kỹ sắc thái 婉轉 (uyển chuyển), 犀利 (sắc bén), 詼諧 (hóm hỉnh) và 反諷 (phản phúng) trong đối thoại.",
+        "Hoàn thành thử thách 🎭 Cảm Thụ Ngữ Khí & Thoại Kịch trên HUD để nhận +120 EXP & Hào Quang Thủy Tụ!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_daokep_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Xin chào bạn! Thiếp là Hoa Đán Thu Nguyệt. Trên sân khấu hí khúc, cùng một câu nói nhưng đổi ngữ khí liền biến từ khen ngợi thành mỉa mai sâu cay. Bạn hãy mở thử thách Cảm Thụ Ngữ Khí và Thoại Kịch trên thanh HUD để tập bắt nhịp cùng thiếp nhé!"
+        },
+        {
+          "id": "studio_w5_daokep_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，我是花旦秋月。在舞台上，同一句台詞換個語氣，就能從稱讚變成巧妙的反諷。快打開書海導覽欄，和我一起體會台詞裡的喜怒哀樂吧！",
+          "pinyin": "Nǐhǎo, wǒ shì Huādàn Qiūyuè. Zài wǔtái shàng, tóngyī jù táicí huàn gè yǔqì, jiù néng cóng chēngzàn biànchéng qiǎomiào de fǎnfěng. Kuài dǎkāi Shūhǎi dǎolǎnlán, hé wǒ yīqǐ tǐhuì táicí lǐ de xǐnù-āilè ba!"
+        }
+      ]
+    },
+    {
+      "id": "w5_tiendoi",
+      "name": "Tiểu Hậu Đài (小後台)",
+      "hanziTitle": "小後台 · 道具師",
+      "role": "Học Đồ Đạo Cụ & Phách Tre Cánh Gà",
+      "mapId": "w5_hikhuc",
+      "x": 75,
+      "y": 86,
+      "scale": 0.94,
+      "sprite": "content/world5/assets/npcs/w5_tiendoi.webp",
+      "portrait": "content/world5/assets/npcs/w5_tiendoi.webp",
+      "greeting": "Cạch cạch cạch! Mình là Tiểu Hậu Đài lo 道具 (đạo cụ) và 臉譜 (mặt nạ)! Đạt 10 từ Hí Khúc Đảo 3 sao+ nhận ngay danh hiệu Danh Linh Hí Viện, đạt 20 từ là Ban Chủ kéo rèm mở Khảo Hạch Hí Khúc Đảo (W5-HK) liền!",
+      "tips": [
+        "Chạm 🧭 Gợi Ý Hán-Việt trên thanh HUD để tra nhanh 40 từ sân khấu và nghe phát âm chuẩn từng từ.",
+        "Nhớ nói chuyện với cả Quan Hán Khanh và Hoa Đán Thu Nguyệt để nghe giọng thoại Studio chuẩn sân khấu!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_tiendoi_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Cạch cạch cạch! Chào bạn, mình là Tiểu Hậu Đài lo đạo cụ và phách tre! Bốn mươi thẻ từ vựng sân khấu HSK năm đang nằm rải rác sau cánh gà — bạn luyện đủ hai mươi từ ba sao trở lên là Ban Chủ Quan Hán Khanh kéo rèm mở Khảo Hạch Hí Khúc Đảo ngay!"
+        },
+        {
+          "id": "studio_w5_tiendoi_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "嗒嗒嗒！你好，我是後台小道具師！四十張戲曲與台詞詞卡都散落在幕後啦，快用漢越音指南點亮二十個以上，班主就會拉開紅布開啟大考囉！",
+          "pinyin": "Dādā dā! Nǐhǎo, wǒ shì hòutái xiǎo dàojùshī! Sìshí zhāng xìqǔ yǔ táicí cíkǎ dōu sànluò zài mùhòu la, kuài yòng Hàn-Yuèyīn zhǐnán diǎnliàng èrshí gè yǐshàng, bānzhǔ jiù huì lākāi hóngbù kāiqǐ dàkǎo luo!"
+        }
+      ]
+    },
+    {
+      "id": "w5_thamquat",
+      "name": "Đại Học Sĩ Thẩm Quát (沈括)",
+      "hanziTitle": "沈括 · 科普大學士",
+      "role": "Nhà Bác Học Mộng Khê Bút Đàm · Chủ Đài Thiên Văn",
+      "mapId": "w5_khoapho",
+      "x": 28,
+      "y": 86,
+      "scale": 1.05,
+      "sprite": "content/world5/assets/npcs/w5_thamquat.webp",
+      "portrait": "content/world5/assets/npcs/w5_thamquat.webp",
+      "greeting": "Chào nhà thám hiểm trẻ tuổi! Ta là Thẩm Quát của Khoa Phổ Đảo. Con số vốn không biết nói dối, nhưng kẻ gian rất dễ lợi dụng 偏差 (độ lệch) và nhầm lẫn giữa 相關性 (tương quan) với 因果 (nhân quả). Đạt 20/40 từ Khoa Phổ 3 sao+ để mở Khảo Hạch Khoa Phổ Đảo (W5-KP) cùng ta nhé!",
+      "tips": [
+        "Đọc văn bản khoa phổ cần luôn kiểm tra 樣本 (cỡ mẫu), 對照組 (nhóm đối chứng) và 誤差 (sai số).",
+        "Đạt 20/40 từ Khoa Phổ Đảo đạt 3 sao+ để mở Khảo Hạch Khoa Phổ Đảo (W5-KP, +560 EXP)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_thamquat_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào nhà thám hiểm trẻ tuổi! Ta là Thẩm Quát của Khoa Phổ Đảo. Con số vốn không biết nói dối, nhưng người trích dẫn số liệu rất dễ dẫn dắt sai hướng. Trước khi tin bất kỳ kết luận khoa học nào, hãy luôn kiểm tra cỡ mẫu, đối chứng thực nghiệm và phân biệt rõ nhân quả với tương quan!"
+        },
+        {
+          "id": "studio_w5_thamquat_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "歡迎來到科普島，我是沈括。數字本身不會說謊，但錯誤的解讀卻會誤導眾人。閱讀科普文章與圖表時，務必檢驗樣本與實驗數據，分清相關性與因果關係！",
+          "pinyin": "Huānyíng láidào Kēpǔdǎo, wǒ shì Shěn Kuò. Shùzì běnshēn bùhuì shuōhuǎng, dàn cuòwù de jiědú què huì wùdǎo zhòngrén. Yuèdú kēpǔ wénzhāng yǔ túbiǎo shí, wùbì jiǎnyàn yàngběn yǔ shíyàn shùjù, fēnqīng xiāngguānxìng yǔ yīnguǒ guānxì!"
+        }
+      ]
+    },
+    {
+      "id": "w5_lamtinh",
+      "name": "Học Sĩ Khảo Nghiệm Lâm Tinh (林星)",
+      "hanziTitle": "林星 · 數據考驗師",
+      "role": "Chuyên Gia Biểu Đồ & Phá Bẫy Thống Kê",
+      "mapId": "w5_khoapho",
+      "x": 52,
+      "y": 87,
+      "scale": 1.02,
+      "sprite": "content/world5/assets/npcs/w5_lamtinh.webp",
+      "portrait": "content/world5/assets/npcs/w5_lamtinh.webp",
+      "greeting": "Chào bạn! Mình là Lâm Tinh, phụ trách khảo nghiệm số liệu trên Khoa Phổ Đảo. Mùa hè doanh số kem 攀升 (tăng vọt) cùng lúc với số người đi bơi — đó chỉ là 相關性 (tương quan) do thời tiết nóng, chứ không phải 因果 (nhân quả)! Mở thử thách 🔬 Đọc Số Liệu & Nhân Quả trên HUD để bóc tách bẫy thống kê cùng mình nhé!",
+      "tips": [
+        "Khi đọc biểu đồ, phân biệt rõ 平均值 (trung bình cộng dễ bị giá trị cực đoan kéo lệch) với 中位數 (trung vị).",
+        "Hoàn thành thử thách 🔬 Đọc Số Liệu & Nhân Quả trên HUD để mở cờ w5_lh_7 và nhận +120 EXP & Hào Quang!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_lamtinh_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là Lâm Tinh, phụ trách khảo nghiệm số liệu trên Khoa Phổ Đảo. Mùa hè doanh số kem tăng cùng lúc với số người đi bơi, đâu có nghĩa ăn kem gây ra việc đi bơi đúng không? Hãy mở thử thách Đọc Số Liệu và Nhân Quả trên thanh HUD để cùng mình bóc tách các bẫy thống kê nhé!"
+        },
+        {
+          "id": "studio_w5_lamtinh_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "你好，我是數據考驗師林星！兩組數據同時上升，並不代表彼此就有因果關係。快打開書海導覽欄，和我一起識破圖表裡的統計陷阱吧！",
+          "pinyin": "Nǐhǎo, wǒ shì shùjù kǎoyànshī Lín Xīng! Liǎngzǔ shùjù tóngshí shàngshēng, bìng bù dàibiǎo bǐcǐ jiù yǒu yīnguǒ guānxì. Kuài dǎkāi Shūhǎi dǎolǎnlán, hé wǒ yīqǐ shípò túbiǎo lǐ de tǒngjì xiànjǐng ba!"
+        }
+      ]
+    },
+    {
+      "id": "w5_tinhdong",
+      "name": "Tiểu Tinh Đồng (小星童)",
+      "hanziTitle": "小星童 · 天文童子",
+      "role": "Học Đồ Đài Thiên Văn Hỗn Thiên Nghi",
+      "mapId": "w5_khoapho",
+      "x": 75,
+      "y": 86,
+      "scale": 0.94,
+      "sprite": "content/world5/assets/npcs/w5_tinhdong.webp",
+      "portrait": "content/world5/assets/npcs/w5_tinhdong.webp",
+      "greeting": "Chào bạn! Mình là Tiểu Tinh Đồng của đài thiên văn! Đạt 10 từ Khoa Phổ 3 sao+ nhận ngay danh hiệu Học Giả Mộng Khê, đạt 20 từ là Đại Học Sĩ Thẩm Quát mở Khảo Hạch Khoa Phổ Đảo (W5-KP) liền!",
+      "tips": [
+        "Chạm 🧭 Gợi Ý Hán-Việt trên thanh HUD để tra nhanh 40 thuật ngữ khoa học phổ thông và bấm 🔊 Nghe phát âm chuẩn.",
+        "Chú ý các cặp từ mô tả biểu đồ: 攀升 (tăng vọt), 驟降 (giảm đột ngột), 波動 (dao động), 趨緩 (chậm lại)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_tinhdong_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là Tiểu Tinh Đồng của đài thiên văn! Bốn mươi thẻ từ vựng khoa phổ HSK năm đã sẵn sàng quanh kính thiên văn rồi — bạn luyện đủ hai mươi từ ba sao trở lên là Đại Học Sĩ Thẩm Quát mở Khảo Hạch Khoa Phổ Đảo ngay lập tức!"
+        },
+        {
+          "id": "studio_w5_tinhdong_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "嗨，我是天文台的小星童！四十張科普與數據詞卡都準備好了，快打開漢越音指南點亮二十個以上，沈括老師就會開啟科普島大考喔！",
+          "pinyin": "Hāi, wǒ shì tiānwéntái de Xiǎoxīngtóng! Sìshí zhāng kēpǔ yǔ shùjù cíkǎ dōu zhǔnbèi hǎo le, kuài dǎkāi Hàn-Yuèyīn zhǐnán diǎnliàng èrshí gè yǐshàng, Shěn Kuò lǎoshī jiù huì kāiqǐ Kēpǔdǎo dàkǎo o!"
+        }
+      ]
+    },
+    {
+      "id": "w5_todongpha",
+      "name": "Học Sĩ Tô Đông Pha (蘇東坡)",
+      "hanziTitle": "蘇東坡 · 商道學士",
+      "role": "Cố Vấn Khế Ước & Tài Tử Tái Ngộ Từ Mùa 1",
+      "mapId": "w5_thuongdao",
+      "x": 26,
+      "y": 86,
+      "scale": 1.02,
+      "sprite": "content/world5/assets/npcs/w5_todongpha.webp",
+      "portrait": "content/world5/assets/npcs/w5_todongpha.webp",
+      "greeting": "Ha ha, tái ngộ rồi! Từ Mùa 1 tới Thương Đạo Đảo, nay ta làm cố vấn khế ước. Thư Trùng Vương vừa gài 'Hợp Đồng Ba Nghĩa' đầy 歧義 (đa nghĩa) và 漏洞 (lỗ hổng) — cùng ta soi từng chữ nhé!",
+      "tips": [
+        "Mở nút 📜 Soi Điều Khoản Hợp Đồng trên thanh HUD Bách Gia Thư Hải để phá 5 bẫy câu chữ mập mờ và thắp sáng Hải Đăng #8 (w5_lh_8).",
+        "Khi đọc hợp đồng tiếng Trung HSK 5, luôn phân biệt rõ 押金 (tiền cọc hoàn lại) với 定金 (tiền cọc chốt đơn, vi phạm là mất), và soi kỹ điều khoản 免責 (miễn trách)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_todongpha_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Tái ngộ cố nhân từ Mùa 1 tại Thương Đạo Đảo! Cùng soi hợp đồng ba nghĩa phá bẫy điều khoản mập mờ."
+        },
+        {
+          "id": "studio_w5_todongpha_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "簽署合約看條款，字字分明防漏洞，莫讓歧義埋陷阱！"
+        }
+      ]
+    },
+    {
+      "id": "w5_thamngoc",
+      "name": "Nữ Hội Trưởng Thẩm Ngọc (沈玉會長)",
+      "hanziTitle": "沈玉 · 商會會長",
+      "role": "Chủ Tịch Tổng Thương Hội Thương Đạo Đảo",
+      "mapId": "w5_thuongdao",
+      "x": 52,
+      "y": 84,
+      "scale": 1.0,
+      "sprite": "content/world5/assets/npcs/w5_thamngoc.webp",
+      "portrait": "content/world5/assets/npcs/w5_thamngoc.webp",
+      "greeting": "Chào mừng đến Tổng Thương Hội! Trên thương trường, một chữ 模糊 (mơ hồ) hay một dòng 備註 (ghi chú) chữ nhỏ có thể biến 利潤 (lợi nhuận) thành 虧損 (thua lỗ). Hãy hoàn thành thử thách trên thanh HUD để nhận Hào Quang Kim Ấn!",
+      "tips": [
+        "Nhớ kiểm tra 4 điều cốt lõi trước khi 簽署 (ký kết): 期限 (thời hạn), 驗收 (nghiệm thu), 罰則 (chế tài phạt) và 仲裁 (trọng tài).",
+        "Các cụm 書面語 thương mại như 履行 (thi hành), 生效 (có hiệu lực), 不可抗力 (bất khả kháng) xuất hiện rất nhiều trong đề đọc hiểu HSK 5 & TOCFL C1."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_thamngoc_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào mừng đến Tổng Thương Hội Thương Đạo Đảo! Đừng chỉ nghe lời hứa miệng, mọi cam kết đều phải rõ ràng trên giấy mực."
+        },
+        {
+          "id": "studio_w5_thamngoc_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "商道重信譽，條款須公證，權責分明方能雙贏。"
+        }
+      ]
+    },
+    {
+      "id": "w5_atoan",
+      "name": "Tiểu Kế Toán A Toán (小會計阿算)",
+      "hanziTitle": "阿算 · 商會會計",
+      "role": "Chuyên Viên Đối Chiếu Sổ Sách & Hóa Đơn",
+      "mapId": "w5_thuongdao",
+      "x": 76,
+      "y": 86,
+      "scale": 0.94,
+      "sprite": "content/world5/assets/npcs/w5_atoan.webp",
+      "portrait": "content/world5/assets/npcs/w5_atoan.webp",
+      "greeting": "Chào bạn! Mình là Tiểu Kế Toán A Toán! Đạt 10 từ Thương Đạo 3 sao+ là nhận ngay danh hiệu Thương Đạo Kim Ấn, đạt 20 từ là Học Sĩ Tô Đông Pha mở Khảo Hạch Thương Đạo Đảo (W5-CM) luôn đó!",
+      "tips": [
+        "Bấm 🧭 Gợi Ý Hán-Việt trên thanh HUD để tra nhanh 40 thuật ngữ hợp đồng HSK 5 và nghe phát âm chuẩn từng từ.",
+        "Soi kỹ cặp từ kế toán: 定金 (cọc chốt đơn) → 驗收 (nghiệm thu) → 尾款 (thanh toán đợt cuối) → 結算 (quyết toán)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_atoan_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Mình là Tiểu Kế Toán A Toán! Hãy đối chiếu từng khoản tiền cọc, nghiệm thu và tiền phạt để không bao giờ ký hớ!"
+        },
+        {
+          "id": "studio_w5_atoan_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "定金尾款要核對，逾期罰則寫明白，帳目清清楚楚！"
+        }
+      ]
+    },
+    {
+      "id": "w5_macanh",
+      "name": "Mặc Ảnh Ẩn Sĩ (墨影)",
+      "hanziTitle": "墨影 · 昔日門生",
+      "role": "Cựu Học Trò Của Cô Nhung • Người Gác Bến Thư Trùng Sào",
+      "mapId": "w5_thutrung",
+      "x": 26,
+      "y": 86,
+      "scale": 1.02,
+      "sprite": "content/world5/assets/npcs/w5_macanh.webp",
+      "portrait": "content/world5/assets/npcs/w5_macanh.webp",
+      "greeting": "Không cần giấu nữa... ta chính là Mặc Ảnh, học trò cũ của Cô Nhung. Vì 執念 (chấp niệm) muốn xóa mọi chữ mập mờ mà ta vô tình thả Thư Trùng Vương. Nếu bạn phục hồi được ngữ cảnh các trang 殘卷 (sách rách) này, ta sẽ mở đường lên Tàng Kinh Các!",
+      "tips": [
+        "Đọc văn HSK 5/C1 không chỉ nhìn từng chữ rời rạc — hãy nắm các liên từ 承上啟下 (nối ý trên mở ý dưới) như 進而, 從而, 況且, 反之, 縱使.",
+        "Chạm nút 🐛 Phục Hồi Ngữ Cảnh (Boss 2) trên thanh HUD Bách Gia Thư Hải để giải 5 đoạn cổ thư bị Thư Trùng gặm mất chữ và mở cờ w5_lh_9."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_macanh_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Không cần giấu nữa. Ta chính là Mặc Ảnh, học trò cũ năm xưa của Cô Nhung..."
+        },
+        {
+          "id": "studio_w5_macanh_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "上下貫通見本心，殘卷補全破執念。若能讀懂言外之意，師恩初心便從未湮滅。"
+        }
+      ]
+    },
+    {
+      "id": "w5_hothu",
+      "name": "Hộ Thư Sứ Thanh Nghiễn (清硯)",
+      "hanziTitle": "清硯 · 護書使",
+      "role": "Người Tu Bổ Cổ Thư & Gìn Giữ Ngọn Đèn Mạch Văn",
+      "mapId": "w5_thutrung",
+      "x": 52,
+      "y": 85,
+      "scale": 0.98,
+      "sprite": "content/world5/assets/npcs/w5_hothu.webp",
+      "portrait": "content/world5/assets/npcs/w5_hothu.webp",
+      "greeting": "Chào bạn! Mình là Hộ Thư Sứ Thanh Nghiễn! Đạt 10 từ Thư Trùng Sào 3 sao+ nhận ngay danh hiệu Hộ Thư Phá Mọt, còn hoàn thành thử thách Phục Hồi Ngữ Cảnh trên HUD sẽ nhận Hào Quang Bút Mặc Phục Nguyên nhé!",
+      "tips": [
+        "Mỗi khi gặp chỗ trống bị 蟲蛀 (mọt gặm), hãy đọc kỹ câu trước và câu sau để xác định quan hệ: 遞進 (tăng tiến), 並列 (song song), 轉折 (chuyển ý) hay 因果 (nhân quả).",
+        "Bấm 🧭 Gợi Ý Hán-Việt trên thanh HUD để tra nhanh 40 từ vựng mạch văn & phục hồi ngữ cảnh của Map 9."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_hothu_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Mình là Hộ Thư Sứ Thanh Nghiễn! Chỉ cần nắm chắc các liên từ nối ý và nhìn kỹ mạch văn trước sau..."
+        },
+        {
+          "id": "studio_w5_hothu_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "承上啟下辨脈絡，字字連貫如明燈。細察蛛絲馬跡，殘缺典籍定能完整無缺。"
+        }
+      ]
+    },
+    {
+      "id": "w5_thutrungvuong",
+      "name": "🏆 Thư Trùng Vương (書蟲王)",
+      "hanziTitle": "書蟲王 · 殘卷之主 (Boss 2)",
+      "role": "Boss 2 Thế Giới V • Chúa Tể Tổ Thư Trùng (context_restore)",
+      "mapId": "w5_thutrung",
+      "x": 76,
+      "y": 85,
+      "scale": 1.12,
+      "sprite": "content/world5/assets/npcs/w5_thutrungvuong.webp",
+      "portrait": "content/world5/assets/npcs/w5_thutrungvuong.webp",
+      "greeting": "Ha ha ha! Ta là Thư Trùng Vương! Ta đã gặm sạch các liên từ then chốt trong cổ thư rồi. Đạt 20 từ Map 9 để mở đại chiến 🏆 Boss 2 Tổ Thư Trùng (W5-B2, +700 EXP) và chứng minh ngươi hiểu thấu mạch văn đi!",
+      "tips": [
+        "Đại chiến 🏆 Boss 2 Tổ Thư Trùng (W5-B2) gồm 15 câu tổng ôn 40 từ Map 9 (ẩn phiên âm hoàn toàn, 20 giây/câu, đạt ≥ 70% để nhận Huy hiệu W5-B2 & cờ w5_boss2_cleared).",
+        "Phân biệt kỹ 況且 (huống chi — bổ sung lý do), 進而 (từ đó tiến tới bước sau), 從而 (nhờ đó dẫn đến kết quả) và 反之 (ngược lại)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_thutrungvuong_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Ha ha ha! Ta là Thư Trùng Vương, chúa tể của những trang sách khuyết chữ!"
+        },
+        {
+          "id": "studio_w5_thutrungvuong_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "哈哈！殘章斷簡誰能補？若不識轉折遞進與前後呼應，休想踏過我書蟲巢半步！"
+        }
+      ]
+    },
+    {
+      "id": "w5_caccchu",
+      "name": "Các Chủ Tàng Kinh (藏經閣主)",
+      "hanziTitle": "藏經閣主 · 文頁守門人",
+      "role": "Chủ Khảo 🏆 Boss 3 Đại Khảo Tàng Kinh Các (W5-FINAL)",
+      "mapId": "w5_tangkinh",
+      "x": 50,
+      "y": 85,
+      "scale": 1.06,
+      "sprite": "content/world5/assets/npcs/w5_caccchu.webp",
+      "portrait": "content/world5/assets/npcs/w5_caccchu.webp",
+      "greeting": "Chào bậc học giả trẻ tuổi! Chín hòn đảo đã tôi luyện nên 造詣 (trình độ) vững vàng nơi bạn. Hãy đạt 20 từ Map 10 để bước vào 🏆 Boss 3 Đại Khảo Tàng Kinh Các (W5-FINAL), thu hồi Trang 文 và mở cánh cổng sang Thế Giới VI!",
+      "tips": [
+        "🏆 Boss 3 Đại Khảo Tàng Kinh Các (W5-FINAL) gồm 25 câu tổng hợp đỉnh cao (ẩn phiên âm hoàn toàn, đạt ≥ 75%) — thưởng +1.000 EXP, Chứng chỉ W5-FINAL, cờ world5_cleared & Hào Quang Trang 文!",
+        "Trước khi dự Đại Khảo, hãy mở nút 🏯 Tổng Hợp Bách Gia (Hải Đăng #10) trên thanh HUD để ôn trọn 5 kỹ năng đọc hiểu cốt lõi của Thế Giới V."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_caccchu_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bậc học giả trẻ tuổi! Ta là Các Chủ Tàng Kinh..."
+        },
+        {
+          "id": "studio_w5_caccchu_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "博大精深匯百川，融會貫通登藏經！今日大考既成，文頁歸位，新篇章就此開啟！"
+        }
+      ]
+    },
+    {
+      "id": "w5_thukho",
+      "name": "Thủ Khố Văn Uyên (文淵守庫)",
+      "hanziTitle": "文淵 · 典籍總管",
+      "role": "Tổng Quản Cổ Thư & Người Giữ Chìa Khóa Rương Trang 文",
+      "mapId": "w5_tangkinh",
+      "x": 26,
+      "y": 86,
+      "scale": 1.0,
+      "sprite": "content/world5/assets/npcs/w5_thukho.webp",
+      "portrait": "content/world5/assets/npcs/w5_thukho.webp",
+      "greeting": "Chào mừng tới kho cổ thư trân quý nhất Bách Gia Thư Hải! Hoàn thành thử thách Hải Đăng #10 (w5_lh_10) trên thanh HUD để mở khóa Chương 75 và nhận chiếc chìa khóa vàng mở rương Trang 文 nhé!",
+      "tips": [
+        "Bấm 🧭 Gợi Ý Hán-Việt trên thanh HUD để tra nhanh 40 từ học thuật & thành ngữ tinh hoa cuối cùng của Thế Giới V (đủ mốc 400/400 từ!).",
+        "Ghi nhớ 4 thành ngữ học tập đỉnh cao HSK 5/C1: 融會貫通 (thông suốt), 厚積薄發 (tích lũy sâu phát tinh hoa), 溫故知新 (ôn cũ biết mới) và 精益求精 (không ngừng hoàn thiện)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_thukho_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào mừng tới kho cổ thư trân quý nhất Bách Gia Thư Hải! Mình là Thủ Khố Văn Uyên..."
+        },
+        {
+          "id": "studio_w5_thukho_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "溫故知新承文脈，薪火相傳護孤本。願君厚積薄發，凱旋加冕！"
+        }
+      ]
+    },
+    {
+      "id": "w5_dongtu_kinhcac",
+      "name": "Tiểu Đồng Kinh Các (經閣書童)",
+      "hanziTitle": "經閣書童 · 迎新使者",
+      "role": "Thư Đồng Chào Đón Tân Học Sĩ & Dẫn Lối Thế Giới VI",
+      "mapId": "w5_tangkinh",
+      "x": 76,
+      "y": 86,
+      "scale": 0.92,
+      "sprite": "content/world5/assets/npcs/w5_dongtu_kinhcac.webp",
+      "portrait": "content/world5/assets/npcs/w5_dongtu_kinhcac.webp",
+      "greeting": "Tuyệt vời quá đi! Đạt 10 từ Map 10 3 sao+ nhận ngay danh hiệu Học Sĩ Tàng Kinh Các, còn vượt qua Boss 3 W5-FINAL là thu hồi trọn Trang 文, mở Chương 76 và sẵn sàng tiến sang Thế Giới VI luôn đó!",
+      "tips": [
+        "Sau khi thu hồi Trang 文 (cờ world5_cleared), đừng quên mở Nhật Ký Cốt Truyện đọc trọn Chương 74–76 để xem lời nhắn gửi đặc biệt của Cô Nhung và Mặc Ảnh!",
+        "Chúc mừng bạn đã đi trọn 10/10 hòn đảo của Thế Giới V — Bách Gia Thư Hải!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w5_dongtu_kinhcac_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Tuyệt vời quá đi! Mình là Tiểu Đồng Kinh Các!"
+        },
+        {
+          "id": "studio_w5_dongtu_kinhcac_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "精益求精學致用，承前啟後向未來！恭喜你即將完成四百詞大圓滿！"
+        }
+      ]
+    }
+  ]
+}

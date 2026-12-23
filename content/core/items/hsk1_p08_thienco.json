@@ -1,0 +1,802 @@
+{
+  "fileId": "hsk1_p08_thienco",
+  "topic": "w1_thienco",
+  "examTag": "HSK1",
+  "items": [
+    {
+      "id": "w_hsk1_shi_be",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "是",
+      "simp": "是",
+      "pinyin": "shì",
+      "zhuyin": "ㄕˋ",
+      "meaning": "Là / Đúng",
+      "hint": "Động từ phán đoán quan trọng nhất",
+      "example": {
+        "trad": "我是越南人",
+        "simp": "我是越南人",
+        "pinyin": "wǒ shì Yuènán rén",
+        "meaning": "Tôi là người Việt Nam"
+      }
+    },
+    {
+      "id": "w_hsk1_bu",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "不",
+      "simp": "不",
+      "pinyin": "bù",
+      "zhuyin": "ㄅㄨˋ",
+      "meaning": "Không (phủ định)",
+      "hint": "Phủ định hành động hiện tại/tương lai",
+      "example": {
+        "trad": "不是",
+        "simp": "不是",
+        "pinyin": "bù shì",
+        "meaning": "Không phải"
+      }
+    },
+    {
+      "id": "w_hsk1_zai",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "在",
+      "simp": "在",
+      "pinyin": "zài",
+      "zhuyin": "ㄗㄞˋ",
+      "meaning": "Ở / Đang",
+      "hint": "Chỉ vị trí hoặc hành động đang diễn ra",
+      "example": {
+        "trad": "我在家",
+        "simp": "我在家",
+        "pinyin": "wǒ zài jiā",
+        "meaning": "Tôi đang ở nhà"
+      }
+    },
+    {
+      "id": "w_hsk1_de",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "的",
+      "simp": "的",
+      "pinyin": "de",
+      "zhuyin": "˙ㄉㄜ",
+      "meaning": "Của (trợ từ sở hữu)",
+      "hint": "Trợ từ kết cấu phổ biến nhất tiếng Trung",
+      "example": {
+        "trad": "我的書",
+        "simp": "我的书",
+        "pinyin": "wǒ de shū",
+        "meaning": "Sách của tôi"
+      }
+    },
+    {
+      "id": "w_hsk1_le",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "了",
+      "simp": "了",
+      "pinyin": "le",
+      "zhuyin": "˙ㄌㄜ",
+      "meaning": "Rồi (trợ từ hoàn thành)",
+      "hint": "Biểu thị sự việc đã xảy ra hoặc thay đổi",
+      "example": {
+        "trad": "我吃飯了",
+        "simp": "我吃饭了",
+        "pinyin": "wǒ chīfàn le",
+        "meaning": "Tôi ăn cơm rồi"
+      }
+    },
+    {
+      "id": "w_hsk1_ma_q",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "嗎",
+      "simp": "吗",
+      "pinyin": "ma",
+      "zhuyin": "˙ㄇㄚ",
+      "meaning": "Không? (trợ từ nghi vấn)",
+      "hint": "Đặt cuối câu biến câu kể thành câu hỏi",
+      "example": {
+        "trad": "你好嗎？",
+        "simp": "你好吗？",
+        "pinyin": "nǐ hǎo ma?",
+        "meaning": "Bạn có khỏe không?"
+      }
+    },
+    {
+      "id": "w_hsk1_ne",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "呢",
+      "simp": "呢",
+      "pinyin": "ne",
+      "zhuyin": "˙ㄋㄜ",
+      "meaning": "Thế còn...? / Đấy",
+      "hint": "Đặt cuối câu hỏi ngược lại ngắn gọn",
+      "example": {
+        "trad": "你呢？",
+        "simp": "你呢？",
+        "pinyin": "nǐ ne?",
+        "meaning": "Còn bạn thì sao?"
+      }
+    },
+    {
+      "id": "w_hsk1_ba_2",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "吧",
+      "simp": "吧",
+      "pinyin": "ba",
+      "zhuyin": "˙ㄅㄚ",
+      "meaning": "Nhé / Đi / Nhỉ (trợ từ)",
+      "example": {
+        "trad": "我們走吧！",
+        "simp": "我们走吧！",
+        "pinyin": "wǒmen zǒu ba!",
+        "meaning": "Chúng ta đi thôi nào!"
+      }
+    },
+    {
+      "id": "w_hsk1_he_and",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "和",
+      "simp": "和",
+      "pinyin": "hé",
+      "zhuyin": "ㄏㄜˊ",
+      "meaning": "Và / Cùng với",
+      "hint": "Cây lúa (禾) + cái miệng (口): hòa thuận",
+      "example": {
+        "trad": "我和你",
+        "simp": "我和你",
+        "pinyin": "wǒ hé nǐ",
+        "meaning": "Tôi và bạn"
+      }
+    },
+    {
+      "id": "w_hsk1_ye",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "也",
+      "simp": "也",
+      "pinyin": "yě",
+      "zhuyin": "ㄧㄝˇ",
+      "meaning": "Cũng",
+      "example": {
+        "trad": "我也想去台灣玩",
+        "simp": "我也想去台湾玩",
+        "pinyin": "wǒ yě xiǎng qù Táiwān wán",
+        "meaning": "Tôi cũng muốn đi Đài Loan chơi"
+      }
+    },
+    {
+      "id": "w_hsk1_dou",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "都",
+      "simp": "都",
+      "pinyin": "dōu",
+      "zhuyin": "ㄉㄡ",
+      "meaning": "Đều / Tất cả",
+      "hint": "Phó từ chỉ toàn bộ chủ ngữ",
+      "example": {
+        "trad": "我們都是學生",
+        "simp": "我们都是学生",
+        "pinyin": "wǒmen dōu shì xuéshēng",
+        "meaning": "Chúng tôi đều là học sinh"
+      }
+    },
+    {
+      "id": "w_hsk1_hai",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "還",
+      "simp": "还",
+      "pinyin": "hái",
+      "zhuyin": "ㄏㄞˊ",
+      "meaning": "Vẫn / Còn",
+      "example": {
+        "trad": "我還想再喝一杯茶",
+        "simp": "我还想再喝一杯茶",
+        "pinyin": "wǒ hái xiǎng zài hē yì bēi chá",
+        "meaning": "Tôi vẫn muốn uống thêm một ly trà"
+      }
+    },
+    {
+      "id": "w_hsk1_hen",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "很",
+      "simp": "很",
+      "pinyin": "hěn",
+      "zhuyin": "ㄏㄣˇ",
+      "meaning": "Rất",
+      "hint": "Phó từ đứng trước tính từ trong tiếng Trung",
+      "example": {
+        "trad": "很好",
+        "simp": "很好",
+        "pinyin": "hěn hǎo",
+        "meaning": "Rất tốt"
+      }
+    },
+    {
+      "id": "w_hsk1_tai",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "太",
+      "simp": "太",
+      "pinyin": "tài",
+      "zhuyin": "ㄊㄞˋ",
+      "meaning": "Quá / Lắm",
+      "hint": "Chữ Đại (大) thêm dấu chấm: quá mức",
+      "example": {
+        "trad": "太好了！",
+        "simp": "太好了！",
+        "pinyin": "tài hǎo le!",
+        "meaning": "Tuyệt quá rồi!"
+      }
+    },
+    {
+      "id": "w_hsk1_zui",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "最",
+      "simp": "最",
+      "pinyin": "zuì",
+      "zhuyin": "ㄗㄨㄟˋ",
+      "meaning": "Nhất (so sánh nhất)",
+      "example": {
+        "trad": "我最喜歡喝珍珠奶茶",
+        "simp": "我最喜欢喝珍珠奶茶",
+        "pinyin": "wǒ zuì xǐhuān hē zhēnzhū nǎichá",
+        "meaning": "Tôi thích uống trà sữa trân châu nhất"
+      }
+    },
+    {
+      "id": "w_hsk1_jiu_then",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "就",
+      "simp": "就",
+      "pinyin": "jiù",
+      "zhuyin": "ㄐㄧㄡˋ",
+      "meaning": "Liền / Ngay / Thì",
+      "example": {
+        "trad": "我馬上就來！",
+        "simp": "我马上就来！",
+        "pinyin": "wǒ mǎshàng jiù lái!",
+        "meaning": "Tôi tới ngay bây giờ!"
+      }
+    },
+    {
+      "id": "w_hsk1_cai_2",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "才",
+      "simp": "才",
+      "pinyin": "cái",
+      "zhuyin": "ㄘㄞˊ",
+      "meaning": "Mới (nhấn mạnh muộn/ít)",
+      "example": {
+        "trad": "他十點才起床",
+        "simp": "他十点才起床",
+        "pinyin": "tā shí diǎn cái qǐchuáng",
+        "meaning": "Mười giờ anh ấy mới thức dậy"
+      }
+    },
+    {
+      "id": "w_hsk1_yijing",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "已經",
+      "simp": "已经",
+      "pinyin": "yǐjīng",
+      "zhuyin": "ㄧˇ ㄐㄧㄥ",
+      "meaning": "Đã / Đã rồi",
+      "example": {
+        "trad": "我已經吃飽了",
+        "simp": "我已经吃饱了",
+        "pinyin": "wǒ yǐjīng chībǎo le",
+        "meaning": "Tôi đã ăn no rồi"
+      }
+    },
+    {
+      "id": "w_hsk1_zhengzai",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "正在",
+      "simp": "正在",
+      "pinyin": "zhèngzài",
+      "zhuyin": "ㄓㄥˋ ㄗㄞˋ",
+      "meaning": "Đang (tiếp diễn)",
+      "example": {
+        "trad": "我正在學習中文",
+        "simp": "我正在学习中文",
+        "pinyin": "wǒ zhèngzài xuéxí Zhōngwén",
+        "meaning": "Tôi đang học tiếng Trung"
+      }
+    },
+    {
+      "id": "w_hsk1_yinwei",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "因為",
+      "simp": "因为",
+      "pinyin": "yīnwèi",
+      "zhuyin": "ㄧㄣ ㄨㄟˋ",
+      "meaning": "Bởi vì",
+      "example": {
+        "trad": "因為下雨，所以沒出門",
+        "simp": "因为下雨，所以没出门",
+        "pinyin": "yīnwèi xiàyǔ, suǒyǐ méi chūmén",
+        "meaning": "Bởi vì trời mưa nên không ra ngoài"
+      }
+    },
+    {
+      "id": "w_hsk1_suoyi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "所以",
+      "simp": "所以",
+      "pinyin": "suǒyǐ",
+      "zhuyin": "ㄙㄨㄛˇ ㄧˇ",
+      "meaning": "Cho nên / Vì vậy",
+      "example": {
+        "trad": "他很努力，所以進步很快",
+        "simp": "他很努力，所以进步很快",
+        "pinyin": "tā hěn nǔlì, suǒyǐ jìnbù hěn kuài",
+        "meaning": "Cậu ấy rất chăm chỉ nên tiến bộ rất nhanh"
+      }
+    },
+    {
+      "id": "w_hsk1_danshi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "但是",
+      "simp": "但是",
+      "pinyin": "dànshì",
+      "zhuyin": "ㄉㄢˋ ㄕˋ",
+      "meaning": "Nhưng mà",
+      "example": {
+        "trad": "中文有點難，但是很有趣",
+        "simp": "中文有点难，但是很有趣",
+        "pinyin": "Zhōngwén yǒudiǎn nán, dànshì hěn yǒuqù",
+        "meaning": "Tiếng Trung hơi khó nhưng rất thú vị"
+      }
+    },
+    {
+      "id": "w_hsk1_yiqi",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "一起",
+      "simp": "一起",
+      "pinyin": "yìqǐ",
+      "zhuyin": "ㄧˋ ㄑㄧˇ",
+      "meaning": "Cùng nhau",
+      "example": {
+        "trad": "我們一起學習吧",
+        "simp": "我们一起学习吧",
+        "pinyin": "wǒmen yìqǐ xuéxí ba",
+        "meaning": "Chúng ta cùng nhau học nhé"
+      }
+    },
+    {
+      "id": "w_hsk1_zhe",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "這",
+      "simp": "这",
+      "pinyin": "zhè",
+      "zhuyin": "ㄓㄜˋ",
+      "meaning": "Đây / Này",
+      "hint": "Bộ Sước (辶) đi cùng lời nói/chữ viết để chỉ ngay tại đây",
+      "example": {
+        "trad": "這個",
+        "simp": "这个",
+        "pinyin": "zhège",
+        "meaning": "Cái này"
+      }
+    },
+    {
+      "id": "w_hsk1_na_that",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "那",
+      "simp": "那",
+      "pinyin": "nà",
+      "zhuyin": "ㄋㄚˋ",
+      "meaning": "Kia / Đó",
+      "example": {
+        "trad": "那本書是我的",
+        "simp": "那本书是我的",
+        "pinyin": "nà běn shū shì wǒ de",
+        "meaning": "Quyển sách kia là của tôi"
+      }
+    },
+    {
+      "id": "w_hsk1_zheli",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "這裡",
+      "simp": "这里",
+      "pinyin": "zhèlǐ",
+      "zhuyin": "ㄓㄜˋ ㄌㄧˇ",
+      "meaning": "Ở đây",
+      "example": {
+        "trad": "這裡的風景很美",
+        "simp": "这里的风景很美",
+        "pinyin": "zhèlǐ de fēngjǐng hěn měi",
+        "meaning": "Phong cảnh ở đây rất đẹp"
+      }
+    },
+    {
+      "id": "w_hsk1_nali",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "那裡",
+      "simp": "那里",
+      "pinyin": "nàlǐ",
+      "zhuyin": "ㄋㄚˋ ㄌㄧˇ",
+      "meaning": "Ở kia / Ở đó",
+      "example": {
+        "trad": "那裡有一家商店",
+        "simp": "那里有一家商店",
+        "pinyin": "nàlǐ yǒu yì jiā shāngdiàn",
+        "meaning": "Ở đằng kia có một cửa hàng"
+      }
+    },
+    {
+      "id": "w_hsk1_na_q",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "哪",
+      "simp": "哪",
+      "pinyin": "nǎ",
+      "zhuyin": "ㄋㄚˇ",
+      "meaning": "Nào",
+      "hint": "Có bộ Khẩu (口) để hỏi lựa chọn",
+      "example": {
+        "trad": "你是哪國人？",
+        "simp": "你是哪国人？",
+        "pinyin": "nǐ shì nǎ guó rén?",
+        "meaning": "Bạn là người nước nào?"
+      }
+    },
+    {
+      "id": "w_hsk1_nar",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "哪兒",
+      "simp": "哪儿",
+      "pinyin": "nǎr",
+      "zhuyin": "ㄋㄚˇㄦ",
+      "meaning": "Ở đâu",
+      "hint": "Hỏi vị trí địa điểm",
+      "example": {
+        "trad": "你在哪兒？",
+        "simp": "你在哪儿？",
+        "pinyin": "nǐ zài nǎr?",
+        "meaning": "Bạn đang ở đâu?"
+      }
+    },
+    {
+      "id": "w_hsk1_shang",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "上",
+      "simp": "上",
+      "pinyin": "shàng",
+      "zhuyin": "ㄕㄤˋ",
+      "meaning": "Trên / Lên",
+      "hint": "Nét chỉ hướng lên phía trên đường ngang",
+      "example": {
+        "trad": "上課",
+        "simp": "上课",
+        "pinyin": "shàng kè",
+        "meaning": "Vào lớp học"
+      }
+    },
+    {
+      "id": "w_hsk1_xia",
+      "type": "vocab",
+      "lv": 1,
+      "trad": "下",
+      "simp": "下",
+      "pinyin": "xià",
+      "zhuyin": "ㄒㄧㄚˋ",
+      "meaning": "Dưới / Xuống",
+      "hint": "Nét chỉ hướng xuống dưới đường ngang",
+      "example": {
+        "trad": "下雨",
+        "simp": "下雨",
+        "pinyin": "xià yǔ",
+        "meaning": "Trời mưa"
+      }
+    },
+    {
+      "id": "w_hsk1_shangbian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "上邊",
+      "simp": "上边",
+      "pinyin": "shàngbiān",
+      "zhuyin": "ㄕㄤˋ ㄅㄧㄢ",
+      "meaning": "Phía trên",
+      "pinyinSimp": "shàngbian",
+      "example": {
+        "trad": "書在上邊的架子上",
+        "simp": "书在上边的架子上",
+        "pinyin": "shū zài shàngbiān de jiàzi shàng",
+        "meaning": "Sách ở trên chiếc kệ phía trên"
+      }
+    },
+    {
+      "id": "w_hsk1_xiabian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "下邊",
+      "simp": "下边",
+      "pinyin": "xiàbiān",
+      "zhuyin": "ㄒㄧㄚˋ ㄅㄧㄢ",
+      "meaning": "Phía dưới",
+      "pinyinSimp": "xiàbian",
+      "example": {
+        "trad": "小狗在桌子下邊",
+        "simp": "小狗在桌子下边",
+        "pinyin": "xiǎogǒu zài zhuōzi xiàbiān",
+        "meaning": "Chó con ở phía dưới gầm bàn"
+      }
+    },
+    {
+      "id": "w_hsk1_qianmian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "前面",
+      "simp": "前面",
+      "pinyin": "qiánmiàn",
+      "zhuyin": "ㄑㄧㄢˊ ㄇㄧㄢˋ",
+      "meaning": "Phía trước",
+      "example": {
+        "trad": "前面就是學校了",
+        "simp": "前面就是学校了",
+        "pinyin": "qiánmiàn jiùshì xuéxiào le",
+        "meaning": "Phía trước chính là trường học"
+      }
+    },
+    {
+      "id": "w_hsk1_houmian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "後面",
+      "simp": "后面",
+      "pinyin": "hòumiàn",
+      "zhuyin": "ㄏㄡˋ ㄇㄧㄢˋ",
+      "meaning": "Phía sau",
+      "example": {
+        "trad": "小貓在椅子後面",
+        "simp": "小猫在椅子后面",
+        "pinyin": "xiǎomāo zài yǐzi hòumiàn",
+        "meaning": "Mèo con ở phía sau cái ghế"
+      }
+    },
+    {
+      "id": "w_hsk1_li_in",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "裡",
+      "simp": "里",
+      "pinyin": "lǐ",
+      "zhuyin": "ㄌㄧˇ",
+      "meaning": "Bên trong / Trong",
+      "hint": "Đặt sau danh từ chỉ vị trí bên trong",
+      "example": {
+        "trad": "房間裡很涼快",
+        "simp": "房间里很凉快",
+        "pinyin": "fángjiān lǐ hěn liángkuai",
+        "meaning": "Trong phòng rất mát mẻ"
+      }
+    },
+    {
+      "id": "w_hsk1_limian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "裡面",
+      "simp": "里面",
+      "pinyin": "lǐmiàn",
+      "zhuyin": "ㄌㄧˇ ㄇㄧㄢˋ",
+      "meaning": "Bên trong",
+      "example": {
+        "trad": "盒子裡面有禮物",
+        "simp": "盒子里面有礼物",
+        "pinyin": "hézi lǐmiàn yǒu lǐwù",
+        "meaning": "Bên trong hộp có quà tặng"
+      }
+    },
+    {
+      "id": "w_hsk1_waimian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "外面",
+      "simp": "外面",
+      "pinyin": "wàimiàn",
+      "zhuyin": "ㄨㄞˋ ㄇㄧㄢˋ",
+      "meaning": "Bên ngoài",
+      "example": {
+        "trad": "外面正在下雨呢",
+        "simp": "外面正在下雨呢",
+        "pinyin": "wàimiàn zhèngzài xiàyǔ ne",
+        "meaning": "Bên ngoài đang mưa đấy"
+      }
+    },
+    {
+      "id": "w_hsk1_pangbian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "旁邊",
+      "simp": "旁边",
+      "pinyin": "pángbiān",
+      "zhuyin": "ㄆㄤˊ ㄅㄧㄢ",
+      "meaning": "Bên cạnh",
+      "example": {
+        "trad": "他坐在我旁邊",
+        "simp": "他坐在我旁边",
+        "pinyin": "tā zuò zài wǒ pángbiān",
+        "meaning": "Anh ấy ngồi bên cạnh tôi"
+      }
+    },
+    {
+      "id": "w_hsk1_zuobian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "左邊",
+      "simp": "左边",
+      "pinyin": "zuǒbiān",
+      "zhuyin": "ㄗㄨㄛˇ ㄅㄧㄢ",
+      "meaning": "Bên trái",
+      "example": {
+        "trad": "書店在銀行左邊",
+        "simp": "书店在银行左边",
+        "pinyin": "shūdiàn zài yínháng zuǒbiān",
+        "meaning": "Hiệu sách ở bên trái ngân hàng"
+      }
+    },
+    {
+      "id": "w_hsk1_youbian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "右邊",
+      "simp": "右边",
+      "pinyin": "yòubiān",
+      "zhuyin": "ㄧㄡˋ ㄅㄧㄢ",
+      "meaning": "Bên phải",
+      "example": {
+        "trad": "請往右邊走",
+        "simp": "请往右边走",
+        "pinyin": "qǐng wǎng yòubiān zǒu",
+        "meaning": "Xin hãy đi về phía bên phải"
+      }
+    },
+    {
+      "id": "w_hsk1_zhongjian",
+      "type": "vocab",
+      "lv": 1,
+      "levels": {
+        "hsk": 1,
+        "tocfl": "A1"
+      },
+      "trad": "中間",
+      "simp": "中间",
+      "pinyin": "zhōngjiān",
+      "zhuyin": "ㄓㄨㄥ ㄐㄧㄢ",
+      "meaning": "Ở giữa",
+      "example": {
+        "trad": "桌子放在房間中間",
+        "simp": "桌子放在房间中间",
+        "pinyin": "zhuōzi fàng zài fángjiān zhōngjiān",
+        "meaning": "Cái bàn đặt ở giữa phòng"
+      }
+    }
+  ]
+}

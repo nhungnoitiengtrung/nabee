@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xác Thực Chứng Nhận &amp; Voucher — Nabee (@Nhungnoitiengtrung)</title>
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/quiz.css" />
+</head>
+<body>
+  <main class="app-shell" style="max-width:600px;">
+    <section class="card" style="padding:20px;display:flex;flex-direction:column;gap:12px;">
+      <h1 style="margin:0;font-size:20px;color:#0f766e;">🛡️ Kiểm Tra Mã Chứng Nhận / Voucher Nabee</h1>
+      <p style="margin:0;font-size:13px;color:#475569;">
+        Dán mã <code>NBC1...</code> (chứng nhận vượt ải Boss) hoặc <code>NBV1...</code> (voucher ký số ECDSA P-256) học viên gửi vào ô bên dưới để xác thực.
+      </p>
+
+      <label style="font-size:12px;font-weight:700;">Mã chứng nhận / Voucher:</label>
+      <textarea id="tokenInput" class="backup-area" style="height:88px;" placeholder="Dán mã NBC1... hoặc NBV1... tại đây"></textarea>
+
+      <label style="font-size:12px;font-weight:700;">Khóa công khai ECDSA P-256 JWK (chỉ cần cho mã NBV1):</label>
+      <textarea id="pubKeyInput" class="backup-area" style="height:74px;" placeholder='{"kty":"EC","crv":"P-256","x":"...","y":"..."}'></textarea>
+
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button id="btnVerify" type="button" class="ctrl-btn active">🔍 Xác thực ngay</button>
+        <a href="./index.html" class="ctrl-btn" style="text-decoration:none;">← Về bản đồ Nabee</a>
+      </div>
+
+      <div id="verifyResult" class="feedback-box hidden"></div>
+    </section>
+  </main>
+
+  <script type="module">
+    import { parseAndVerifyToken } from './js/domain/voucher.js';
+
+    const tokenInput = document.getElementById('tokenInput');
+    const pubKeyInput = document.getElementById('pubKeyInput');
+    const resultEl = document.getElementById('verifyResult');
+
+    document.getElementById('btnVerify').addEventListener('click', async () => {
+      let publicKeyJwk = null;
+      const rawPub = pubKeyInput.value.trim();
+      if (rawPub) {
+        try {
+          publicKeyJwk = JSON.parse(rawPub);
+        } catch {
+          resultEl.className = 'feedback-box err';
+          resultEl.textContent = '✗ Public Key JWK không đúng định dạng JSON.';
+          resultEl.classList.remove('hidden');
+          return;
+        }
+      }
+
+      const res = await parseAndVerifyToken(tokenInput.value, { publicKeyJwk });
+      resultEl.classList.remove('hidden');
+      if (res.valid) {
+        const p = res.payload;
+        const typeLabel = res.kind === 'ecdsa_voucher'
+          ? 'Voucher ký số ECDSA P-256 hợp lệ'
+          : 'Chứng nhận vượt ải Boss hợp lệ (NBC1)';
+        resultEl.className = 'feedback-box ok';
+        resultEl.textContent =
+          `✓ ${typeLabel} • Học viên: ${p.pid} • Mã ải: ${p.code} • Điểm: ${p.pct}% • Ngày VN: ${p.date}`;
+      } else {
+        resultEl.className = 'feedback-box err';
+        resultEl.textContent = `✗ Mã không hợp lệ (${res.reason}).`;
+      }
+    });
+  </script>
+</body>
+</html>

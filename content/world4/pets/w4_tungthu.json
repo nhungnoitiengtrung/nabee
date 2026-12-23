@@ -1,0 +1,85 @@
+{
+  "id": "w4_tungthu",
+  "name": "Lục Đỉnh Tùng Thử",
+  "hanziName": "綠頂松鼠",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w4_lucdinh",
+    "w4_nhantam"
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Sóc Con Mầm Xanh",
+      "hanziName": "嫩芽松鼠",
+      "rank": "Mùa 4 · Khởi Đầu",
+      "sprite": "content/world4/assets/sprites/w4_tungthu/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Tiểu Thử Hạt Ngọc",
+      "hanziName": "翠果松鼠",
+      "rank": "Mùa 4 · Nhập Môn",
+      "sprite": "content/world4/assets/sprites/w4_tungthu/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 150,
+      "minSeen": 15,
+      "minBox4": 0
+    },
+    {
+      "lv": 3,
+      "name": "Hoa Viên Tùng Thử",
+      "hanziName": "花園松鼠",
+      "rank": "Mùa 4 · Thành Thạo",
+      "sprite": "content/world4/assets/sprites/w4_tungthu/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 500,
+      "minSeen": 60,
+      "minBox4": 0
+    },
+    {
+      "lv": 4,
+      "name": "Thanh Đằng Linh Thử",
+      "hanziName": "青藤靈鼠",
+      "rank": "Mùa 4 · Tinh Thông",
+      "sprite": "content/world4/assets/sprites/w4_tungthu/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 1300,
+      "minSeen": 140,
+      "minBox4": 0
+    },
+    {
+      "lv": 5,
+      "name": "Hoa Quán Lâm Thử",
+      "hanziName": "花冠林鼠",
+      "rank": "Mùa 4 · Đại Sư",
+      "sprite": "content/world4/assets/sprites/w4_tungthu/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 2400,
+      "minSeen": 230,
+      "minBox4": 0
+    },
+    {
+      "lv": 6,
+      "name": "Thành Thị Lâm Thần",
+      "hanziName": "城市林神",
+      "rank": "Mùa 4 · Truyền Thuyết",
+      "sprite": "content/world4/assets/sprites/w4_tungthu/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 3800,
+      "minSeen": 320,
+      "minBox4": 0
+    }
+  ],
+  "skins": []
+}

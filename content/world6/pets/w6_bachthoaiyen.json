@@ -1,0 +1,99 @@
+{
+  "id": "w6_bachthoaiyen",
+  "name": "Bạch Thoại Yến",
+  "hanziName": "白話燕",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w6_dokhau",
+    "w6_bachthoai",
+    "w6_vanhoaquyen"
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Bạch Thoại Ấu Yến",
+      "hanziName": "白話幼燕",
+      "rank": "Mùa 6 · Khởi Đầu",
+      "sprite": "content/world6/assets/sprites/w6_bachthoaiyen/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Đường Tiền Tiểu Yến",
+      "hanziName": "堂前小燕",
+      "rank": "Mùa 6 · Tân Ngôn",
+      "sprite": "content/world6/assets/sprites/w6_bachthoaiyen/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 450,
+      "minSeen": 15,
+      "minBox4": 5
+    },
+    {
+      "lv": 3,
+      "name": "Tân Nhai Linh Yến",
+      "hanziName": "新街靈燕",
+      "rank": "Mùa 6 · Bạch Thoại",
+      "sprite": "content/world6/assets/sprites/w6_bachthoaiyen/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 1200,
+      "minSeen": 45,
+      "minBox4": 18
+    },
+    {
+      "lv": 4,
+      "name": "Văn Mạch Thụy Yến",
+      "hanziName": "文脈瑞燕",
+      "rank": "Mùa 6 · Giao Thoa",
+      "sprite": "content/world6/assets/sprites/w6_bachthoaiyen/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 2200,
+      "minSeen": 90,
+      "minBox4": 40
+    },
+    {
+      "lv": 5,
+      "name": "Bách Tính Mặc Yến",
+      "hanziName": "百姓墨燕",
+      "rank": "Mùa 6 · Truyền Đăng",
+      "sprite": "content/world6/assets/sprites/w6_bachthoaiyen/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "celestial_glow",
+      "minTotalExp": 3600,
+      "minSeen": 160,
+      "minBox4": 80
+    },
+    {
+      "lv": 6,
+      "name": "Phi Nhập Dân Gian Yến",
+      "hanziName": "飛入民間燕",
+      "rank": "Mùa 6 · Thần Thú",
+      "sprite": "content/world6/assets/sprites/w6_bachthoaiyen/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "celestial_glow",
+      "minTotalExp": 5400,
+      "minSeen": 250,
+      "minBox4": 140
+    }
+  ],
+  "skins": [],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w6_bachthoaiyen_vi",
+      "lang": "vi-VN",
+      "text": "Chào bạn! Mình là Bạch Thoại Yến! Đôi cánh của mình nối liền văn ngôn cổ điển với tiếng Trung hiện đại và âm Hán-Việt thân thuộc — mình cùng bay tới đỉnh cao C2 nhé!"
+    },
+    {
+      "id": "studio_pet_w6_bachthoaiyen_zh",
+      "lang": "zh-TW",
+      "text": "古韻今聲，飛燕傳文！從文言到白話，讓漢字之美飛入尋常百姓家！",
+      "pinyin": "Gǔyùn jīnshēng, fēiyàn chuánwén! Cóng wényán dào báihuà, ràng Hànzì zhī měi fēirù xúncháng bǎixìng jiā!"
+    }
+  ]
+}

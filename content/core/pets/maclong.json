@@ -1,0 +1,75 @@
+{
+  "id": "maclong",
+  "name": "Mặc Long",
+  "hanziName": "墨龍",
+  "sfxTheme": "guzheng_ink",
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Trứng Nghiên Mực",
+      "hanziName": "墨硯蛋",
+      "rank": "Mùa 1 · Khởi Đầu",
+      "sprite": "content/core/assets/sprites/maclong/lv1.webp",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Tiểu Long Bút Lông",
+      "hanziName": "毛筆小龍",
+      "rank": "Mùa 1 · Khai Bút",
+      "sprite": "content/core/assets/sprites/maclong/lv2.webp",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 120,
+      "minSeen": 10,
+      "minBox4": 0
+    },
+    {
+      "lv": 3,
+      "name": "Thư Sinh Thanh Long",
+      "hanziName": "書生青龍",
+      "rank": "Mùa 1 · Nhập Môn",
+      "sprite": "content/core/assets/sprites/maclong/lv3.webp",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 450,
+      "minSeen": 25,
+      "minBox4": 0
+    },
+    {
+      "lv": 4,
+      "name": "Kiếm Mực Giao Long",
+      "hanziName": "墨劍蛟龍",
+      "rank": "HSK 1 Mới · 300 từ",
+      "sprite": "content/core/assets/sprites/maclong/lv4.webp",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 1200,
+      "minSeen": 50,
+      "minBox4": 0
+    },
+    {
+      "lv": 5,
+      "name": "Tiên Long Đạp Vân",
+      "hanziName": "踏雲仙龍",
+      "rank": "HSK 2 Mới · TOCFL L1",
+      "sprite": "content/core/assets/sprites/maclong/lv5.webp",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 2200,
+      "minSeen": 80,
+      "minBox4": 0
+    },
+    {
+      "lv": 6,
+      "name": "Thái Cổ Mặc Thần Long",
+      "hanziName": "太古墨神龍",
+      "rank": "HSK 3 Mới · TOCFL L2",
+      "sprite": "content/core/assets/sprites/maclong/lv6.webp",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 3600,
+      "minSeen": 120,
+      "minBox4": 0
+    }
+  ],
+  "skins": []
+}

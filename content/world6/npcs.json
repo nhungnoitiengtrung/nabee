@@ -1,0 +1,481 @@
+{
+  "npcs": [
+    {
+      "id": "w6_thutrung_laido",
+      "name": "Thư Trùng Lái Đò (書蟲擺渡人)",
+      "hanziTitle": "書蟲擺渡人 · 逆流舟子",
+      "role": "Thư Trùng Vương Hoàn Lương • Người Chèo Thuyền Ngược Thời Quang",
+      "mapId": "w6_dokhau",
+      "x": 26,
+      "y": 86,
+      "scale": 1.04,
+      "sprite": "content/world6/assets/npcs/w6_thutrung_laido.webp",
+      "portrait": "content/world6/assets/npcs/w6_thutrung_laido.webp",
+      "greeting": "Ha ha, bất ngờ không? Ta là Thư Trùng Vương đã hoàn lương, nay làm người lái đò trên Thời Quang Trường Hà! Vong Ngữ đang 侵蝕 (bào mòn) chữ từ thượng nguồn — lên thuyền cùng ta 溯源 (truy nguyên) cứu chữ Hán nào!",
+      "tips": [
+        "Ở Thế Giới VI, phiên âm ẩn hoàn toàn: hãy mở 🧭 La Bàn Nguồn Chữ trên thanh HUD để xem Hán-Việt, phân loại 字源 / 近義辨析 và nghe phát âm chuẩn cả 40 từ Map 1.",
+        "Chú ý chuỗi diễn tiến 5 thể chữ kinh điển: 甲骨文 (Giáp Cốt) → 金文 (Kim Văn) → 篆書 (Triện) → 隸書 (Lệ) → 楷書 (Khải)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w6_thutrung_laido_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Ha ha, bất ngờ không? Ta là Thư Trùng Vương đây! Nay đã hoàn lương làm người lái đò trên Thời Quang Trường Hà."
+        },
+        {
+          "id": "studio_w6_thutrung_laido_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "昔日書蟲今擺渡，逆流溯源破忘語！請上船，我們出發前往甲骨殷墟！"
+        }
+      ]
+    },
+    {
+      "id": "w6_thudo",
+      "name": "Thủ Độ Thời Quang (時光守渡翁)",
+      "hanziTitle": "時光守渡翁 · 字源史官",
+      "role": "Người Giữ Đồng Hồ Cát Thời Quang & Chủ Khảo Độ Khẩu",
+      "mapId": "w6_dokhau",
+      "x": 52,
+      "y": 85,
+      "scale": 1.02,
+      "sprite": "content/world6/assets/npcs/w6_thudo.webp",
+      "portrait": "content/world6/assets/npcs/w6_thudo.webp",
+      "greeting": "Chào bậc học giả đã chinh phục Tàng Kinh Các! Ta là Thủ Độ Thời Quang. Hãy mở nút ⏳ Truy Nguyên & Gần Nghĩa trên thanh HUD để thắp sáng Hải Đăng #1 (w6_lh_1) và đạt 20 từ để dự Khảo Hạch Thời Quang Độ Khẩu (W6-DK)!",
+      "tips": [
+        "Phân biệt chuẩn cặp từ gần nghĩa HSK 6: 揭示 (làm sáng tỏ quy luật/chân lý) khác 揭露 (vạch trần âm mưu/sai trái); 發掘 (khai quật/đào sâu) khác 發覺 (chợt cảm thấy/nhận ra).",
+        "Lục Thư có 4 phép tạo chữ cốt lõi: 象形 (tượng hình), 指事 (chỉ sự), 會意 (hội ý) và 形聲 (hình thanh)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w6_thudo_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bậc học giả đã vượt qua Bách Gia Thư Hải! Ta là Thủ Độ Thời Quang."
+        },
+        {
+          "id": "studio_w6_thudo_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "甲骨金文篆隸楷，字源流變一脈承。辨析微殊守本義，方能留住千年字魂。"
+        }
+      ]
+    },
+    {
+      "id": "w6_khenhi",
+      "name": "Tiểu Khảo Cổ Khê Nhi (小考古溪兒)",
+      "hanziTitle": "小考古溪兒 · 金石學徒",
+      "role": "Học Đồ Khảo Cổ & Hướng Dẫn Viên La Bàn Nguồn Chữ",
+      "mapId": "w6_dokhau",
+      "x": 76,
+      "y": 86,
+      "scale": 0.94,
+      "sprite": "content/world6/assets/npcs/w6_khenhi.webp",
+      "portrait": "content/world6/assets/npcs/w6_khenhi.webp",
+      "greeting": "Chào bạn! Mình là Tiểu Khảo Cổ Khê Nhi! Đạt 10 từ Map 1 ba sao trở lên là nhận ngay danh hiệu Khảo Cổ Thời Quang, còn hoàn thành thử thách trên thanh HUD sẽ nhận Hào Quang Truy Nguyên Giáp Cốt nhé!",
+      "tips": [
+        "Chữ Phồn thể (繁體) giữ trọn manh mối 偏旁 (thành phần) và 部首 (bộ thủ), cực kỳ lợi hại khi học 字源 (nguồn gốc chữ) ở Thế Giới VI!",
+        "Chú ý cặp từ cân nhắc: 斟酌 (cân nhắc phương án/từ ngữ), 推敲 (gọt giũa câu chữ) và 揣摩 (nghiền ngẫm tâm ý người nói)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w6_khenhi_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là Tiểu Khảo Cổ Khê Nhi! Bấm vào La Bàn Nguồn Chữ trên thanh HUD là xem ngay cả bốn mươi từ HSK Sáu đầu tiên..."
+        },
+        {
+          "id": "studio_w6_khenhi_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "細察偏旁與部首，發掘字源小秘密！跟我一起做時間河流的文字偵探吧！"
+        }
+      ]
+    },
+    {
+      "id": "w6_vuongydinh",
+      "name": "Học Giả Vương Ý Vinh (王懿榮)",
+      "hanziTitle": "王懿榮 · 甲骨發現者",
+      "role": "Người Phát Hiện Giáp Cốt Văn • Chủ Khảo Hạch Giáp Cốt (W6-GC)",
+      "mapId": "w6_giapcot",
+      "x": 25,
+      "y": 86,
+      "scale": 1.04,
+      "sprite": "content/world6/assets/npcs/w6_vuongydinh.webp",
+      "portrait": "content/world6/assets/npcs/w6_vuongydinh.webp",
+      "greeting": "Ồ, thật kỳ diệu! Ta là Vương Ý Vinh. Năm xưa khi mua vị thuốc 'long cốt', ta nhận ra những vết khắc li ti trên mai rùa chính là văn tự cổ nhất Hoa Hạ! Hãy đạt 20/40 từ Giáp Cốt Ân Khư để mở Khảo Hạch Giáp Cốt (W6-GC) cùng ta nhé!",
+      "tips": [
+        "Mở nút 🐢 Giải Mã Giáp Cốt (Hải Đăng #2) trên thanh HUD Thời Quang Trường Hà để giải mã 5 chữ tượng hình cổ và nhận cờ w6_lh_2!",
+        "Giáp Cốt Văn chủ yếu dùng hai phép tạo chữ đầu tiên là 象形字 (Tượng Hình) và 指事字 (Chỉ Sự) — hiểu gốc hình vẽ là nhớ sâu chữ Phồn thể ngay!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w6_vuongydinh_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Ồ, thật kỳ diệu! Ta là Vương Ý Vinh. Năm xưa khi mua vị thuốc long cốt, ta đã kinh ngạc nhận ra những vết khắc li ti trên mai rùa không phải vết nứt tự nhiên, mà chính là văn tự cổ nhất của nền văn minh Hoa Hạ! Đừng để Vong Ngữ xóa nhòa ký ức này, hãy cùng ta khai quật và đối chiếu từng nét tượng hình nhé!"
+        },
+        {
+          "id": "studio_w6_vuongydinh_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "龜甲獸骨藏古意，一筆一畫溯源頭！細心考證每一個象形字，莫讓忘語抹去千年記憶！",
+          "pinyin": "Guījiǎ shòugǔ cáng gǔyì, yībǐ-yīhuà sù yuántóu! Xìxīn kǎozhèng měi yīgè xiàngxíngzì, mò ràng Wàngyǔ mǒqù qiānnián jìyì!"
+        }
+      ]
+    },
+    {
+      "id": "w6_chiemtinh",
+      "name": "Trinh Nhân Cổ Thương (貞人)",
+      "hanziTitle": "商代貞人 · 契刻宗師",
+      "role": "Quan Chiêm Bốc & Khắc Giáp Cốt Thời Thương",
+      "mapId": "w6_giapcot",
+      "x": 52,
+      "y": 86,
+      "scale": 1.02,
+      "sprite": "content/world6/assets/npcs/w6_chiemtinh.webp",
+      "portrait": "content/world6/assets/npcs/w6_chiemtinh.webp",
+      "greeting": "Chào vị khách từ tương lai. Ta là Trinh Nhân giữ việc 占卜 (chiêm bốc) và 契刻 (khế khắc) tại Ân Khư. Mỗi vết 裂紋 (vết nứt) trên mai rùa khi hơ lửa đều mang thông điệp của trời đất — cùng ta phân biệt 象形字 và 指事字 nhé!",
+      "tips": [
+        "Một bản 卜辭 (bốc từ) hoàn chỉnh thời Thương thường gồm 4 phần: Tiền từ (ngày Can Chi & tên Trinh nhân), Mệnh từ (câu hỏi), Chiêm từ (lời đoán) và Nghiệm từ (kết quả thực tế).",
+        "Thử so sánh các cặp từ khảo cổ HSK 6: 考釋 (khảo cứu giải thích chữ) vs 鑒定 (giám định thật giả/niên đại) và 殘片 (mảnh vỡ) vs 綴合 (ghép nối mảnh vỡ)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w6_chiemtinh_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào vị khách đến từ tương lai. Ta là Trinh Nhân giữ việc bói toán và khắc chữ tại Ân Khư nhà Thương. Mỗi nét khắc bằng dao đồng trên mai rùa đều gửi gắm cầu nguyện về mưa thuận gió hòa và mùa màng. Khi bạn hiểu được gốc tượng hình của chữ nhật, chữ nguyệt, chữ sơn, chữ thủy, bạn sẽ nắm chắc linh hồn của chữ Hán!"
+        },
+        {
+          "id": "studio_w6_chiemtinh_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "灼龜觀兆卜天意，契刻甲骨紀春秋。明辨象形與指事，方得漢字真魂。",
+          "pinyin": "Zhuó guī guān zhào bǔ tiānyì, qìkè jiǎgǔ jì chūnqiū. Míngbiàn xiàngxíng yǔ zhǐshì, fāng dé Hànzì zhēnhún."
+        }
+      ]
+    },
+    {
+      "id": "w6_tieuthamco",
+      "name": "Tiểu Thám Cổ A Hiên (阿軒)",
+      "hanziTitle": "阿軒 · 殷墟考古學徒",
+      "role": "Học Việc Khai Quật Hố Thám Sát #2",
+      "mapId": "w6_giapcot",
+      "x": 76,
+      "y": 86,
+      "scale": 1.0,
+      "sprite": "content/world6/assets/npcs/w6_tieuthamco.webp",
+      "portrait": "content/world6/assets/npcs/w6_tieuthamco.webp",
+      "greeting": "Chào bạn! Mình là A Hiên ở hố khai quật số 2! Vừa phủi bụi là thấy ngay mảnh mai rùa khắc chữ cổ 3.000 năm tuổi đó! Mở nút 🧭 Nguồn Chữ & Gần Nghĩa trên thanh HUD để tra ngay cả 40 từ HSK 6 của Giáp Cốt Ân Khư nhé!",
+      "tips": [
+        "Nhớ bấm vào từng thẻ từ trong La Bàn Nguồn Chữ để nghe phát âm chuẩn Đài Loan và xem âm Hán-Việt liên tưởng!",
+        "Sau khi thắp sáng Hải Đăng #2 (w6_lh_2) và vượt Khảo Hạch W6-GC, con thuyền Thời Quang sẽ sẵn sàng đưa ta ngược dòng tới Chung Đỉnh Chu Miếu (Map 3)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w6_tieuthamco_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào bạn! Mình là A Hiên, học việc khảo cổ ở hố khai quật số hai! Chỉ cần phủi nhẹ lớp bụi vàng là thấy ngay chữ cổ ẩn trên mảnh xương đó! Bạn nhớ mở nút Thử Thách Giáp Cốt trên thanh HUD để giải mã năm chữ tượng hình và thắp sáng Hải Đăng số hai nhé!"
+        },
+        {
+          "id": "studio_w6_tieuthamco_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "輕輕拂去黃土，三千年前的象形文字就在眼前！快跟我一起破譯甲骨密碼吧！",
+          "pinyin": "Qīngqīng fúqù huángtǔ, sānqiān nián qián de xiàngxíng wénzì jiù zài yǎnqián! Kuài gēn wǒ yìqǐ pòyì jiǎgǔ mìmǎ ba!"
+        }
+      ]
+    },
+    {
+      "id": "w6_chucuc",
+      "name": "Nhạc Sư Chu Công (樂師周公)",
+      "hanziTitle": "周廟樂師 · 禮樂宗師",
+      "role": "Chưởng Quản Lễ Nhạc Chu Miếu • Chủ Khảo Hạch Chung Đỉnh (W6-CD)",
+      "mapId": "w6_chungdinh",
+      "x": 26,
+      "y": 86,
+      "scale": 1.04,
+      "sprite": "content/world6/assets/npcs/w6_chucuc.webp",
+      "portrait": "content/world6/assets/npcs/w6_chucuc.webp",
+      "greeting": "Chào vị học giả trẻ tuổi! Ta là Nhạc Sư tại Chung Đỉnh Chu Miếu. Nếu Giáp Cốt Văn nét mảnh sắc vì khắc dao, thì Kim Văn thời Chu tròn trịa 莊重 (trang trọng) nhờ đúc khuôn đất. Đạt 20/40 từ Map 3 để mở Khảo Hạch Chung Đỉnh (W6-CD) cùng ta nhé!",
+      "tips": [
+        "Mở nút 🔔 Giải Mã Kim Văn (Hải Đăng #3) trên thanh HUD Thời Quang Trường Hà để vượt 5 câu đố Kim Văn & Thành Ngữ Đỉnh Đồng và nhận cờ w6_lh_3!",
+        "Chú ý chùm 4 thành ngữ HSK 6 gắn với chiếc Đỉnh: 一言九鼎 (uy tín), 問鼎中原 (tranh ngôi đầu), 革故鼎新 (đổi mới), 鐘鳴鼎食 (quý tộc cổ)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w6_chucuc_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Chào vị học giả trẻ tuổi! Ta là Nhạc Sư giữ gìn lễ nhạc tại Chung Đỉnh Chu Miếu. Nếu Giáp Cốt Văn dùng dao khắc nét mảnh thẳng, thì Kim Văn thời Chu được đúc trong khuôn đất nên nét chữ đầy đặn, tròn trịa và trang trọng hơn hẳn. Hãy cùng ta lắng nghe tiếng chuông đồng và chinh phục Khảo Hạch Chung Đỉnh nhé!"
+        },
+        {
+          "id": "studio_w6_chucuc_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "鐘鳴鼎食傳禮樂，金文渾厚紀功勳！細品青銅銘文的莊重氣韻，莫讓忘語湮沒周禮雅音！",
+          "pinyin": "Zhōngmíng-dǐngshí chuán lǐyuè, jīnwén húnhòu jì gōngxūn! Xìpǐn qīngtóng míngwén de zhuāngzhòng qìyùn, mò ràng Wàngyǔ yānmò Zhōulǐ yǎyīn!"
+        }
+      ]
+    },
+    {
+      "id": "w6_ducdinh",
+      "name": "Đúc Đỉnh Đại Sư (鑄鼎大師)",
+      "hanziTitle": "鑄鼎大師 · 青銅巨匠",
+      "role": "Nghệ Nhân Đúc Khuôn Đất & Khắc Kim Văn Mao Công Đỉnh",
+      "mapId": "w6_chungdinh",
+      "x": 52,
+      "y": 86,
+      "scale": 1.02,
+      "sprite": "content/world6/assets/npcs/w6_ducdinh.webp",
+      "portrait": "content/world6/assets/npcs/w6_ducdinh.webp",
+      "greeting": "Ha ha, khách quý ghé lò đúc! Ta là Đúc Đỉnh Đại Sư. Quy trình đúc Kim Văn gồm 陶範 (khuôn đất) → 熔煉 (nấu đồng) → 澆鑄 (rót đồng) — chính nhờ đúc chìm vào lòng đỉnh mà từ 銘刻 (minh khắc) ra đời đấy!",
+      "tips": [
+        "毛公鼎 (Mao Công Đỉnh) là quốc bảo thời Tây Chu lưu giữ bài Kim Văn dài nhất từng tìm thấy — gần 500 chữ ghi lại lời răn dạy của Chu Tuyên Vương!",
+        "Phân biệt 鑄造 (đúc bằng khuôn kim loại nóng chảy) với 契刻 (khắc bằng dao lên mai rùa/xương) và 鐫刻 (chạm khắc sâu vào đá hoặc ký ức)!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w6_ducdinh_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Ha ha, khách quý ghé lò đúc! Ta là Đúc Đỉnh Đại Sư. Muốn đúc được một chiếc đỉnh đồng khắc hàng trăm chữ Kim Văn như Mao Công Đỉnh, người thợ phải nặn khuôn đất thật tỉ mỉ rồi rót đồng nóng chảy vào từng nét chữ. Chính vì thế chữ Kim Văn mang vẻ uy nghi, bền vững qua hàng ngàn năm đó!"
+        },
+        {
+          "id": "studio_w6_ducdinh_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "陶範鑄銅見匠心，一字千鈞永流芳！來看看青銅鼎腹內那雄渾莊嚴的金文吧！",
+          "pinyin": "Táofàn zhùtóng jiàn jiàngxīn, yīzì-qiānjūn yǒng liúfāng! Lái kànkàn qīngtóng dǐngfù nèi nà xiónghún zhuāngyán de jīnwén ba!"
+        }
+      ]
+    },
+    {
+      "id": "w6_nhacdong",
+      "name": "Nhạc Đồng Tiểu Chung (小鐘)",
+      "hanziTitle": "小鐘 · 編鐘樂童",
+      "role": "Tiểu Đồng Gõ Biên Chung & Trông Giữ Nhạc Phổ Chu Miếu",
+      "mapId": "w6_chungdinh",
+      "x": 76,
+      "y": 86,
+      "scale": 1.0,
+      "sprite": "content/world6/assets/npcs/w6_nhacdong.webp",
+      "portrait": "content/world6/assets/npcs/w6_nhacdong.webp",
+      "greeting": "Kính chào bạn! Mình là Tiểu Chung! Quả 編鐘 (biên chung) hình bầu dục ở đây gõ chính diện và gõ bên cạnh phát ra hẳn 2 cao độ khác nhau đó! Bấm nút 🧭 Nguồn Chữ & Gần Nghĩa trên thanh HUD để học cả 40 từ Map 3 nha!",
+      "tips": [
+        "Âm nhạc cổ nhà Chu kết hợp 禮 (trật tự xã hội) và 樂 (sự hài hòa tâm hồn) — đó là ý nghĩa của cụm từ 禮樂 và cặp 秩序 ↔ 和諧!",
+        "Hoàn thành Hải Đăng #3 (w6_lh_3) và Khảo Hạch W6-CD để sẵn sàng ngược dòng tới Tần Triện Đài (Map 4) gặp Boss 1 Đoán Quẻ Giáp Cốt nhé!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w6_nhacdong_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Kính chào bạn! Mình là Nhạc Đồng Tiểu Chung! Mỗi quả chuông biên chung ở đây gõ chính diện và gõ bên cạnh còn phát ra hai âm thanh khác nhau nữa đó! Bạn nhớ bấm nút Thử Thách Chung Đỉnh trên thanh HUD để giải mã năm câu đố Kim Văn và thắp sáng Hải Đăng số ba nha!"
+        },
+        {
+          "id": "studio_w6_nhacdong_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "一鐘雙音真奇妙，禮樂金文處處藏！快點開考題，跟我一起點亮第三座燈塔吧！",
+          "pinyin": "Yīzhōng-shuāngyīn zhēn qímiào, lǐyuè jīnwén chùchù cáng! Kuài diǎnkāi kǎotí, gēn wǒ yìqǐ diǎnliàng dì-sān zuò dēngtǎ ba!"
+        }
+      ]
+    },
+    {
+      "id": "w6_lytu",
+      "name": "Thừa Tướng Lý Tư (李斯)",
+      "hanziTitle": "李斯 · 秦廷丞相 · Boss 1 Chủ Khảo",
+      "role": "Thừa Tướng Nhà Tần & Chủ Khảo 🏆 Boss 1 Đoán Quẻ Giáp Cốt",
+      "mapId": "w6_tantrien",
+      "x": 26,
+      "y": 86,
+      "scale": 1.04,
+      "sprite": "content/world6/assets/npcs/w6_lytu.webp",
+      "portrait": "content/world6/assets/npcs/w6_lytu.webp",
+      "greeting": "Dừng bước! Trước mặt ngươi là Tần Triện Đài (秦篆臺) — nơi bản tướng ban chiếu Thư Đồng Văn (書同文), gom chữ sáu nước về một mối Tiểu Triện (小篆). Đã tới đây, hãy chứng minh ngươi thực sự hiểu nguồn gốc chữ Hán qua Hải Đăng #4 và 🏆 Boss 1 Đoán Quẻ Giáp Cốt!",
+      "tips": [
+        "Chữ Tiểu Triện (小篆) rút gọn nét rườm rà của Đại Triện (大篆) và xóa bỏ 異體字 (chữ dị thể) sáu nước để 政令 (chính lệnh) thông suốt toàn cõi.",
+        "Học đủ 20 từ Map 4 và mở Đấu Trường Boss để đối đầu 🏆 Boss 1 Thế Giới VI (W6-BOSS1 — Đoán Quẻ Giáp Cốt) nhận cờ boss_w6_1_cleared!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w6_lytu_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Thư Đồng Văn! Kẻ giữ được nét chuẩn Tiểu Triện mới xứng bước qua Tần Triện Đài và nhận ấn Boss 1 Đoán Quẻ Giáp Cốt!"
+        },
+        {
+          "id": "studio_w6_lytu_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "書同文，車同軌！以小篆為範本，方能一脈相承，繼往開來。",
+          "pinyin": "Shū tóng wén, chē tóng guǐ! Yǐ xiǎozhuàn wéi fànběn, fāng néng yīmài xiāngchéng, jìwǎng kāilái."
+        }
+      ]
+    },
+    {
+      "id": "w6_khacgiap",
+      "name": "Triện Khắc Nghệ Nhân (篆刻匠)",
+      "hanziTitle": "篆刻匠 · 石碑印章大師",
+      "role": "Nghệ Nhân Khắc Bia Đá & Ấn Triện Chu Văn / Bạch Văn",
+      "mapId": "w6_tantrien",
+      "x": 52,
+      "y": 86,
+      "scale": 1.02,
+      "sprite": "content/world6/assets/npcs/w6_khacgiap.webp",
+      "portrait": "content/world6/assets/npcs/w6_khacgiap.webp",
+      "greeting": "Chào người lữ hành! Trên mỗi tấc vuông ngọc ấn đều ẩn chứa 刀法 (đao pháp) và 章法 (bố cục). Nét chữ nổi màu đỏ son gọi là 朱文 (Chu Văn), còn chữ khắc chìm màu trắng trên nền đỏ là 白文 (Bạch Văn) — nhớ kỹ để khỏi nhầm trong kỳ khảo hạch nhé!",
+      "tips": [
+        "Phân biệt cặp từ nghệ thuật khắc dấu: 朱文 (chữ nổi màu đỏ son, thanh mảnh) ↔ 白文 (chữ chìm màu trắng trên nền đỏ, trang trọng uy nghiêm).",
+        "Khi in lại chữ trên bia đá cổ (刻石) lên giấy bằng mực đen, tập bản in thu được gọi là 拓本 (thác bản / bản dập bia)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w6_khacgiap_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Khắc một con dấu Tiểu Triện cần đều tay như dòng nước, chữ nổi là Chu Văn, chữ chìm là Bạch Văn, tuyệt đối chớ lệch một ly!"
+        },
+        {
+          "id": "studio_w6_khacgiap_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "篆刻講究刀法與章法並重，朱文清麗，白文渾厚。",
+          "pinyin": "Zhuànkè jiǎngjiu dāofǎ yǔ zhāngfǎ bìngzhòng, zhūwén qīnglì, báiwén húnhòu."
+        }
+      ]
+    },
+    {
+      "id": "w6_thulao",
+      "name": "Tiểu Thư Lại A Mục (阿木)",
+      "hanziTitle": "阿木 · 咸陽小書吏",
+      "role": "Thư Lại Sao Chép Chiếu Thư & Luyện Chữ Chuẩn Tần Triện",
+      "mapId": "w6_tantrien",
+      "x": 76,
+      "y": 86,
+      "scale": 1.0,
+      "sprite": "content/world6/assets/npcs/w6_thulao.webp",
+      "portrait": "content/world6/assets/npcs/w6_thulao.webp",
+      "greeting": "Hộc hộc... May quá gặp bạn rồi! Mình là A Mục, 書吏 (thư lại) chép công văn ở Hàm Dương! Mỗi ngày phải chép hàng trăm thẻ tre bằng Tiểu Triện vừa 勻稱 (cân đối) vừa 修長 (thon dài) mỏi tay quá trời — nhưng bấm nút ⏳ Hải Đăng #4 trên HUD thì ôn cực nhanh luôn!",
+      "tips": [
+        "Chính vì 書吏 (thư lại) như A Mục phải chép luật lệnh ngày đêm quá gấp, các nét uốn cong của Tiểu Triện dần được viết thẳng ra — mở đường cho chữ Lệ ở Map 5!",
+        "Hoàn thành Hải Đăng #4 (w6_lh_4) và đánh bại 🏆 Boss 1 Đoán Quẻ Giáp Cốt (W6-BOSS1) để chuẩn bị xuôi dòng sang Hán Lệ Trúc Giản (Map 5) nhé!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w6_thulao_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Ôi chao! Chép xong chồng chiếu thư Tiểu Triện này mình muốn viết thẳng nét cho nhanh quá! Bạn nhớ ghé HUD làm Hải Đăng 4 nha!"
+        },
+        {
+          "id": "studio_w6_thulao_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "詔書已頒行郡縣，咱們書吏可得把每個小篆寫得整飭端莊！",
+          "pinyin": "Zhàoshū yǐ bānxíng jùnxiàn, zánmen shūlì kě děi bǎ měi gè xiǎozhuàn xiě de zhěngchì duānzhuāng!"
+        }
+      ]
+    },
+    {
+      "id": "w6_trinhmac",
+      "name": "Lệ Thư Bác Sĩ Trình Mạc (程邈)",
+      "hanziTitle": "程邈 · 漢隸簡閣博士",
+      "role": "Bậc Thầy Hệ Thống Hóa Chữ Lệ & Chủ Khảo Hán Lệ Trúc Giản",
+      "mapId": "w6_trucgian",
+      "x": 26,
+      "y": 86,
+      "scale": 1.04,
+      "sprite": "content/world6/assets/npcs/w6_trinhmac.webp",
+      "portrait": "content/world6/assets/npcs/w6_trinhmac.webp",
+      "greeting": "Chào mừng tới Hán Lệ Trúc Giản (漢隸簡閣)! Ta là Trình Mạc. Ngươi đang đứng ngay tại bước ngoặt lớn nhất của lịch sử chữ Hán — 隸變 (Lệ Biến): phá bỏ nét cong tròn Tiểu Triện thành nét ngang phẳng phiu, 蠶頭燕尾 (đầu tằm đuôi én), mở ra kỷ nguyên chữ Hán hiện đại!",
+      "tips": [
+        "隸變 (Lệ Biến) được coi là 分水嶺 (đường phân thủy) giữa cổ văn tự (Giáp Cốt, Kim Văn, Tiểu Triện) và kim văn tự (Lệ, Khải, Hành, Thảo).",
+        "Khi học 40 từ Map 5, chú ý cặp đặc trưng thẩm mỹ: 寬扁 (rộng dẹt) + 蠶頭燕尾 (đầu tằm đuôi én) + 波磔 (nét ba trạch uốn sóng)."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w6_trinhmac_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Lệ Biến là bước ngoặt lớn nhất của chữ Hán! Bỏ nét cong rườm rà, kéo thành nét ngang phẳng phiu, đầu tằm đuôi én, từ đây chữ Hán mới thực sự mang dáng dấp vuông vắn ngày nay!"
+        },
+        {
+          "id": "studio_w6_trinhmac_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "隸變破圓為方，蠶頭燕尾，波磔分明，實乃漢字古今演變之分水嶺！",
+          "pinyin": "Lìbiàn pò yuán wéi fāng, cántóu yànwěi, bōzhé fēnmíng, shínǎi Hànzì gǔjīn yǎnbiàn zhī fēnshuǐlǐng!"
+        }
+      ]
+    },
+    {
+      "id": "w6_biengian",
+      "name": "Nghệ Nhân Biên Giản (編簡師)",
+      "hanziTitle": "編簡師 · 殺青韋編匠人",
+      "role": "Nghệ Nhân Sát Thanh Khử Ẩm & Xâu Dây Thẻ Tre Trúc Giản",
+      "mapId": "w6_trucgian",
+      "x": 52,
+      "y": 86,
+      "scale": 1.02,
+      "sprite": "content/world6/assets/npcs/w6_biengian.webp",
+      "portrait": "content/world6/assets/npcs/w6_biengian.webp",
+      "greeting": "Chào người bạn trẻ! Để một thanh 簡牘 (giản độc) bền suốt hai nghìn năm, ta phải hơ lửa khử nhựa xanh gọi là 殺青 (sát thanh), rồi xâu thành tập gọi là 編綴 (biên chuyết). Nếu viết nhầm? Cứ lấy 書刀 (thư đao) gọt nhẹ lớp mặt rồi viết lại — đó là 削改 (tước cải)!",
+      "tips": [
+        "Từ 殺青 (sát thanh) ngày nay được dùng rất phổ biến trong điện ảnh để chỉ 'đóng máy / hoàn tất quay phim', bắt nguồn từ công đoạn hơ lửa hoàn thiện thẻ tre!",
+        "Thành ngữ 韋編三絕 (đứt dây da buộc thẻ tre ba lần) ca ngợi tinh thần đọc sách nghiền ngẫm cực kỳ siêng năng."
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w6_biengian_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Mỗi thanh trúc giản đều phải hơ lửa khử ẩm gọi là Sát Thanh, rồi xâu dây da bền chắc thành Vi Biên! Cẩn thận kẻo làm đứt dây thẻ tre đấy bạn nhé!"
+        },
+        {
+          "id": "studio_w6_biengian_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "竹簡須經殺青烘烤，再以韋編串連成冊，方能歷經千年而不朽。",
+          "pinyin": "Zhújiǎn xū jīng shāqīng hōngkǎo, zài yǐ wéibiān chuànlián chéngcè, fāng néng lìjīng qiānnián ér bùxiǔ."
+        }
+      ]
+    },
+    {
+      "id": "w6_tieuhan",
+      "name": "Tiểu Thư Đồng Tiểu Hán (小翰)",
+      "hanziTitle": "小翰 · 漢院書童",
+      "role": "Thư Đồng Mài Mực Tùng Yên, Chép Thẻ Tre & Dẫn Đường Hán Viện",
+      "mapId": "w6_trucgian",
+      "x": 76,
+      "y": 86,
+      "scale": 1.0,
+      "sprite": "content/world6/assets/npcs/w6_tieuhan.webp",
+      "portrait": "content/world6/assets/npcs/w6_tieuhan.webp",
+      "greeting": "Chào bạn! Mình là Tiểu Hán, thư đồng chuyên mài 松煙墨 (mực tùng yên) và tập viết 漢隸 (Hán Lệ) trên 簡牘! Từ hồi chuyển sang chữ Lệ, bọn mình 疾書 (viết nhanh) gấp mấy lần hồi ở Tần Triện Đài luôn! Bấm nút ⏳ Hải Đăng #5 trên thanh HUD để giải mã Lệ Biến cùng mình nha!",
+      "tips": [
+        "Ba kỹ thuật cầm bút lông cốt lõi khi viết Hán Lệ: 運筆 (vận bút), 提按 (nhấc–nhấn bút) và 頓筆 (dừng nhấn mũi bút).",
+        "Hoàn thành Hải Đăng #5 (w6_lh_5) và Khảo Hạch W6-TG để mở đường xuôi dòng sang Map 6 — 🖌️ Lan Đình Hành Thảo (Thời Tấn · Vương Hy Chi) nhé!"
+      ],
+      "voiceLines": [
+        {
+          "id": "studio_w6_tieuhan_vi",
+          "lang": "vi",
+          "studio": true,
+          "text": "Woa, viết chữ Lệ nhanh hơn Tiểu Triện gấp mấy lần luôn! Bạn nhớ bấm nút Thời Quang Trường Hà trên thanh HUD để giải mã Hải Đăng năm nhé!"
+        },
+        {
+          "id": "studio_w6_tieuhan_zh",
+          "lang": "zh",
+          "studio": true,
+          "text": "快看！用毛筆寫漢隸既流暢又省力，咱們一起抄完這卷竹簡吧！",
+          "pinyin": "Kuài kàn! Yòng máobǐ xiě Hànlì jì liúchàng yòu shěnglì, zánmen yīqǐ chāowán zhè juǎn zhújiǎn ba!"
+        }
+      ]
+    }
+  ]
+}

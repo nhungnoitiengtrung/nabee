@@ -1,0 +1,149 @@
+{
+  "quests": [
+    {
+      "id": "w6_q_dokhau_10",
+      "title": "Khai Mỏ Tự Nguyên Độ Khẩu",
+      "description": "Đạt 3 sao+ cho 10 từ HSK 6 về lịch sử chữ Hán & phân biệt từ gần nghĩa tại Thời Quang Độ Khẩu cùng Tiểu Khảo Cổ Khê Nhi.",
+      "giverNpcId": "w6_khenhi",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w6_dokhau",
+          "count": 10
+        }
+      ],
+      "rewardExp": 380,
+      "rewardCosmeticId": "w6_title_dokhau"
+    },
+    {
+      "id": "w6_q_dokhau_origin",
+      "title": "Thắp Đèn Mũi Thuyền Thời Quang",
+      "description": "Mở thanh ⏳ Thời Quang Trường Hà trên Map 1 và hoàn thành thử thách Truy Nguyên Chữ & Gần Nghĩa (w6_lh_1) cùng Thủ Độ Thời Quang.",
+      "giverNpcId": "w6_thudo",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w6_lh_1"
+        }
+      ],
+      "rewardExp": 460,
+      "rewardCosmeticId": "w6_aura_truy_nguyen"
+    },
+    {
+      "id": "w6_q_giapcot_10",
+      "title": "Khai Quật Hố Thám Sát Ân Khư",
+      "description": "Đạt 3 sao+ cho 10 từ HSK 6 về khảo cổ & Giáp Cốt Văn tại Giáp Cốt Ân Khư cùng Tiểu Thám Cổ A Hiên.",
+      "giverNpcId": "w6_tieuthamco",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w6_giapcot",
+          "count": 10
+        }
+      ],
+      "rewardExp": 400,
+      "rewardCosmeticId": "w6_title_giapcot"
+    },
+    {
+      "id": "w6_q_giapcot_lh2",
+      "title": "Giải Mã Vết Nứt Mai Rùa (Hải Đăng #2)",
+      "description": "Mở thanh ⏳ Thời Quang Trường Hà trên Map 2 và hoàn thành thử thách Giải Mã Giáp Cốt (cờ w6_lh_2).",
+      "giverNpcId": "w6_vuongydinh",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w6_lh_2"
+        }
+      ],
+      "rewardExp": 420,
+      "rewardCosmeticId": "w6_aura_giapcot"
+    },
+    {
+      "id": "w6_q_chungdinh_10",
+      "title": "Hòa Âm Biên Chung Chu Miếu",
+      "description": "Đạt 3 sao+ cho 10 từ HSK 6 về Kim Văn & lễ nhạc nhà Chu tại Chung Đỉnh Chu Miếu cùng Nhạc Đồng Tiểu Chung.",
+      "giverNpcId": "w6_nhacdong",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w6_chungdinh",
+          "count": 10
+        }
+      ],
+      "rewardExp": 420,
+      "rewardCosmeticId": "w6_title_chungdinh"
+    },
+    {
+      "id": "w6_q_chungdinh_lh3",
+      "title": "Khắc Ghi Kim Văn (Hải Đăng #3)",
+      "description": "Mở thanh ⏳ Thời Quang Trường Hà trên Map 3 và hoàn thành thử thách Giải Mã Kim Văn (cờ w6_lh_3).",
+      "giverNpcId": "w6_chucuc",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w6_lh_3"
+        }
+      ],
+      "rewardExp": 440,
+      "rewardCosmeticId": "w6_aura_chungdinh"
+    },
+    {
+      "id": "w6_q_tantrien_vocab",
+      "title": "Chuẩn Hóa Tần Triện (20/40 từ Map 4)",
+      "description": "Thuần thục ít nhất 20 từ vựng HSK 6 / C2 trên bản đồ 🏛️ Tần Triện Đài (Thư Đồng Văn, Tiểu Triện, Triện Khắc) để mở khóa Boss 1 Đoán Quẻ Giáp Cốt.",
+      "giverNpcId": "w6_lytu",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w6_tantrien",
+          "count": 20
+        }
+      ],
+      "rewardExp": 420,
+      "rewardCosmeticId": "w6_title_tantrien"
+    },
+    {
+      "id": "w6_q_tantrien_lh4",
+      "title": "Thắp Sáng Tần Triện Đài (Hải Đăng #4)",
+      "description": "Mở thanh ⏳ Thời Quang Trường Hà trên Map 4 và hoàn thành thử thách Thư Đồng Văn & Truy Nguyên Tiểu Triện (cờ w6_lh_4).",
+      "giverNpcId": "w6_lytu",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w6_lh_4"
+        }
+      ],
+      "rewardExp": 500,
+      "rewardCosmeticId": "w6_aura_tantrien"
+    },
+    {
+      "id": "w6_q_trucgian_vocab",
+      "title": "Hiệu Khám Trúc Giản (20/40 từ Map 5)",
+      "description": "Thuần thục ít nhất 20 từ vựng HSK 6 / C2 trên bản đồ 📜 Hán Lệ Trúc Giản (Lệ Biến, Giản Độc, Kiêm Bạch, Đầu Tằm Đuôi Én).",
+      "giverNpcId": "w6_trinhmac",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w6_trucgian",
+          "count": 20
+        }
+      ],
+      "rewardExp": 440,
+      "rewardCosmeticId": "w6_title_trucgian"
+    },
+    {
+      "id": "w6_q_trucgian_lh5",
+      "title": "Thắp Sáng Hán Lệ Các (Hải Đăng #5)",
+      "description": "Mở thanh ⏳ Thời Quang Trường Hà trên Map 5 và hoàn thành thử thách Cuộc Cách Mạng Lệ Biến (cờ w6_lh_5).",
+      "giverNpcId": "w6_trinhmac",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w6_lh_5"
+        }
+      ],
+      "rewardExp": 520,
+      "rewardCosmeticId": "w6_aura_trucgian"
+    }
+  ]
+}

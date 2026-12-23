@@ -1,0 +1,164 @@
+{
+  "cosmetics": [
+    {
+      "id": "w5_title_dothu",
+      "name": "Danh hiệu Thủy Thủ Độ Thư Cảng",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Dành cho học giả chinh phục 10 từ vựng HSK 5 đầu tiên bằng la bàn Hán-Việt tại Độ Thư Cảng.",
+      "badge": "⚓ Thủy Thủ Độ Thư"
+    },
+    {
+      "id": "w5_aura_thuhai",
+      "name": "Hào Quang Sóng Mực Thư Hải",
+      "slot": "aura",
+      "cssClass": "aura-thanh-van",
+      "description": "Ánh sáng xanh ngọc từ ngọn hải đăng sách Độ Thư Cảng, tôn vinh người thông thạo văn phong 書面語.",
+      "badge": "📚 Sóng Mực Thư Hải"
+    },
+    {
+      "id": "w5_title_thidao",
+      "name": "Danh hiệu Tri Âm Thi Tiên",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Dành cho học giả cùng Thi Tiên Lý Bạch thắp sáng những vần thơ Đường đầu tiên tại Thi Đảo.",
+      "badge": "🏮 Tri Âm Thi Tiên"
+    },
+    {
+      "id": "w5_aura_tranganh",
+      "name": "Hào Quang Minh Nguyệt Thi Đảo",
+      "slot": "aura",
+      "cssClass": "aura-thanh-van",
+      "description": "Ánh trăng bạc hòa cùng sắc đèn lồng thơ, tôn vinh người thấu hiểu ý tượng và ý ngoài lời.",
+      "badge": "🌙 Minh Nguyệt Thi Đảo"
+    },
+    {
+      "id": "w5_title_sudao",
+      "name": "Danh hiệu Học Sĩ Khảo Sử",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Dành cho học giả giúp Thái Sử Công Tư Mã Thiên xâu lại những thẻ tre Sử Ký đầu tiên tại Sử Đảo.",
+      "badge": "📜 Học Sĩ Khảo Sử"
+    },
+    {
+      "id": "w5_aura_trucgian",
+      "name": "Hào Quang Trúc Giản Thiên Thu",
+      "slot": "aura",
+      "cssClass": "aura-thanh-van",
+      "description": "Ánh vàng hổ phách từ những thẻ tre biên niên, tôn vinh người phân minh sử thực và lời bình.",
+      "badge": "🏛️ Trúc Giản Thiên Thu"
+    },
+    {
+      "id": "w5_title_bachgia",
+      "name": "Danh hiệu Điệp Mộng Hiền Sĩ",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Dành cho học giả cùng Trang Tử giải mã những tầng ẩn dụ đầu tiên tại Bách Gia Đảo.",
+      "badge": "🏛️ Điệp Mộng Hiền Sĩ"
+    },
+    {
+      "id": "w5_aura_hodiep",
+      "name": "Hào Quang Hồ Điệp Tiêu Dao",
+      "slot": "aura",
+      "cssClass": "aura-thanh-van",
+      "description": "Ánh cánh bướm vàng xanh lấp lánh, tôn vinh người phá giải ngụy biện và thấu tỏ triết lý Bách Gia.",
+      "badge": "🦋 Hồ Điệp Tiêu Dao"
+    },
+    {
+      "id": "w5_title_loidai",
+      "name": "Danh hiệu Lôi Đài Kiếm Bút",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Dành cho tuyển thủ chinh phục những thành ngữ đầu tiên dưới trướng Ma Tôn Thành Ngữ hoàn lương.",
+      "badge": "⚔️ Lôi Đài Kiếm Bút"
+    },
+    {
+      "id": "w5_aura_loidai",
+      "name": "Hào Quang Long Hổ Nối Chữ",
+      "slot": "aura",
+      "cssClass": "aura-thanh-van",
+      "description": "Kim quang rực cháy từ đại bút Ma Tôn, tôn vinh quán quân vượt ải Boss 1 Đấu Trường Nối Thành Ngữ.",
+      "badge": "🐉 Long Hổ Nối Chữ"
+    },
+    {
+      "id": "w5_title_hikhuc",
+      "name": "Danh hiệu Danh Linh Hí Viện",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Dành cho học giả cứu vãn buổi tổng duyệt và thắp sáng sân khấu Hí Khúc Đảo cùng Quan Hán Khanh.",
+      "badge": "🎭 Danh Linh Hí Viện"
+    },
+    {
+      "id": "w5_aura_thuy_tu",
+      "name": "Hào Quang Thủy Tụ Nghê Thường",
+      "slot": "aura",
+      "cssClass": "aura-thanh-van",
+      "description": "Dải lụa ngọc bích tỏa sáng cùng đèn hoa sen, tôn vinh người thấu tỏ tiềm đài từ và ngữ khí nhân vật.",
+      "badge": "🌸 Thủy Tụ Nghê Thường"
+    },
+    {
+      "id": "w5_title_khoapho",
+      "name": "Danh hiệu Học Giả Mộng Khê",
+      "slot": "title",
+      "cssClass": "title-thuy-mac",
+      "description": "Dành cho học giả cùng Đại Học Sĩ Thẩm Quát hiệu chuẩn dữ liệu thực chứng tại Khoa Phổ Đảo.",
+      "badge": "🔬 Học Giả Mộng Khê"
+    },
+    {
+      "id": "w5_aura_tinh_ban",
+      "name": "Hào Quang Tinh Bàn Thực Chứng",
+      "slot": "aura",
+      "cssClass": "aura-thanh-van",
+      "description": "Quầng sáng lăng kính bảy sắc từ Hỗn Thiên Nghi, tôn vinh người đọc chuẩn số liệu và phân minh nhân quả.",
+      "badge": "🔭 Tinh Bàn Thực Chứng"
+    },
+    {
+      "id": "w5_title_thuongdao",
+      "name": "Thương Đạo Kim Ấn",
+      "slot": "title",
+      "cssClass": "title-gold",
+      "description": "Danh hiệu của Tổng Thương Hội Thương Đạo Đảo dành cho người tinh thông thuật ngữ khế ước & thương mại HSK 5.",
+      "badge": "📜 Thương Đạo Kim Ấn"
+    },
+    {
+      "id": "w5_aura_kim_an",
+      "name": "Hào Quang Kim Ấn Khế Ước",
+      "slot": "aura",
+      "cssClass": "aura-thanh-van",
+      "description": "Ánh kim ấn son đỏ của Học Sĩ Tô Đông Pha, tôn vinh đôi mắt tinh tường soi thấu mọi điều khoản mập mờ.",
+      "badge": "⚖️ Kim Ấn Khế Ước"
+    },
+    {
+      "id": "w5_title_thutrung",
+      "name": "Hộ Thư Phá Mọt",
+      "slot": "title",
+      "cssClass": "title-gold",
+      "description": "Danh hiệu của Hộ Thư Sứ trao cho người nắm vững mạch văn và tu bổ cổ thư tại Thư Trùng Sào.",
+      "badge": "🐛 Hộ Thư Phá Mọt"
+    },
+    {
+      "id": "w5_aura_ho_thu",
+      "name": "Hào Quang Bút Mặc Phục Nguyên",
+      "slot": "aura",
+      "cssClass": "aura-thanh-van",
+      "description": "Luồng linh khí mực lam và ánh đèn cổ thư, tôn vinh người chinh phục Boss 2 Tổ Thư Trùng và hóa giải chấp niệm cho Mặc Ảnh.",
+      "badge": "🖋️ Bút Mặc Phục Nguyên"
+    },
+    {
+      "id": "w5_title_tangkinh",
+      "name": "Học Sĩ Tàng Kinh Các",
+      "slot": "title",
+      "cssClass": "title-gold",
+      "description": "Danh hiệu tối cao của Tàng Kinh Các dành cho bậc học giả chinh phục trọn vẹn 400 từ HSK 5 / TOCFL C1 Thế Giới V.",
+      "badge": "🏯 Học Sĩ Tàng Kinh Các"
+    },
+    {
+      "id": "w5_aura_trang_van",
+      "name": "Hào Quang Trang 文 Tàng Kinh",
+      "slot": "aura",
+      "cssClass": "aura-thanh-van",
+      "description": "Quầng sáng kim quang của Trang 文 huyền thoại, chứng nhận vượt qua 🏆 Boss 3 Đại Khảo Tàng Kinh Các (W5-FINAL) và mở lối Thế Giới VI.",
+      "badge": "✨ Trang 文 Tàng Kinh"
+    }
+  ]
+}

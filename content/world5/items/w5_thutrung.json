@@ -1,0 +1,1047 @@
+{
+  "fileId": "w5_thutrung",
+  "topic": "w5_thutrung",
+  "examTag": "HSK5",
+  "items": [
+    {
+      "id": "w5_tt_01",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "殘缺",
+      "simp": "残缺",
+      "pinyin": "cánquē",
+      "zhuyin": "ㄘㄢˊ ㄑㄩㄝ",
+      "meaning": "khiếm khuyết, không trọn vẹn, sứt mẻ",
+      "hint": "Hán-Việt: Tàn Khuyết • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tàn Khuyết",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "這本古書因蟲蛀而殘缺了數頁，需要結合上下文補全。",
+        "simp": "这本古书因虫蛀而残缺了数页，需要结合上下文补全。",
+        "pinyin": "Zhè běn gǔshū yīn chóngzhù ér cánquē le shùyè, xūyào jiéhé shàngxiàwén bǔquán.",
+        "meaning": "Cuốn sách cổ này vì mọt gặm mà khuyết mất mấy trang, cần kết hợp ngữ cảnh để bổ sung."
+      }
+    },
+    {
+      "id": "w5_tt_02",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "補全",
+      "simp": "补全",
+      "pinyin": "bǔquán",
+      "zhuyin": "ㄅㄨˇ ㄑㄩㄢˊ",
+      "meaning": "bổ sung cho đầy đủ, điền đủ phần thiếu",
+      "hint": "Hán-Việt: Bổ Toàn • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Bổ Toàn",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "只要抓住段落間的邏輯線索，就能把被啃掉的句子補全。",
+        "simp": "只要抓住段落间的逻辑线索，就能把被啃掉的句子补全。",
+        "pinyin": "Zhǐyào zhuāzhù duànluò jiān de luójí xiànsuǒ, jiù néng bǎ bèi kěndiào de jùzi bǔquán.",
+        "meaning": "Chỉ cần nắm bắt manh mối logic giữa các đoạn là có thể điền đủ câu bị gặm mất."
+      }
+    },
+    {
+      "id": "w5_tt_03",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "斷層",
+      "simp": "断层",
+      "pinyin": "duàncéng",
+      "zhuyin": "ㄉㄨㄢˋ ㄘㄥˊ",
+      "meaning": "đứt gãy, khoảng trống gián đoạn",
+      "hint": "Hán-Việt: Đoạn Tầng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đoạn Tầng",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "這兩段之間缺乏過渡句，讀起來出現明顯的語意斷層。",
+        "simp": "这两段之间缺乏过渡句，读起来出现明显的语意断层。",
+        "pinyin": "Zhè liǎng duàn zhījiān quēfá guòdùjù, dú qǐlái chūxiàn míngxiǎn de yǔyì duàncéng.",
+        "meaning": "Giữa hai đoạn này thiếu câu chuyển ý nên đọc lên thấy rõ sự đứt gãy về nghĩa."
+      }
+    },
+    {
+      "id": "w5_tt_04",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "蘊含",
+      "simp": "蕴含",
+      "pinyin": "yùnhán",
+      "zhuyin": "ㄩㄣˋ ㄏㄢˊ",
+      "meaning": "ẩn chứa, hàm chứa (ý nghĩa sâu xa)",
+      "hint": "Hán-Việt: Uẩn Hàm • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Uẩn Hàm",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "老師當年留下的短評，其實蘊含著對弟子最深的期許。",
+        "simp": "老师当年留下的短评，其实蕴含着对弟子最深的期许。",
+        "pinyin": "Lǎoshī dāngnián liúxià de duǎnpíng, qíshí yùnhánzhe duì dìzǐ zuìshēn de qīxǔ.",
+        "meaning": "Lời phê ngắn cô giáo để lại năm xưa kỳ thực ẩn chứa kỳ vọng sâu sắc nhất với học trò."
+      }
+    },
+    {
+      "id": "w5_tt_05",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "呼應",
+      "simp": "呼应",
+      "pinyin": "hūyìng",
+      "zhuyin": "ㄏㄨ ㄧㄥˋ",
+      "meaning": "hô ứng, ăn khớp trước sau trong bài viết",
+      "hint": "Hán-Việt: Hô Ứng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hô Ứng",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "文章結尾再次提起青燈，與開頭的場景形成巧妙呼應。",
+        "simp": "文章结尾再次提起青灯，与开头的场景形成巧妙呼应。",
+        "pinyin": "Wénzhāng jiéwěi zàicì tíqǐ qīngdēng, yǔ kāitóu de chǎngjǐng xíngchéng qiǎomiào hūyìng.",
+        "meaning": "Cuối bài nhắc lại ngọn đèn xanh, tạo nên sự hô ứng khéo léo với khung cảnh mở đầu."
+      }
+    },
+    {
+      "id": "w5_tt_06",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "遞進",
+      "simp": "递进",
+      "pinyin": "dìjìn",
+      "zhuyin": "ㄉㄧˋ ㄐㄧㄣˋ",
+      "meaning": "tăng tiến, tiến sâu từng nấc (quan hệ câu)",
+      "hint": "Hán-Việt: Đệ Tiến • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đệ Tiến",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "「不但……而且……」是漢語中最典型的遞進關係句式。",
+        "simp": "「不但……而且……」是汉语中最典型的递进关系句式。",
+        "pinyin": "'Búdàn... érqiě...' shì Hànyǔ zhōng zuì diǎnxíng de dìjìn guānxì jùshì.",
+        "meaning": "'Không những... mà còn...' là cấu trúc quan hệ tăng tiến điển hình nhất trong tiếng Hán."
+      }
+    },
+    {
+      "id": "w5_tt_07",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "並列",
+      "simp": "并列",
+      "pinyin": "bìngliè",
+      "zhuyin": "ㄅㄧㄥˋ ㄌㄧㄝˋ",
+      "meaning": "song song, ngang hàng, đẳng lập",
+      "hint": "Hán-Việt: Tịnh Liệt • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tịnh Liệt",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "這三個分句地位相同，屬於並列結構，不能隨意顛倒邏輯。",
+        "simp": "这三个分句地位相同，属于并列结构，不能随意颠倒逻辑。",
+        "pinyin": "Zhè sān gè fēnjù dìwèi xiāngtóng, shǔyú bìngliè jiégòu, bùnéng suíyì diāndǎo luójí.",
+        "meaning": "Ba vế câu này có vai trò ngang nhau, thuộc kết cấu đẳng lập, không thể đảo lộn logic tùy tiện."
+      }
+    },
+    {
+      "id": "w5_tt_08",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "解讀",
+      "simp": "解读",
+      "pinyin": "jiědú",
+      "zhuyin": "ㄐㄧㄝˇ ㄉㄨˊ",
+      "meaning": "giải đọc, diễn giải, đọc hiểu sâu",
+      "hint": "Hán-Việt: Giải Độc • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Giải Độc",
+        "register": "中性",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "同一個典故在不同時代的讀者眼中，常會有截然不同的解讀。",
+        "simp": "同一个典故在不同时代的读者眼中，常会有截然不同的解读。",
+        "pinyin": "Tóng yí gè diǎngù zài bùtóng shídài de dúzhě yǎnzhōng, cháng huì yǒu jiérán bùtóng de jiědú.",
+        "meaning": "Cùng một điển cố trong mắt độc giả các thời đại khác nhau thường có cách diễn giải hoàn toàn khác."
+      }
+    },
+    {
+      "id": "w5_tt_09",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "貫通",
+      "simp": "贯通",
+      "pinyin": "guàntōng",
+      "zhuyin": "ㄍㄨㄢˋ ㄊㄨㄥ",
+      "meaning": "thông suốt, xuyên suốt mạch lạc",
+      "hint": "Hán-Việt: Quán Thông • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Quán Thông",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "只有把前後幾頁連起來讀，整段議論才能融會貫通。",
+        "simp": "只有把前后几页连起来读，整段议论才能融会贯通。",
+        "pinyin": "Zhǐyào bǎ qiánhòu jǐ yè lián qǐlái dú, zhěng duàn yìlùn cái néng rónghuì-guàntōng.",
+        "meaning": "Chỉ khi ghép liền mấy trang trước sau để đọc, cả đoạn nghị luận mới thông suốt mạch lạc."
+      }
+    },
+    {
+      "id": "w5_tt_10",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "連貫",
+      "simp": "连贯",
+      "pinyin": "liánguàn",
+      "zhuyin": "ㄌㄧㄢˊ ㄍㄨㄢˋ",
+      "meaning": "liên kết chặt chẽ, mạch lạc liền mạch",
+      "hint": "Hán-Việt: Liên Quán • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Liên Quán",
+        "register": "中性",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "補上正確的關聯詞之後，這段殘卷的語氣立刻變得連貫流暢。",
+        "simp": "补上正确的关联词之后，这段残卷的语气立刻变得连贯流畅。",
+        "pinyin": "Bǔshàng zhèngquè de guānliáncí zhīhòu, zhè duàn cánjuàn de yǔqì lìkè biànde liánguàn liúchàng.",
+        "meaning": "Sau khi điền đúng liên từ, giọng văn đoạn sách rách này lập tức trở nên liền mạch trôi chảy."
+      }
+    },
+    {
+      "id": "w5_tt_11",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "脫節",
+      "simp": "脱节",
+      "pinyin": "tuōjié",
+      "zhuyin": "ㄊㄨㄛ ㄐㄧㄝˊ",
+      "meaning": "lệch nhịp, rời rạc, không ăn khớp",
+      "hint": "Hán-Việt: Thoát Tiết • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thoát Tiết",
+        "register": "中性",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "如果只背單字不看語境，閱讀長文時就容易與原意脫節。",
+        "simp": "如果只背单字不看语境，阅读长文时就容易与原意脱节。",
+        "pinyin": "Rúguǒ zhǐ bèi dānzì bú kàn yǔjìng, yuèdú chángwén shí jiù róngyì yǔ yuányì tuōjié.",
+        "meaning": "Nếu chỉ học thuộc từ đơn mà không xem ngữ cảnh, khi đọc văn bản dài rất dễ rời rạc với nguyên ý."
+      }
+    },
+    {
+      "id": "w5_tt_12",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "遺漏",
+      "simp": "遗漏",
+      "pinyin": "yílòu",
+      "zhuyin": "ㄧˊ ㄌㄡˋ",
+      "meaning": "bỏ sót, thiếu sót",
+      "hint": "Hán-Việt: Di Lậu • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Di Lậu",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "清硯拿著毛刷逐行核對，確保沒有遺漏任何一個關鍵字。",
+        "simp": "清砚拿着毛刷逐行核对，确保没有遗漏任何一个关键字。",
+        "pinyin": "Qīngyàn názhe máoshuā zhúháng héduì, quèbǎo méiyǒu yílòu rènhé yí gè guānjiànzì.",
+        "meaning": "Thanh Nghiễn cầm bút lông rà từng dòng để bảo đảm không bỏ sót bất kỳ từ khóa nào."
+      }
+    },
+    {
+      "id": "w5_tt_13",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "湮滅",
+      "simp": "湮灭",
+      "pinyin": "yānmiè",
+      "zhuyin": "ㄧㄢ ㄇㄧㄝˋ",
+      "meaning": "chôn vùi, mai một, biến mất hoàn toàn",
+      "hint": "Hán-Việt: Yên Diệt • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Yên Diệt",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "珍貴的典籍若不及時搶救，恐怕會在歲月中徹底湮滅。",
+        "simp": "珍贵的典籍若不及时抢救，恐怕会在岁月中彻底湮灭。",
+        "pinyin": "Zhēnguì de diǎnjí ruò bù jíshí qiǎngjiù, kǒngpà huì zài suìyuè zhōng chèdǐ yānmiè.",
+        "meaning": "Những bộ cổ thư quý giá nếu không kịp cứu vãn, e rằng sẽ hoàn toàn mai một theo năm tháng."
+      }
+    },
+    {
+      "id": "w5_tt_14",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "殘卷",
+      "simp": "残卷",
+      "pinyin": "cánjuàn",
+      "zhuyin": "ㄘㄢˊ ㄐㄩㄢˋ",
+      "meaning": "cuộn sách cổ bị rách nát, tàn quyển",
+      "hint": "Hán-Việt: Tàn Quyển • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tàn Quyển",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "墨影從袖中取出一軸泛黃的殘卷，上面留著熟悉的筆跡。",
+        "simp": "墨影从袖中取出一轴泛黄的残卷，上面留着熟悉的笔迹。",
+        "pinyin": "Mòyǐng cóng xiùzhōng qǔchū yì zhóu fànhuáng de cánjuàn, shàngmiàn liúzhe shúxī de bǐjì.",
+        "meaning": "Mặc Ảnh lấy từ tay áo ra một cuộn sách cổ ố vàng, trên đó lưu lại nét bút quen thuộc."
+      }
+    },
+    {
+      "id": "w5_tt_15",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "墨跡",
+      "simp": "墨迹",
+      "pinyin": "mòjì",
+      "zhuyin": "ㄇㄛˋ ㄐㄧ",
+      "meaning": "vết mực, nét mực viết",
+      "hint": "Hán-Việt: Mặc Tích • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Mặc Tích",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "儘管紙角已被蟲蛀，中央那幾行楷書墨跡依然清晰可辨。",
+        "simp": "尽管纸角已被虫蛀，中央那几行楷书墨迹依然清晰可辨。",
+        "pinyin": "Jǐnguǎn zhǐjiǎo yǐ bèi chóngzhù, zhōngyāng nà jǐ háng kǎishū mòjì yīrán qīngxī kěbiàn.",
+        "meaning": "Dù góc giấy đã bị mọt gặm, mấy dòng mực chữ Khải ở giữa vẫn rõ ràng dễ nhận."
+      }
+    },
+    {
+      "id": "w5_tt_16",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "字跡",
+      "simp": "字迹",
+      "pinyin": "zìjì",
+      "zhuyin": "ㄗˋ ㄐㄧ",
+      "meaning": "chữ viết tay, nét chữ",
+      "hint": "Hán-Việt: Tự Tích • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tự Tích",
+        "register": "中性",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "清硯一眼就認出書頁邊緣的批註是絨老師親筆字跡。",
+        "simp": "清砚一眼就认出书页边缘的批注是绒老师亲笔字迹。",
+        "pinyin": "Qīngyàn yìyǎn jiù rènchū shūyè biānyuán de pīzhù shì Róng lǎoshī qīnbǐ zìjì.",
+        "meaning": "Thanh Nghiễn liếc mắt đã nhận ra lời phê bên lề trang sách là nét chữ đích thân Cô Nhung viết."
+      }
+    },
+    {
+      "id": "w5_tt_17",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "蟲蛀",
+      "simp": "虫蛀",
+      "pinyin": "chóngzhù",
+      "zhuyin": "ㄔㄨㄥˊ ㄓㄨˋ",
+      "meaning": "bị mọt sách gặm nhấm, sâu đục",
+      "hint": "Hán-Việt: Trùng Chú • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Trùng Chú",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "潮濕的石洞若不通風，藏書很快就會遭受蟲蛀之害。",
+        "simp": "潮湿的石洞若不通风，藏书很快就会遭受虫蛀之害。",
+        "pinyin": "Cháoshī de shídòng ruò bù tōngfēng, cángshū hěn kuài jiù huì zāoshòu chóngzhù zhī hài.",
+        "meaning": "Hang đá ẩm thấp nếu không thông gió thì sách lưu trữ rất nhanh bị mọt gặm hư hại."
+      }
+    },
+    {
+      "id": "w5_tt_18",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "褪色",
+      "simp": "褪色",
+      "pinyin": "tuìsè",
+      "zhuyin": "ㄊㄨㄟˋ ㄙㄜˋ",
+      "meaning": "phai màu, nhạt phai theo thời gian",
+      "hint": "Hán-Việt: Thối Sắc • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thối Sắc",
+        "register": "中性",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "歲月可以讓紙張褪色，卻無法抹去師生間的真摯情誼。",
+        "simp": "岁月可以让纸张褪色，却无法抹去师生间的真挚情谊。",
+        "pinyin": "Suìyuè kěyǐ ràng zhǐzhāng tuìsè, què wúfǎ mǒqù shīshēng jiān de zhēnzhì qíngyì.",
+        "meaning": "Năm tháng có thể làm trang giấy phai màu, nhưng không thể xóa nhòa tình thầy trò chân thành."
+      }
+    },
+    {
+      "id": "w5_tt_19",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "繕寫",
+      "simp": "缮写",
+      "pinyin": "shànxiě",
+      "zhuyin": "ㄕㄢˋ ㄒㄧㄝˇ",
+      "meaning": "chép lại cẩn thận, sao chép sạch sẽ",
+      "hint": "Hán-Việt: Thiện Tả • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thiện Tả",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "護書使們輪流將搶救回來的文獻重新繕寫歸檔。",
+        "simp": "护书使们轮流将抢救回来的文献重新缮写归档。",
+        "pinyin": "Hùshūshǐmen lúnliú jiāng qiǎngjiù huílái de wénxiàn chóngxīn shànxiě guīdàng.",
+        "meaning": "Các Hộ Thư Sứ thay phiên nhau chép lại cẩn thận những văn hiến vừa cứu được để lưu kho."
+      }
+    },
+    {
+      "id": "w5_tt_20",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "勘誤",
+      "simp": "勘误",
+      "pinyin": "kānwù",
+      "zhuyin": "ㄎㄢ ㄨˋ",
+      "meaning": "hiệu đính lỗi sai, đính chính bản in",
+      "hint": "Hán-Việt: Khám Ngộ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khám Ngộ",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "古書重印前必須經過嚴謹的勘誤，才能避免以訛傳訛。",
+        "simp": "古书重印前必须经过严谨的勘误，才能避免以讹传讹。",
+        "pinyin": "Gǔshū chóngyìn qián bìxū jīngguò yánjǐn de kānwù, cái néng bìmiǎn yǐ'é-chuán'é.",
+        "meaning": "Sách cổ trước khi tái bản phải qua khâu đính chính nghiêm ngặt để tránh truyền sai nối sai."
+      }
+    },
+    {
+      "id": "w5_tt_21",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "批註",
+      "simp": "批注",
+      "pinyin": "pīzhù",
+      "zhuyin": "ㄆㄧ ㄓㄨˋ",
+      "meaning": "lời phê bình, chú thích bên lề sách",
+      "hint": "Hán-Việt: Phê Chú • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Phê Chú",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "細讀頁邊的紅色批註，往往能發現作者藏起來的弦外之音。",
+        "simp": "细读页边的红色批注，往往能发现作者藏起来的弦外之音。",
+        "pinyin": "Xìdú yèbiān de hóngsè pīzhù, wǎngwǎng néng fāxiàn zuòzhě cáng qǐlái de xiánwài-zhīyīn.",
+        "meaning": "Đọc kỹ lời phê màu đỏ bên lề trang thường giúp phát hiện hàm ý tác giả giấu kín."
+      }
+    },
+    {
+      "id": "w5_tt_22",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "況且",
+      "simp": "况且",
+      "pinyin": "kuàngqiě",
+      "zhuyin": "ㄎㄨㄤˋ ㄑㄧㄝˇ",
+      "meaning": "huống chi, hơn nữa, vả lại",
+      "hint": "Hán-Việt: Huống Thả • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Huống Thả",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "這段文字本就含蓄，況且中間少了關鍵轉折詞，更難一眼看懂。",
+        "simp": "这段文字本就含蓄，况且中间少了关键转折词，更难一眼看懂。",
+        "pinyin": "Zhè duàn wénzì běn jiù hánxù, kuàngqiě zhōngjiān shǎo le guānjiàn zhuǎnzhécí, gèng nán yìyǎn kàndǒng.",
+        "meaning": "Đoạn văn này vốn đã hàm súc, huống chi ở giữa thiếu mất từ chuyển ý then chốt, càng khó hiểu ngay."
+      }
+    },
+    {
+      "id": "w5_tt_23",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "何況",
+      "simp": "何况",
+      "pinyin": "hékuàng",
+      "zhuyin": "ㄏㄜˊ ㄎㄨㄤˋ",
+      "meaning": "huống hồ, huống chi (so sánh tăng cấp)",
+      "hint": "Hán-Việt: Hà Huống • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hà Huống",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "連博學的學士都要反覆推敲，何況初次踏入書蟲巢的旅人？",
+        "simp": "连博学的学士都要反复推敲，何况初次踏入书虫巢的旅人？",
+        "pinyin": "Lián bóxué de xuéshì dōu yào fǎnfù tuīqiāo, hékuàng chūcì tàrù Shūchóngcháo de lǚrén?",
+        "meaning": "Ngay cả học sĩ uyên bác còn phải suy ngẫm đi lại, huống hồ lữ khách lần đầu bước vào Thư Trùng Sào?"
+      }
+    },
+    {
+      "id": "w5_tt_24",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "進而",
+      "simp": "进而",
+      "pinyin": "jìn'ér",
+      "zhuyin": "ㄐㄧㄣˋ ㄦˊ",
+      "meaning": "từ đó tiến tới, bước tiếp theo là",
+      "hint": "Hán-Việt: Tiến Nhi • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tiến Nhi",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "先理清每句的主旨，進而串連整篇文章的深層邏輯。",
+        "simp": "先理清每句的主旨，进而串连整篇文章的深层逻辑。",
+        "pinyin": "Xiān lǐqīng měijù de zhǔzhǐ, jìn'ér chuànlián zhěngpiān wénzhāng de shēncéng luójí.",
+        "meaning": "Trước hết làm rõ ý chính từng câu, từ đó tiến tới xâu chuỗi logic tầng sâu của cả bài."
+      }
+    },
+    {
+      "id": "w5_tt_25",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "從而",
+      "simp": "从而",
+      "pinyin": "cóng'ér",
+      "zhuyin": "ㄘㄨㄥˊ ㄦˊ",
+      "meaning": "nhờ đó mà, từ đó dẫn đến (kết quả)",
+      "hint": "Hán-Việt: Tòng Nhi • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tòng Nhi",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "我們還原了被啃去的關聯詞，從而讓整篇史論恢復原貌。",
+        "simp": "我们还原了被啃去的关联词，从而让整篇史论恢复原貌。",
+        "pinyin": "Wǒmen huányuán le bèi kěnqù de guānliáncí, cóng'ér ràng zhěngpiān shǐlùn huīfù yuánmào.",
+        "meaning": "Chúng ta đã khôi phục liên từ bị gặm mất, nhờ đó giúp cả bài sử luận trở lại nguyên vẹn."
+      }
+    },
+    {
+      "id": "w5_tt_26",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "反之",
+      "simp": "反之",
+      "pinyin": "fǎnzhī",
+      "zhuyin": "ㄈㄢˇ ㄓ",
+      "meaning": "ngược lại, trái lại",
+      "hint": "Hán-Việt: Phản Chi • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Phản Chi",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "善用上下文線索能事半功倍；反之，斷章取義只會誤入歧途。",
+        "simp": "善用上下文线索能事半功倍；反之，断章取义只会误入歧途。",
+        "pinyin": "Shànyòng shàngxiàwén xiànsuǒ néng shìbàn-gōngbèi; fǎnzhī, duànzhāng-qǔyì zhǐ huì wùrù-qítú.",
+        "meaning": "Khéo dùng manh mối ngữ cảnh sẽ công ít hiệu nhiều; ngược lại, cắt chữ lấy nghĩa chỉ lạc lối."
+      }
+    },
+    {
+      "id": "w5_tt_27",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "縱使",
+      "simp": "纵使",
+      "pinyin": "zòngshǐ",
+      "zhuyin": "ㄗㄨㄥˋ ㄕˇ",
+      "meaning": "cho dù, dẫu cho (giả thiết nhượng bộ)",
+      "hint": "Hán-Việt: Túng Sử • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Túng Sử",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "縱使前路佈滿書蟲陷阱，我們也決不放棄守護這片書海。",
+        "simp": "纵使前路布满书虫陷阱，我们也决不放弃守护这片书海。",
+        "pinyin": "Zòngshǐ qiánlù bùmǎn shūchóng xiànjǐng, wǒmen yě jué bù fàngqì shǒuhù zhè piàn shūhǎi.",
+        "meaning": "Cho dù đường phía trước đầy bẫy Thư Trùng, chúng ta cũng quyết không từ bỏ bảo vệ biển sách này."
+      }
+    },
+    {
+      "id": "w5_tt_28",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "惟獨",
+      "simp": "惟独",
+      "pinyin": "wéidú",
+      "zhuyin": "ㄨㄟˊ ㄉㄨˊ",
+      "meaning": "duy chỉ có, riêng chỉ có",
+      "hint": "Hán-Việt: Duy Độc • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Duy Độc",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "洞裡幾乎所有書卷都遭了殃，惟獨絨老師的講義完好無損。",
+        "simp": "洞里几乎所有书卷都遭了殃，惟独绒老师的讲义完好无损。",
+        "pinyin": "Dònglǐ jīhū suǒyǒu shūjuàn dōu zāo le yāng, wéidú Róng lǎoshī de jiǎngyì wánhǎo-wúsǔn.",
+        "meaning": "Gần như mọi cuộn sách trong hang đều gặp nạn, duy chỉ có bài giảng của Cô Nhung vẫn nguyên vẹn."
+      }
+    },
+    {
+      "id": "w5_tt_29",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "執念",
+      "simp": "执念",
+      "pinyin": "zhíniàn",
+      "zhuyin": "ㄓˊ ㄋㄧㄢˋ",
+      "meaning": "chấp niệm, nỗi ám ảnh cố chấp",
+      "hint": "Hán-Việt: Chấp Niệm • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Chấp Niệm",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "墨影因為對絕對精準的執念，才一時糊塗喚醒了書蟲王。",
+        "simp": "墨影因为对绝对精准的执念，才一时糊涂唤醒了书虫王。",
+        "pinyin": "Mòyǐng yīnwèi duì juéduì jīngzhǔn de zhíniàn, cái yìshí hútu huànxǐng le Shūchóngwáng.",
+        "meaning": "Mặc Ảnh vì chấp niệm với sự chính xác tuyệt đối nên nhất thời hồ đồ đánh thức Thư Trùng Vương."
+      }
+    },
+    {
+      "id": "w5_tt_30",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "偏執",
+      "simp": "偏执",
+      "pinyin": "piānzhí",
+      "zhuyin": "ㄆㄧㄢ ㄓˊ",
+      "meaning": "cố chấp cực đoan, thiên lệch",
+      "hint": "Hán-Việt: Thiên Chấp • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thiên Chấp",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "語言本就充滿溫度與彈性，過於偏執反而會失去文字的靈魂。",
+        "simp": "语言本就充满温度与弹性，过于偏执反而会失去文字的灵魂。",
+        "pinyin": "Yǔyán běn jiù chōngmǎn wēndù yǔ tánxìng, guòyú piānzhí fǎn'ér huì shīqù wénzì de línghún.",
+        "meaning": "Ngôn ngữ vốn giàu hơi ấm và độ linh hoạt, quá cố chấp cực đoan ngược lại làm mất hồn chữ nghĩa."
+      }
+    },
+    {
+      "id": "w5_tt_31",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "醒悟",
+      "simp": "醒悟",
+      "pinyin": "xǐngwù",
+      "zhuyin": "ㄒㄧㄥˇ ㄨˋ",
+      "meaning": "tỉnh ngộ, chợt hiểu ra lẽ phải",
+      "hint": "Hán-Việt: Tỉnh Ngộ • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tỉnh Ngộ",
+        "register": "中性",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "聽完你對殘卷的溫柔詮釋，墨影終於從多年的自責中醒悟。",
+        "simp": "听完你对残卷的温柔诠释，墨影终于从多年的自责中醒悟。",
+        "pinyin": "Tīngwán nǐ duì cánjuàn de wēnróu quánshì, Mòyǐng zhōngyú cóng duōnián de zìzé zhōng xǐngwù.",
+        "meaning": "Nghe xong cách diễn giải dịu dàng của bạn về cuộn sách rách, Mặc Ảnh cuối cùng tỉnh ngộ khỏi nỗi tự trách."
+      }
+    },
+    {
+      "id": "w5_tt_32",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "寬恕",
+      "simp": "宽恕",
+      "pinyin": "kuānshù",
+      "zhuyin": "ㄎㄨㄢ ㄕㄨˋ",
+      "meaning": "tha thứ, khoan dung",
+      "hint": "Hán-Việt: Khoan Thứ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khoan Thứ",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "絨老師早已寫信表達寬恕，一直盼著昔日弟子能重回正軌。",
+        "simp": "绒老师早已写信表达宽恕，一直盼着昔日弟子能重回正轨。",
+        "pinyin": "Róng lǎoshī zǎoyǐ xiěxìn biǎodá kuānshù, yìzhí pànzhe xīrì dìzǐ néng chónghuí zhèngguǐ.",
+        "meaning": "Cô Nhung từ lâu đã viết thư bày tỏ sự tha thứ, luôn mong học trò cũ quay về chính đạo."
+      }
+    },
+    {
+      "id": "w5_tt_33",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "救贖",
+      "simp": "救赎",
+      "pinyin": "jiùshú",
+      "zhuyin": "ㄐㄧㄡˋ ㄕㄨˊ",
+      "meaning": "cứu chuộc, giải thoát khỏi lầm lỗi",
+      "hint": "Hán-Việt: Cứu Thục • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Cứu Thục",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "親手修復被毀的典籍，正是墨影給自己最好的心靈救贖。",
+        "simp": "亲手修复被毁的典籍，正是墨影给自己最好的心灵救赎。",
+        "pinyin": "Qīnshǒu xiūfù bèihuǐ de diǎnjí, zhèng shì Mòyǐng gěi zìjǐ zuìhǎo de xīnlíng jiùshú.",
+        "meaning": "Tự tay tu bổ những bộ cổ thư bị hại chính là sự cứu chuộc tâm hồn đẹp nhất của Mặc Ảnh."
+      }
+    },
+    {
+      "id": "w5_tt_34",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "初心",
+      "simp": "初心",
+      "pinyin": "chūxīn",
+      "zhuyin": "ㄔㄨ ㄒㄧㄣ",
+      "meaning": "sơ tâm, tâm nguyện thuần khiết ban đầu",
+      "hint": "Hán-Việt: Sơ Tâm • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Sơ Tâm",
+        "register": "中性",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "無論走過多少彎路，只要不忘學文育人的初心，總能找回方向。",
+        "simp": "无论走过多少弯路，只要不忘学文育人的初心，总能找回方向。",
+        "pinyin": "Wúlùn zǒuguò duōshǎo wānlù, zhǐyào búwàng xuéwén yùrén de chūxīn, zǒng néng zhǎohuí fāngxiàng.",
+        "meaning": "Dù đi qua bao đường vòng, chỉ cần không quên sơ tâm học văn rèn người, nhất định sẽ tìm lại hướng đi."
+      }
+    },
+    {
+      "id": "w5_tt_35",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "隱匿",
+      "simp": "隐匿",
+      "pinyin": "yǐnnì",
+      "zhuyin": "ㄧㄣˇ ㄋㄧˋ",
+      "meaning": "ẩn nấp, che giấu tung tích",
+      "hint": "Hán-Việt: Ẩn Nặc • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ẩn Nặc",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "他在書海深處隱匿了整整五年，直到今天才摘下斗篷現身。",
+        "simp": "他在书海深处隐匿了整整五年，直到今天才摘下斗篷现身。",
+        "pinyin": "Tā zài shūhǎi shēnchù yǐnnì le zhěngzhěng wǔ nián, zhídào jīntiān cái zhāixià dǒupéng xiànshēn.",
+        "meaning": "Anh ấy ẩn náu nơi đáy biển sách suốt năm năm tròn, đến hôm nay mới bỏ áo choàng lộ diện."
+      }
+    },
+    {
+      "id": "w5_tt_36",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "對峙",
+      "simp": "对峙",
+      "pinyin": "duìzhì",
+      "zhuyin": "ㄉㄨㄟˋ ㄓˋ",
+      "meaning": "đối đầu giằng co, giáp mặt căng thẳng",
+      "hint": "Hán-Việt: Đối Trì • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đối Trì",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "面對書蟲王的凌厲對峙，你沉著冷靜地補齊了最後一道關卡。",
+        "simp": "面对书虫王的凌厉对峙，你沉着冷静地补齐了最后一道关卡。",
+        "pinyin": "Miànduì Shūchóngwáng de línglì duìzhì, nǐ chénzhuó-lěngjìng de bǔqí le zuìhòu yídào guānkǎ.",
+        "meaning": "Trước màn đối đầu sắc bén của Thư Trùng Vương, bạn bình tĩnh điền trọn cửa ải cuối cùng."
+      }
+    },
+    {
+      "id": "w5_tt_37",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "釋懷",
+      "simp": "释怀",
+      "pinyin": "shìhuái",
+      "zhuyin": "ㄕˋ ㄏㄨㄞˊ",
+      "meaning": "buông bỏ vướng bận, nhẹ lòng thanh thản",
+      "hint": "Hán-Việt: Thích Hoài • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thích Hoài",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "解開多年心結之後，墨影臉上終於露出久違的釋懷微笑。",
+        "simp": "解开多年心结之后，墨影脸上终于露出久违的释怀微笑。",
+        "pinyin": "Jiěkāi duōnián xīnjié zhīhòu, Mòyǐng liǎnshàng zhōngyú lùchū jiǔwéi de shìhuái wēixiào.",
+        "meaning": "Sau khi tháo gỡ nút thắt nhiều năm, gương mặt Mặc Ảnh cuối cùng nở nụ cười nhẹ lòng."
+      }
+    },
+    {
+      "id": "w5_tt_38",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "言外之意",
+      "simp": "言外之意",
+      "pinyin": "yánwài-zhīyì",
+      "zhuyin": "ㄧㄢˊ ㄨㄞˋ ㄓ ㄧˋ",
+      "meaning": "ý tại ngôn ngoại, hàm ý sâu xa sau lời nói",
+      "hint": "Hán-Việt: Ngôn Ngoại Chi Ý • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ngôn Ngoại Chi Ý",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "高階閱讀不只看懂字面，更要敏銳捕捉作者的言外之意。",
+        "simp": "高阶阅读不只看懂字面，更要敏锐捕捉作者的言外之意。",
+        "pinyin": "Gāojiē yuèdú bùzhǐ kàndǒng zìmiàn, gèng yào mǐnruì bǔzhuō zuòzhě de yánwài-zhīyì.",
+        "meaning": "Đọc hiểu nâng cao không chỉ hiểu mặt chữ mà còn phải tinh nhạy nắm bắt ý tại ngôn ngoại."
+      }
+    },
+    {
+      "id": "w5_tt_39",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "承上啟下",
+      "simp": "承上启下",
+      "pinyin": "chéngshàng-qǐxià",
+      "zhuyin": "ㄔㄥˊ ㄕㄤˋ ㄑㄧˇ ㄒㄧㄚˋ",
+      "meaning": "nối ý trên mở ý dưới (câu chuyển đoạn)",
+      "hint": "Hán-Việt: Thừa Thượng Khải Hạ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thừa Thượng Khải Hạ",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "這句話在文章中央起到了承上啟下的關鍵橋樑作用。",
+        "simp": "这句话在文章中央起到了承上启下的关键桥梁作用。",
+        "pinyin": "Zhè jù huà zài wénzhāng zhōngyāng qǐdào le chéngshàng-qǐxià de guānjiàn qiáoliáng zuòyòng.",
+        "meaning": "Câu này ở giữa bài đóng vai trò cầu nối then chốt, nối ý trên và mở ra ý dưới."
+      }
+    },
+    {
+      "id": "w5_tt_40",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "蛛絲馬跡",
+      "simp": "蛛丝马迹",
+      "pinyin": "zhūsī-mǎjì",
+      "zhuyin": "ㄓㄨ ㄙ ㄇㄚˇ ㄐㄧ",
+      "meaning": "manh mối nhỏ nhặt, dấu vết tinh vi",
+      "hint": "Hán-Việt: Thù Ty Mã Tích • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thù Ty Mã Tích",
+        "register": "書面語",
+        "topic": "w5_thutrung"
+      },
+      "example": {
+        "trad": "順著字裡行間的蛛絲馬跡，我們一步步鎖定了書蟲巢的入口。",
+        "simp": "顺着字里行间的蛛丝马迹，我们一步步锁定了书虫巢的入口。",
+        "pinyin": "Shùnzhe zìlǐ-hángjiān de zhūsī-mǎjì, wǒmen yíbùbù suǒdìng le Shūchóngcháo de rùkǒu.",
+        "meaning": "Lần theo từng manh mối tinh vi giữa các dòng chữ, chúng ta từng bước tìm ra cửa vào Thư Trùng Sào."
+      }
+    }
+  ]
+}

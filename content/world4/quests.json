@@ -1,0 +1,294 @@
+{
+  "quests": [
+    {
+      "id": "w4_q_vanthanhtram_10",
+      "title": "Bắt Sóng Nabee FM",
+      "description": "Đạt 3 sao+ cho 10 từ vựng HSK 4 tại Vạn Thanh Trạm (không phiên âm!) để ổn định tần số cùng Robot Tần Âm.",
+      "giverNpcId": "w4_tanam",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_vanthanhtram",
+          "count": 10
+        }
+      ],
+      "rewardExp": 220,
+      "rewardCosmeticId": "w4_title_nabee_fm"
+    },
+    {
+      "id": "w4_q_vanthanhtram_fm",
+      "title": "Phá Giải Hư Ngôn Vạn Thanh Trạm",
+      "description": "Đạt 70% thành thạo (28/40 từ) và hoàn thành Kiểm Chứng Hư Ngôn trên Đài Nabee FM #1 để mở Chương 50 & nhận Hào Quang Sóng Thật!",
+      "giverNpcId": "w4_havu",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_1"
+        }
+      ],
+      "rewardExp": 320,
+      "rewardCosmeticId": "w4_aura_vanthanh"
+    },
+    {
+      "id": "w4_q_thanbao_10",
+      "title": "Đọc Lướt Tìm Ý Chính",
+      "description": "Đạt 3 sao+ cho 10 từ vựng HSK 4 tại Thần Báo Xã (không phiên âm) để phụ Phóng Viên Ảnh Tiểu Lộ soát ảnh hiện trường.",
+      "giverNpcId": "w4_phongsukien",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_thanbao",
+          "count": 10
+        }
+      ],
+      "rewardExp": 240,
+      "rewardCosmeticId": "w4_title_bien_tap"
+    },
+    {
+      "id": "w4_q_thanbao_fm",
+      "title": "Chỉnh Sửa Tiêu Đề Sáng Sớm",
+      "description": "Đạt 70% thành thạo (28/40 từ) và hoàn thành Kiểm Chứng Hư Ngôn trên Đài Nabee FM #2 để mở Chương 51 & nhận Hào Quang Mực Báo Sớm!",
+      "giverNpcId": "w4_tongbientap",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_2"
+        }
+      ],
+      "rewardExp": 340,
+      "rewardCosmeticId": "w4_aura_thanbao"
+    },
+    {
+      "id": "w4_q_trabien_10",
+      "title": "Giữ Phong Độ Trà Đạo",
+      "description": "Đạt 3 sao+ cho 10 từ vựng HSK 4 tại Trà Quán Biện Phường (không phiên âm) để cùng Chủ Quán Bạch Khê giữ nhịp tranh biện văn minh.",
+      "giverNpcId": "w4_chutra",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_trabien",
+          "count": 10
+        }
+      ],
+      "rewardExp": 260,
+      "rewardCosmeticId": "w4_title_bien_si"
+    },
+    {
+      "id": "w4_q_trabien_boss1",
+      "title": "Chiến Thắng Boss 1: Biện Luận Trà Quán",
+      "description": "Đánh bại Biện Sĩ Bạch Yến trong trận Boss 1 Thế Giới IV (W4-B1) tại Trà Quán Biện Phường để nhận Huy hiệu & Hào Quang Trà Đạo Biện Luận!",
+      "giverNpcId": "w4_bienthu",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "boss_w4_trabien_cleared"
+        }
+      ],
+      "rewardExp": 420,
+      "rewardCosmeticId": "w4_aura_trabien"
+    },
+    {
+      "id": "w4_q_daihoc_10",
+      "title": "Ghi Chú Giảng Đường",
+      "description": "Đạt 3 sao+ cho 10 từ vựng HSK 4 tại Đại Học Thành (không phiên âm) để hỗ trợ Nghiên Cứu Sinh Tô Hân hoàn thiện đề tài.",
+      "giverNpcId": "w4_nghiencuusinh",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_daihoc",
+          "count": 10
+        }
+      ],
+      "rewardExp": 260,
+      "rewardCosmeticId": "w4_title_hoc_gia"
+    },
+    {
+      "id": "w4_q_daihoc_fm",
+      "title": "Giải Mã Trích Dẫn Đại Học Thành",
+      "description": "Đạt 70% thành thạo (28/40 từ) và hoàn thành Kiểm Chứng Hư Ngôn trên Đài Nabee FM #4 để mở Chương 54 & nhận Hào Quang Ginkgo Học Thuật!",
+      "giverNpcId": "w4_giaosu",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_4"
+        }
+      ],
+      "rewardExp": 360,
+      "rewardCosmeticId": "w4_aura_daihoc"
+    },
+    {
+      "id": "w4_q_vandoan_10",
+      "title": "Họp Nhóm Hiệu Quả",
+      "description": "Đạt 3 sao+ cho 10 từ vựng HSK 4 tại Vân Đoan Chức Trường (không phiên âm) để hỗ trợ Kỹ Sư Trình Hạo chặn email giả mạo.",
+      "giverNpcId": "w4_kysuvan",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_vandoan",
+          "count": 10
+        }
+      ],
+      "rewardExp": 280,
+      "rewardCosmeticId": "w4_title_van_doan"
+    },
+    {
+      "id": "w4_q_vandoan_fm",
+      "title": "Giải Mã Email Vân Đoan",
+      "description": "Đạt 70% thành thạo (28/40 từ) và hoàn thành Kiểm Chứng Hư Ngôn trên Đài Nabee FM #5 để mở Chương 55 & nhận Hào Quang Mây Trắng Công Sở!",
+      "giverNpcId": "w4_quanlyduan",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_5"
+        }
+      ],
+      "rewardExp": 380,
+      "rewardCosmeticId": "w4_aura_vandoan"
+    },
+    {
+      "id": "w4_q_nhantam_10",
+      "title": "Ghi Nhớ Lời Dặn Bác Sĩ",
+      "description": "Đạt 3 sao+ cho 10 từ vựng y tế HSK 4 tại Nhân Tâm Y Viện (không phiên âm) để hỗ trợ Dược Sĩ Lâm Thanh Hà tư vấn dùng thuốc an toàn.",
+      "giverNpcId": "w4_duocsi",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_nhantam",
+          "count": 10
+        }
+      ],
+      "rewardExp": 280,
+      "rewardCosmeticId": "w4_title_nhan_tam"
+    },
+    {
+      "id": "w4_q_nhantam_fm",
+      "title": "Đập Tan Tin Đồn Thần Dược",
+      "description": "Đạt 70% thành thạo (28/40 từ) và hoàn thành Kiểm Chứng Hư Ngôn trên Đài Nabee FM #6 để mở Chương 56 & nhận Hào Quang Chữa Lành Nhân Tâm!",
+      "giverNpcId": "w4_bacsi",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_6"
+        }
+      ],
+      "rewardExp": 390,
+      "rewardCosmeticId": "w4_aura_nhantam"
+    },
+    {
+      "id": "w4_q_lucdinh_10",
+      "title": "Người Gieo Mầm Đô Thị Xanh",
+      "description": "Đạt 3 sao+ cho 10 từ vựng môi trường HSK 4 tại Lục Đỉnh Hoa Viên (không phiên âm) để cùng Tình Nguyện Viên Diệp Tiểu Lục hướng dẫn du khách sống xanh.",
+      "giverNpcId": "w4_tinhnguyenvien",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_lucdinh",
+          "count": 10
+        }
+      ],
+      "rewardExp": 290,
+      "rewardCosmeticId": "w4_title_luc_dinh"
+    },
+    {
+      "id": "w4_q_lucdinh_fm",
+      "title": "Giải Mã Tin Đồn Năng Lượng Xanh",
+      "description": "Đạt 70% thành thạo (28/40 từ) và hoàn thành Kiểm Chứng Hư Ngôn trên Đài Nabee FM #7 để mở Chương 57 & nhận Hào Quang Lục Đỉnh Sinh Thái!",
+      "giverNpcId": "w4_vienlin",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_7"
+        }
+      ],
+      "rewardExp": 400,
+      "rewardCosmeticId": "w4_aura_lucdinh"
+    },
+    {
+      "id": "w4_q_quangcao_10",
+      "title": "Mắt Tinh Giữa Phố Neon",
+      "description": "Đạt 3 sao+ cho 10 từ vựng quảng cáo & tiêu dùng HSK 4 tại Dạ Thị Quảng Cáo Nhai (không phiên âm) để cùng Nhà Thiết Kế Hứa Mạn Ni phân tích chiêu trò tiếp thị.",
+      "giverNpcId": "w4_thietkeqc",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_quangcao",
+          "count": 10
+        }
+      ],
+      "rewardExp": 300,
+      "rewardCosmeticId": "w4_title_quang_cao"
+    },
+    {
+      "id": "w4_q_quangcao_fm",
+      "title": "Lật Tẩy Quảng Cáo Giá Ảo",
+      "description": "Đạt 70% thành thạo (28/40 từ) và hoàn thành Kiểm Chứng Hư Ngôn trên Đài Nabee FM #8 để mở Chương 58 & nhận Hào Quang Neon Lý Trí!",
+      "giverNpcId": "w4_kiemdinh",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_8"
+        }
+      ],
+      "rewardExp": 420,
+      "rewardCosmeticId": "w4_aura_quangcao"
+    },
+    {
+      "id": "w4_q_quangbathap_10",
+      "title": "Khiên Chắn An Ninh Mạng",
+      "description": "Đạt 3 sao+ cho 10 từ vựng truyền thông & bảo mật HSK 4 tại Quảng Bá Tháp (không phiên âm) để cùng Chuyên Gia Kỷ An Nhiên củng cố tường lửa.",
+      "giverNpcId": "w4_chuyengiaanninh",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_quangbathap",
+          "count": 10
+        }
+      ],
+      "rewardExp": 320,
+      "rewardCosmeticId": "w4_title_quang_ba"
+    },
+    {
+      "id": "w4_q_quangbathap_fm",
+      "title": "Phá Tan Cơn Bão Tin Đồn",
+      "description": "Đạt 70% thành thạo (28/40 từ) và hoàn thành Kiểm Chứng Hư Ngôn trên Đài Nabee FM #9 để mở Chương 59 & nhận Hào Quang Sóng Thanh Tịnh!",
+      "giverNpcId": "w4_thaptruong",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_9"
+        }
+      ],
+      "rewardExp": 460,
+      "rewardCosmeticId": "w4_aura_quangbathap"
+    },
+    {
+      "id": "w4_q_congnghi_10",
+      "title": "Tiếng Nói Công Nghị Minh Bạch",
+      "description": "Đạt 3 sao+ cho 10 từ vựng công nghị & lập luận HSK 4 tại Công Nghị Sảnh (không phiên âm) để cùng Đại Biểu Tô Minh Nguyệt hoàn thiện Hiến Chương Chân Ngôn.",
+      "giverNpcId": "w4_daibieucudan",
+      "conditions": [
+        {
+          "type": "map_words_mastered",
+          "mapId": "w4_congnghi",
+          "count": 10
+        }
+      ],
+      "rewardExp": 360,
+      "rewardCosmeticId": "w4_title_bach_ngon_su"
+    },
+    {
+      "id": "w4_q_congnghi_fm",
+      "title": "Khôi Phục Trang 論 Vạn Thanh Thành",
+      "description": "Đạt 70% thành thạo (28/40 từ) và hoàn thành Kiểm Chứng Hư Ngôn trên Đài Nabee FM #10 để mở Chương 61 & nhận Hào Quang Kim Luận Công Nghị!",
+      "giverNpcId": "w4_nghitruong",
+      "conditions": [
+        {
+          "type": "has_flag",
+          "flag": "w4_lh_10"
+        }
+      ],
+      "rewardExp": 550,
+      "rewardCosmeticId": "w4_aura_congnghi"
+    }
+  ]
+}

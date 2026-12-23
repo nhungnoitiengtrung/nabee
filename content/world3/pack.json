@@ -1,0 +1,64 @@
+{
+  "packId": "world3",
+  "world": 3,
+  "name": "Nabee Thế Giới III — Sơn Hà Họa Quyển",
+  "title": "📜 Bản Đồ Sơn Hà Họa Quyển",
+  "version": "3.0.0",
+  "creator": "Nhung nói tiếng Trung",
+  "handle": "@Nhungnoitiengtrung",
+  "topics": [
+    "w3_quyenthu",
+    "w3_giangnam",
+    "w3_dichtram",
+    "w3_bianhdai",
+    "w3_trason",
+    "w3_tilothi",
+    "w3_thuvien",
+    "w3_tieucuc",
+    "w3_danghoi",
+    "w3_quyenvi"
+  ],
+  "itemFiles": [
+    "items/w3_quyenthu.json",
+    "items/w3_giangnam.json",
+    "items/w3_dichtram.json",
+    "items/w3_bianhdai.json",
+    "items/w3_trason.json",
+    "items/w3_tilothi.json",
+    "items/w3_thuvien.json",
+    "items/w3_tieucuc.json",
+    "items/w3_danghoi.json",
+    "items/w3_quyenvi.json"
+  ],
+  "pets": [
+    "w3_chidientuoc",
+    "w3_macly",
+    "w3_tiloda",
+    "w3_bianhhau",
+    "w3_trasonloc"
+  ],
+  "unlock": [
+    {
+      "type": "has_flag",
+      "flag": "world2_cleared"
+    }
+  ],
+  "card": {
+    "name": "📜 Sơn Hà Họa Quyển (Thế Giới III)",
+    "subtitle": "HSK 3 / TOCFL B1 • Trang Thiên Thư 敘 (Kể) · Chống Phai Mực 褪墨",
+    "bg": "content/world3/assets/maps/w3_quyenthu.webp",
+    "lockedText": "Đậu Thiên Cung Đại Khảo Vân Hải (Thế Giới II, ≥ 70%) để ánh Hải Đăng hội tụ mở ra Sơn Hà Họa Quyển!"
+  },
+  "rules": {
+    "itemPrefix": "w3_",
+    "phoneticPolicy": "new_only",
+    "allowedQuestionTypes": [
+      "meaning_choice",
+      "hanzi_from_meaning",
+      "grammar_fill",
+      "listen_pick_hanzi"
+    ],
+    "petExpMode": "since_entry",
+    "hintCostCoins": 12
+  }
+}

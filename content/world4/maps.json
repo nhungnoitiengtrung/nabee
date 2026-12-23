@@ -1,0 +1,377 @@
+{
+  "maps": {
+    "w4_vanthanhtram": {
+      "name": "📻 Vạn Thanh Trạm (萬聲站)",
+      "subtitle": "Cửa ngõ đô thị • Nabee FM & Văn Hóa Đình • 既然…就… · 只要…就… (HSK 4 / B2)",
+      "bg": "content/world4/assets/maps/w4_vanthanhtram.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w4_vanthanhtram": 1.0
+      },
+      "portals": [
+        {
+          "label": "📰 Tới Thần Báo Xã (Map 2)",
+          "x": 88,
+          "y": 86,
+          "targetMap": "w4_thanbao"
+        }
+      ],
+      "lighthouse": {
+        "index": 1,
+        "masteryPct": 70,
+        "chapterId": "w4_ch50",
+        "challengeNpcId": "w4_havu"
+      },
+      "eventTags": [
+        "nabee_fm"
+      ]
+    },
+    "w4_thanbao": {
+      "name": "📰 Thần Báo Xã (晨報社)",
+      "subtitle": "Tòa soạn sáng sớm • Đọc lướt & Sửa tiêu đề báo • 雖然…但是… · 依據 · 實際上 (HSK 4 / B2)",
+      "bg": "content/world4/assets/maps/w4_thanbao.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w4_thanbao": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w4_vanthanhtram",
+          "label": "📻 Về Vạn Thanh Trạm (Map 1)",
+          "x": 12,
+          "y": 86
+        },
+        {
+          "targetMap": "w4_trabien",
+          "label": "🍵 Tới Trà Quán Biện Phường (Map 3)",
+          "x": 88,
+          "y": 86
+        }
+      ],
+      "lighthouse": {
+        "index": 2,
+        "masteryPct": 70,
+        "chapterId": "w4_ch51",
+        "challengeNpcId": "w4_tongbientap"
+      },
+      "eventTags": [
+        "nabee_fm"
+      ]
+    },
+    "w4_trabien": {
+      "name": "🍵 Trà Quán Biện Phường (茶館辯坊)",
+      "subtitle": "Trà quán tranh biện • Lập luận & Phản biện • 我認為 · 儘管…還是… (HSK 4 / B2 • Boss 1)",
+      "bg": "content/world4/assets/maps/w4_trabien.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w4_trabien": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w4_thanbao",
+          "label": "📰 Về Thần Báo Xã (Map 2)",
+          "x": 12,
+          "y": 86
+        },
+        {
+          "targetMap": "w4_daihoc",
+          "label": "🎓 Tới Đại Học Thành (Map 4)",
+          "x": 88,
+          "y": 86
+        }
+      ],
+      "lighthouse": {
+        "index": 3,
+        "masteryPct": 70,
+        "chapterId": "w4_ch53",
+        "challengeNpcId": "w4_bienthu"
+      },
+      "eventTags": [
+        "nabee_fm"
+      ]
+    },
+    "w4_daihoc": {
+      "name": "🎓 Đại Học Thành (大學城)",
+      "subtitle": "Khuôn viên học thuật • Nghiên cứu & Đời sống sinh viên • 不僅…還… · 對…來說 (HSK 4 / B2)",
+      "bg": "content/world4/assets/maps/w4_daihoc.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w4_daihoc": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w4_trabien",
+          "label": "🍵 Về Trà Quán Biện Phường (Map 3)",
+          "x": 12,
+          "y": 86
+        },
+        {
+          "targetMap": "w4_vandoan",
+          "label": "💼 Tới Vân Đoan Chức Trường (Map 5)",
+          "x": 88,
+          "y": 86
+        }
+      ],
+      "lighthouse": {
+        "index": 4,
+        "masteryPct": 70,
+        "chapterId": "w4_ch54",
+        "challengeNpcId": "w4_giaosu"
+      },
+      "eventTags": [
+        "nabee_fm"
+      ]
+    },
+    "w4_vandoan": {
+      "name": "💼 Vân Đoan Chức Trường (雲端職場)",
+      "subtitle": "Khu văn phòng trên mây • Email, Họp nhóm & Dự án • 無論…都… · 照常 · 協調 (HSK 4 / B2)",
+      "bg": "content/world4/assets/maps/w4_vandoan.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w4_vandoan": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w4_daihoc",
+          "label": "🎓 Về Đại Học Thành (Map 4)",
+          "x": 12,
+          "y": 86
+        },
+        {
+          "targetMap": "w4_nhantam",
+          "label": "🏥 Tới Nhân Tâm Y Viện (Map 6)",
+          "x": 88,
+          "y": 86
+        }
+      ],
+      "lighthouse": {
+        "index": 5,
+        "masteryPct": 70,
+        "chapterId": "w4_ch55",
+        "challengeNpcId": "w4_quanlyduan"
+      },
+      "eventTags": [
+        "nabee_fm"
+      ]
+    },
+    "w4_nhantam": {
+      "name": "🏥 Nhân Tâm Y Viện (仁心醫院)",
+      "subtitle": "Khuôn viên y tế xanh • Sức khỏe & Cảnh báo tin đồn thuốc men • 應該 · 千萬別 · 否則 (HSK 4 / B2)",
+      "bg": "content/world4/assets/maps/w4_nhantam.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w4_nhantam": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w4_vandoan",
+          "label": "💼 Về Vân Đoan Chức Trường (Map 5)",
+          "x": 12,
+          "y": 86
+        },
+        {
+          "targetMap": "w4_lucdinh",
+          "label": "🌿 Sang Lục Đỉnh Hoa Viên (Map 7)",
+          "x": 88,
+          "y": 86
+        }
+      ],
+      "lighthouse": {
+        "index": 6,
+        "masteryPct": 70,
+        "chapterId": "w4_ch56",
+        "challengeNpcId": "w4_bacsi"
+      },
+      "eventTags": [
+        "nabee_fm"
+      ]
+    },
+    "w4_lucdinh": {
+      "name": "🌿 Lục Đỉnh Hoa Viên (綠頂花園)",
+      "subtitle": "Công viên sinh thái trên mái • Môi trường & Đô thị xanh • 為了 · 以免 (HSK 4 / B2)",
+      "bg": "content/world4/assets/maps/w4_lucdinh.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w4_lucdinh": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w4_nhantam",
+          "label": "🏥 Về Nhân Tâm Y Viện (Map 6)",
+          "x": 12,
+          "y": 86
+        },
+        {
+          "targetMap": "w4_quangcao",
+          "label": "🌃 Sang Dạ Thị Quảng Cáo Nhai (Map 8)",
+          "x": 88,
+          "y": 86
+        }
+      ],
+      "lighthouse": {
+        "index": 7,
+        "masteryPct": 70,
+        "chapterId": "w4_ch57",
+        "challengeNpcId": "w4_vienlin"
+      },
+      "eventTags": [
+        "nabee_fm"
+      ]
+    },
+    "w4_quangcao": {
+      "name": "🌃 Dạ Thị Quảng Cáo Nhai (夜市廣告街)",
+      "subtitle": "Phố đêm neon • Quảng cáo, tiêu dùng & Nhận diện phóng đại • 看起來…其實… · 與其…不如… (HSK 4 / B2)",
+      "bg": "content/world4/assets/maps/w4_quangcao.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w4_quangcao": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w4_lucdinh",
+          "label": "🌿 Về Lục Đỉnh Hoa Viên (Map 7)",
+          "x": 12,
+          "y": 86
+        },
+        {
+          "targetMap": "w4_quangbathap",
+          "label": "📡 Lên Quảng Bá Tháp (Map 9 · Boss 2)",
+          "x": 88,
+          "y": 86
+        }
+      ],
+      "lighthouse": {
+        "index": 8,
+        "masteryPct": 70,
+        "chapterId": "w4_ch58",
+        "challengeNpcId": "w4_kiemdinh"
+      },
+      "eventTags": [
+        "nabee_fm"
+      ]
+    },
+    "w4_quangbathap": {
+      "name": "📡 Quảng Bá Tháp (廣播塔)",
+      "subtitle": "Đỉnh tháp phát sóng • Truyền thông, phản bác tin đồn & An ninh mạng • 據說 · 其實 · 並不 • 🏆 BOSS 2",
+      "bg": "content/world4/assets/maps/w4_quangbathap.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w4_quangbathap": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w4_quangcao",
+          "label": "🌃 Về Dạ Thị Quảng Cáo Nhai (Map 8)",
+          "x": 12,
+          "y": 86
+        },
+        {
+          "targetMap": "w4_congnghi",
+          "label": "🏛️ Vào Công Nghị Sảnh (Map 10 · Chung Kết)",
+          "x": 88,
+          "y": 86
+        }
+      ],
+      "lighthouse": {
+        "index": 9,
+        "masteryPct": 70,
+        "chapterId": "w4_ch59",
+        "challengeNpcId": "w4_thaptruong"
+      },
+      "eventTags": [
+        "nabee_fm",
+        "boss_arena"
+      ]
+    },
+    "w4_congnghi": {
+      "name": "🏛️ Công Nghị Sảnh (公議廳)",
+      "subtitle": "Chặng Kết Thế Giới IV • Đối thoại công dân & Lập luận tổng hợp • 首先…其次…總之 • 🏆 BOSS 3 ĐẠI KHẢO",
+      "bg": "content/world4/assets/maps/w4_congnghi.webp",
+      "fxPreset": "w2_lanterns",
+      "walkBounds": {
+        "minX": 16,
+        "maxX": 84,
+        "minY": 82,
+        "maxY": 92
+      },
+      "topicWeights": {
+        "w4_congnghi": 1.0
+      },
+      "portals": [
+        {
+          "targetMap": "w4_quangbathap",
+          "label": "📡 Về Quảng Bá Tháp (Map 9)",
+          "x": 12,
+          "y": 86
+        }
+      ],
+      "lighthouse": {
+        "index": 10,
+        "masteryPct": 70,
+        "chapterId": "w4_ch61",
+        "challengeNpcId": "w4_nghitruong"
+      },
+      "eventTags": [
+        "nabee_fm",
+        "boss_arena",
+        "world_finale"
+      ]
+    }
+  },
+  "defaultMapId": "w4_vanthanhtram",
+  "title": "📻 Bản Đồ Vạn Thanh Thành"
+}

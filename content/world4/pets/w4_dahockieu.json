@@ -1,0 +1,85 @@
+{
+  "id": "w4_dahockieu",
+  "name": "Dạ Học Kiêu",
+  "hanziName": "夜學梟",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w4_daihoc",
+    "w4_congnghi"
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Cú Con Đeo Kính",
+      "hanziName": "眼鏡小梟",
+      "rank": "Mùa 4 · Khởi Đầu",
+      "sprite": "content/world4/assets/sprites/w4_dahockieu/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Tiểu Kiêu Khăn Đỏ",
+      "hanziName": "書卷小梟",
+      "rank": "Mùa 4 · Nhập Môn",
+      "sprite": "content/world4/assets/sprites/w4_dahockieu/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 150,
+      "minSeen": 15,
+      "minBox4": 0
+    },
+    {
+      "lv": 3,
+      "name": "Học Sĩ Lông Vũ",
+      "hanziName": "學士夜梟",
+      "rank": "Mùa 4 · Thành Thạo",
+      "sprite": "content/world4/assets/sprites/w4_dahockieu/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 500,
+      "minSeen": 60,
+      "minBox4": 0
+    },
+    {
+      "lv": 4,
+      "name": "Tinh Không Thư Kiêu",
+      "hanziName": "星空書梟",
+      "rank": "Mùa 4 · Tinh Thông",
+      "sprite": "content/world4/assets/sprites/w4_dahockieu/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "jade_ink",
+      "minTotalExp": 1300,
+      "minSeen": 140,
+      "minBox4": 0
+    },
+    {
+      "lv": 5,
+      "name": "Học Viện Kim Kiêu",
+      "hanziName": "學院金梟",
+      "rank": "Mùa 4 · Đại Sư",
+      "sprite": "content/world4/assets/sprites/w4_dahockieu/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "cloud_sparkles",
+      "minTotalExp": 2400,
+      "minSeen": 230,
+      "minBox4": 0
+    },
+    {
+      "lv": 6,
+      "name": "Tri Thức Huyền Kiêu",
+      "hanziName": "知識玄梟",
+      "rank": "Mùa 4 · Truyền Thuyết",
+      "sprite": "content/world4/assets/sprites/w4_dahockieu/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "golden_aura",
+      "minTotalExp": 3800,
+      "minSeen": 320,
+      "minBox4": 0
+    }
+  ],
+  "skins": []
+}

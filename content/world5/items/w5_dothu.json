@@ -1,0 +1,1047 @@
+{
+  "fileId": "w5_dothu",
+  "topic": "w5_dothu",
+  "examTag": "HSK5",
+  "items": [
+    {
+      "id": "w5_dt_01",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "渡口",
+      "simp": "渡口",
+      "pinyin": "dùkǒu",
+      "zhuyin": "ㄉㄨˋ ㄎㄡˇ",
+      "meaning": "bến đò, bến vượt sông/biển",
+      "hint": "Hán-Việt: Độ khẩu • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Độ khẩu",
+        "register": "中性",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "晨霧中，渡書港的渡口停泊著許多紙帆船。",
+        "simp": "晨霧中，渡書港的渡口停泊著許多紙帆船。",
+        "pinyin": "Chénwù zhōng, Dùshūgǎng de dùkǒu tíngbó zhe xǔduō zhǐfānchuán.",
+        "meaning": "Trong sương sớm, bến đò Độ Thư Cảng neo đậu rất nhiều thuyền buồm giấy."
+      }
+    },
+    {
+      "id": "w5_dt_02",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "啟航",
+      "simp": "启航",
+      "pinyin": "qǐháng",
+      "zhuyin": "ㄑㄧˇ ㄏㄤˊ",
+      "meaning": "nhổ neo, khởi hành ra khơi",
+      "hint": "Hán-Việt: Khởi hàng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khởi hàng",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "一切準備就緒，船隊即將迎風啟航。",
+        "simp": "一切準備就緒，船隊即將迎風启航。",
+        "pinyin": "Yíqiè zhǔnbèi jiùxù, chuánduì jíjiāng yíngfēng qǐháng.",
+        "meaning": "Mọi thứ đã sẵn sàng, đoàn thuyền sắp đón gió nhổ neo ra khơi."
+      }
+    },
+    {
+      "id": "w5_dt_03",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "航線",
+      "simp": "航线",
+      "pinyin": "hángxiàn",
+      "zhuyin": "ㄏㄤˊ ㄒㄧㄢˋ",
+      "meaning": "hải trình, tuyến đường biển/bay",
+      "hint": "Hán-Việt: Hàng tuyến • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hàng tuyến",
+        "register": "中性",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "船長仔細標記了前往詩島的安全航線。",
+        "simp": "船長仔細標記了前往詩島的安全航线。",
+        "pinyin": "Chuánzhǎng zǐxì biāojì le qiánwǎng Shīdǎo de ānquán hángxiàn.",
+        "meaning": "Thuyền trưởng đánh dấu kỹ hải trình an toàn đến Thi Đảo."
+      }
+    },
+    {
+      "id": "w5_dt_04",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "冊頁",
+      "simp": "册页",
+      "pinyin": "cèyè",
+      "zhuyin": "ㄘㄜˋ ㄧㄝˋ",
+      "meaning": "trang sách cổ, tập sách gấp",
+      "hint": "Hán-Việt: Sách diệp • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Sách diệp",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "海浪翻湧間，無數古老冊頁隨風飄舞。",
+        "simp": "海浪翻湧間，無數古老册页隨風飄舞。",
+        "pinyin": "Hǎilàng fānyǒng jiān, wúshù gǔlǎo cèyè suífēng piāowǔ.",
+        "meaning": "Giữa sóng biển cuộn trào, vô số trang sách cổ bay lượn theo gió."
+      }
+    },
+    {
+      "id": "w5_dt_05",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "典籍",
+      "simp": "典籍",
+      "pinyin": "diǎnjí",
+      "zhuyin": "ㄉㄧㄢˇ ㄐㄧˊ",
+      "meaning": "sách cổ, kinh điển, thư tịch",
+      "hint": "Hán-Việt: Điển tịch • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Điển tịch",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "這座港口珍藏著歷代流傳下來的珍貴典籍。",
+        "simp": "這座港口珍藏著歷代流傳下來的珍貴典籍。",
+        "pinyin": "Zhè zuò gǎngkǒu zhēncáng zhe lìdài liúchuán xiàlái de zhēnguì diǎnjí.",
+        "meaning": "Bến cảng này lưu giữ những bộ điển tịch quý giá lưu truyền qua các thời đại."
+      }
+    },
+    {
+      "id": "w5_dt_06",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "序言",
+      "simp": "序言",
+      "pinyin": "xùyán",
+      "zhuyin": "ㄒㄩˋ ㄧㄢˊ",
+      "meaning": "lời tựa, lời mở đầu sách",
+      "hint": "Hán-Việt: Tự ngôn • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tự ngôn",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "閱讀前先看序言，有助於掌握全書的寫作動機。",
+        "simp": "閱讀前先看序言，有助於掌握全書的寫作動機。",
+        "pinyin": "Yuèdú qián xiān kàn xùyán, yǒuzhùyú zhǎngwò quánshū de xiězuò dòngjī.",
+        "meaning": "Xem lời tựa trước khi đọc giúp nắm bắt động cơ viết của cả cuốn sách."
+      }
+    },
+    {
+      "id": "w5_dt_07",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "概覽",
+      "simp": "概览",
+      "pinyin": "gàilǎn",
+      "zhuyin": "ㄍㄞˋ ㄌㄢˇ",
+      "meaning": "xem tổng quan, đọc lướt toàn cảnh",
+      "hint": "Hán-Việt: Khái lãm • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khái lãm",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "花兩分鐘概覽全文，就能大致了解核心架構。",
+        "simp": "花兩分鐘概览全文，就能大致了解核心架構。",
+        "pinyin": "Huā liǎng fēnzhōng gàilǎn quánwén, jiù néng dàzhì liǎojiě héxīn jiàgòu.",
+        "meaning": "Dành hai phút xem tổng quan toàn bài là nắm được đại khái bố cục cốt lõi."
+      }
+    },
+    {
+      "id": "w5_dt_08",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "檢索",
+      "simp": "检索",
+      "pinyin": "jiǎnsuǒ",
+      "zhuyin": "ㄐㄧㄢˇ ㄙㄨㄛˇ",
+      "meaning": "tra cứu, tìm kiếm thông tin (scanning)",
+      "hint": "Hán-Việt: Kiểm sách • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Kiểm sách",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "你可以透過主題標籤快速檢索所需的文獻資料。",
+        "simp": "你可以透過主題標籤快速检索所需的文獻資料。",
+        "pinyin": "Nǐ kěyǐ tòuguò zhǔtí biāoqiān kuàisù jiǎnsuǒ suǒxū de wénxiàn zīliào.",
+        "meaning": "Bạn có thể tra cứu nhanh tài liệu văn hiến cần thiết qua thẻ chủ đề."
+      }
+    },
+    {
+      "id": "w5_dt_09",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "關鍵詞",
+      "simp": "关键词",
+      "pinyin": "guānjiàncí",
+      "zhuyin": "ㄍㄨㄢ ㄐㄧㄢˋ ㄘˊ",
+      "meaning": "từ khóa trọng tâm",
+      "hint": "Hán-Việt: Quan kiện từ • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Quan kiện từ",
+        "register": "中性",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "掃讀長文時，圈出關鍵詞能大幅提升理解速度。",
+        "simp": "掃讀長文時，圈出关键词能大幅提升理解速度。",
+        "pinyin": "Sǎodú chángwén shí, quānchū guānjiàncí néng dàfú tíshēng lǐjiě sùdù.",
+        "meaning": "Khi đọc tìm bài dài, khoanh tròn từ khóa giúp tăng mạnh tốc độ hiểu bài."
+      }
+    },
+    {
+      "id": "w5_dt_10",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "推斷",
+      "simp": "推断",
+      "pinyin": "tuīduàn",
+      "zhuyin": "ㄊㄨㄟ ㄉㄨㄢˋ",
+      "meaning": "suy luận, phán đoán từ ngữ cảnh",
+      "hint": "Hán-Việt: Suy đoán • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Suy đoán",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "即使遇到生詞，也能根據前後文推斷其含義。",
+        "simp": "即使遇到生詞，也能根據前後文推断其含義。",
+        "pinyin": "Jíshǐ yùdào shēngcí, yě néng gēnjù qiánhòuwén tuīduàn qí hányì.",
+        "meaning": "Dù gặp từ mới, vẫn có thể dựa vào ngữ cảnh trước sau để suy đoán hàm nghĩa."
+      }
+    },
+    {
+      "id": "w5_dt_11",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "詮釋",
+      "simp": "诠释",
+      "pinyin": "quánshì",
+      "zhuyin": "ㄑㄩㄢˊ ㄕˋ",
+      "meaning": "diễn giải, giải thích sâu sắc",
+      "hint": "Hán-Việt: Thuyên thích • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thuyên thích",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "不同時代的讀者對這首詩有著各自的詮釋。",
+        "simp": "不同時代的讀者對這首詩有著各自的诠释。",
+        "pinyin": "Bùtóng shídài de dúzhě duì zhè shǒu shī yǒuzhe gèzì de quánshì.",
+        "meaning": "Độc giả ở các thời đại khác nhau có cách diễn giải riêng về bài thơ này."
+      }
+    },
+    {
+      "id": "w5_dt_12",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "書面語",
+      "simp": "书面语",
+      "pinyin": "shūmiànyǔ",
+      "zhuyin": "ㄕㄨ ㄇㄧㄢˋ ㄩˇ",
+      "meaning": "văn viết, ngôn ngữ trang trọng",
+      "hint": "Hán-Việt: Thư diện ngữ • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thư diện ngữ",
+        "register": "中性",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "撰寫正式報告時，應盡量使用規範的書面語。",
+        "simp": "撰寫正式報告時，應盡量使用規範的书面语。",
+        "pinyin": "Zhuànxiě zhèngshì bàogào shí, yīng jìnliàng shǐyòng guīfàn de shūmiànyǔ.",
+        "meaning": "Khi viết báo cáo chính thức, nên cố gắng dùng văn viết chuẩn mực."
+      }
+    },
+    {
+      "id": "w5_dt_13",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "口語",
+      "simp": "口语",
+      "pinyin": "kǒuyǔ",
+      "zhuyin": "ㄎㄡˇ ㄩˇ",
+      "meaning": "văn nói, khẩu ngữ đời thường",
+      "hint": "Hán-Việt: Khẩu ngữ • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Khẩu ngữ",
+        "register": "中性",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "日常對話偏重口語，講求自然流暢與親切感。",
+        "simp": "日常對話偏重口语，講求自然流暢與親切感。",
+        "pinyin": "Rìcháng duìhuà piānzhòng kǒuyǔ, jiǎngqiú zìrán liúchàng yǔ qīnqiègǎn.",
+        "meaning": "Hội thoại hằng ngày thiên về khẩu ngữ, đề cao sự tự nhiên trôi chảy và gần gũi."
+      }
+    },
+    {
+      "id": "w5_dt_14",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "措辭",
+      "simp": "措辞",
+      "pinyin": "cuòcí",
+      "zhuyin": "ㄘㄨㄛˋ ㄘˊ",
+      "meaning": "cách dùng từ, lựa chọn ngôn từ",
+      "hint": "Hán-Việt: Thố từ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thố từ",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "這封邀請函措辭得體，展現了極高的禮儀素養。",
+        "simp": "這封邀請函措辞得體，展現了極高的禮儀素養。",
+        "pinyin": "Zhè fēng yāoqǐnghán cuòcí détǐ, zhǎnxiàn le jí gāo de lǐyí sùyǎng.",
+        "meaning": "Bức thư mời này dùng từ rất chuẩn mực, thể hiện phong thái lễ nghi cao."
+      }
+    },
+    {
+      "id": "w5_dt_15",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "語境",
+      "simp": "语境",
+      "pinyin": "yǔjìng",
+      "zhuyin": "ㄩˇ ㄐㄧㄥˋ",
+      "meaning": "ngữ cảnh, bối cảnh ngôn ngữ",
+      "hint": "Hán-Việt: Ngữ cảnh • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Ngữ cảnh",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "同一個詞在不同語境下，可能會產生微妙的變化。",
+        "simp": "同一個詞在不同语境下，可能會產生微妙的變化。",
+        "pinyin": "Tóng yígè cí zài bùtóng yǔjìng xià, kěnéng huì chǎnshēng wēimiào de biànhuà.",
+        "meaning": "Cùng một từ trong ngữ cảnh khác nhau có thể tạo ra sắc thái tinh tế khác biệt."
+      }
+    },
+    {
+      "id": "w5_dt_16",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "修辭",
+      "simp": "修辞",
+      "pinyin": "xiūcí",
+      "zhuyin": "ㄒㄧㄡ ㄘˊ",
+      "meaning": "biện pháp tu từ, trau chuốt câu văn",
+      "hint": "Hán-Việt: Tu từ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tu từ",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "恰當的修辭手法能讓文章讀起來更加生動感人。",
+        "simp": "恰當的修辞手法能讓文章讀起來更加生動感人。",
+        "pinyin": "Qiàdàng de xiūcí shǒufǎ néng ràng wénzhāng dú qǐlái gèngjiā shēngdòng gǎnrén.",
+        "meaning": "Biện pháp tu từ thích hợp giúp bài văn đọc lên sinh động và giàu cảm xúc hơn."
+      }
+    },
+    {
+      "id": "w5_dt_17",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "文風",
+      "simp": "文风",
+      "pinyin": "wénfēng",
+      "zhuyin": "ㄨㄣˊ ㄈㄥ",
+      "meaning": "văn phong, phong cách hành văn",
+      "hint": "Hán-Việt: Văn phong • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Văn phong",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "林掌櫃的筆記文風簡潔明快，深受旅人喜愛。",
+        "simp": "林掌櫃的筆記文风簡潔明快，深受旅人喜愛。",
+        "pinyin": "Lín zhǎngguì de bǐjì wénfēng jiǎnjié míngkuài, shēnshòu lǚrén xǐ'ài.",
+        "meaning": "Sổ tay của Chưởng Quầy Lâm có văn phong ngắn gọn sáng sủa, rất được lữ khách yêu thích."
+      }
+    },
+    {
+      "id": "w5_dt_18",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "典雅",
+      "simp": "典雅",
+      "pinyin": "diǎnyǎ",
+      "zhuyin": "ㄉㄧㄢˇ ㄧㄚˇ",
+      "meaning": "trang nhã, cổ điển thanh lịch",
+      "hint": "Hán-Việt: Điển nhã • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Điển nhã",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "這段古文用字典雅，念起來韻味十足。",
+        "simp": "這段古文用字典雅，念起來韻味十足。",
+        "pinyin": "Zhè duàn gǔwén yòngzì diǎnyǎ, niàn qǐlái yùnwèi shízú.",
+        "meaning": "Đoạn cổ văn này dùng chữ trang nhã, đọc lên đầy dư vị."
+      }
+    },
+    {
+      "id": "w5_dt_19",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "精煉",
+      "simp": "精炼",
+      "pinyin": "jīngliàn",
+      "zhuyin": "ㄐㄧㄥ ㄌㄧㄢˋ",
+      "meaning": "cô đọng, súc tích, tinh gọn",
+      "hint": "Hán-Việt: Tinh luyện • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tinh luyện",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "好的摘要貴在語言精煉，字字切中要害。",
+        "simp": "好的摘要貴在語言精炼，字字切中要害。",
+        "pinyin": "Hǎo de zhāiyào guì zài yǔyán jīngliàn, zìzì qièzhòng yàohài.",
+        "meaning": "Bản tóm tắt hay quý ở ngôn từ cô đọng, từng chữ đánh trúng trọng tâm."
+      }
+    },
+    {
+      "id": "w5_dt_20",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "晦澀",
+      "simp": "晦涩",
+      "pinyin": "huìsè",
+      "zhuyin": "ㄏㄨㄟˋ ㄙㄜˋ",
+      "meaning": "tối nghĩa, khó hiểu, trúc trắc",
+      "hint": "Hán-Việt: Hối sáp • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hối sáp",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "這份說明書寫得太過晦澀，一般讀者很難看懂。",
+        "simp": "這份說明書寫得太過晦涩，一般讀者很難看懂。",
+        "pinyin": "Zhè fèn shuōmíngshū xiě de tàiguò huìsè, yìbān dúzhě hěn nán kàndǒng.",
+        "meaning": "Bản hướng dẫn này viết quá tối nghĩa, độc giả phổ thông rất khó hiểu."
+      }
+    },
+    {
+      "id": "w5_dt_21",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "通俗",
+      "simp": "通俗",
+      "pinyin": "tōngsú",
+      "zhuyin": "ㄊㄨㄥ ㄙㄨˊ",
+      "meaning": "dễ hiểu, bình dân, phổ thông",
+      "hint": "Hán-Việt: Thông tục • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thông tục",
+        "register": "中性",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "他善於用通俗易懂的例子解釋複雜的理論。",
+        "simp": "他善於用通俗易懂的例子解釋複雜的理論。",
+        "pinyin": "Tā shànyú yòng tōngsú yìdǒng de lìzi jiěshì fùzá de lǐlùn.",
+        "meaning": "Anh ấy giỏi dùng ví dụ dễ hiểu để giải thích lý thuyết phức tạp."
+      }
+    },
+    {
+      "id": "w5_dt_22",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "比喻",
+      "simp": "比喻",
+      "pinyin": "bǐyù",
+      "zhuyin": "ㄅㄧˇ ㄩˋ",
+      "meaning": "ví von, phép so sánh ẩn dụ",
+      "hint": "Hán-Việt: Tỷ dụ • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tỷ dụ",
+        "register": "中性",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "作者把茫茫典籍比喻成一座無邊無際的大海。",
+        "simp": "作者把茫茫典籍比喻成一座無邊無際的大海。",
+        "pinyin": "Zuòzhě bǎ mángmáng diǎnjí bǐyù chéng yí zuò wúbiān wújì de dàhǎi.",
+        "meaning": "Tác giả ví kho điển tịch mênh mông như một đại dương vô biên."
+      }
+    },
+    {
+      "id": "w5_dt_23",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "象徵",
+      "simp": "象征",
+      "pinyin": "xiàngzhēng",
+      "zhuyin": "ㄒㄧㄤˋ ㄓㄥ",
+      "meaning": "biểu tượng, tượng trưng cho",
+      "hint": "Hán-Việt: Tượng trưng • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tượng trưng",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "港口的書塔燈光象徵著知識與希望的方向。",
+        "simp": "港口的書塔燈光象征著知識與希望的方向。",
+        "pinyin": "Gǎngkǒu de shūtǎ dēngguāng xiàngzhēng zhe zhīshi yǔ xīwàng de fāngxiàng.",
+        "meaning": "Ánh đèn tháp sách ở bến cảng tượng trưng cho phương hướng tri thức và hy vọng."
+      }
+    },
+    {
+      "id": "w5_dt_24",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "引申",
+      "simp": "引申",
+      "pinyin": "yǐnshēn",
+      "zhuyin": "ㄧㄣˇ ㄕㄣ",
+      "meaning": "nghĩa bóng, mở rộng ý nghĩa",
+      "hint": "Hán-Việt: Dẫn thân • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Dẫn thân",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "許多成語除了字面意義外，還有深刻的引申義。",
+        "simp": "許多成語除了字面意義外，還有深刻的引申義。",
+        "pinyin": "Xǔduō chéngyǔ chúle zìmiàn yìyì wài, hái yǒu shēnkè de yǐnshēnyì.",
+        "meaning": "Nhiều thành ngữ ngoài nghĩa đen còn mang nghĩa bóng sâu sắc."
+      }
+    },
+    {
+      "id": "w5_dt_25",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "銜接",
+      "simp": "衔接",
+      "pinyin": "xiánjiē",
+      "zhuyin": "ㄒㄧㄢˊ ㄐㄧㄝ",
+      "meaning": "liên kết, nối tiếp mạch lạc",
+      "hint": "Hán-Việt: Hàm tiếp • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hàm tiếp",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "這兩個段落銜接得非常緊密，毫無突兀之感。",
+        "simp": "這兩個段落衔接得非常緊密，毫無突兀之感。",
+        "pinyin": "Zhè liǎng gè duànluò xiánjiē de fēicháng jǐnmì, háowú túwù zhī gǎn.",
+        "meaning": "Hai đoạn văn này liên kết vô cùng chặt chẽ, không hề tạo cảm giác đột ngột."
+      }
+    },
+    {
+      "id": "w5_dt_26",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "過渡",
+      "simp": "过渡",
+      "pinyin": "guòdù",
+      "zhuyin": "ㄍㄨㄛˋ ㄉㄨˋ",
+      "meaning": "chuyển tiếp, bước đệm",
+      "hint": "Hán-Việt: Quá độ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Quá độ",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "一句精妙的過渡句能自然引出下一個論點。",
+        "simp": "一句精妙的过渡句能自然引出下一個論點。",
+        "pinyin": "Yí jù jīngmiào de guòdùjù néng zìrán yǐnchū xià yígè lùndiǎn.",
+        "meaning": "Một câu chuyển tiếp tinh tế có thể dẫn dắt tự nhiên sang luận điểm tiếp theo."
+      }
+    },
+    {
+      "id": "w5_dt_27",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "脈絡",
+      "simp": "脉络",
+      "pinyin": "màiluò",
+      "zhuyin": "ㄇㄞˋ ㄌㄨㄛˋ",
+      "meaning": "mạch văn, đường dây kết cấu",
+      "hint": "Hán-Việt: Mạch lạc • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Mạch lạc",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "理清文章的發展脈絡，記憶內容就會輕鬆許多。",
+        "simp": "理清文章的發展脉络，記憶內容就會輕鬆許多。",
+        "pinyin": "Lǐqīng wénzhāng de fāzhǎn màiluò, jìyì nèiróng jiù huì qīngsōng xǔduō.",
+        "meaning": "Làm rõ mạch phát triển của bài văn thì việc ghi nhớ nội dung sẽ nhẹ nhàng hơn nhiều."
+      }
+    },
+    {
+      "id": "w5_dt_28",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "層次",
+      "simp": "层次",
+      "pinyin": "céngcì",
+      "zhuyin": "ㄘㄥˊ ㄘˋ",
+      "meaning": "tầng bậc, lớp lang, chiều sâu",
+      "hint": "Hán-Việt: Tầng thứ • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Tầng thứ",
+        "register": "中性",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "這篇評論剖析問題層次分明，令人信服。",
+        "simp": "這篇評論剖析問題层次分明，令人信服。",
+        "pinyin": "Zhè piān pínglùn pōuxī wèntí céngcì fēnmíng, lìngrén xìnfú.",
+        "meaning": "Bài bình luận này mổ xẻ vấn đề rõ ràng từng tầng bậc, rất thuyết phục."
+      }
+    },
+    {
+      "id": "w5_dt_29",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "對比",
+      "simp": "对比",
+      "pinyin": "duìbǐ",
+      "zhuyin": "ㄉㄨㄟˋ ㄅㄧˇ",
+      "meaning": "đối chiếu, so sánh tương phản",
+      "hint": "Hán-Việt: Đối tỷ • Văn phong: 中性",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Đối tỷ",
+        "register": "中性",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "透過口語與書面語的對比，差異便一目了然。",
+        "simp": "透過口語與書面語的对比，差異便一目了然。",
+        "pinyin": "Tòuguò kǒuyǔ yǔ shūmiànyǔ de duìbǐ, chāyì biàn yímù liǎorán.",
+        "meaning": "Thông qua đối chiếu văn nói và văn viết, sự khác biệt lập tức rõ mồn một."
+      }
+    },
+    {
+      "id": "w5_dt_30",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "剖析",
+      "simp": "剖析",
+      "pinyin": "pōuxī",
+      "zhuyin": "ㄆㄡ ㄒㄧ",
+      "meaning": "phân tích mổ xẻ sâu sắc",
+      "hint": "Hán-Việt: Phẫu tích • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Phẫu tích",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "老師深入剖析了這段文字背後的歷史成因。",
+        "simp": "老師深入剖析了這段文字背後的歷史成因。",
+        "pinyin": "Lǎoshī shēnrù pōuxī le zhè duàn wénzì bèihòu de lìshǐ chéngyīn.",
+        "meaning": "Cô giáo phân tích sâu sắc nguyên nhân lịch sử đằng sau đoạn văn này."
+      }
+    },
+    {
+      "id": "w5_dt_31",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "涵蓋",
+      "simp": "涵盖",
+      "pinyin": "hángài",
+      "zhuyin": "ㄏㄢˊ ㄍㄞˋ",
+      "meaning": "bao hàm, bao quát toàn bộ",
+      "hint": "Hán-Việt: Hàm cái • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hàm cái",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "百家書海的航圖涵蓋了詩詞、史書與科普領域。",
+        "simp": "百家書海的航圖涵盖了詩詞、史書與科普領域。",
+        "pinyin": "Bǎijiā Shūhǎi de hángtú hángài le shīcí, shǐshū yǔ kēpǔ lǐngyù.",
+        "meaning": "Hải đồ Bách Gia Thư Hải bao quát cả lĩnh vực thi từ, sử sách và khoa học phổ thông."
+      }
+    },
+    {
+      "id": "w5_dt_32",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "貫穿",
+      "simp": "贯穿",
+      "pinyin": "guànchuān",
+      "zhuyin": "ㄍㄨㄢˋ ㄔㄨㄢ",
+      "meaning": "xuyên suốt từ đầu đến cuối",
+      "hint": "Hán-Việt: Quán xuyên • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Quán xuyên",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "熱愛探索的精神貫穿了整部航海日誌。",
+        "simp": "熱愛探索的精神贯穿了整部航海日誌。",
+        "pinyin": "Rè'ài tànsuǒ de jīngshén guànchuān le zhěng bù hánghǎi rìzhì.",
+        "meaning": "Tinh thần đam mê khám phá xuyên suốt toàn bộ cuốn nhật ký hải trình."
+      }
+    },
+    {
+      "id": "w5_dt_33",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "體現",
+      "simp": "体现",
+      "pinyin": "tǐxiàn",
+      "zhuyin": "ㄊㄧˇ ㄒㄧㄢˋ",
+      "meaning": "thể hiện rõ, phản ánh qua hành động",
+      "hint": "Hán-Việt: Thể hiện • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thể hiện",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "字裡行間體現了作者對傳統文化的深厚情感。",
+        "simp": "字裡行間体现了作者對傳統文化的深厚情感。",
+        "pinyin": "Zìlǐ hángjiān tǐxiàn le zuòzhě duì chuántǒng wénhuà de shēnhòu qínggǎn.",
+        "meaning": "Giữa từng con chữ thể hiện tình cảm sâu nặng của tác giả với văn hóa truyền thống."
+      }
+    },
+    {
+      "id": "w5_dt_34",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "顯著",
+      "simp": "显著",
+      "pinyin": "xiǎnzhù",
+      "zhuyin": "ㄒㄧㄢˇ ㄓㄨˋ",
+      "meaning": "rõ rệt, nổi bật, đáng kể",
+      "hint": "Hán-Việt: Hiển trứ • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hiển trứ",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "善用漢越音聯想後，她的閱讀速度有了顯著提升。",
+        "simp": "善用漢越音聯想後，她的閱讀速度有了显著提升。",
+        "pinyin": "Shànyòng Hàn-Yuèyīn liánxiǎng hòu, tā de yuèdú sùdù yǒu le xiǎnzhù tíshēng.",
+        "meaning": "Sau khi khéo vận dụng liên tưởng Hán-Việt, tốc độ đọc của cô ấy tăng rõ rệt."
+      }
+    },
+    {
+      "id": "w5_dt_35",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "趨勢",
+      "simp": "趋势",
+      "pinyin": "qūshì",
+      "zhuyin": "ㄑㄩ ㄕˋ",
+      "meaning": "xu hướng, trào lưu phát triển",
+      "hint": "Hán-Việt: Xu thế • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Xu thế",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "數位典藏已成為保護古籍的重要趨勢。",
+        "simp": "數位典藏已成為保護古籍的重要趋势。",
+        "pinyin": "Shùwèi diǎncáng yǐ chéngwéi bǎohù gǔjí de zhòngyào qūshì.",
+        "meaning": "Lưu trữ số hóa đã trở thành xu thế quan trọng để bảo vệ sách cổ."
+      }
+    },
+    {
+      "id": "w5_dt_36",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "迄今",
+      "simp": "迄今",
+      "pinyin": "qìjīn",
+      "zhuyin": "ㄑㄧˋ ㄐㄧㄣ",
+      "meaning": "cho đến nay (= 到現在為止)",
+      "hint": "Hán-Việt: Hất kim • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Hất kim",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "這座燈塔自建成迄今，從未熄滅過一夜。",
+        "simp": "這座燈塔自建成迄今，從未熄滅過一夜。",
+        "pinyin": "Zhè zuò dēngtǎ zì jiànchéng qìjīn, cóngwèi xīmiè guo yí yè.",
+        "meaning": "Ngọn hải đăng này từ lúc xây xong cho đến nay chưa từng tắt một đêm nào."
+      }
+    },
+    {
+      "id": "w5_dt_37",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "鑑於",
+      "simp": "鉴于",
+      "pinyin": "jiànyú",
+      "zhuyin": "ㄐㄧㄢˋ ㄩˊ",
+      "meaning": "xét thấy, căn cứ vào (= 因為看到)",
+      "hint": "Hán-Việt: Giám ư • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Giám ư",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "鑑於前方海霧濃厚，船長決定暫緩出發。",
+        "simp": "鉴于前方海霧濃厚，船長決定暫緩出發。",
+        "pinyin": "Jiànyú qiánfāng hǎiwù nónghòu, chuánzhǎng juédìng zànhuǎn chūfā.",
+        "meaning": "Xét thấy sương mù phía trước dày đặc, thuyền trưởng quyết định hoãn xuất phát."
+      }
+    },
+    {
+      "id": "w5_dt_38",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "倘若",
+      "simp": "倘若",
+      "pinyin": "tǎngruò",
+      "zhuyin": "ㄊㄤˇ ㄖㄨㄛˋ",
+      "meaning": "giả sử, nếu như (= 如果)",
+      "hint": "Hán-Việt: Thảng nhược • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thảng nhược",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "倘若我們能善用閱讀策略，長文便不再可怕。",
+        "simp": "倘若我們能善用閱讀策略，長文便不再可怕。",
+        "pinyin": "Tǎngruò wǒmen néng shànyòng yuèdú cèlüè, chángwén biàn búzài kěpà.",
+        "meaning": "Nếu như chúng ta biết vận dụng chiến lược đọc, văn bản dài sẽ không còn đáng sợ."
+      }
+    },
+    {
+      "id": "w5_dt_39",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "務必",
+      "simp": "务必",
+      "pinyin": "wùbì",
+      "zhuyin": "ㄨˋ ㄅㄧˋ",
+      "meaning": "nhất định phải, bằng mọi giá (= 一定要)",
+      "hint": "Hán-Việt: Vụ tất • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Vụ tất",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "登船前，請務必妥善保管您的航海手冊。",
+        "simp": "登船前，請务必妥善保管您的航海手冊。",
+        "pinyin": "Dēngchuán qián, qǐng wùbì tuǒshàn bǎoguǎn nín de hánghǎi shǒucè.",
+        "meaning": "Trước khi lên thuyền, xin nhất định phải cất giữ cẩn thận sổ tay hải trình."
+      }
+    },
+    {
+      "id": "w5_dt_40",
+      "type": "vocab",
+      "lv": 5,
+      "trad": "切勿",
+      "simp": "切勿",
+      "pinyin": "qièwù",
+      "zhuyin": "ㄑㄧㄝˋ ㄨˋ",
+      "meaning": "tuyệt đối đừng, chớ có (= 千萬不要)",
+      "hint": "Hán-Việt: Thiết vật • Văn phong: 書面語",
+      "levels": {
+        "hsk": 5,
+        "tocfl": "C1"
+      },
+      "context": {
+        "hanViet": "Thiết vật",
+        "register": "書面語",
+        "topic": "w5_dothu"
+      },
+      "example": {
+        "trad": "遇見書蟲霧氣時，切勿驚慌失措，應冷靜應對。",
+        "simp": "遇見書蟲霧氣時，切勿驚慌失措，應冷靜應對。",
+        "pinyin": "Yùjiàn shūchóng wùqì shí, qièwù jīnghuāng shīcuò, yīng lěngjìng yìngduì.",
+        "meaning": "Khi gặp sương mù thư trùng, tuyệt đối đừng hoảng loạn mà hãy bình tĩnh ứng phó."
+      }
+    }
+  ]
+}

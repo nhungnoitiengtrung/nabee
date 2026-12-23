@@ -1,0 +1,99 @@
+{
+  "id": "w6_trienansu",
+  "name": "Triện Ấn Sư",
+  "hanziName": "篆印獅",
+  "sfxTheme": "guzheng_ink",
+  "affinityTopics": [
+    "w6_dokhau",
+    "w6_tantrien",
+    "w6_bilam"
+  ],
+  "stages": [
+    {
+      "lv": 1,
+      "name": "Triện Ấn Ấu Sư",
+      "hanziName": "篆印幼獅",
+      "rank": "Mùa 6 · Khởi Đầu",
+      "sprite": "content/world6/assets/sprites/w6_trienansu/lv1.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 0,
+      "minSeen": 0,
+      "minBox4": 0
+    },
+    {
+      "lv": 2,
+      "name": "Chu Sa Tiểu Sư",
+      "hanziName": "朱砂小獅",
+      "rank": "Mùa 6 · Ấn Chương",
+      "sprite": "content/world6/assets/sprites/w6_trienansu/lv2.webp",
+      "nativeFacing": "right",
+      "fxPreset": "ink_subtle",
+      "minTotalExp": 450,
+      "minSeen": 15,
+      "minBox4": 5
+    },
+    {
+      "lv": 3,
+      "name": "Tiểu Triện Linh Sư",
+      "hanziName": "小篆靈獅",
+      "rank": "Mùa 6 · Thư Pháp",
+      "sprite": "content/world6/assets/sprites/w6_trienansu/lv3.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 1200,
+      "minSeen": 45,
+      "minBox4": 18
+    },
+    {
+      "lv": 4,
+      "name": "Bi Lâm Thụy Sư",
+      "hanziName": "碑林瑞獅",
+      "rank": "Mùa 6 · Khải Thư",
+      "sprite": "content/world6/assets/sprites/w6_trienansu/lv4.webp",
+      "nativeFacing": "right",
+      "fxPreset": "gold_sparkle",
+      "minTotalExp": 2200,
+      "minSeen": 90,
+      "minBox4": 40
+    },
+    {
+      "lv": 5,
+      "name": "Thạch Cổ Mặc Sư",
+      "hanziName": "石鼓墨獅",
+      "rank": "Mùa 6 · Biện Nghĩa",
+      "sprite": "content/world6/assets/sprites/w6_trienansu/lv5.webp",
+      "nativeFacing": "right",
+      "fxPreset": "celestial_glow",
+      "minTotalExp": 3600,
+      "minSeen": 160,
+      "minBox4": 80
+    },
+    {
+      "lv": 6,
+      "name": "Ngọc Tỷ Thần Sư",
+      "hanziName": "玉璽神獅",
+      "rank": "Mùa 6 · Thần Thú",
+      "sprite": "content/world6/assets/sprites/w6_trienansu/lv6.webp",
+      "nativeFacing": "right",
+      "fxPreset": "celestial_glow",
+      "minTotalExp": 5400,
+      "minSeen": 250,
+      "minBox4": 140
+    }
+  ],
+  "skins": [],
+  "voiceLines": [
+    {
+      "id": "studio_pet_w6_trienansu_vi",
+      "lang": "vi-VN",
+      "text": "Ta là Triện Ấn Sư! Mỗi cặp từ gần nghĩa HSK Sáu đều có ranh giới sắc thái tinh tế như nét khắc trên ấn ngọc. Cứ để ta giúp bạn phân biệt rạch ròi từng chữ một!"
+    },
+    {
+      "id": "studio_pet_w6_trienansu_zh",
+      "lang": "zh-TW",
+      "text": "書同文字，印證古今！細辨近義詞的微殊，才能下筆精準！",
+      "pinyin": "Shū tóng wénzì, yìnzhèng gǔjīn! Xìbiàn jìnyìcí de wēishū, cáinéng xiàbǐ jīngzhǔn!"
+    }
+  ]
+}

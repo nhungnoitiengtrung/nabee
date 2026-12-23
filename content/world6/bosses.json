@@ -1,0 +1,169 @@
+{
+  "bosses": [
+    {
+      "id": "boss_w6_dokhau",
+      "name": "Khảo Hạch Thời Quang Độ Khẩu (Tự Nguyên & Gần Nghĩa)",
+      "hanziName": "時光渡口字源大考",
+      "rankLabel": "Thử Thách Map 1 Thế Giới VI • HSK 6 / TOCFL C2",
+      "description": "Thủ Độ Thời Quang mở thử thách 12 câu tổng ôn 40 từ HSK 6 về lịch sử 5 thể chữ Hán, Lục Thư và phân biệt từ gần nghĩa (ẩn phiên âm hoàn toàn). Đạt ≥ 70% để nhận Huy hiệu W6-DK & +600 EXP!",
+      "mapId": "w6_dokhau",
+      "guardianNpcId": "w6_thudo",
+      "questionCount": 12,
+      "passPercent": 70,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w6_dokhau"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w6_dokhau",
+          "count": 20
+        }
+      ],
+      "rewardExp": 600,
+      "certificateCode": "W6-DK",
+      "crest": "⏳",
+      "grantsFlags": [
+        "boss_w6_dokhau_cleared"
+      ],
+      "grantsCosmetics": [
+        "w6_aura_truy_nguyen"
+      ]
+    },
+    {
+      "id": "boss_w6_giapcot",
+      "name": "Khảo Hạch Giáp Cốt Ân Khư (Tượng Hình & Khảo Cổ)",
+      "hanziName": "甲骨殷墟考釋大考",
+      "rankLabel": "Thử Thách Map 2 Thế Giới VI • HSK 6 / TOCFL C2",
+      "description": "Học Giả Vương Ý Vinh mở thử thách 15 câu tổng ôn 40 từ HSK 6 về Giáp Cốt Văn, chữ tượng hình – chỉ sự và khảo cổ Ân Khư (ẩn phiên âm hoàn toàn). Đạt ≥ 75% để nhận Huy hiệu W6-GC & +650 EXP!",
+      "mapId": "w6_giapcot",
+      "guardianNpcId": "w6_vuongydinh",
+      "questionCount": 15,
+      "passPercent": 75,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w6_giapcot"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w6_giapcot",
+          "count": 20
+        }
+      ],
+      "rewardExp": 650,
+      "certificateCode": "W6-GC",
+      "crest": "🐢",
+      "grantsFlags": [
+        "boss_w6_gc_cleared"
+      ],
+      "grantsCosmetics": [
+        "w6_aura_giapcot"
+      ]
+    },
+    {
+      "id": "boss_w6_chungdinh",
+      "name": "Khảo Hạch Chung Đỉnh Chu Miếu (Kim Văn & Lễ Nhạc)",
+      "hanziName": "鐘鼎周廟金文大考",
+      "rankLabel": "Thử Thách Map 3 Thế Giới VI • HSK 6 / TOCFL C2",
+      "description": "Nhạc Sư Chu Công mở thử thách 15 câu tổng ôn 40 từ HSK 6 về Kim Văn, đúc đồng, lễ nhạc nhà Chu và thành ngữ Đỉnh Đồng (ẩn phiên âm hoàn toàn). Đạt ≥ 75% để nhận Huy hiệu W6-CD & +680 EXP!",
+      "mapId": "w6_chungdinh",
+      "guardianNpcId": "w6_chucuc",
+      "questionCount": 15,
+      "passPercent": 75,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 22,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w6_chungdinh"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w6_chungdinh",
+          "count": 20
+        }
+      ],
+      "rewardExp": 680,
+      "certificateCode": "W6-CD",
+      "crest": "🔔",
+      "grantsFlags": [
+        "boss_w6_cd_cleared"
+      ],
+      "grantsCosmetics": [
+        "w6_aura_chungdinh"
+      ]
+    },
+    {
+      "id": "boss_w6_boss1_etymology",
+      "name": "🏆 Boss 1 Thế Giới VI — Đoán Quẻ Giáp Cốt (Etymology)",
+      "hanziName": "甲骨卜辭・書同文溯源大考",
+      "rankLabel": "🏆 Boss 1 Thế Giới VI • Map 4 Tần Triện Đài • HSK 6 / TOCFL C2",
+      "description": "Thừa Tướng Lý Tư khai mở đại khảo Boss 1 (18 câu, ẩn phiên âm hoàn toàn): tổng hợp truy nguyên chữ Hán từ Giáp Cốt → Kim Văn → Tiểu Triện, Lục Thư và Triện Khắc (40 từ Map 4). Đạt ≥ 78% để nhận Huy hiệu W6-BOSS1, cờ boss_w6_1_cleared & +850 EXP!",
+      "mapId": "w6_tantrien",
+      "guardianNpcId": "w6_lytu",
+      "questionCount": 18,
+      "passPercent": 78,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 20,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w6_tantrien"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w6_tantrien",
+          "count": 20
+        }
+      ],
+      "rewardExp": 850,
+      "certificateCode": "W6-BOSS1",
+      "crest": "🏛️",
+      "grantsFlags": [
+        "boss_w6_1_cleared"
+      ],
+      "grantsCosmetics": [
+        "w6_aura_tantrien"
+      ]
+    },
+    {
+      "id": "boss_w6_trucgian",
+      "name": "Khảo Hạch Hán Lệ Trúc Giản (Lệ Biến & Cổ Thư)",
+      "hanziName": "漢隸簡閣・隸變大考",
+      "rankLabel": "Thử Thách Map 5 Thế Giới VI • HSK 6 / TOCFL C2",
+      "description": "Lệ Thư Bác Sĩ Trình Mạc mở khảo hạch 15 câu tổng ôn 40 từ HSK 6 về Lệ Biến, giản độc, kiêm bạch và thư pháp Hán Lệ (ẩn phiên âm hoàn toàn). Đạt ≥ 75% để nhận Huy hiệu W6-TG & +720 EXP!",
+      "mapId": "w6_trucgian",
+      "guardianNpcId": "w6_trinhmac",
+      "questionCount": 15,
+      "passPercent": 75,
+      "maxMistakes": 3,
+      "timePerQuestionSec": 21,
+      "unlockConditions": [
+        {
+          "type": "visited_map",
+          "mapId": "w6_trucgian"
+        },
+        {
+          "type": "map_words_mastered",
+          "mapId": "w6_trucgian",
+          "count": 20
+        }
+      ],
+      "rewardExp": 720,
+      "certificateCode": "W6-TG",
+      "crest": "📜",
+      "grantsFlags": [
+        "boss_w6_tg_cleared"
+      ],
+      "grantsCosmetics": [
+        "w6_aura_trucgian"
+      ]
+    }
+  ]
+}

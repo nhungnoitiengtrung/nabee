@@ -1,0 +1,401 @@
+{
+  "chapters": [
+    {
+      "id": "w3_ch35",
+      "order": 35,
+      "title": "Chương 35: Ánh Hải Đăng Rọi Vào Cuộn Tranh",
+      "speakerNpcId": "w3_nabee_scroll",
+      "unlockConditions": [],
+      "rewardNote": "Tiết lộ bí mật Thiên Thư Bảy Trang & mở đầu Sơn Hà Họa Quyển.",
+      "lines": [
+        {
+          "speaker": "Cô Nhung",
+          "text": "Chín ngọn Hải Đăng ở Quần Đảo Vân Hải đã cùng tỏa sáng! Luồng sáng hội tụ chiếu thẳng lên tầng mây, mở ra một cuộn tranh sơn thủy dài vô tận từ phải sang trái: Sơn Hà Họa Quyển!"
+        },
+        {
+          "speaker": "Cô Nhung",
+          "text": "Thiên Thư Cổ Tự thực ra có bảy trang: 字 (Chữ), 話 (Lời), 敘 (Kể), 論 (Luận), 文 (Văn), 源 (Nguồn) và 創 (Trang Trắng). Trang 敘 (Kể) chính là mục tiêu của Mùa 3 này!"
+        },
+        {
+          "speaker": "Họa Sư Vô Danh",
+          "text": "Xin hãy cứu lấy cuộn tranh… Phai Mực (褪墨) đang hút sạch sắc màu và khiến mọi người quên mất chuyện ngày hôm qua!"
+        }
+      ]
+    },
+    {
+      "id": "w3_ch36",
+      "order": 36,
+      "title": "Chương 36: Bạn Đồng Hành Trong Tranh & Trang Nhật Ký Đầu Tiên",
+      "speakerNpcId": "w3_tuhakhach",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_1"
+        }
+      ],
+      "rewardNote": "Tô trọn màu Quyển Thủ Đình & lưu trang Nhật Ký Hành Trình #1.",
+      "lines": [
+        {
+          "speaker": "Du Hành Gia Từ Hà Khách",
+          "text": "Tuyệt vời! Ngươi và bé {PET} đã sắp xếp trọn vẹn câu chuyện đầu tiên bằng 以前, 後來, 當時 và 了!"
+        },
+        {
+          "speaker": "Họa Sư Vô Danh",
+          "text": "Nhìn kìa — mái ngói vàng, rặng thông xanh và dải lụa quanh Quyển Thủ Đình đã khôi phục 100% sắc màu nguyên bản! Một mảnh ký ức về vùng sông nước Giang Nam vừa hiện về trong đầu ta…"
+        },
+        {
+          "speaker": "Du Hành Gia Từ Hà Khách",
+          "text": "Trang Nhật Ký Hành Trình #1 đã được ghi lại! Chặng tiếp theo của cuộn tranh sẽ dẫn chúng ta tới Giang Nam Thủy Hương (江南水鄉)!"
+        }
+      ]
+    },
+    {
+      "id": "w3_ch37",
+      "order": 37,
+      "title": "Chương 37: Thị Trấn Quên Hôm Qua",
+      "speakerNpcId": "w3_thuyennuong",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_2"
+        }
+      ],
+      "rewardNote": "Tô trọn màu Giang Nam Thủy Hương & lưu trang Nhật Ký Hành Trình #2.",
+      "lines": [
+        {
+          "speaker": "Thuyền Nương A Liên",
+          "text": "A!! Mình nhớ ra hết rồi! Hôm qua mình đã chèo thuyền xuyên qua cây cầu đá cổ, neo thuyền dưới rặng liễu đối diện quán trà và treo đèn lồng trước cửa khách điếm!"
+        },
+        {
+          "speaker": "Du Hành Gia Từ Hà Khách",
+          "text": "Xuất sắc lắm! Con và bé {PET} đã dùng thuần thục phương vị từ (對面, 附近, 樓上, 沿著, 穿過) và câu chữ 把 để đánh tan lớp Phai Mực phủ trên cả thị trấn Giang Nam!"
+        },
+        {
+          "speaker": "Họa Sư Vô Danh",
+          "text": "Nhìn kìa — trong hộp thư gỗ cạnh bến thuyền bỗng hiện ra một phong thư bị Phai Mực xóa mất tên người gửi… Dấu bưu ấn chỉ về Dịch Trạm (驛站) ở đoạn tranh kế tiếp!"
+        }
+      ]
+    },
+    {
+      "id": "w3_ch38",
+      "order": 38,
+      "title": "Chương 38: Lá Thư Không Người Gửi",
+      "speakerNpcId": "w3_dichthua",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_3"
+        }
+      ],
+      "rewardNote": "Tô trọn màu Dịch Trạm Cổ Đạo & giải mã phong thư bí ẩn (Nhật Ký #3).",
+      "lines": [
+        {
+          "speaker": "Dịch Thừa Trạm Bưu",
+          "text": "Nhìn kìa! Khi sắc đỏ lá phong trở lại trên Dịch Trạm, nét mực son tên người gửi trên phong bì cũng hiện rõ dần!"
+        },
+        {
+          "speaker": "Họa Sư Vô Danh",
+          "text": "Chữ ký này… 'Nghệ Nhân Bì Ảnh'! Thì ra ông ấy từng hẹn ta tới Bì Ảnh Hí Đài để vẽ phông nền cho một vở rối bóng, nhưng vở diễn ấy đang bị Phai Mực xóa mất đoạn kết!"
+        },
+        {
+          "speaker": "Du Hành Gia Từ Hà Khách",
+          "text": "Trước khi khởi hành sang Bì Ảnh Hí Đài, Dịch Thừa đang tổ chức **Hội Kể Chuyện Giang Nam (Boss 1 Thế Giới III)** để tổng ôn cả 3 chặng Quyển Thủ Đình, Giang Nam và Dịch Trạm đấy!"
+        }
+      ]
+    },
+    {
+      "id": "w3_ch39",
+      "order": 39,
+      "title": "Chương 39: Hội Kể Chuyện Giang Nam (Boss 1)",
+      "speakerNpcId": "w3_dichthua",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "boss_w3_dichtram_cleared"
+        }
+      ],
+      "rewardNote": "Vượt Boss 1 Thế Giới III (Hội Kể Chuyện Giang Nam) & nhận Huy Hiệu W3-BOSS1.",
+      "lines": [
+        {
+          "speaker": "Dịch Thừa Trạm Bưu",
+          "text": "Cả khán đài vỗ tay vang dội! Ngươi và bé {PET} kể lại rành mạch từ Quyển Thủ Đình, chuyến đò Giang Nam cho tới lá thư Dịch Trạm — không sai một nhịp thời gian nào!"
+        },
+        {
+          "speaker": "Du Hành Gia Từ Hà Khách",
+          "text": "Chúc mừng con chính thức vượt qua **Boss 1 Thế Giới III — Hội Kể Chuyện Giang Nam**! Cả ba trang Nhật Ký Hành Trình đầu tiên đã sáng rực sắc mực."
+        },
+        {
+          "speaker": "Họa Sư Vô Danh",
+          "text": "Lên đường thôi! Phía trước con đường cổ đạo kia chính là ánh đèn ấm áp của **Bì Ảnh Hí Đài (皮影戲台 — Map 4)**!"
+        }
+      ]
+    },
+    {
+      "id": "w3_ch40",
+      "order": 40,
+      "title": "Chương 40: Vở Rối Bóng Mất Đoạn Kết",
+      "speakerNpcId": "w3_nghenhan_ba",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_4"
+        }
+      ],
+      "rewardNote": "Thắp sáng trọn vẹn Bì Ảnh Hí Đài & nối lại đoạn kết vở rối bóng (Nhật Ký #4).",
+      "lines": [
+        {
+          "speaker": "Cô Bé Châm Đèn Tiểu Oanh",
+          "text": "Ôi nhìn màn vải kìa! Ánh đèn dầu vừa bừng lên, những con rối bóng đã cử động mượt mà trở lại rồi!"
+        },
+        {
+          "speaker": "Nhạc Công Nhị Hồ A Huyền",
+          "text": "Tiếng nhị hồ và nhịp bước rối bóng khớp nhau từng giây! Cả khán đài đang vỗ tay rào rào kìa!"
+        },
+        {
+          "speaker": "Lão Nghệ Nhân Bì Ảnh",
+          "text": "Cảm ơn lữ khách rất nhiều! Đoạn kết bị Phai Mực xóa đã hiện ra trọn vẹn — nhân vật trong vở rối cuối cùng đã vượt qua sương mù để tới một triền đồi xanh ngát hương trà."
+        },
+        {
+          "speaker": "Họa Sư Vô Danh",
+          "text": "Hình bóng triền đồi bậc thang ấy chính là **Trà Sơn Thê Điền (Map 5)**! Mảnh màu tiếp theo của Sơn Hà Họa Quyển đang chờ chúng ta trên đồi trà!"
+        }
+      ]
+    },
+    {
+      "id": "w3_ch41",
+      "order": 41,
+      "title": "Chương 41: Hương Trà Cổ Trên Đồi Bậc Thang",
+      "speakerNpcId": "w3_nongtra_bac",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_5"
+        }
+      ],
+      "rewardNote": "Khôi phục sắc xanh Trà Sơn Thê Điền & tìm thấy dải lụa chỉ lối Ti Lộ Thị Tập (Nhật Ký #5).",
+      "lines": [
+        {
+          "speaker": "Cô Gái Hái Trà Thanh Loan",
+          "text": "Oa! Sương sớm vừa tan, cả sườn đồi bậc thang đã xanh mướt trở lại rồi! Búp trà non trong giỏ cũng thơm ngát!"
+        },
+        {
+          "speaker": "Bác Nông Trà Lão Lục",
+          "text": "Đúng từng bước 先採、然後曬、最後炒 — mẻ trà xuân này đạt chuẩn 100%! Cảm ơn lữ khách đã cứu cả vụ mùa của Trà Sơn!"
+        },
+        {
+          "speaker": "Trà Nghệ Sư Vân Hiên",
+          "text": "Mời bạn thưởng một chén trà nóng! À, vừa nãy khi dọn giỏ tre, mình nhặt được một dải lụa thêu hoa văn cổ có dấu vết Phai Mực của đoàn thương buôn ghé mua trà hôm qua."
+        },
+        {
+          "speaker": "Du Hành Gia Từ Hà Khách",
+          "text": "Hoa văn dải lụa này thuộc về **Ti Lộ Thị Tập (Map 6)** — khu chợ tơ lụa sầm uất bậc nhất họa quyển! Chặng kế tiếp của chúng ta ở ngay phía trước rồi!"
+        }
+      ]
+    },
+    {
+      "id": "w3_ch42",
+      "order": 42,
+      "title": "Chương 42: Tấm Gấm Thêu Phai Sắc Giữa Chợ Tơ Lụa",
+      "speakerNpcId": "w3_chutiem_lua",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_6"
+        }
+      ],
+      "rewardNote": "Khôi phục sắc màu Ti Lộ Thị Tập & phát hiện dấu ấn Thư Viện Dạ Độc (Nhật Ký #6).",
+      "lines": [
+        {
+          "speaker": "Bà Chủ Tiệm Lụa Cẩm Nương",
+          "text": "Kỳ diệu quá! Sắc xanh ngọc và chỉ vàng trên tấm gấm đã sáng rực trở lại, mềm mịn y hệt lúc mới rời khung cửi!"
+        },
+        {
+          "speaker": "Thương Nhân Lạc Đà A Lý",
+          "text": "Khách thập phương kéo tới ngày càng đông rồi! Lão Trịnh ơi, bình sứ Thanh Hoa của ông cũng bóng loáng lên rồi kìa!"
+        },
+        {
+          "speaker": "Thợ Gốm Sứ Thanh Hoa Lão Trịnh",
+          "text": "Ha ha, mà khoan đã — nhìn kỹ góc tấm gấm vừa hiện màu đi! Có một dấu triện cổ khắc chữ 'Dạ Độc Thư Viện'!"
+        },
+        {
+          "speaker": "Họa Sư Vô Danh",
+          "text": "Đó là **Thư Viện Dạ Độc (Map 7)** — nơi lưu giữ bản thảo ghi chép nguồn gốc của Phai Mực! Chúng ta mau lên đường tới thư viện trước khi trời tối hẳn!"
+        }
+      ]
+    },
+    {
+      "id": "w3_ch43",
+      "order": 43,
+      "title": "Chương 43: Ngọn Đèn Đọc Sách Đêm Khuya & Bí Mật Phai Mực",
+      "speakerNpcId": "w3_son_truong",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_7"
+        }
+      ],
+      "rewardNote": "Phục chế bản thảo cổ tại Thư Viện Dạ Độc & mở lối tới Tiêu Cục Sơn Đạo (Nhật Ký #7).",
+      "lines": [
+        {
+          "speaker": "Thư Đồng Mài Mực Tiểu Mặc",
+          "text": "Xong rồi! Nét mực vừa khô trên giấy tuyên, cả đoạn chữ cổ bị mờ đã hiện lên rõ mồn một!"
+        },
+        {
+          "speaker": "Cô Nương Thủ Khố Sách Thư Dao",
+          "text": "Trong bản thảo ghi rằng: Phai Mực xuất hiện vì hộp khoáng sắc thất truyền của Sơn Hà Họa Quyển bị thất lạc giữa đường vận chuyển!"
+        },
+        {
+          "speaker": "Sơn Trưởng Tống Tiên Sinh",
+          "text": "Theo hồ sơ cuối cùng còn lưu lại, hộp màu quý ấy đang được đoàn tiêu sư hộ tống vượt đèo qua **Tiêu Cục Sơn Đạo (Map 8)**!"
+        },
+        {
+          "speaker": "Du Hành Gia Từ Hà Khách",
+          "text": "Sơn đạo phía trước hiểm trở và còn có **Boss 2 Thế Giới III** trấn giữ! Sáng mai chúng ta lập tức lên đường tới Tiêu Cục Sơn Đạo!"
+        }
+      ]
+    },
+    {
+      "id": "w3_ch44",
+      "order": 44,
+      "title": "Chương 44: Đại Hội Hộ Tiêu Sơn Đạo (Boss 2)",
+      "speakerNpcId": "w3_tieudau_tc",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_8"
+        }
+      ],
+      "rewardNote": "Giành lại rương khoáng sắc, mở Boss 2 Thế Giới III (W3-BOSS2) & thiệp mời Đăng Hội Cổ Thành (Nhật Ký #8).",
+      "lines": [
+        {
+          "speaker": "Xa Phu Tiêu Xa A Hổ",
+          "text": "Tuyệt vời! Sương mù Phai Mực tan hết rồi, rương khoáng sắc trên xe tiêu vẫn còn nguyên niêm phong sáng bóng!"
+        },
+        {
+          "speaker": "Nữ Tiêu Sư Tần Hồng Anh",
+          "text": "Lối đèo xuống chân núi đã thông thoáng! Nhìn xuống thung lũng kìa — hàng ngàn chiếc đèn lồng đang thắp sáng rực rỡ ở **Đăng Hội Cổ Thành (Map 9)**!"
+        },
+        {
+          "speaker": "Tổng Tiêu Đầu Triệu Thiết Sơn",
+          "text": "Trước khi trao rương khoáng sắc để các bạn tiến vào Đăng Hội Cổ Thành, hãy đón nhận **Đại Hội Hộ Tiêu Sơn Đạo (Boss 2 Thế Giới III)** — 15 câu tổng ôn chặng giữa để chứng tỏ bản lĩnh nhé!"
+        },
+        {
+          "speaker": "Họa Sư Vô Danh",
+          "text": "Với hộp khoáng sắc này trong tay, chúng ta chỉ còn cách **Đăng Hội Cổ Thành** và **Quyển Vĩ Các** hai chặng cuối cùng để hoàn thiện cả bức Sơn Hà Họa Quyển!"
+        }
+      ]
+    },
+    {
+      "id": "w3_ch45",
+      "order": 45,
+      "title": "Chương 45: Đêm Hoa Đăng Cổ Thành & Ánh Đèn Quyển Vĩ",
+      "speakerNpcId": "w3_nghenhan_den",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_9"
+        }
+      ],
+      "rewardNote": "Thắp sáng toàn bộ Đăng Hội Cổ Thành, giải mật thư hoa đăng & mở đường tiến tới Quyển Vĩ Các (Map 10 — Chặng cuối Thế Giới III).",
+      "lines": [
+        {
+          "speaker": "Nghệ Nhân Làm Đèn Lục Minh Hoa",
+          "text": "Tuyệt diệu quá! Nhờ hộp khoáng sắc các bạn mang qua đèo mà hàng trăm hoa đăng ngũ sắc đã sáng rực trở lại khắp cổ thành!"
+        },
+        {
+          "speaker": "Cô Nương Đố Đèn Tống Thanh Lan",
+          "text": "Nhìn kìa — đáp án của chiếc đèn cung đình lớn nhất vừa hiện ra! Không những chỉ rõ hướng lên đỉnh núi, mà còn khắc ấn triện vàng của **Quyển Vĩ Các (Map 10)**!"
+        },
+        {
+          "speaker": "Nhạc Sư Thổi Sáo Đêm Hội Lâm Vân Khê",
+          "text": "Tiếng sáo trúc đang vang vọng về phía chân trời phía Đông. Chín bức tranh của Sơn Hà Họa Quyển đã khôi phục sắc màu, chỉ còn duy nhất **Quyển Vĩ Các** đang chờ bạn đặt nét bút hoàn tất!"
+        },
+        {
+          "speaker": "Họa Sư Vô Danh",
+          "text": "Hãy giữ vững ngọn lửa ấm áp của đêm hoa đăng này — phía trước là **Quyển Vĩ Các** và **Đại Khảo Quyển Vĩ (Boss 3 Thế Giới III)** để khép lại trọn vẹn Bách Chương Sơn Hà Họa Quyển!"
+        }
+      ]
+    },
+    {
+      "id": "w3_ch46",
+      "order": 46,
+      "title": "Chương 46: Đăng Đỉnh Quyển Vĩ Các — Biển Mây Bình Minh",
+      "speakerNpcId": "w3_cacchu_qv",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_lh_10"
+        }
+      ],
+      "rewardNote": "Khôi phục 100% sắc màu 10/10 bản đồ Sơn Hà Họa Quyển & hoàn tất Nhật Ký Hành Trình #10.",
+      "lines": [
+        {
+          "speaker": "Tiểu Thư Đồng Thủ Quyển Tề Tinh Thần",
+          "text": "Bừng sáng rồi! Cả mười bức tranh từ Quyển Thủ Đình đến Quyển Vĩ Các đều đã hồi sinh trọn vẹn sắc màu, không còn một vệt Phai Mực nào nữa!"
+        },
+        {
+          "speaker": "Nữ Triện Khắc Sư Chu Cẩm Dao",
+          "text": "Mười trang Nhật Ký Hành Trình đã nối liền thành một thiên sử thi sống động bằng tiếng Trung. Con dấu ngọc đỏ thắm đã sẵn sàng cho giờ khắc lịch sử!"
+        },
+        {
+          "speaker": "Các Chủ Quyển Vĩ Trình Mặc Uyên",
+          "text": "Giờ là lúc cuối cùng — hãy bước vào **Đại Khảo Quyển Vĩ (Boss 3 Thế Giới III)** để kiểm chứng 400 từ vựng và toàn bộ ngữ pháp HSK 3 / TOCFL B1 con đã rèn luyện suốt hành trình!"
+        }
+      ]
+    },
+    {
+      "id": "w3_ch47",
+      "order": 47,
+      "title": "Chương 47: Ấn Triện Lạc Khoản — Họa Thánh Sơn Hà",
+      "speakerNpcId": "w3_nu_trienkhac",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "w3_boss3_cleared"
+        }
+      ],
+      "rewardNote": "Chinh phục Boss 3 Đại Khảo Quyển Vĩ (W3-FINAL), nhận Danh hiệu 👑 Họa Thánh Sơn Hà & Hào Quang 🌅 Kim Quang Quyển Vĩ!",
+      "lines": [
+        {
+          "speaker": "Các Chủ Quyển Vĩ Trình Mặc Uyên",
+          "text": "Xuất sắc tuyệt đỉnh! Con đã vượt qua **Đại Khảo Quyển Vĩ** với bản lĩnh đáng khâm phục. Bút ngọc trao tay — hãy hạ bút đề tên lên bức Sơn Hà Họa Quyển!"
+        },
+        {
+          "speaker": "Nữ Triện Khắc Sư Chu Cẩm Dao",
+          "text": "*Cộp!* Dấu ấn Chu Hồng **「山河畫聖」** đã in sâu lên trục lụa vàng! Từ hôm nay, tên con mãi mãi tỏa sáng trong thư khố của Quyển Vĩ Các!"
+        },
+        {
+          "speaker": "Du Hành Gia Từ Hà Khách",
+          "text": "Ta đã theo dõi con từ Quyển Thủ Đình đến tận đây! Bốn trăm từ HSK 3, mười vùng đất sơn hà — con thực sự đã biến ngôn ngữ thành đôi cánh tự do của chính mình!"
+        }
+      ]
+    },
+    {
+      "id": "w3_ch48",
+      "order": 48,
+      "title": "Chương 48: Khép Lại Sơn Hà Họa Quyển — Chân Trời Mới",
+      "speakerNpcId": "w3_thu_dong_qv",
+      "unlockConditions": [
+        {
+          "type": "has_flag",
+          "flag": "world3_cleared"
+        }
+      ],
+      "rewardNote": "Đại Kết Cục Thế Giới III — Hoàn thành 100% Sơn Hà Họa Quyển (HSK 3 / TOCFL B1), sẵn sàng cho hành trình Thế Giới IV!",
+      "lines": [
+        {
+          "speaker": "Họa Sư Vô Danh",
+          "text": "Khi nét bút cuối cùng hoàn tất, Trang Thiên Thư **敘 (Kể)** bỗng hóa thành dải cầu vồng ánh vàng bay lên giữa biển mây bình minh!"
+        },
+        {
+          "speaker": "Tiểu Thư Đồng Thủ Quyển Tề Tinh Thần",
+          "text": "Nhìn kìa! Năm Linh Thú Họa Quyển đang cùng nhau nhảy múa chúc mừng bạn — còn ở phương xa bên kia biển mây, ánh sáng của **Thế Giới IV** đang khẽ hé mở!"
+        },
+        {
+          "speaker": "Các Chủ Quyển Vĩ Trình Mặc Uyên",
+          "text": "Khép lại **Sơn Hà Họa Quyển** không phải là lời tạm biệt, mà là khúc dạo đầu cho tầm cao mới. Chúc mừng **Họa Thánh Sơn Hà** — hẹn gặp lại con ở chân trời tiếp theo của Bách Chương Thiên Thư!"
+        }
+      ]
+    }
+  ]
+}

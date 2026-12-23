@@ -1,0 +1,807 @@
+{
+  "fileId": "w4_lucdinh",
+  "topic": "w4_lucdinh",
+  "examTag": "HSK4",
+  "items": [
+    {
+      "id": "w4_ld_01",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "環保",
+      "simp": "环保",
+      "pinyin": "huánbǎo",
+      "zhuyin": "ㄏㄨㄢˊ ㄅㄠˇ",
+      "meaning": "bảo vệ môi trường",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "為了推廣環保理念，綠頂花園每天都舉辦導覽活動。",
+        "simp": "为了推广环保理念，绿顶花园每天都举办导览活动。",
+        "pinyin": "Wèile tuīguǎng huánbǎo lǐniàn, Lǜdǐng Huāyuán měitiān dōu jǔbàn dǎolǎn huódòng.",
+        "meaning": "Để quảng bá lý niệm bảo vệ môi trường, Lục Đỉnh Hoa Viên mỗi ngày đều tổ chức tham quan hướng dẫn."
+      }
+    },
+    {
+      "id": "w4_ld_02",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "生態",
+      "simp": "生态",
+      "pinyin": "shēngtài",
+      "zhuyin": "ㄕㄥ ㄊㄞˋ",
+      "meaning": "sinh thái",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "為了維護屋頂生態，園林師特地保留了原生蜜源植物。",
+        "simp": "为了维护屋顶生态，园林师特地保留了原生蜜源植物。",
+        "pinyin": "Wèile wéihù wūdǐng shēngtài, yuánlínshī tèdì bǎoliú le yuánshēng mìyuán zhíwù.",
+        "meaning": "Để duy trì hệ sinh thái trên mái, viên lâm sư đặc biệt giữ lại các loài cây bản địa thu hút ong."
+      }
+    },
+    {
+      "id": "w4_ld_03",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "能源",
+      "simp": "能源",
+      "pinyin": "néngyuán",
+      "zhuyin": "ㄋㄥˊ ㄩㄢˊ",
+      "meaning": "năng lượng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "我們應該多使用再生能源，以免過度消耗地球資源。",
+        "simp": "我们应该多使用再生能源，以免过度消耗地球资源。",
+        "pinyin": "Wǒmen yīnggāi duō shǐyòng zàishēng néngyuán, yǐmiǎn guòdù xiāohào dìqiú zīyuán.",
+        "meaning": "Chúng ta nên dùng nhiều năng lượng tái tạo để tránh tiêu hao quá mức tài nguyên Trái Đất."
+      }
+    },
+    {
+      "id": "w4_ld_04",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "太陽能",
+      "simp": "太阳能",
+      "pinyin": "tàiyángnéng",
+      "zhuyin": "ㄊㄞˋ ㄧㄤˊ ㄋㄥˊ",
+      "meaning": "năng lượng mặt trời",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這座溫室的屋頂裝滿太陽能板，白天就能自給自足發電。",
+        "simp": "这座温室的屋顶装满太阳能板，白天就能自给自足发电。",
+        "pinyin": "Zhè zuò wēnshì de wūdǐng zhuāngmǎn tàiyángnéng bǎn, báitiān jiù néng zìjǐzìzú fādiàn.",
+        "meaning": "Mái nhà kính này lắp đầy pin năng lượng mặt trời, ban ngày có thể tự phát điện."
+      }
+    },
+    {
+      "id": "w4_ld_05",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "風力",
+      "simp": "风力",
+      "pinyin": "fēnglì",
+      "zhuyin": "ㄈㄥ ㄌㄧˋ",
+      "meaning": "sức gió, điện gió",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "遠方綠建築塔頂的風力發電機，正穩定輸送乾淨電力。",
+        "simp": "远方绿建筑塔顶的风力发电机，正稳定输送干净电力。",
+        "pinyin": "Yuǎnfāng lǜ jiànzhù tǎdǐng de fēnglì fādiànjī, zhèng wěndìng shūsòng gānjìng diànlì.",
+        "meaning": "Tua-bin điện gió trên đỉnh tòa nhà xanh đằng xa đang truyền tải nguồn điện sạch ổn định."
+      }
+    },
+    {
+      "id": "w4_ld_06",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "節能",
+      "simp": "节能",
+      "pinyin": "jiénéng",
+      "zhuyin": "ㄐㄧㄝˊ ㄋㄥˊ",
+      "meaning": "tiết kiệm năng lượng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "為了達到節能目標，花園的步道全都改用感應式路燈。",
+        "simp": "为了达到节能目标，花园的步道全都改用感应式路灯。",
+        "pinyin": "Wèile dádào jiénéng mùbiāo, huāyuán de bùdào quándōu gǎiyòng gǎnyìngshì lùdēng.",
+        "meaning": "Để đạt mục tiêu tiết kiệm năng lượng, lối đi trong vườn đều đổi sang đèn cảm ứng."
+      }
+    },
+    {
+      "id": "w4_ld_07",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "減碳",
+      "simp": "减碳",
+      "pinyin": "jiǎntàn",
+      "zhuyin": "ㄐㄧㄢˇ ㄊㄢˋ",
+      "meaning": "giảm phát thải carbon",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "多搭大眾運輸工具，是每位市民都能做到的減碳行動。",
+        "simp": "多搭大众运输工具，是每位市民都能做到的减碳行动。",
+        "pinyin": "Duō dā dàzhòng yùnshū gōngjù, shì měi wèi shìmín dōu néng zuòdào de jiǎntàn xíngdòng.",
+        "meaning": "Đi phương tiện công cộng nhiều hơn là hành động giảm carbon mà mọi cư dân đều làm được."
+      }
+    },
+    {
+      "id": "w4_ld_08",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "排放",
+      "simp": "排放",
+      "pinyin": "páifàng",
+      "zhuyin": "ㄆㄞˊ ㄈㄤˋ",
+      "meaning": "phát thải, xả thải",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "工廠必須嚴格控制廢氣排放，以免空氣品質持續惡化。",
+        "simp": "工厂必须严格控制废气排放，以免空气品质持续恶化。",
+        "pinyin": "Gōngchǎng bìxū yángé kòngzhì fèiqì páifàng, yǐmiǎn kōngqì pǐnzhì chíxù èhuà.",
+        "meaning": "Nhà máy phải kiểm soát chặt khí thải để tránh chất lượng không khí tiếp tục xấu đi."
+      }
+    },
+    {
+      "id": "w4_ld_09",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "污染",
+      "simp": "污染",
+      "pinyin": "wūrǎn",
+      "zhuyin": "ㄨ ㄖㄢˇ",
+      "meaning": "ô nhiễm",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "為了防止水源污染，園區嚴禁遊客往蓮花池丟棄雜物。",
+        "simp": "为了防止水源污染，园区严禁游客往莲花池丢弃杂物。",
+        "pinyin": "Wèile fángzhǐ shuǐyuán wūrǎn, yuánqū yánjìn yóukè wǎng liánhuāchí diūqì záwù.",
+        "meaning": "Để ngăn ô nhiễm nguồn nước, khu vườn nghiêm cấm du khách vứt rác xuống hồ sen."
+      }
+    },
+    {
+      "id": "w4_ld_10",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "廢棄物",
+      "simp": "废弃物",
+      "pinyin": "fèiqìwù",
+      "zhuyin": "ㄈㄟˋ ㄑㄧˋ ㄨˋ",
+      "meaning": "chất thải, phế thải",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這座生態中心會將有機廢棄物轉化為天然堆肥。",
+        "simp": "这座生态中心会将有机废弃物转化为天然堆肥。",
+        "pinyin": "Zhè zuò shēngtài zhōngxīn huì jiāng yǒujī fèiqìwù zhuǎnhuà wéi tiānrán duīféi.",
+        "meaning": "Trung tâm sinh thái này chuyển hóa chất thải hữu cơ thành phân ủ tự nhiên."
+      }
+    },
+    {
+      "id": "w4_ld_11",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "回收",
+      "simp": "回收",
+      "pinyin": "huíshōu",
+      "zhuyin": "ㄏㄨㄟˊ ㄕㄡ",
+      "meaning": "thu hồi, tái chế",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "請將乾淨的寶特瓶投入回收桶，以免混入一般垃圾。",
+        "simp": "请将干净的宝特瓶投入回收桶，以免混入一般垃圾。",
+        "pinyin": "Qǐng jiāng gānjìng de bǎotèpíng tóurù huíshōutǒng, yǐmiǎn hùnrù yībān lèsè.",
+        "meaning": "Xin bỏ chai nhựa sạch vào thùng tái chế để tránh lẫn vào rác thông thường."
+      }
+    },
+    {
+      "id": "w4_ld_12",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "分類",
+      "simp": "分类",
+      "pinyin": "fēnlèi",
+      "zhuyin": "ㄈㄣ ㄌㄟˋ",
+      "meaning": "phân loại",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "志工們耐心地教導遊客如何正確做好資源分類。",
+        "simp": "志工们耐心地教导游客如何正确做好资源分类。",
+        "pinyin": "Zhìgōngmen nàixīn de jiàodǎo yóukè rúhé zhèngquè zuòhǎo zīyuán fēnlèi.",
+        "meaning": "Các tình nguyện viên kiên nhẫn hướng dẫn du khách cách phân loại tài nguyên đúng cách."
+      }
+    },
+    {
+      "id": "w4_ld_13",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "循環",
+      "simp": "循环",
+      "pinyin": "xúnhuán",
+      "zhuyin": "ㄒㄩㄣˊ ㄏㄨㄢˊ",
+      "meaning": "tuần hoàn, chu trình",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "為了實現水資源循環，屋頂收集的雨水會先經過砂石過濾。",
+        "simp": "为了实现水资源循环，屋顶收集的雨水会先经过砂石过滤。",
+        "pinyin": "Wèile shíxiàn shuǐ zīyuán xúnhuán, wūdǐng shōují de yǔshuǐ huì xiān jīngguò shāshí guòlǜ.",
+        "meaning": "Để thực hiện tuần hoàn nước, nước mưa thu trên mái sẽ qua lớp lọc cát sỏi trước."
+      }
+    },
+    {
+      "id": "w4_ld_14",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "再生",
+      "simp": "再生",
+      "pinyin": "zàishēng",
+      "zhuyin": "ㄗㄞˋ ㄕㄥ",
+      "meaning": "tái sinh, tái tạo",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這條木棧道是用再生塑木建造的，既耐用又不砍伐森林。",
+        "simp": "这条木栈道是用再生塑木建造的，既耐用又不砍伐森林。",
+        "pinyin": "Zhè tiáo mùzhàndào shì yòng zàishēng sùmù jiànzào de, jì nàiyòng yòu bù kǎnfá sēnlín.",
+        "meaning": "Lối đi gỗ này làm từ gỗ nhựa tái chế, vừa bền vừa không phải chặt phá rừng."
+      }
+    },
+    {
+      "id": "w4_ld_15",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "綠能",
+      "simp": "绿能",
+      "pinyin": "lǜnéng",
+      "zhuyin": "ㄌㄩˋ ㄋㄥˊ",
+      "meaning": "năng lượng xanh",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "為了減少對化石燃料的依賴，萬聲城正大力發展綠能。",
+        "simp": "为了减少对化石燃料的依赖，万声城正大力发展绿能。",
+        "pinyin": "Wèile jiǎnshǎo duì huàshí ránliào de yīlài, Wànshēngchéng zhèng dàlì fāzhǎn lǜnéng.",
+        "meaning": "Để giảm phụ thuộc vào nhiên liệu hóa thạch, Vạn Thanh Thành đang phát triển mạnh năng lượng xanh."
+      }
+    },
+    {
+      "id": "w4_ld_16",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "保育",
+      "simp": "保育",
+      "pinyin": "bǎoyù",
+      "zhuyin": "ㄅㄠˇ ㄩˋ",
+      "meaning": "bảo tồn (sinh thái)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "為了做好生態保育，志工定期記錄花圃裡的昆蟲種類。",
+        "simp": "为了做好生态保育，志工定期记录花圃里的昆虫种类。",
+        "pinyin": "Wèile zuòhǎo shēngtài bǎoyù, zhìgōng dìngqí jìlù huāpǔ lǐ de kūnchóng zhǒnglèi.",
+        "meaning": "Để làm tốt công tác bảo tồn sinh thái, tình nguyện viên định kỳ ghi chép các loài côn trùng trong vườn."
+      }
+    },
+    {
+      "id": "w4_ld_17",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "節約",
+      "simp": "节约",
+      "pinyin": "jiéyuē",
+      "zhuyin": "ㄐㄧㄝˊ ㄩㄝ",
+      "meaning": "tiết kiệm",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "刷牙時隨手關緊水龍頭，是節約用水最簡單的方法。",
+        "simp": "刷牙时随手关紧水龙头，是节约用水最简单的方法。",
+        "pinyin": "Shuāyá shí suíshǒu guānjǐn shuǐlóngtóu, shì jiéyuē yòngshuǐ zuì jiǎndān de fāngfǎ.",
+        "meaning": "Tắt vòi nước khi đánh răng là cách tiết kiệm nước đơn giản nhất."
+      }
+    },
+    {
+      "id": "w4_ld_18",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "消耗",
+      "simp": "消耗",
+      "pinyin": "xiāohào",
+      "zhuyin": "ㄒㄧㄠ ㄏㄠˋ",
+      "meaning": "tiêu hao, tiêu thụ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這棟綠建築透過自然通風，大幅降低了冷氣的電力消耗。",
+        "simp": "这栋绿建筑透过自然通风，大幅降低了冷气的电力消耗。",
+        "pinyin": "Zhè dòng lǜ jiànzhù tòuguò zìrán tōngfēng, dàfú jiàngdī le lěngqì de diànlì xiāohào.",
+        "meaning": "Tòa nhà xanh này thông gió tự nhiên giúp giảm mạnh lượng điện tiêu thụ của điều hòa."
+      }
+    },
+    {
+      "id": "w4_ld_19",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "溫室",
+      "simp": "温室",
+      "pinyin": "wēnshì",
+      "zhuyin": "ㄨㄣ ㄕˋ",
+      "meaning": "nhà kính",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "陽光灑進玻璃溫室，裡頭種滿了各式各樣的香草植物。",
+        "simp": "阳光洒进玻璃温室，里头种满了各式各样的香草植物。",
+        "pinyin": "Yángguāng sǎjìn bōlí wēnshì, lǐtóu zhòngmǎn le gèshìgèyàng de xiāngcǎo zhíwù.",
+        "meaning": "Ánh nắng rọi vào nhà kính thủy tinh, bên trong trồng đủ loại cây thảo mộc."
+      }
+    },
+    {
+      "id": "w4_ld_20",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "植栽",
+      "simp": "植栽",
+      "pinyin": "zhízāi",
+      "zhuyin": "ㄓˊ ㄗㄞ",
+      "meaning": "cây trồng, mảng xanh",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "屋頂上的層層植栽就像天然隔熱墊，讓室內涼爽許多。",
+        "simp": "屋顶上的层层植栽就像天然隔热垫，让室内凉爽许多。",
+        "pinyin": "Wūdǐng shàng de céngcéng zhízāi jiù xiàng tiānrán gérèdiàn, ràng shìnèi liángshuǎng xǔduō.",
+        "meaning": "Các tầng cây trồng trên mái như tấm cách nhiệt tự nhiên giúp trong nhà mát hơn hẳn."
+      }
+    },
+    {
+      "id": "w4_ld_21",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "綠化",
+      "simp": "绿化",
+      "pinyin": "lǜhuà",
+      "zhuyin": "ㄌㄩˋ ㄏㄨㄚˋ",
+      "meaning": "phủ xanh, xanh hóa",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "為了推動城市綠化，市府鼓勵居民在陽台種植花草。",
+        "simp": "为了推动城市绿化，市府鼓励居民在阳台种植花草。",
+        "pinyin": "Wèile tuīdòng chéngshì lǜhuà, shìfǔ gǔlì jūmín zài yángtái zhòngzhí huācǎo.",
+        "meaning": "Để thúc đẩy xanh hóa đô thị, chính quyền khuyến khích cư dân trồng hoa cỏ trên ban công."
+      }
+    },
+    {
+      "id": "w4_ld_22",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "降溫",
+      "simp": "降温",
+      "pinyin": "jiàngwēn",
+      "zhuyin": "ㄐㄧㄤˋ ㄨㄣ",
+      "meaning": "hạ nhiệt, làm mát",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "太陽能棚架配合霧氣系統，能替屋頂廣場快速降溫。",
+        "simp": "太阳能棚架配合雾气系统，能替屋顶广场快速降温。",
+        "pinyin": "Tàiyángnéng péngjià pèihé wùqì xìtǒng, néng tì wūdǐng guǎngchǎng kuàisù jiàngwēn.",
+        "meaning": "Giàn pin mặt trời kết hợp hệ thống phun sương giúp hạ nhiệt nhanh cho quảng trường trên mái."
+      }
+    },
+    {
+      "id": "w4_ld_23",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "遮陰",
+      "simp": "遮阴",
+      "pinyin": "zhēyīn",
+      "zhuyin": "ㄓㄜ ㄧㄣ",
+      "meaning": "che bóng mát",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "園林師在步道兩側種滿大樹，為了給散步的民眾遮陰。",
+        "simp": "园林师在步道两侧种满大树，为了给散步的民众遮阴。",
+        "pinyin": "Yuánlínshī zài bùdào liǎngcè zhòngmǎn dàshù, wèile gěi sànbù de mínzhòng zhēyīn.",
+        "meaning": "Viên lâm sư trồng cây lớn hai bên lối đi để che bóng mát cho người dạo bộ."
+      }
+    },
+    {
+      "id": "w4_ld_24",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "雨水",
+      "simp": "雨水",
+      "pinyin": "yǔshuǐ",
+      "zhuyin": "ㄩˇ ㄕㄨㄟˇ",
+      "meaning": "nước mưa",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "花園設有地下儲水槽，專門收集雨水來灌溉花圃。",
+        "simp": "花园设有地下储水槽，专门收集雨水来灌溉花圃。",
+        "pinyin": "Huāyuán shèyǒu dìxià chǔshuǐcáo, zhuānmén shōují yǔshuǐ lái guàngài huāpǔ.",
+        "meaning": "Khu vườn có bể trữ ngầm chuyên thu gom nước mưa để tưới bồn hoa."
+      }
+    },
+    {
+      "id": "w4_ld_25",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "過濾",
+      "simp": "过滤",
+      "pinyin": "guòlǜ",
+      "zhuyin": "ㄍㄨㄛˋ ㄌㄩˋ",
+      "meaning": "lọc (nước, không khí)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "池水經過水生植物自然過濾後，變得清澈見底。",
+        "simp": "池水经过水生植物自然过滤后，变得清澈见底。",
+        "pinyin": "Chíshuǐ jīngguò shuǐshēng zhíwù zìrán guòlǜ hòu, biànde qīngchè jiàndǐ.",
+        "meaning": "Nước hồ sau khi được thực vật thủy sinh lọc tự nhiên trở nên trong vắt tận đáy."
+      }
+    },
+    {
+      "id": "w4_ld_26",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "灌溉",
+      "simp": "灌溉",
+      "pinyin": "guàngài",
+      "zhuyin": "ㄍㄨㄢˋ ㄍㄞˋ",
+      "meaning": "tưới tiêu",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "自動滴灌系統會依土壤濕度灌溉，以免浪費寶貴的水。",
+        "simp": "自动滴灌系统会依土壤湿度灌溉，以免浪费宝贵的水。",
+        "pinyin": "Zìdòng dīguàn xìtǒng huì yī tǔrǎng shīdù guàngài, yǐmiǎn làngfèi bǎoguì de shuǐ.",
+        "meaning": "Hệ thống tưới nhỏ giọt tự động tưới theo độ ẩm đất để tránh lãng phí nước quý."
+      }
+    },
+    {
+      "id": "w4_ld_27",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "土壤",
+      "simp": "土壤",
+      "pinyin": "tǔrǎng",
+      "zhuyin": "ㄊㄨˇ ㄖㄤˇ",
+      "meaning": "đất trồng, thổ nhưỡng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "請勿隨意傾倒化學清潔劑，以免破壞土壤裡的微生物。",
+        "simp": "请勿随意倾倒化学清洁剂，以免破坏土壤里的微生物。",
+        "pinyin": "Qǐng wù suíyì qīngdǎo huàxué qīngjiéjì, yǐmiǎn pòhuài tǔrǎng lǐ de wéishēngwù.",
+        "meaning": "Đừng tùy tiện đổ chất tẩy hóa học để tránh phá hủy vi sinh vật trong đất."
+      }
+    },
+    {
+      "id": "w4_ld_28",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "棲地",
+      "simp": "栖地",
+      "pinyin": "qīdì",
+      "zhuyin": "ㄑㄧ ㄉㄧˋ",
+      "meaning": "môi trường sống (của sinh vật)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這片屋頂濕地成了蝴蝶與小鳥安心停歇的城市棲地。",
+        "simp": "这片屋顶湿地成了蝴蝶与小鸟安心停歇的城市栖地。",
+        "pinyin": "Zhè piàn wūdǐng shīdì chéngle húdié yǔ xiǎoniǎo ānxīn tíngxiē de chéngshì qīdì.",
+        "meaning": "Vùng đất ngập nước trên mái này đã trở thành nơi cư trú an toàn cho bướm và chim nhỏ."
+      }
+    },
+    {
+      "id": "w4_ld_29",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "濕地",
+      "simp": "湿地",
+      "pinyin": "shīdì",
+      "zhuyin": "ㄕ ㄉㄧˋ",
+      "meaning": "vùng đất ngập nước",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "人工濕地不但風景優美，還具備調節雨水的生態功能。",
+        "simp": "人工湿地不但风景优美，还具备调节雨水的生态功能。",
+        "pinyin": "Réngōng shīdì bùdàn fēngjǐng yōuměi, hái jùbèi tiáojié yǔshuǐ de shēngtài gōngnéng.",
+        "meaning": "Đất ngập nước nhân tạo không chỉ đẹp mà còn có chức năng sinh thái điều tiết nước mưa."
+      }
+    },
+    {
+      "id": "w4_ld_30",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "氣候",
+      "simp": "气候",
+      "pinyin": "qìhòu",
+      "zhuyin": "ㄑㄧˋ ㄏㄡˋ",
+      "meaning": "khí hậu",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "面對極端氣候挑戰，每座城市都需要更完善的防洪綠地。",
+        "simp": "面对极端气候挑战，每座城市都需要更完善的防洪绿地。",
+        "pinyin": "Miànduì jíduān qìhòu tiǎozhàn, měi zuò chéngshì dōu xūyào gèng wánshàn de fánghóng lǜdì.",
+        "meaning": "Trước thách thức khí hậu cực đoan, mỗi đô thị đều cần mảng xanh chống ngập hoàn thiện hơn."
+      }
+    },
+    {
+      "id": "w4_ld_31",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "暖化",
+      "simp": "暖化",
+      "pinyin": "nuǎnhuà",
+      "zhuyin": "ㄋㄨㄢˇ ㄏㄨㄚˋ",
+      "meaning": "sự nóng lên (toàn cầu)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "為了減緩全球暖化，各國正積極推動潔淨能源轉型。",
+        "simp": "为了减缓全球暖化，各国正积极推动洁净能源转型。",
+        "pinyin": "Wèile jiǎnhuǎn quánqiú nuǎnhuà, gèguó zhèng jījí tuīdòng jiéjìng néngyuán zhuǎnxíng.",
+        "meaning": "Để làm chậm sự nóng lên toàn cầu, các nước đang tích cực thúc đẩy chuyển đổi năng lượng sạch."
+      }
+    },
+    {
+      "id": "w4_ld_32",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "永續",
+      "simp": "永续",
+      "pinyin": "yǒngxù",
+      "zhuyin": "ㄩㄥˇ ㄒㄩˋ",
+      "meaning": "bền vững",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "綠頂花園的設計理念，就是讓自然與都市永續共存。",
+        "simp": "绿顶花园的设计理念，就是让自然与都市永续共存。",
+        "pinyin": "Lǜdǐng Huāyuán de shèjì lǐniàn, jiùshì ràng zìrán yǔ dūshì yǒngxù gòngcún.",
+        "meaning": "Triết lý thiết kế của Lục Đỉnh Hoa Viên là giúp thiên nhiên và đô thị cùng tồn tại bền vững."
+      }
+    },
+    {
+      "id": "w4_ld_33",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "塑膠",
+      "simp": "塑胶",
+      "pinyin": "sùjiāo",
+      "zhuyin": "ㄙㄨˋ ㄐㄧㄠ",
+      "meaning": "nhựa, chất dẻo",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "出門購物請自備提袋，以免製造過多一次性塑膠垃圾。",
+        "simp": "出门购物请自备提袋，以免制造过多一次性塑胶垃圾。",
+        "pinyin": "Chūmén gòuwù qǐng zìbèi tídài, yǐmiǎn zhìzào guòduō yīcìxìng sùjiāo lèsè.",
+        "meaning": "Ra ngoài mua sắm nhớ mang túi riêng để tránh tạo quá nhiều rác nhựa dùng một lần."
+      }
+    },
+    {
+      "id": "w4_ld_34",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "堆肥",
+      "simp": "堆肥",
+      "pinyin": "duīféi",
+      "zhuyin": "ㄉㄨㄟ ㄈㄟˊ",
+      "meaning": "phân ủ hữu cơ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "落葉與果皮放進堆肥箱後，幾個月就能變成肥沃花土。",
+        "simp": "落叶与果皮放进堆肥箱后，几个月就能变成肥沃花土。",
+        "pinyin": "Luòyè yǔ guǒpí fàngjìn duīféixiāng hòu, jǐ gè yuè jiù néng biànchéng féiwò huātǔ.",
+        "meaning": "Lá rụng và vỏ trái cây cho vào thùng ủ vài tháng sẽ thành đất trồng màu mỡ."
+      }
+    },
+    {
+      "id": "w4_ld_35",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "監測",
+      "simp": "监测",
+      "pinyin": "jiāncè",
+      "zhuyin": "ㄐㄧㄢ ㄘㄜˋ",
+      "meaning": "giám sát, đo đạc",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "工程師每天監測屋頂溫度與發電量，用真實數據闢謠。",
+        "simp": "工程师每天监测屋顶温度与发电量，用真实数据辟谣。",
+        "pinyin": "Gōngchéngshī měitiān jiāncè wūdǐng wēndù yǔ fādiànliàng, yòng zhēnshí shùjù pìyáo.",
+        "meaning": "Kỹ sư mỗi ngày đo đạc nhiệt độ mái và sản lượng điện, dùng dữ liệu thật để bác bỏ tin đồn."
+      }
+    },
+    {
+      "id": "w4_ld_36",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "志工",
+      "simp": "志工",
+      "pinyin": "zhìgōng",
+      "zhuyin": "ㄓˋ ㄍㄨㄥ",
+      "meaning": "tình nguyện viên",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "週末有許多熱心的環保志工，主動來到花園清理步道。",
+        "simp": "周末有许多热心的环保志工，主动来到花园清理步道。",
+        "pinyin": "Zhōumò yǒu xǔduō rèxīn de huánbǎo zhìgōng, zhǔdòng láidào huāyuán qīnglǐ bùdào.",
+        "meaning": "Cuối tuần có nhiều tình nguyện viên môi trường nhiệt huyết chủ động đến vườn dọn lối đi."
+      }
+    },
+    {
+      "id": "w4_ld_37",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "倡議",
+      "simp": "倡议",
+      "pinyin": "chàngyì",
+      "zhuyin": "ㄔㄤˋ ㄧˋ",
+      "meaning": "sáng kiến, kêu gọi",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "社區居民響應無塑生活倡議，紛紛改用玻璃杯與便當盒。",
+        "simp": "社区居民响应无塑生活倡议，纷纷改用玻璃杯与便当盒。",
+        "pinyin": "Shèqū jūmín xiǎngyìng wúsù shēnghuó chàngyì, fēnfēn gǎiyòng bōlíbēi yǔ biàndānghé.",
+        "meaning": "Cư dân khu phố hưởng ứng sáng kiến sống không nhựa, đồng loạt chuyển sang ly thủy tinh và hộp cơm."
+      }
+    },
+    {
+      "id": "w4_ld_38",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "改善",
+      "simp": "改善",
+      "pinyin": "gǎishàn",
+      "zhuyin": "ㄍㄞˇ ㄕㄢˋ",
+      "meaning": "cải thiện",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "為了改善市區微氣候，我們在十棟大樓屋頂建了空中花園。",
+        "simp": "为了改善市区微气候，我们在十栋大楼屋顶建了空中花园。",
+        "pinyin": "Wèile gǎishàn shìqū wéiqìhòu, wǒmen zài shí dòng dàlóu wūdǐng jiànle kōngzhōng huāyuán.",
+        "meaning": "Để cải thiện vi khí hậu nội đô, chúng tôi xây vườn trên mái ở mười tòa nhà."
+      }
+    },
+    {
+      "id": "w4_ld_39",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "淨化",
+      "simp": "净化",
+      "pinyin": "jìnghuà",
+      "zhuyin": "ㄐㄧㄥˋ ㄏㄨㄚˋ",
+      "meaning": "làm sạch, thanh lọc",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "大片屋頂綠地能有效淨化都市空氣，吸收懸浮微粒。",
+        "simp": "大片屋顶绿地能有效净化都市空气，吸收悬浮微粒。",
+        "pinyin": "Dàpiàn wūdǐng lǜdì néng yǒuxiào jìnghuà dūshì kōngqì, xīshōu xuánfú wēilì.",
+        "meaning": "Mảng xanh lớn trên mái có thể thanh lọc hiệu quả không khí đô thị và hấp thụ bụi mịn."
+      }
+    },
+    {
+      "id": "w4_ld_40",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "以免",
+      "simp": "以免",
+      "pinyin": "yǐmiǎn",
+      "zhuyin": "ㄧˇ ㄇㄧㄢˇ",
+      "meaning": "để tránh, kẻo mà",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "聽見誇張的環保傳言時要先查證，以免被假消息誤導。",
+        "simp": "听见夸张的环保传言时要先查证，以免被假消息误导。",
+        "pinyin": "Tīngjiàn kuāzhāng de huánbǎo chuányán shí yào xiān cházhèng, yǐmiǎn bèi jiǎ xiāoxi wùdǎo.",
+        "meaning": "Khi nghe tin đồn phóng đại về môi trường cần kiểm chứng trước để tránh bị tin giả dẫn dắt."
+      }
+    }
+  ]
+}

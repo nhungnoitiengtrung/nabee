@@ -1,0 +1,807 @@
+{
+  "fileId": "w4_trabien",
+  "topic": "w4_trabien",
+  "examTag": "HSK4",
+  "items": [
+    {
+      "id": "w4_tr_01",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "儘管",
+      "simp": "尽管",
+      "pinyin": "jǐnguǎn",
+      "zhuyin": "ㄐㄧㄣˇ ㄍㄨㄢˇ",
+      "meaning": "Mặc dù, cho dù (dùng với 還是)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "儘管雙方立場不同，大家還是保持禮貌傾聽。",
+        "simp": "尽管双方立场不同，大家还是保持礼貌倾听。",
+        "pinyin": "Jǐnguǎn shuāngfāng lìchǎng bùtóng, dàjiā háishì bǎochí lǐmào qīngtīng.",
+        "meaning": "Mặc dù lập trường hai bên khác nhau, mọi người vẫn giữ lịch sự lắng nghe."
+      }
+    },
+    {
+      "id": "w4_tr_02",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "然而",
+      "simp": "然而",
+      "pinyin": "rán'ér",
+      "zhuyin": "ㄖㄢˊ ㄦˊ",
+      "meaning": "Tuy nhiên, song (văn viết)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這個方案看起來很省錢，然而實際執行並不容易。",
+        "simp": "这个方案看起来很省钱，然而实际执行并不容易。",
+        "pinyin": "Zhège fāng'àn kànqǐlái hěn shěngqián, rán'ér shíjì zhíxíng bìng bù róngyì.",
+        "meaning": "Phương án này nhìn có vẻ tiết kiệm, tuy nhiên thực tế triển khai không dễ."
+      }
+    },
+    {
+      "id": "w4_tr_03",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "否則",
+      "simp": "否则",
+      "pinyin": "fǒuzé",
+      "zhuyin": "ㄈㄡˇ ㄗㄜˊ",
+      "meaning": "Nếu không thì, bằng không",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "辯論時一定要拿出論據，否則很難說服觀眾。",
+        "simp": "辩论时一定要拿出论据，否则很难说服观众。",
+        "pinyin": "Biànlùn shí yídìng yào náchū lùnjù, fǒuzé hěn nán shuōfú guānzhòng.",
+        "meaning": "Khi tranh biện nhất định phải đưa luận cứ, nếu không rất khó thuyết phục khán giả."
+      }
+    },
+    {
+      "id": "w4_tr_04",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "固然",
+      "simp": "固然",
+      "pinyin": "gùrán",
+      "zhuyin": "ㄍㄨˋ ㄖㄢˊ",
+      "meaning": "Tuy rằng, dĩ nhiên là (nhưng…)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "夜間開放固然方便讀者，但管理成本也必須考慮。",
+        "simp": "夜间开放固然方便读者，但管理成本也必须考虑。",
+        "pinyin": "Yèjiān kāifàng gùrán fāngbiàn dúzhě, dàn guǎnlǐ chéngběn yě bìxū kǎolǜ.",
+        "meaning": "Mở cửa ban đêm tuy tiện cho độc giả, nhưng chi phí quản lý cũng phải tính đến."
+      }
+    },
+    {
+      "id": "w4_tr_05",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "未必",
+      "simp": "未必",
+      "pinyin": "wèibì",
+      "zhuyin": "ㄨㄟˋ ㄅㄧˋ",
+      "meaning": "Chưa chắc, không hẳn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "聲音比較大的一方，講的道理未必就是對的。",
+        "simp": "声音比较大的一方，讲的道理未必就是对的。",
+        "pinyin": "Shēngyīn bǐjiào dà de yì fāng, jiǎng de dàolǐ wèibì jiùshì duì de.",
+        "meaning": "Bên nói to hơn chưa chắc lý lẽ đã là đúng."
+      }
+    },
+    {
+      "id": "w4_tr_06",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "辯論",
+      "simp": "辩论",
+      "pinyin": "biànlùn",
+      "zhuyin": "ㄅㄧㄢˋ ㄌㄨㄣˋ",
+      "meaning": "Tranh biện, biện luận",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "今天下午茶館辯坊舉辦了一場精彩的公開辯論。",
+        "simp": "今天下午茶馆辩坊举办了一场精彩的公开辩论。",
+        "pinyin": "Jīntiān xiàwǔ Cháguǎn Biànfāng jǔbànle yì chǎng jīngcǎi de gōngkāi biànlùn.",
+        "meaning": "Chiều nay Trà Quán Biện Phường tổ chức một buổi tranh biện công khai đặc sắc."
+      }
+    },
+    {
+      "id": "w4_tr_07",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "觀點",
+      "simp": "观点",
+      "pinyin": "guāndiǎn",
+      "zhuyin": "ㄍㄨㄢ ㄉㄧㄢˇ",
+      "meaning": "Quan điểm, góc nhìn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "我認為每個人的觀點都值得被認真對待。",
+        "simp": "我认为每个人的观点都值得被认真对待。",
+        "pinyin": "Wǒ rènwéi měi gè rén de guāndiǎn dōu zhídé bèi rènzhēn duìdài.",
+        "meaning": "Tôi cho rằng quan điểm của mỗi người đều xứng đáng được trân trọng."
+      }
+    },
+    {
+      "id": "w4_tr_08",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "立場",
+      "simp": "立场",
+      "pinyin": "lìchǎng",
+      "zhuyin": "ㄌㄧˋ ㄔㄤˇ",
+      "meaning": "Lập trường",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "在發表看法前，請先清楚說明你的立場。",
+        "simp": "在发表看法前，请先清楚说明你的立场。",
+        "pinyin": "Zài fābiǎo kànfǎ qián, qǐng xiān qīngchu shuōmíng nǐ de lìchǎng.",
+        "meaning": "Trước khi phát biểu ý kiến, xin hãy nêu rõ lập trường của bạn."
+      }
+    },
+    {
+      "id": "w4_tr_09",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "論點",
+      "simp": "论点",
+      "pinyin": "lùndiǎn",
+      "zhuyin": "ㄌㄨㄣˋ ㄉㄧㄢˇ",
+      "meaning": "Luận điểm",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "白硯提出的三個論點條理非常清晰。",
+        "simp": "白砚提出的三个论点条理非常清晰。",
+        "pinyin": "Bái Yàn tíchū de sān gè lùndiǎn tiáolǐ fēicháng qīngxī.",
+        "meaning": "Ba luận điểm Bạch Yến đưa ra có mạch lạc vô cùng rõ ràng."
+      }
+    },
+    {
+      "id": "w4_tr_10",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "論據",
+      "simp": "论据",
+      "pinyin": "lùnjù",
+      "zhuyin": "ㄌㄨㄣˋ ㄐㄩˋ",
+      "meaning": "Luận cứ, dẫn chứng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "沒有可靠的論據，再好聽的口號也站不住腳。",
+        "simp": "没有可靠的论据，再好听的口号也站不住脚。",
+        "pinyin": "Méiyǒu kěkào de lùnjù, zài hǎotīng de kǒuhào yě zhànbuzhù jiǎo.",
+        "meaning": "Không có luận cứ đáng tin, khẩu hiệu hay đến mấy cũng khó đứng vững."
+      }
+    },
+    {
+      "id": "w4_tr_11",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "反駁",
+      "simp": "反驳",
+      "pinyin": "fǎnbó",
+      "zhuyin": "ㄈㄢˇ ㄅㄛˊ",
+      "meaning": "Phản bác",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "她用最新的調查數據直接反駁了對方的假設。",
+        "simp": "她用最新的调查数据直接反驳了对方的假设。",
+        "pinyin": "Tā yòng zuìxīn de diàochá shùjù zhíjiē fǎnbóle duìfāng de jiǎshè.",
+        "meaning": "Cô ấy dùng số liệu điều tra mới nhất phản bác thẳng giả thiết của đối phương."
+      }
+    },
+    {
+      "id": "w4_tr_12",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "說服",
+      "simp": "说服",
+      "pinyin": "shuōfú",
+      "zhuyin": "ㄕㄨㄛ ㄈㄨˊ",
+      "meaning": "Thuyết phục",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "真誠的態度加上嚴謹的邏輯，最能說服人心。",
+        "simp": "真诚的态度加上严谨的逻辑，最能说服人心。",
+        "pinyin": "Zhēnchéng de tàidù jiāshàng yánjǐn de luójí, zuì néng shuōfú rénxīn.",
+        "meaning": "Thái độ chân thành cộng với logic chặt chẽ là cách thuyết phục lòng người tốt nhất."
+      }
+    },
+    {
+      "id": "w4_tr_13",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "共識",
+      "simp": "共识",
+      "pinyin": "gòngshí",
+      "zhuyin": "ㄍㄨㄥˋ ㄕˋ",
+      "meaning": "Đồng thuận, nhận thức chung",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "經過兩小時理性討論，雙方終於達成了共識。",
+        "simp": "经过两小时理性讨论，双方终于达成了共识。",
+        "pinyin": "Jīngguò liǎng xiǎoshí lǐxìng tǎolùn, shuāngfāng zhōngyú dáchéngle gòngshí.",
+        "meaning": "Sau hai giờ thảo luận lý trí, hai bên cuối cùng đã đạt được đồng thuận."
+      }
+    },
+    {
+      "id": "w4_tr_14",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "分歧",
+      "simp": "分歧",
+      "pinyin": "fēnqí",
+      "zhuyin": "ㄈㄣ ㄑㄧˊ",
+      "meaning": "Bất đồng, khác biệt quan điểm",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "兩邊在開放時間上雖然存在分歧，但目標是一致的。",
+        "simp": "两边在开放时间上虽然存在分歧，但目标是一致的。",
+        "pinyin": "Liǎngbiān zài kāifàng shíjiān shàng suīrán cúnzài fēnqí, dàn mùbiāo shì yízhì de.",
+        "meaning": "Hai bên tuy có bất đồng về giờ mở cửa nhưng mục tiêu vẫn thống nhất."
+      }
+    },
+    {
+      "id": "w4_tr_15",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "折衷",
+      "simp": "折衷",
+      "pinyin": "zhézhōng",
+      "zhuyin": "ㄓㄜˊ ㄓㄨㄥ",
+      "meaning": "Dung hòa, giải pháp trung gian",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "週末試行延長到午夜，是一個很務實的折衷辦法。",
+        "simp": "周末试行延长到午夜，是一个很务实的折衷办法。",
+        "pinyin": "Zhōumò shìxíng yáncháng dào wǔyè, shì yígè hěn wùshí de zhézhōng bànfǎ.",
+        "meaning": "Thử nghiệm mở kéo dài đến nửa đêm vào cuối tuần là giải pháp dung hòa rất thực tế."
+      }
+    },
+    {
+      "id": "w4_tr_16",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "理智",
+      "simp": "理智",
+      "pinyin": "lǐzhì",
+      "zhuyin": "ㄌㄧˇ ㄓˋ",
+      "meaning": "Lý trí, tỉnh táo",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "面對挑釁時更要保持理智，不要被情緒帶跑。",
+        "simp": "面对挑衅时更要保持理智，不要被情绪带跑。",
+        "pinyin": "Miànduì tiǎoxìn shí gèng yào bǎochí lǐzhì, búyào bèi qíngxù dàipǎo.",
+        "meaning": "Khi đối mặt khiêu khích càng phải giữ lý trí, đừng để cảm xúc dẫn dắt."
+      }
+    },
+    {
+      "id": "w4_tr_17",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "傾聽",
+      "simp": "倾听",
+      "pinyin": "qīngtīng",
+      "zhuyin": "ㄑㄧㄥ ㄊㄧㄥ",
+      "meaning": "Lắng nghe (chăm chú)",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "掌櫃白溪提醒大家：開口前先靜心傾聽。",
+        "simp": "掌柜白溪提醒大家：开口前先静心倾听。",
+        "pinyin": "Zhǎngguì Bái Xī tíxǐng dàjiā: kāikǒu qián xiān jìngxīn qīngtīng.",
+        "meaning": "Chủ quán Bạch Khê nhắc mọi người: trước khi mở lời hãy tĩnh tâm lắng nghe."
+      }
+    },
+    {
+      "id": "w4_tr_18",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "風度",
+      "simp": "风度",
+      "pinyin": "fēngdù",
+      "zhuyin": "ㄈㄥ ㄉㄨˋ",
+      "meaning": "Phong độ, tác phong lịch thiệp",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "無論輸贏都向對手微笑致意，這就是辯士的風度。",
+        "simp": "无论输赢都向对手微笑致意，这就是辩士的风度。",
+        "pinyin": "Wúlùn shūyíng dōu xiàng duìshǒu wēixiào zhìyì, zhè jiùshì biànshì de fēngdù.",
+        "meaning": "Dù thắng hay thua đều mỉm cười chào đối thủ, đó chính là phong độ của biện sĩ."
+      }
+    },
+    {
+      "id": "w4_tr_19",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "爭論",
+      "simp": "争论",
+      "pinyin": "zhēnglùn",
+      "zhuyin": "ㄓㄥ ㄌㄨㄣˋ",
+      "meaning": "Tranh luận, tranh cãi",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "無休止的爭論解決不了問題，不如坐下來找方案。",
+        "simp": "无休止的争论解决不了问题，不如坐下来找方案。",
+        "pinyin": "Wúxiūzhǐ de zhēnglùn jiějuébuliǎo wèntí, bùrú zuòxiàlái zhǎo fāng'àn.",
+        "meaning": "Tranh cãi không dứt chẳng giải quyết được vấn đề, chi bằng ngồi xuống tìm giải pháp."
+      }
+    },
+    {
+      "id": "w4_tr_20",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "邏輯",
+      "simp": "逻辑",
+      "pinyin": "luójí",
+      "zhuyin": "ㄌㄨㄛˊ ㄐㄧˊ",
+      "meaning": "Lô-gíc, tính hợp lý",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這段推論的邏輯很嚴密，幾乎找不到漏洞。",
+        "simp": "这段推论的逻辑很严密，几乎找不到漏洞。",
+        "pinyin": "Zhè duàn tuīlùn de luójí hěn yánmì, jīhū zhǎobudào lòudòng.",
+        "meaning": "Lô-gíc của đoạn suy luận này rất chặt chẽ, hầu như không tìm thấy kẽ hở."
+      }
+    },
+    {
+      "id": "w4_tr_21",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "前提",
+      "simp": "前提",
+      "pinyin": "qiántí",
+      "zhuyin": "ㄑㄧㄢˊ ㄊㄧˊ",
+      "meaning": "Tiền đề",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "互相尊重是一切有效討論的基本前提。",
+        "simp": "互相尊重是一切有效讨论的基本前提。",
+        "pinyin": "Hùxiāng zūnzhòng shì yíqiè yǒuxiào tǎolùn de jīběn qiántí.",
+        "meaning": "Tôn trọng lẫn nhau là tiền đề cơ bản của mọi cuộc thảo luận hiệu quả."
+      }
+    },
+    {
+      "id": "w4_tr_22",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "推論",
+      "simp": "推论",
+      "pinyin": "tuīlùn",
+      "zhuyin": "ㄊㄨㄟ ㄌㄨㄣˋ",
+      "meaning": "Suy luận, kết luận rút ra",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "從這兩份報告中，我們可以得出合理的推論。",
+        "simp": "从这两份报告中，我们可以得出合理的推论。",
+        "pinyin": "Cóng zhè liǎng fèn bàogào zhōng, wǒmen kěyǐ déchū hélǐ de tuīlùn.",
+        "meaning": "Từ hai bản báo cáo này, chúng ta có thể rút ra suy luận hợp lý."
+      }
+    },
+    {
+      "id": "w4_tr_23",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "假設",
+      "simp": "假设",
+      "pinyin": "jiǎshè",
+      "zhuyin": "ㄐㄧㄚˇ ㄕㄜˋ",
+      "meaning": "Giả thiết, giả sử",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "假設圖書館延長開放，夜間照明和安全人力該怎麼安排？",
+        "simp": "假设图书馆延长开放，夜间照明和安全人力该怎么安排？",
+        "pinyin": "Jiǎshè túshūguǎn yáncháng kāifàng, yèjiān zhàomíng hé ānquán rénlì gāi zěnme ānpái?",
+        "meaning": "Giả sử thư viện mở kéo dài, chiếu sáng và nhân lực an ninh ban đêm sắp xếp thế nào?"
+      }
+    },
+    {
+      "id": "w4_tr_24",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "舉例",
+      "simp": "举例",
+      "pinyin": "jǔlì",
+      "zhuyin": "ㄐㄩˇ ㄌㄧˋ",
+      "meaning": "Nêu ví dụ, dẫn chứng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "為了讓論點更具體，我來舉例說明一下。",
+        "simp": "为了让论点更具体，我来举例说明一下。",
+        "pinyin": "Wèile ràng lùndiǎn gèng jùtǐ, wǒ lái jǔlì shuōmíng yíxià.",
+        "meaning": "Để luận điểm cụ thể hơn, tôi xin nêu một ví dụ minh họa."
+      }
+    },
+    {
+      "id": "w4_tr_25",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "質疑",
+      "simp": "质疑",
+      "pinyin": "zhìyí",
+      "zhuyin": "ㄓˋ ㄧˊ",
+      "meaning": "Chất vấn, đặt nghi vấn",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "面對來路不明的傳言，保持適度質疑是好事。",
+        "simp": "面对来路不明的传言，保持适度质疑是好事。",
+        "pinyin": "Miànduì láilù bùmíng de chuányán, bǎochí shìdù zhìyí shì hǎoshì.",
+        "meaning": "Trước tin đồn không rõ nguồn gốc, giữ sự chất vấn chừng mực là điều tốt."
+      }
+    },
+    {
+      "id": "w4_tr_26",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "中立",
+      "simp": "中立",
+      "pinyin": "zhōnglì",
+      "zhuyin": "ㄓㄨㄥ ㄌㄧˋ",
+      "meaning": "Trung lập",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "主持人在辯論會上必須維持中立，不偏向任何一方。",
+        "simp": "主持人在辩论会上必须维持中立，不偏向任何一方。",
+        "pinyin": "Zhǔchírén zài biànlùnhuì shàng bìxū wéichí zhōnglì, bù piānxiàng rènhé yì fāng.",
+        "meaning": "Người điều phối buổi tranh biện phải giữ trung lập, không thiên vị bên nào."
+      }
+    },
+    {
+      "id": "w4_tr_27",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "片面",
+      "simp": "片面",
+      "pinyin": "piànmiàn",
+      "zhuyin": "ㄆㄧㄢˋ ㄇㄧㄢˋ",
+      "meaning": "Phiến diện, một chiều",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "只聽單方面的說法，很容易得出片面的結論。",
+        "simp": "只听单方面的说法，很容易得出片面的结论。",
+        "pinyin": "Zhǐ tīng dānfāngmiàn de shuōfǎ, hěn róngyì déchū piànmiàn de jiélùn.",
+        "meaning": "Chỉ nghe lời từ một phía rất dễ đi đến kết luận phiến diện."
+      }
+    },
+    {
+      "id": "w4_tr_28",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "全面",
+      "simp": "全面",
+      "pinyin": "quánmiàn",
+      "zhuyin": "ㄑㄩㄢˊ ㄇㄧㄢˋ",
+      "meaning": "Toàn diện",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "周道老師教我們從多個角度全面分析問題。",
+        "simp": "周道老师教我们从多个角度全面分析问题。",
+        "pinyin": "Zhōu Dào lǎoshī jiāo wǒmen cóng duō gè jiǎodù quánmiàn fēnxī wèntí.",
+        "meaning": "Thầy Chu Đạo dạy chúng ta phân tích vấn đề toàn diện từ nhiều góc độ."
+      }
+    },
+    {
+      "id": "w4_tr_29",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "深刻",
+      "simp": "深刻",
+      "pinyin": "shēnkè",
+      "zhuyin": "ㄕㄣ ㄎㄜˋ",
+      "meaning": "Sâu sắc",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "這場茶館辯論讓我對公共議題有了更深刻的理解。",
+        "simp": "这场茶馆辩论让我对公共议题有了更深刻的理解。",
+        "pinyin": "Zhè chǎng cháguǎn biànlùn ràng wǒ duì gōnggòng yìtí yǒule gèng shēnkè de lǐjiě.",
+        "meaning": "Buổi tranh biện ở trà quán giúp tôi hiểu sâu sắc hơn về các vấn đề công cộng."
+      }
+    },
+    {
+      "id": "w4_tr_30",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "荒謬",
+      "simp": "荒谬",
+      "pinyin": "huāngmiù",
+      "zhuyin": "ㄏㄨㄤ ㄇㄧㄡˋ",
+      "meaning": "Hoang đường, vô lý",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "說茶館發生衝突被迫取消，這謠言實在太荒謬了。",
+        "simp": "说茶馆发生冲突被迫取消，这谣言实在太荒谬了。",
+        "pinyin": "Shuō cháguǎn fāshēng chōngtū bèipò qǔxiāo, zhè yáoyán shízài tài huāngmiù le.",
+        "meaning": "Nói trà quán xảy ra xô xát phải hủy sự kiện, tin đồn này thật quá hoang đường."
+      }
+    },
+    {
+      "id": "w4_tr_31",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "表達",
+      "simp": "表达",
+      "pinyin": "biǎodá",
+      "zhuyin": "ㄅㄧㄠˇ ㄉㄚˊ",
+      "meaning": "Diễn đạt, bày tỏ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "學會清楚表達自己的意見，是成長重要的一步。",
+        "simp": "学会清楚表达自己的意见，是成长重要的一步。",
+        "pinyin": "Xuéhuì qīngchu biǎodá zìjǐ de yìjiàn, shì chéngzhǎng zhòngyào de yí bù.",
+        "meaning": "Học cách diễn đạt rõ ràng ý kiến của mình là bước quan trọng để trưởng thành."
+      }
+    },
+    {
+      "id": "w4_tr_32",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "衝突",
+      "simp": "冲突",
+      "pinyin": "chōngtū",
+      "zhuyin": "ㄔㄨㄥ ㄊㄨˊ",
+      "meaning": "Xung đột, va chạm",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "現場氣氛非常融洽，根本沒有發生激烈衝突。",
+        "simp": "现场气氛非常融洽，根本没有发生激烈冲突。",
+        "pinyin": "Xiànchǎng qìfēn fēicháng róngqià, gēnběn méiyǒu fāshēng jīliè chōngtū.",
+        "meaning": "Không khí tại chỗ rất hòa nhã, hoàn toàn không xảy ra xung đột gay gắt."
+      }
+    },
+    {
+      "id": "w4_tr_33",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "妥協",
+      "simp": "妥协",
+      "pinyin": "tuǒxié",
+      "zhuyin": "ㄊㄨㄛˇ ㄒㄧㄝˊ",
+      "meaning": "Thỏa hiệp",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "在原則問題上不退讓，在細節上可以適度妥協。",
+        "simp": "在原则问题上不退让，在细节上可以适度妥协。",
+        "pinyin": "Zài yuánzé wèntí shàng bú tuìràng, zài xìjié shàng kěyǐ shìdù tuǒxié.",
+        "meaning": "Không nhượng bộ về nguyên tắc, nhưng có thể thỏa hiệp hợp lý ở chi tiết."
+      }
+    },
+    {
+      "id": "w4_tr_34",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "讓步",
+      "simp": "让步",
+      "pinyin": "ràngbù",
+      "zhuyin": "ㄖㄤˋ ㄅㄨˋ",
+      "meaning": "Nhượng bộ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "雙方各讓步一點，事情就圓滿解決了。",
+        "simp": "双方各让步一点，事情就圆满解决了。",
+        "pinyin": "Shuāngfāng gè ràngbù yìdiǎn, shìqíng jiù yuánmǎn jiějué le.",
+        "meaning": "Hai bên cùng nhượng bộ một chút là mọi việc được giải quyết trọn vẹn."
+      }
+    },
+    {
+      "id": "w4_tr_35",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "主觀",
+      "simp": "主观",
+      "pinyin": "zhǔguān",
+      "zhuyin": "ㄓㄨˇ ㄍㄨㄢ",
+      "meaning": "Chủ quan",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "評論時不要太主觀，應該多看看客觀事實。",
+        "simp": "评论时不要太主观，应该多看看客观事实。",
+        "pinyin": "Pínglùn shí búyào tài zhǔguān, yīnggāi duō kànkan kèguān shìshí.",
+        "meaning": "Khi bình luận đừng quá chủ quan, hãy nhìn thêm vào sự thật khách quan."
+      }
+    },
+    {
+      "id": "w4_tr_36",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "主張",
+      "simp": "主张",
+      "pinyin": "zhǔzhāng",
+      "zhuyin": "ㄓㄨˇ ㄓㄤ",
+      "meaning": "Chủ trương, đề xuất",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "正方主張城市應該多設置安靜的夜間閱讀空間。",
+        "simp": "正方主张城市应该多设置安静的夜间阅读空间。",
+        "pinyin": "Zhèngfāng zhǔzhāng chéngshì yīnggāi duō shèzhì ānjìng de yèjiān yuèdú kōngjiān.",
+        "meaning": "Bên ủng hộ chủ trương thành phố nên mở thêm không gian đọc sách yên tĩnh ban đêm."
+      }
+    },
+    {
+      "id": "w4_tr_37",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "贊成",
+      "simp": "赞成",
+      "pinyin": "zànchéng",
+      "zhuyin": "ㄗㄢˋ ㄔㄥˊ",
+      "meaning": "Tán thành, ủng hộ",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "多數市民都贊成先在週末試行延長開放時間。",
+        "simp": "多数市民都赞成先在周末试行延长开放时间。",
+        "pinyin": "Duōshù shìmín dōu zànchéng xiān zài zhōumò shìxíng yáncháng kāifàng shíjiān.",
+        "meaning": "Đa số người dân đều tán thành thử nghiệm kéo dài giờ mở cửa vào cuối tuần trước."
+      }
+    },
+    {
+      "id": "w4_tr_38",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "反對",
+      "simp": "反对",
+      "pinyin": "fǎnduì",
+      "zhuyin": "ㄈㄢˇ ㄉㄨㄟˋ",
+      "meaning": "Phản đối",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "反對意見並不可怕，它能幫助我們修補計畫的漏洞。",
+        "simp": "反对意见并不可怕，它能帮助我们修补计划的漏洞。",
+        "pinyin": "Fǎnduì yìjiàn bìng bù kěpà, tā néng bāngzhù wǒmen xiūbǔ jìhuà de lòudòng.",
+        "meaning": "Ý kiến phản đối không hề đáng sợ, nó giúp ta vá lỗ hổng của kế hoạch."
+      }
+    },
+    {
+      "id": "w4_tr_39",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "尊重",
+      "simp": "尊重",
+      "pinyin": "zūnzhòng",
+      "zhuyin": "ㄗㄨㄣ ㄓㄨㄥˋ",
+      "meaning": "Tôn trọng",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "即使不同意你的結論，我依然尊重你發言的權利。",
+        "simp": "即使不同意你的结论，我依然尊重你发言的权利。",
+        "pinyin": "Jíshǐ bù tóngyì nǐ de jiélùn, wǒ yīrán zūnzhòng nǐ fāyán de quánlì.",
+        "meaning": "Dù không đồng ý kết luận của bạn, tôi vẫn tôn trọng quyền phát biểu của bạn."
+      }
+    },
+    {
+      "id": "w4_tr_40",
+      "type": "vocab",
+      "lv": 4,
+      "trad": "角度",
+      "simp": "角度",
+      "pinyin": "jiǎodù",
+      "zhuyin": "ㄐㄧㄠˇ ㄉㄨˋ",
+      "meaning": "Góc độ, khía cạnh",
+      "levels": {
+        "hsk": 4,
+        "tocfl": "B2"
+      },
+      "example": {
+        "trad": "換個角度看問題，往往能發現意想不到的答案。",
+        "simp": "换个角度看问题，往往能发现意想不到的答案。",
+        "pinyin": "Huàn gè jiǎodù kàn wèntí, wǎngwǎng néng fāxiàn yìxiǎngbúdào de dá'àn.",
+        "meaning": "Đổi góc độ nhìn vấn đề thường sẽ tìm ra đáp án bất ngờ."
+      }
+    }
+  ]
+}
